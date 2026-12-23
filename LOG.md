@@ -1750,3 +1750,12 @@ place. Nothing is imported from there; the V3 logic is ported into `p1/units.py`
 - **Hard bursts:** 386 in games (370 plays, 15 of the segments with a position jump), 910 in the combine. 190 of the game ones land in types that combine bursts made. 63.7% of the 386 fit the shared types.
 - **Checks:** 349 tests, 12 new. The 121 give the saved types for games and combine, and the combine check's numbers. Reruns give the same tables. No tracked earlier file changed. No test players. Drawings looked at.
 - **Stopped here.** The user judges.
+
+## 2026-12-23: plain-rule set (156 types), drawings (logged before running)
+- **User:** draw the plain-rule set. No types are made or changed, and no set is chosen. Saved in `out/reports/speed/types_shared/plain/`.
+- Same drawing code, random segments and example plays and reps as the shared set. Worst 24 = finished segments that made the types, by combined gap, at most one per play or rep, as there.
+- Types under 10 players: players among the segments that made the type. Drawn: every segment with the type, also the ones typed afterward, marked. Jump = as before (a raw step over 3 yd/s off the vendor's speed, in the segment or within 2 frames).
+- Short shuttle: last segments over a limit with the full set, without LB. 12 random ones from different players (seed 0). Over by = the gap minus the limit.
+- **Results** (`plain/report.md`): all 71,849 segments already had their type, both gaps and second closest type, and working them out again gives the same values. 9 types under 10 players, made by 27 segments (3 with a jump, and types 155 and 156 are one segment each, both with a jump, 156 from play 119206), 24 more typed afterward.
+- **Short shuttle, last segments:** 51 of 183 don't fit, all on acceleration only, over by 0.16 yd/s^2 in the middle (0.01 to 1.58). Added by Claude: where the miss is. At the last point the player is still speeding up (middle 3.8 yd/s^2), the type's average is near 0, and the last quarter holds 63% of the squared gap in the middle.
+- **Checks:** 353 tests, 4 new. Same 102 example plays and reps as before. No earlier result changed. No set is chosen. **Stopped here.** The user judges.

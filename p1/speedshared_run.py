@@ -81,8 +81,8 @@ def draw_types(a):
 
 
 def draw_examples(a):
-    """Six plays or reps per page."""
-    pages, f = a
+    """Six plays or reps per page. kind: which types the numbers are."""
+    pages, f, *kind = a; kind = kind[0] if kind else "shared type"
     with PdfPages(f) as pdf:
         for head, reps in pages:
             fig, ax = plt.subplots(4, 3, figsize=(17, 11), height_ratios=(1.2, 1) * 2); fig.subplots_adjust(left=.05, right=.985, top=.89, bottom=.05, hspace=.4, wspace=.13); [x.axis("off") for x in ax.ravel()]
@@ -97,11 +97,11 @@ def draw_examples(a):
                         if not r:
                             x.annotate(f"{lab}{'*' if last else ''}{'s' if left else ''}{'' if fit else 'x'}", ((i0 + i1) / 2, 1), xycoords=("data", "axes fraction"), xytext=(0, 3 + 9 * (m % 2 if len(seg) > 6 else 0)), textcoords="offset points", ha="center", fontsize=8, fontweight="bold", annotation_clip=False)
                 ax[q, k].set_ylim(0, s.max() * 1.08); ax[q + 1, k].axhline(0, color=INK2, lw=.7); ax[q, k].set_title(t, loc="left", fontsize=9, pad=26); ax[q, k].set_ylabel("speed, yd/s"); ax[q + 1, k].set_ylabel("accel., yd/s²")
-            fig.suptitle(head + "\nOrange = cut. Number = shared type. * and dashed = last segment, or no cuts. s and dotted = slow start, left out of making types. x = over a limit. Frames since the snap or the rep's first frame", fontsize=10.5); pdf.savefig(fig); plt.close(fig)
+            fig.suptitle(head + "\nOrange = cut. Number = " + kind + ". * and dashed = last segment, or no cuts. s and dotted = slow start, left out of making types. x = over a limit. Frames since the snap or the rep's first frame", fontsize=10.5); pdf.savefig(fig); plt.close(fig)
 
 
 def draw_worst(a):
-    items, head, f = a; fig, ax = plt.subplots(12, 4, figsize=(19, 34), layout="constrained", height_ratios=(1.2, 1) * 6); u = np.linspace(0, 1, Q.N_PT)
+    items, head, f = a; n = -(-len(items) // 4); fig, ax = plt.subplots(2 * n, 4, figsize=(19, 34 * n / 6), layout="constrained", height_ratios=(1.2, 1) * n); u = np.linspace(0, 1, Q.N_PT)
     for j, (t, s, v, i0, i1, m) in enumerate(items):
         q, k = 2 * (j // 4), j % 4; fr = np.arange(len(s))
         for x, y, z in ((ax[q, k], 100 * s / s.max(), m[:Q.N_PT]), (ax[q + 1, k], v, m[Q.N_PT:])):
