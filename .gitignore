@@ -12,6 +12,7 @@ __pycache__/
 # Documents
 *.pdf
 *.md
+!/LOG.md
 
 # Drawings made by the code
 *.png
