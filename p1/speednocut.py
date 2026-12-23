@@ -60,8 +60,9 @@ def draw(rows, V, A, head, f):
     fig.suptitle(head + "\nBlue = the whole play. Orange, dashed = the type's average. x = over a limit", fontsize=13); save(fig, f, 75)
 
 
-def main():
-    od = load_config()["paths"]["out"] / "reports/speed/types_full"; a = pd.read_parquet(od / "segment_types.parquet"); a["fit"] = 100.0 * a.fits
+def main(folder="types_full", summary=None, cause=None):
+    summary, cause = summary or SUMMARY, cause or WHY
+    od = load_config()["paths"]["out"] / "reports/speed" / folder; a = pd.read_parquet(od / "segment_types.parquet"); a["fit"] = 100.0 * a.fits
     a["miss_s"], a["miss_a"] = 100.0 * (a.speed_gap_pct > PAIR[0]), 100.0 * (a.acceleration_gap > PAIR[1]); a["up"] = 100.0 * (a.end_speed > a.start_speed); a["tiny"] = 100.0 * a.type_under_10_players; a["length"] = pd.cut(a.frames, BINS[0], right=False, labels=BINS[1]).astype(str)
     F = pd.read_parquet(od.parent / "explore/vectors.parquet", columns=["play", "frame", "speed", "acceleration"]).sort_values(["play", "frame"]); V = {p: (t.speed.to_numpy(), t.acceleration.to_numpy()) for p, t in F.groupby("play")}; a["turn"] = [100.0 * hidden(V[q][0][i:j + 1]) for q, i, j in zip(a.play, a.start, a.end)]
     g = split(a); z = g[KINDS[0]]; plays = a.drop_duplicates("play").position.value_counts(); col = lambda p: "LB (2 players)" if p == "LB" else p
@@ -79,12 +80,13 @@ def main():
     for r in (*worst.itertuples(), *rnd.itertuples()):  # the drawn curves must give the saved gaps
         s, v = V[r.play]; assert len(s) == r.frames + 1; e = Q.numbers(s, v, np.array([0]), np.array([len(s) - 1]), np.array([s.max()]))[0] - A[r.type - 1]; assert np.allclose([np.sqrt((e[:20] ** 2).mean()), np.sqrt((e[20:] ** 2).mean())], [r.speed_gap_pct, r.acceleration_gap], atol=1e-3)
     draw(rnd, V, A, "12 random plays with no cuts", od / "no_cuts_random.png"); draw(worst, V, A, "The 12 plays with no cuts that fit worst (largest gap together)", od / "no_cuts_worst.png")
-    sec = [START, "", "A play with no cuts is one segment, from the snap to the end of the play. It is saved as a last segment, so it didn't help make the types. Totals count the six positions equally and leave out LB. Finished first segments are there because they also start at the snap. No cuts or types were changed.", "", SUMMARY, "", "**How many**", "", md(n), "", "**Do they fit?**", "", md(fit), "", md(why), "", "**By length in frames** (all segments together, positions not weighted)", "", md(ln), "", "**By his max on the play** (counted the same way)", "", md(mx), "",
-           "**Do these plays really have no turn?**", "", "Counted as a turn: a high or low point of speed, with a change of at least 0.4 yd/s on both sides, at least 3 frames away. How such a turn can go without a cut: a small change at the snap or the end removes the cut next to it. The change before that is then measured to the end of the play, which can make it small too, and so on.", "", md(hd), "",
+    sec = [START, "", "A play with no cuts is one segment, from the snap to the end of the play. It is saved as a last segment, so it didn't help make the types. Totals count the six positions equally and leave out LB. Finished first segments are there because they also start at the snap. No cuts or types were changed.", "", summary, "", "**How many**", "", md(n), "", "**Do they fit?**", "", md(fit), "", md(why), "", "**By length in frames** (all segments together, positions not weighted)", "", md(ln), "", "**By his max on the play** (counted the same way)", "", md(mx), "",
+           "**Do these plays really have no turn?**", "", "Counted as a turn: a high or low point of speed, with a change of at least 0.4 yd/s on both sides, at least 3 frames away. " + cause, "", md(hd), "",
            "**Which types they get**", "", f"{z6.type.nunique()} of the {a.type.max()} types are used, and {need} of them hold 90%. By position:", "", md(top), "", "The 15 most common types, with the share of each kind of segment that gets them:", "", md(ty), "", "**Drawings:** [12 random](no_cuts_random.png), [the 12 that fit worst](no_cuts_worst.png)", ""]
     p = od / "report.md"; p.write_text(insert(p.read_text(), "\n".join(sec))); print("\n".join(sec)); print(worst[["play", "position", "frames", "his_max", "miss_s", "miss_a", "turn"]].to_string(), "\n", rnd[["play", "turn"]].to_string())
 
 
+WHY = "How such a turn can go without a cut: a small change at the snap or the end removes the cut next to it. The change before that is then measured to the end of the play, which can make it small too, and so on."
 SUMMARY = """**What we learned**
 
 - **860 plays have no cuts** (4.7%, positions equal), plus 12 for LB. DBs have the most (9.1% of their plays), and EDGE, DL and OL the fewest (about 3%).

@@ -1631,3 +1631,88 @@ place. Nothing is imported from there; the V3 logic is ported into `p1/units.py`
 - **Side effect of way 3's rule:** a small change at the snap or the end removes the cut next to it, and the change before it is then measured to the end itself. Segments that hold a turn of at least 0.4 yd/s on both sides and got no cut there: 36 of 860 plays with no cuts, 139 of 16,336 other last segments, 55 of 35,256 finished ones. The rule and the cuts are unchanged. For the user to judge.
 - **Checks:** all 320 tests pass, 3 new. The drawn curves give the saved gaps. A second run gave the same report and drawings. Among earlier files in out/, p1/ and tests/, only report.md changed, and only by the added section.
 - **Stopped here.**
+
+## 2026-12-22: speed layer, fixing way 3's side effect, settings (written before coding or running)
+- **User's decision:** fix the side effect. The 0.4 yd/s line stays. This replaces "don't remake the 136 types", for this fix only. The 136 stay, marked as replaced. Saved in `out/reports/speed/types_fixed/`.
+- **New rule:** go forward from the snap, tracking the highest and lowest speed so far. A high point becomes a cut once speed has dropped 0.4 yd/s or more below it, a low point once speed has risen 0.4 or more above it. Snap and end are never cuts. Small cuts aren't removed afterward.
+- **Told the user before coding (nothing blocks):**
+  1. Read literally, the first high or low could have under 0.4 before it, against the user's own check. So the first move of 0.4 only sets the direction, and the high or low it started from is not a cut.
+  2. "0.4 on both sides" = the biggest change between the cut and the next cut, the snap or the end. Not the change to the snap or the end itself.
+  3. 3-frame minimum: runs once, after the rule, on frames only. A cut under 3 frames from the snap or the end goes alone. Two cuts under 3 frames apart both go, the pair with the smallest change first, so segments still go up and down in turn. Count what it removes.
+  4. The line test keeps its made plays exactly as they were (their large turns come from the old rule). Only the rule that cuts them changes.
+- Ties: the first frame of a level high or low. Backward this gives the other end of a level stretch, so backward cuts count as the same if speed is level between them.
+- **Line test:** same made plays, noise seeds, lines and count as in `line/`, 0.73x, both sizes of large. The old rule is run again and must give the saved 0.38 and 0.42. Outside 0.35 to 0.45 with either size: stop before the types.
+  The count compares speed at the two ends of each segment. With the new rule the first and last segment can hold a big move and end near where they began, so a second count measures those two by their biggest move from the cut. Both are reported. The first is the one that decides.
+- **Cuts:** stay = same frame. Noise check as in types_full.
+- **Types:** 12.5% and 1.25 yd/s^2, all plays only, same seeds and checks. Next to the current 136, which are made again and must equal the saved ones.
+- **New types against old, on segments with the same start, end and play that made the types in both runs:** pairs kept together by both (as for the halves), and the share of segments whose new type is their old type's partner. Partners = one to one, the pairing that keeps the most segments. Also the gap between partners.
+- Section on plays with no cuts as before, now counted with the new cuts. plays.pdf: fixed spacing in place of the automatic one that squashed page 17.
+- **Checks passed before the types (2026-12-22):** every turn found (second method agrees on all 17,316 plays), smallest side 0.4000, backward the same on 17,263 plays and the same apart from ties on 53. The 3-frame minimum removes 132 of 35,634 cuts (0.37%). 5% line at 0.73x: 0.390 (large 20%) and 0.435 yd/s (large 40%), old rule again 0.378 and 0.425. Inside 0.35 to 0.45, so the types go ahead.
+
+### 2026-12-22: speed layer, fixing way 3's side effect, results (`out/reports/speed/types_fixed/report.md`)
+- **Cuts (without LB):** 35,256 old, all stay. 246 new, 35,502 in all. 1.2% of plays change, OL most (2.1%). Plays with no cuts 860 to 823. Noise check, back within 2 frames, old then new: 0.5x 95.4 and 95.6%, 1x 90.2 and 90.5%.
+- **Types:** 121 (136 before), 63 hold 90% (64), 16 under 10 players (25). Other half's segments fit 97.7% (97.7), halves match 0.56 (0.56), same type after 0.5x / 1x noise 89.5 / 79.6% (89.7 / 79.9), WR route +5.4 (+5.5), last segments fit 88.2% (88.4).
+- **New against old on 35,207 finished segments that didn't change:** match 0.86, 88.1% in the partner type, 98.8% in a type whose average is within both limits of the old one's. 67 of 121 partners have almost the same average.
+- **So the count isn't exact:** 246 more cuts moved it by 15. With half the players: 104 to 138.
+- **Plays with no cuts:** 92.4% within both limits (88.7 before), OL 92.4 (80.8). None holds a turn of 0.4 on both sides anymore.
+- **Code:** `p1/speedfix.py` (rule), `p1/speedfix_check.py`, `p1/speedfixed_run.py` (run the check first, the report uses its file). `p1/speednocut.py` can now take a folder; run as before it gives the same section in types_full.
+- **Checks:** all 325 tests pass, 5 new. The old rule run again gives the saved 136 types, its noise check and its fake-cut lines. A second and third run gave the same types. No test players. Among earlier files in out/, p1/ and tests/, only `p1/speednocut.py` changed. Drawings looked at, page 17 fixed.
+- **CLAUDE.md:** updated with the new rule and the 121 types. REPLACED.md added in types_full/.
+- **Stopped here.** The user judges the types.
+
+## 2026-12-23: speed layer, combine check of the 121 types, settings (written before running)
+- **User:** keeps the 121 types and approves this check. No new types, no changes to the 121. Saved in `out/reports/speed/combine/`.
+- **Seen before writing this:** all 2023 and 2024 combine reps are on the 1/30-yd grid. None of the 1,816 reps from 2025 are.
+- **User's answers to four open choices:**
+  1. Grid test on both the smoothed real plays and the made plays of the line test. Stop if either is over 5%.
+  2. Added cut = a cut with no cut within 2 frames without the grid (one to one). Removed = the other way around.
+  3. 2025 stays in the totals. Results are also shown for 2023-24 and 2025 apart.
+  4. Same player: compared with pairs of different players who also did that drill twice or more, same position.
+- **Part 0:** smoothed real = S1 positions of all 17,316 plays, put on the grid, then speed as always, against the same without the grid. Made plays = large turns at 20% and at 40% of his max (both count for the stop). Random grid offset per play, seed [20261225, uid]. Shares weigh the six positions equally. LB apart.
+  Acceleration: difference per frame, and as a gap over the 20 points of each segment. Type change = closest of the 121 with and without the grid, same start and end frames.
+- **From step 6:** five drill merges (left and right as one). Half-player types: step 4's 5 halvings, made again as in types_fixed, 5 of 10 sets for game players, all 10 for the others. Misfit = fits in under half of the sets used. Same drill: pairs of reps from different players, drills with 30 or more reps and 10 or more at the position, 10 or more reps with a segment to compare, drills and positions equal.
+  Closest match and chance as there. Similar length = the longer has at most 1.1 times the frames of the shorter. 95% intervals resample players (300 draws for fit, 200 for drills). Standing start = a still run from the first frame. Farthest: at most one per rep. 6 random reps per drill from different players.
+- **Kinds, never mixed:** finished, last (of reps with a cut), and reps with no cuts. Each is compared with the same kind in games, and in Part 2 with the same kind in the other rep.
+- **Matched with games:** same position and kind, frames within 5% (or 1 frame), his max within 5%. 5% is step 6's length rule. Each combine segment against the average of its matches. Rows without a match are left out and counted.
+- **Worst 24:** finished segments by combined gap to the 121 (step 6 used finished ones). A second page for last segments and reps with no cuts.
+- **Same player:** drills with 10 or more players who did it twice or more at the position. Drills and positions equal.
+- **Path numbers beside these:** step 6's same_drill.csv, ending with the same averages. Its distance is in % of length, ours in units of the limits, so only the same-type numbers compare directly.
+- **Added by the user before anything was run:**
+  - Of the plays that gain a cut, show how many have a truly new cut and how many only an old cut that moved by 3 or more frames. The stop still counts both.
+    Moved = the added cut can be paired one to one with a removed cut of the same kind (high or low point), with no kept cut between them, closest first. The rest are truly new.
+  - Cuts per rep, 2023-24 against 2025, inside the same drill and position (10 or more reps in both; cells equal), not only overall.
+  - Same drill: also pairs with both reps from 2023-24, both from 2025, and one from each. Chance has the same mix of years.
+
+### 2026-12-23: speed layer, combine check, Part 0 results: stopped (`out/reports/speed/combine/report.md`)
+- **Plays that gain a cut on the 1/30-yd grid:** smoothed real 6.24%, made plays 3.24% (large 20%) and 5.53% (large 40%). Over 5%, so Parts 1 and 2 were not run.
+- **Smoothed real plays:** 637 of the 1,105 have a truly new cut (3.55% of plays, positions equal), 468 only a moved one. 4.41% lose a cut. Cuts per play 2.09 to 2.11. OL 8.1%, DL 7.0%, the others 5.5 to 5.7%.
+- **Acceleration:** gap over a finished segment 0.19 yd/s^2 in the middle, 0.28 at 95%. Type changes for 5.2% of finished segments, 6.9% of last ones and plays with no cuts.
+- **Combine cuts:** 2.52 per rep, 24.9% with none. Same drill and position (60 pairs), 2025 has 0.23 fewer per rep than 2023-24 (0.17 to 0.30).
+- One random grid offset per play. The settings above for Parts 1 and 2 stand, but are not coded or run.
+- **Checks:** 328 tests, 3 new. Earlier files in out/, p1/ and tests/ unchanged. No test players. Drawing looked at.
+- **Stopped here.** The user decides how to go on. The line and the smoothing are unchanged.
+
+## 2026-12-23: speed layer, combine check, Parts 1 and 2 go ahead, with two checks first (logged before the full run)
+- **User:** run Parts 1 and 2 as planned, with the grid's effect next to the results. Two checks first. Fit also for 2023-24 and 2025 apart. Chance pairs in Part 2 have the same mix of years as the same-drill pairs. The result to trust most is pairs with one rep from each.
+- **Seen before writing this** (scratch look at raw steps): the 2023-24 positions look rounded one by one.
+- **Check 1:** constant stretch = 5 or more steps in a row with the same dx and the same dy (raw, within 0.001 yd). Standing (no movement) and moving stretches are counted apart. Marked reps = a stretch of either kind.
+  Test of how the data was made: take the 2025 reps, which are on no grid, and round (a) each position, (b) each step, to 1/30 yd. Compare the size of the 2nd and 4th differences of position and the share with a constant stretch to the real 2023-24 reps, over all drills and by drill.
+  Part 0 is run again only if plain rounding doesn't look like the 2023-24 data.
+- **Added by Claude:** the 2025 reps put on the grid (random offset, seed [20261226, rep]) are cut again and taken through Parts 1 and 2. That measures the grid on combine reps themselves. The raw game plays are put on the grid the same way for fit.
+- **Check 2:** cells = drill and position with 10 or more reps in both. Per cell 2025 minus 2023-24, cells equal, 95% from drawing players again. Length in frames, distance (sum of smoothed steps), his max, speed at the first and last frame, begins standing still (step 6's rule), end speed in % of his max, cuts per rep, cuts per second.
+- **Part 2, years:** all pairs: chance is the average of the three mixes, weighted by how many same-drill pairs each mix has. The three mixes use drills with 10 or more reps with something to compare in each of the two year groups.
+- **Same player:** two reps of one player are always from the same year. So the pairs of different players come from the same year group too, weighted the same way.
+- **With and without marked reps:** the main tables of Part 1 and Part 2.
+
+### 2026-12-23: speed layer, combine check, results of the two checks and Parts 1 and 2 (`out/reports/speed/combine/report.md`)
+- **Check 1:** 2023-24 looks like plain rounding of each position. Reps with a constant moving stretch: 10.0% (2023), 10.5% (2024), 0 (2025), 11.5% (2025 with positions rounded), 52.1% (2025 with steps rounded). 4th difference 2.46, 2.58, 0.76, 2.52, 1.43. Part 0 was not run again. The line drill has fewer (20 to 21%) than the rounded copy (32%). Games: 0.0 to 0.4% of plays per position (LB 1 of 120). 370 reps marked, nothing removed.
+- Rep 756 (short shuttle, 2024) has no movement at all for 52 steps, in a long wait at the start. Kept.
+- **Check 2** (60 drill and position pairs): 2025 minus 2023-24: cuts per rep -0.23, per second -0.012 (-0.021 to -0.004), frames -2.15, distance -0.72 yd, his max -0.02, begins standing still 26.2 against 34.6%, end speed the same. On the grid, 2025's difference is -0.20 per rep. The rest is not explained.
+- **2025 reps put on the grid:** 7.0% gain a cut, 4.0% a truly new one, 4.9% lose one.
+- **Part 1:** half-player types made again give 116 (104 to 138), 97.7%, 0.56. Game segments give exactly the saved types. Fit: finished 89.2% (matched 89.5 against 96.7% in games), last 83.4% (83.5 against 81.8%), no cuts 90.2% (only 316 of 1,321 matched). 2023-24 88.8%, 2025 90.1%. Without marked reps 89.3%.
+  Finished misfits: 93% over acceleration only. In 88% of those over it, acceleration is stronger than in the type's average. Four drills (71 to 74% fit) hold 21% of segments and 54% of misfits. 16 of 121 types unused.
+- **Part 2,** one rep from each year group, same drill against other drills: finished same type 23.5 and 5.8%, gap 1.34 and 2.36. Similar length 31.1 and 12.8%, 0.97 and 1.88. Last 31.3 and 7.6%. No cuts 59.8 and 14.7%. Same number of segments 55.2 and 16.0%. Inside a year group more alike (28.3 and 37.5%). 41 of 49 drill and position pairs clearly closer than chance.
+  One player twice against two players: same type 29.3 and 27.0% (+2.3, -2.0 to +6.3), gap 1.35 and 1.49.
+- **Changes while running:** the averages of same and other drills now use only drills that have both (differences unchanged). Two columns added to the misfits table after seeing the drawings: whether the acceleration is stronger than the type's average, and whether the segment ends faster than it starts.
+- **Checks:** 337 tests, 9 new. Reruns give the same tables and drawings. Earlier files in out/, p1/ and tests/ unchanged, except the text of `speedcombine_grid.py`, and `report.md` in combine/, whose Part 0 page is now `part0_grid.md`. No test players. Drawings looked at.
+- **Stopped here.** The user judges.

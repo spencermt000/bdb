@@ -1,0 +1,256 @@
+data,kind,length,measure,pairs from,drills,positions,same,other,d,lo,hi
+all reps,finished,any length,"same type, %",all pairs,64,6,28.4489,5.2589,23.1900,22.0589,24.4607
+all reps,finished,any length,"same type, %",both 2023-24,49,6,28.3366,5.5818,22.7548,21.8122,24.4714
+all reps,finished,any length,"same type, %",both 2025,49,6,37.4633,5.9948,31.4685,29.0280,34.2831
+all reps,finished,any length,"same type, %",one from each,49,6,23.4919,5.7969,17.6950,16.6873,19.0012
+all reps,finished,any length,"same type, %",one player against two,13,6,29.3086,27.0232,2.2854,-2.0024,6.2543
+all reps,finished,any length,gap between types,all pairs,64,6,1.2851,2.4930,-1.2079,-1.2652,-1.1435
+all reps,finished,any length,gap between types,both 2023-24,49,6,1.2219,2.4259,-1.2040,-1.2679,-1.1535
+all reps,finished,any length,gap between types,both 2025,49,6,0.9999,2.3017,-1.3018,-1.3760,-1.2274
+all reps,finished,any length,gap between types,one from each,49,6,1.3434,2.3611,-1.0176,-1.0757,-0.9747
+all reps,finished,any length,gap between types,one player against two,13,6,1.3498,1.4872,-0.1375,-0.2415,-0.0176
+all reps,finished,any length,"same type, closest match, %",all pairs,64,6,33.6751,7.5726,26.1025,25.0441,27.3043
+all reps,finished,any length,"same type, closest match, %",both 2023-24,49,6,33.6468,7.9343,25.7124,24.7500,27.0057
+all reps,finished,any length,"same type, closest match, %",both 2025,49,6,42.2890,8.4506,33.8384,31.4575,36.4602
+all reps,finished,any length,"same type, closest match, %",one from each,49,6,29.8746,8.2769,21.5977,20.6228,22.9122
+all reps,finished,any length,"same type, closest match, %",one player against two,13,6,27.5724,26.9045,0.6679,-3.2590,4.3058
+all reps,finished,any length,"gap, closest match",all pairs,64,6,1.0721,2.3693,-1.2973,-1.3363,-1.2523
+all reps,finished,any length,"gap, closest match",both 2023-24,49,6,1.0363,2.2748,-1.2385,-1.2971,-1.1966
+all reps,finished,any length,"gap, closest match",both 2025,49,6,0.8733,2.2619,-1.3887,-1.4517,-1.3221
+all reps,finished,any length,"gap, closest match",one from each,49,6,1.1326,2.2735,-1.1409,-1.1954,-1.0997
+all reps,finished,any length,"gap, closest match",one player against two,13,6,1.3556,1.3406,0.0150,-0.0599,0.1201
+all reps,finished,any length,"same number of segments, %",all pairs,70,6,58.5622,15.3596,43.2026,41.7719,44.8443
+all reps,finished,any length,"same number of segments, %",both 2023-24,59,6,56.9063,15.8212,41.0851,39.5556,43.1406
+all reps,finished,any length,"same number of segments, %",both 2025,59,6,63.1810,16.2458,46.9352,44.4134,49.2546
+all reps,finished,any length,"same number of segments, %",one from each,59,6,55.1951,15.9554,39.2397,37.8242,41.3230
+all reps,finished,any length,"same number of segments, %",one player against two,20,6,64.8733,61.1251,3.7481,0.5084,6.3475
+all reps,finished,similar length,"same type, %",all pairs,64,6,37.4472,11.0411,26.4061,24.6622,28.2987
+all reps,finished,similar length,"same type, %",both 2023-24,49,6,36.9750,11.1931,25.7819,23.9803,28.3008
+all reps,finished,similar length,"same type, %",both 2025,49,6,46.5217,13.3738,33.1478,29.5205,36.4252
+all reps,finished,similar length,"same type, %",one from each,49,6,31.1472,12.8384,18.3088,15.8896,20.5986
+all reps,finished,similar length,"same type, %",one player against two,8,5,45.9552,44.4052,1.5500,-6.7744,8.4765
+all reps,finished,similar length,gap between types,all pairs,64,6,0.8834,2.0044,-1.1209,-1.1781,-1.0588
+all reps,finished,similar length,gap between types,both 2023-24,49,6,0.8781,1.9523,-1.0741,-1.1436,-1.0018
+all reps,finished,similar length,gap between types,both 2025,49,6,0.7011,1.8439,-1.1429,-1.2330,-1.0329
+all reps,finished,similar length,gap between types,one from each,49,6,0.9679,1.8808,-0.9129,-0.9632,-0.8469
+all reps,finished,similar length,gap between types,one player against two,8,5,0.5821,0.5929,-0.0108,-0.0962,0.0664
+all reps,finished,similar length,"same type, closest match, %",all pairs,64,6,30.1802,6.8739,23.3063,21.8688,25.0808
+all reps,finished,similar length,"same type, closest match, %",both 2023-24,49,6,29.0270,7.1617,21.8653,20.4215,23.5453
+all reps,finished,similar length,"same type, closest match, %",both 2025,49,6,38.5207,8.1698,30.3509,27.1629,33.3158
+all reps,finished,similar length,"same type, closest match, %",one from each,49,6,25.5567,8.0840,17.4727,15.7428,19.4793
+all reps,finished,similar length,"same type, closest match, %",one player against two,11,6,36.2896,32.2127,4.0769,-1.1332,9.4407
+all reps,finished,similar length,"gap, closest match",all pairs,64,6,1.4995,3.0170,-1.5175,-1.5702,-1.4639
+all reps,finished,similar length,"gap, closest match",both 2023-24,49,6,1.4833,2.9944,-1.5110,-1.5771,-1.4460
+all reps,finished,similar length,"gap, closest match",both 2025,49,6,1.1841,2.8198,-1.6357,-1.6939,-1.5280
+all reps,finished,similar length,"gap, closest match",one from each,49,6,1.5344,2.9290,-1.3946,-1.4445,-1.3249
+all reps,finished,similar length,"gap, closest match",one player against two,11,6,1.3111,1.3906,-0.0795,-0.2117,0.1369
+all reps,last,any length,"same type, %",all pairs,64,6,34.0790,7.6740,26.4049,25.2027,28.1310
+all reps,last,any length,"same type, %",both 2023-24,49,6,33.9278,8.2705,25.6574,23.8883,27.5238
+all reps,last,any length,"same type, %",both 2025,49,6,35.3910,7.6339,27.7571,25.1174,31.4365
+all reps,last,any length,"same type, %",one from each,49,6,31.2928,7.6015,23.6913,22.2063,25.4224
+all reps,last,any length,"same type, %",one player against two,13,6,33.2579,33.5162,-0.2582,-5.1915,4.9939
+all reps,last,any length,gap between types,all pairs,64,6,1.2765,2.4290,-1.1525,-1.2083,-1.1088
+all reps,last,any length,gap between types,both 2023-24,49,6,1.2877,2.3101,-1.0224,-1.0949,-0.9680
+all reps,last,any length,gap between types,both 2025,49,6,1.2511,2.3766,-1.1255,-1.2155,-1.0518
+all reps,last,any length,gap between types,one from each,49,6,1.3715,2.3474,-0.9759,-1.0292,-0.9195
+all reps,last,any length,gap between types,one player against two,13,6,1.2674,1.2339,0.0335,-0.0591,0.1340
+all reps,last,similar length,"same type, %",all pairs,64,6,47.8258,12.4835,35.3423,32.8679,37.3922
+all reps,last,similar length,"same type, %",both 2023-24,49,6,47.3666,13.6279,33.7386,30.1771,37.0802
+all reps,last,similar length,"same type, %",both 2025,49,6,51.6952,12.8941,38.8010,34.1780,44.1628
+all reps,last,similar length,"same type, %",one from each,49,6,44.2998,13.3329,30.9668,27.6410,36.6195
+all reps,last,similar length,"same type, %",one player against two,4,4,34.0533,38.9261,-4.8728,-12.2957,1.5737
+all reps,last,similar length,gap between types,all pairs,64,6,0.6674,2.2974,-1.6300,-1.6762,-1.5477
+all reps,last,similar length,gap between types,both 2023-24,49,6,0.7161,2.1258,-1.4097,-1.4818,-1.3225
+all reps,last,similar length,gap between types,both 2025,49,6,0.6087,2.1225,-1.5138,-1.6088,-1.3590
+all reps,last,similar length,gap between types,one from each,49,6,0.9061,2.1069,-1.2008,-1.4310,-1.1306
+all reps,last,similar length,gap between types,one player against two,4,4,0.7427,0.7661,-0.0234,-0.1233,0.0808
+all reps,no cuts,any length,"same type, %",both 2023-24,13,6,68.2181,11.4078,56.8102,49.5163,62.6794
+all reps,no cuts,any length,"same type, %",both 2025,13,6,61.6343,16.3884,45.2459,38.3220,51.8748
+all reps,no cuts,any length,"same type, %",one from each,13,6,59.7964,14.6923,45.1041,40.7069,50.0183
+all reps,no cuts,any length,"same type, %",all pairs,18,6,54.0958,15.1025,38.9933,36.0468,43.1663
+all reps,no cuts,any length,"same type, %",one player against two,10,6,79.2931,74.8623,4.4308,1.1125,7.6790
+all reps,no cuts,any length,gap between types,both 2023-24,13,6,0.3201,1.2469,-0.9268,-0.9891,-0.8356
+all reps,no cuts,any length,gap between types,both 2025,13,6,0.3689,1.2887,-0.9198,-1.0211,-0.8337
+all reps,no cuts,any length,gap between types,one from each,13,6,0.4213,1.2712,-0.8498,-0.9266,-0.7894
+all reps,no cuts,any length,gap between types,all pairs,18,6,0.4563,1.2787,-0.8224,-0.8754,-0.7748
+all reps,no cuts,any length,gap between types,one player against two,10,6,0.1836,0.2294,-0.0458,-0.0798,-0.0107
+all reps,no cuts,similar length,"same type, %",both 2023-24,13,6,73.0581,12.1529,60.9052,53.1006,70.3830
+all reps,no cuts,similar length,"same type, %",both 2025,13,6,63.3049,21.5008,41.8041,29.8232,52.7757
+all reps,no cuts,similar length,"same type, %",one from each,12,6,66.0979,14.9168,51.1811,45.5232,58.2782
+all reps,no cuts,similar length,"same type, %",all pairs,18,6,58.3890,16.5710,41.8180,37.8977,46.9866
+all reps,no cuts,similar length,"same type, %",one player against two,9,6,85.5127,81.1332,4.3796,1.0537,7.8922
+all reps,no cuts,similar length,gap between types,both 2023-24,13,6,0.2489,1.4200,-1.1711,-1.2975,-1.0696
+all reps,no cuts,similar length,gap between types,both 2025,13,6,0.3462,1.4919,-1.1456,-1.7032,-0.7002
+all reps,no cuts,similar length,gap between types,one from each,12,6,0.3303,1.3566,-1.0263,-1.1519,-0.9387
+all reps,no cuts,similar length,gap between types,all pairs,18,6,0.3886,1.3831,-0.9945,-1.1041,-0.8763
+all reps,no cuts,similar length,gap between types,one player against two,9,6,0.1323,0.1700,-0.0377,-0.0697,-0.0095
+without marked reps,finished,any length,"same type, %",all pairs,63,6,29.7273,5.3821,24.3452,23.2216,25.5324
+without marked reps,finished,any length,"same type, %",both 2023-24,48,6,29.4282,5.7263,23.7019,22.6009,25.7832
+without marked reps,finished,any length,"same type, %",both 2025,48,6,37.5135,6.0816,31.4320,28.8200,34.1902
+without marked reps,finished,any length,"same type, %",one from each,48,6,24.3256,5.9614,18.3641,17.2940,19.8458
+without marked reps,finished,any length,"same type, %",one player against two,11,6,26.5631,25.5667,0.9964,-2.1524,4.5332
+without marked reps,finished,any length,gap between types,all pairs,63,6,1.2106,2.4650,-1.2543,-1.2906,-1.2168
+without marked reps,finished,any length,gap between types,both 2023-24,48,6,1.1765,2.3851,-1.2087,-1.2876,-1.1598
+without marked reps,finished,any length,gap between types,both 2025,48,6,1.0049,2.3146,-1.3098,-1.3826,-1.2341
+without marked reps,finished,any length,gap between types,one from each,48,6,1.3064,2.3441,-1.0377,-1.0951,-0.9903
+without marked reps,finished,any length,gap between types,one player against two,11,6,1.3952,1.4989,-0.1037,-0.2290,0.0102
+without marked reps,finished,any length,"same type, closest match, %",all pairs,63,6,34.6627,7.7342,26.9285,25.8076,28.1307
+without marked reps,finished,any length,"same type, closest match, %",both 2023-24,48,6,34.4265,8.1451,26.2814,25.1068,27.8616
+without marked reps,finished,any length,"same type, closest match, %",both 2025,48,6,42.5407,8.5569,33.9838,31.7421,36.4911
+without marked reps,finished,any length,"same type, closest match, %",one from each,48,6,30.5679,8.4272,22.1406,21.0718,23.6022
+without marked reps,finished,any length,"same type, closest match, %",one player against two,11,6,25.6234,25.9276,-0.3042,-3.4351,2.7085
+without marked reps,finished,any length,"gap, closest match",all pairs,63,6,1.0276,2.3546,-1.3270,-1.3610,-1.2926
+without marked reps,finished,any length,"gap, closest match",both 2023-24,48,6,1.0106,2.2479,-1.2373,-1.2983,-1.1904
+without marked reps,finished,any length,"gap, closest match",both 2025,48,6,0.8614,2.2698,-1.4084,-1.4717,-1.3417
+without marked reps,finished,any length,"gap, closest match",one from each,48,6,1.1020,2.2634,-1.1614,-1.2135,-1.1218
+without marked reps,finished,any length,"gap, closest match",one player against two,11,6,1.3500,1.3330,0.0170,-0.0532,0.1044
+without marked reps,finished,any length,"same number of segments, %",all pairs,69,6,59.6533,15.2934,44.3599,42.7941,45.8493
+without marked reps,finished,any length,"same number of segments, %",both 2023-24,58,6,57.8417,15.7926,42.0491,40.2259,44.5185
+without marked reps,finished,any length,"same number of segments, %",both 2025,58,6,63.5655,15.8915,47.6740,45.1224,50.1055
+without marked reps,finished,any length,"same number of segments, %",one from each,58,6,55.8926,15.8846,40.0080,38.4210,42.1392
+without marked reps,finished,any length,"same number of segments, %",one player against two,19,6,65.1752,61.7150,3.4602,0.4317,6.5470
+without marked reps,finished,similar length,"same type, %",all pairs,63,6,37.9952,11.4363,26.5589,24.7455,28.3629
+without marked reps,finished,similar length,"same type, %",both 2023-24,48,6,37.9681,11.8069,26.1612,24.5343,28.7563
+without marked reps,finished,similar length,"same type, %",both 2025,48,6,46.1776,13.9598,32.2178,28.3424,35.6093
+without marked reps,finished,similar length,"same type, %",one from each,48,6,31.7567,13.2109,18.5458,16.1035,21.0972
+without marked reps,finished,similar length,"same type, %",one player against two,7,5,46.1039,44.4910,1.6130,-8.3956,9.7652
+without marked reps,finished,similar length,gap between types,all pairs,63,6,0.8464,1.9557,-1.1093,-1.1584,-1.0557
+without marked reps,finished,similar length,gap between types,both 2023-24,48,6,0.8252,1.8817,-1.0565,-1.1344,-0.9883
+without marked reps,finished,similar length,gap between types,both 2025,48,6,0.7115,1.8362,-1.1248,-1.2164,-1.0068
+without marked reps,finished,similar length,gap between types,one from each,48,6,0.9301,1.8492,-0.9191,-0.9711,-0.8491
+without marked reps,finished,similar length,gap between types,one player against two,7,5,0.5668,0.5894,-0.0227,-0.1109,0.0822
+without marked reps,finished,similar length,"same type, closest match, %",all pairs,63,6,30.7666,7.0421,23.7245,22.0705,25.5325
+without marked reps,finished,similar length,"same type, closest match, %",both 2023-24,48,6,29.9646,7.5757,22.3889,20.8919,24.3337
+without marked reps,finished,similar length,"same type, closest match, %",both 2025,48,6,38.2360,8.5073,29.7288,26.5783,32.6480
+without marked reps,finished,similar length,"same type, closest match, %",one from each,48,6,26.1288,8.1706,17.9583,16.1278,20.3277
+without marked reps,finished,similar length,"same type, closest match, %",one player against two,8,5,39.9581,36.6053,3.3528,-4.5301,9.9076
+without marked reps,finished,similar length,"gap, closest match",all pairs,63,6,1.4647,3.0094,-1.5448,-1.5940,-1.4879
+without marked reps,finished,similar length,"gap, closest match",both 2023-24,48,6,1.4298,2.9753,-1.5454,-1.6200,-1.4715
+without marked reps,finished,similar length,"gap, closest match",both 2025,48,6,1.1893,2.8354,-1.6461,-1.7106,-1.5274
+without marked reps,finished,similar length,"gap, closest match",one from each,48,6,1.4902,2.9279,-1.4377,-1.4924,-1.3684
+without marked reps,finished,similar length,"gap, closest match",one player against two,8,5,1.1282,1.0964,0.0318,-0.1208,0.2104
+without marked reps,last,any length,"same type, %",all pairs,63,6,34.6887,7.7164,26.9722,25.7592,28.7671
+without marked reps,last,any length,"same type, %",both 2023-24,48,6,34.6692,8.3149,26.3543,24.5449,28.6209
+without marked reps,last,any length,"same type, %",both 2025,48,6,36.0665,7.8712,28.1952,25.3983,32.0409
+without marked reps,last,any length,"same type, %",one from each,48,6,31.9479,7.7278,24.2200,22.5277,26.1888
+without marked reps,last,any length,"same type, %",one player against two,11,6,31.4208,29.2581,2.1627,-2.5272,5.7341
+without marked reps,last,any length,gap between types,all pairs,63,6,1.2290,2.4008,-1.1718,-1.2255,-1.1265
+without marked reps,last,any length,gap between types,both 2023-24,48,6,1.2431,2.2813,-1.0382,-1.1172,-0.9845
+without marked reps,last,any length,gap between types,both 2025,48,6,1.2099,2.3409,-1.1310,-1.2269,-1.0519
+without marked reps,last,any length,gap between types,one from each,48,6,1.3219,2.3131,-0.9913,-1.0469,-0.9348
+without marked reps,last,any length,gap between types,one player against two,11,6,1.2993,1.3074,-0.0081,-0.1064,0.0953
+without marked reps,last,similar length,"same type, %",all pairs,63,6,48.2479,12.5494,35.6985,33.0953,37.7097
+without marked reps,last,similar length,"same type, %",both 2023-24,48,6,48.0569,13.6252,34.4317,30.4867,38.0508
+without marked reps,last,similar length,"same type, %",both 2025,48,6,52.2485,13.1983,39.0502,34.2672,44.2245
+without marked reps,last,similar length,"same type, %",one from each,48,6,44.9941,13.3413,31.6528,28.1175,37.2872
+without marked reps,last,similar length,"same type, %",one player against two,4,4,34.3706,37.9424,-3.5718,-13.0136,3.4873
+without marked reps,last,similar length,gap between types,all pairs,63,6,0.6514,2.2833,-1.6319,-1.6837,-1.5445
+without marked reps,last,similar length,gap between types,both 2023-24,48,6,0.7098,2.1018,-1.3921,-1.4710,-1.3115
+without marked reps,last,similar length,gap between types,both 2025,48,6,0.5889,2.1067,-1.5177,-1.6220,-1.3574
+without marked reps,last,similar length,gap between types,one from each,48,6,0.8807,2.0888,-1.2082,-1.4286,-1.1379
+without marked reps,last,similar length,gap between types,one player against two,4,4,0.7423,0.7764,-0.0341,-0.1602,0.0953
+without marked reps,no cuts,any length,"same type, %",both 2023-24,13,6,68.8086,11.3506,57.4580,49.9444,62.8872
+without marked reps,no cuts,any length,"same type, %",both 2025,13,6,61.6343,17.4251,44.2092,38.3220,50.3606
+without marked reps,no cuts,any length,"same type, %",one from each,13,6,59.5855,15.0351,44.5505,40.0213,49.0210
+without marked reps,no cuts,any length,"same type, %",all pairs,17,6,54.0468,15.2802,38.7666,35.5622,42.2771
+without marked reps,no cuts,any length,"same type, %",one player against two,9,6,82.9712,79.2140,3.7572,0.9380,6.5420
+without marked reps,no cuts,any length,gap between types,both 2023-24,13,6,0.3098,1.2217,-0.9119,-0.9803,-0.8128
+without marked reps,no cuts,any length,gap between types,both 2025,13,6,0.3689,1.2739,-0.9049,-0.9968,-0.8173
+without marked reps,no cuts,any length,gap between types,one from each,13,6,0.4263,1.2476,-0.8213,-0.8934,-0.7594
+without marked reps,no cuts,any length,gap between types,all pairs,17,6,0.4644,1.2626,-0.7982,-0.8505,-0.7441
+without marked reps,no cuts,any length,gap between types,one player against two,9,6,0.1490,0.1864,-0.0374,-0.0606,-0.0110
+without marked reps,no cuts,similar length,"same type, %",both 2023-24,13,6,72.8433,12.3597,60.4836,52.1634,69.9948
+without marked reps,no cuts,similar length,"same type, %",both 2025,13,6,63.3049,23.1066,40.1983,29.3421,51.2686
+without marked reps,no cuts,similar length,"same type, %",one from each,12,6,65.9098,15.4356,50.4742,45.3017,57.6182
+without marked reps,no cuts,similar length,"same type, %",all pairs,17,6,58.7630,16.2555,42.5075,37.9130,48.6090
+without marked reps,no cuts,similar length,"same type, %",one player against two,9,6,84.5361,80.2354,4.3007,0.7095,7.9908
+without marked reps,no cuts,similar length,gap between types,both 2023-24,13,6,0.2503,1.4386,-1.1883,-1.3934,-0.9884
+without marked reps,no cuts,similar length,gap between types,both 2025,13,6,0.3462,1.4684,-1.1222,-1.6785,-0.6660
+without marked reps,no cuts,similar length,gap between types,one from each,12,6,0.3343,1.3478,-1.0135,-1.1918,-0.9396
+without marked reps,no cuts,similar length,gap between types,all pairs,17,6,0.3914,1.4218,-1.0304,-1.1626,-0.8754
+without marked reps,no cuts,similar length,gap between types,one player against two,9,6,0.1399,0.1772,-0.0373,-0.0687,-0.0048
+2025 put on the grid,finished,any length,"same type, %",all pairs,64,6,27.8312,5.2162,22.6150,21.6731,23.7472
+2025 put on the grid,finished,any length,"same type, %",both 2023-24,48,6,28.7482,5.6348,23.1135,22.0571,24.4358
+2025 put on the grid,finished,any length,"same type, %",both 2025,48,6,35.3545,6.0241,29.3304,27.3046,31.6250
+2025 put on the grid,finished,any length,"same type, %",one from each,48,6,23.3037,5.7708,17.5330,16.4926,18.7403
+2025 put on the grid,finished,any length,"same type, %",one player against two,13,6,28.2056,25.9128,2.2928,-2.3581,6.2429
+2025 put on the grid,finished,any length,gap between types,all pairs,64,6,1.3033,2.5059,-1.2026,-1.2536,-1.1444
+2025 put on the grid,finished,any length,gap between types,both 2023-24,48,6,1.1904,2.4166,-1.2262,-1.2769,-1.1813
+2025 put on the grid,finished,any length,gap between types,both 2025,48,6,1.0350,2.3346,-1.2995,-1.3549,-1.2330
+2025 put on the grid,finished,any length,gap between types,one from each,48,6,1.3430,2.3757,-1.0327,-1.0841,-0.9850
+2025 put on the grid,finished,any length,gap between types,one player against two,13,6,1.4072,1.5222,-0.1150,-0.2271,0.0045
+2025 put on the grid,finished,any length,"same type, closest match, %",all pairs,64,6,33.1662,7.5483,25.6179,24.6216,26.7110
+2025 put on the grid,finished,any length,"same type, closest match, %",both 2023-24,48,6,34.1936,8.0542,26.1395,25.1711,27.3649
+2025 put on the grid,finished,any length,"same type, closest match, %",both 2025,48,6,40.4840,8.6706,31.8134,30.2728,33.6709
+2025 put on the grid,finished,any length,"same type, closest match, %",one from each,48,6,29.9996,8.3532,21.6464,20.7288,22.7664
+2025 put on the grid,finished,any length,"same type, closest match, %",one player against two,13,6,27.0994,25.9561,1.1433,-3.1816,4.8638
+2025 put on the grid,finished,any length,"gap, closest match",all pairs,64,6,1.0818,2.3720,-1.2902,-1.3272,-1.2486
+2025 put on the grid,finished,any length,"gap, closest match",both 2023-24,48,6,1.0176,2.2542,-1.2366,-1.2781,-1.2060
+2025 put on the grid,finished,any length,"gap, closest match",both 2025,48,6,0.8800,2.2466,-1.3666,-1.4148,-1.3222
+2025 put on the grid,finished,any length,"gap, closest match",one from each,48,6,1.1225,2.2578,-1.1353,-1.1780,-1.0998
+2025 put on the grid,finished,any length,"gap, closest match",one player against two,13,6,1.3733,1.3645,0.0087,-0.0680,0.1134
+2025 put on the grid,finished,any length,"same number of segments, %",all pairs,70,6,57.8491,15.2461,42.6030,41.2417,44.1294
+2025 put on the grid,finished,any length,"same number of segments, %",both 2023-24,59,6,56.9063,15.8212,41.0851,39.5556,43.1406
+2025 put on the grid,finished,any length,"same number of segments, %",both 2025,59,6,61.9035,16.0040,45.8995,43.2606,48.4869
+2025 put on the grid,finished,any length,"same number of segments, %",one from each,59,6,54.4624,15.8112,38.6512,37.3961,40.5006
+2025 put on the grid,finished,any length,"same number of segments, %",one player against two,20,6,62.7918,60.5778,2.2140,-0.6264,4.6493
+2025 put on the grid,finished,similar length,"same type, %",all pairs,64,6,36.1614,10.9433,25.2181,23.4860,27.1238
+2025 put on the grid,finished,similar length,"same type, %",both 2023-24,48,6,37.4063,10.9993,26.4071,24.7074,28.3965
+2025 put on the grid,finished,similar length,"same type, %",both 2025,48,6,43.0222,12.8712,30.1510,27.4310,34.3997
+2025 put on the grid,finished,similar length,"same type, %",one from each,48,6,30.0600,12.5854,17.4746,15.0389,19.2454
+2025 put on the grid,finished,similar length,"same type, %",one player against two,7,5,43.7697,43.2908,0.4788,-8.1938,8.8883
+2025 put on the grid,finished,similar length,gap between types,all pairs,64,6,0.9077,2.0059,-1.0982,-1.1406,-1.0464
+2025 put on the grid,finished,similar length,gap between types,both 2023-24,48,6,0.8792,1.9616,-1.0824,-1.1496,-1.0121
+2025 put on the grid,finished,similar length,gap between types,both 2025,48,6,0.7528,1.8771,-1.1242,-1.2158,-1.0359
+2025 put on the grid,finished,similar length,gap between types,one from each,48,6,1.0003,1.8931,-0.8928,-0.9511,-0.8183
+2025 put on the grid,finished,similar length,gap between types,one player against two,7,5,0.6120,0.6059,0.0062,-0.0984,0.1104
+2025 put on the grid,finished,similar length,"same type, closest match, %",all pairs,64,6,29.3455,6.8509,22.4946,21.0968,24.1869
+2025 put on the grid,finished,similar length,"same type, closest match, %",both 2023-24,48,6,29.0910,7.1255,21.9655,20.5764,23.4896
+2025 put on the grid,finished,similar length,"same type, closest match, %",both 2025,48,6,35.1087,7.9439,27.1648,24.5758,30.2052
+2025 put on the grid,finished,similar length,"same type, closest match, %",one from each,48,6,24.6114,8.0702,16.5412,15.1076,18.3419
+2025 put on the grid,finished,similar length,"same type, closest match, %",one player against two,11,6,35.4208,31.2429,4.1779,-2.1672,9.7265
+2025 put on the grid,finished,similar length,"gap, closest match",all pairs,64,6,1.5203,3.0149,-1.4946,-1.5481,-1.4382
+2025 put on the grid,finished,similar length,"gap, closest match",both 2023-24,48,6,1.5116,3.0102,-1.4986,-1.5626,-1.4325
+2025 put on the grid,finished,similar length,"gap, closest match",both 2025,48,6,1.2962,2.8561,-1.5599,-1.6486,-1.4638
+2025 put on the grid,finished,similar length,"gap, closest match",one from each,48,6,1.5965,2.9321,-1.3356,-1.3938,-1.2843
+2025 put on the grid,finished,similar length,"gap, closest match",one player against two,11,6,1.3304,1.4080,-0.0776,-0.2173,0.1446
+2025 put on the grid,last,any length,"same type, %",all pairs,64,6,33.8104,7.7251,26.0852,24.9840,27.9037
+2025 put on the grid,last,any length,"same type, %",both 2023-24,48,6,33.1507,8.1010,25.0497,23.3637,26.9574
+2025 put on the grid,last,any length,"same type, %",both 2025,48,6,33.9912,7.6639,26.3274,23.2666,29.8047
+2025 put on the grid,last,any length,"same type, %",one from each,48,6,29.9713,7.6052,22.3662,20.8792,23.9140
+2025 put on the grid,last,any length,"same type, %",one player against two,13,6,33.5030,32.8760,0.6270,-3.5688,5.4474
+2025 put on the grid,last,any length,gap between types,all pairs,64,6,1.2879,2.4312,-1.1432,-1.2004,-1.0973
+2025 put on the grid,last,any length,gap between types,both 2023-24,48,6,1.2986,2.2982,-0.9996,-1.0785,-0.9467
+2025 put on the grid,last,any length,gap between types,both 2025,48,6,1.2680,2.3656,-1.0977,-1.1959,-0.9988
+2025 put on the grid,last,any length,gap between types,one from each,48,6,1.3918,2.3355,-0.9437,-0.9952,-0.8992
+2025 put on the grid,last,any length,gap between types,one player against two,13,6,1.2597,1.2460,0.0137,-0.0778,0.1070
+2025 put on the grid,last,similar length,"same type, %",all pairs,64,6,47.6198,12.3434,35.2764,32.8336,37.4830
+2025 put on the grid,last,similar length,"same type, %",both 2023-24,48,6,46.2379,13.1857,33.0522,29.9941,36.3183
+2025 put on the grid,last,similar length,"same type, %",both 2025,48,6,50.8894,12.0354,38.8540,34.4098,43.8110
+2025 put on the grid,last,similar length,"same type, %",one from each,47,6,43.8238,12.4983,31.3255,27.2151,35.9810
+2025 put on the grid,last,similar length,"same type, %",one player against two,4,4,31.5885,38.5067,-6.9183,-14.9670,0.4355
+2025 put on the grid,last,similar length,gap between types,all pairs,64,6,0.6749,2.2964,-1.6216,-1.6793,-1.5373
+2025 put on the grid,last,similar length,gap between types,both 2023-24,48,6,0.7291,2.1455,-1.4164,-1.4898,-1.3507
+2025 put on the grid,last,similar length,gap between types,both 2025,48,6,0.6251,2.1129,-1.4879,-1.5857,-1.3520
+2025 put on the grid,last,similar length,gap between types,one from each,47,6,0.8475,2.1123,-1.2649,-1.3985,-1.1701
+2025 put on the grid,last,similar length,gap between types,one player against two,4,4,0.7868,0.7707,0.0161,-0.0881,0.1231
+2025 put on the grid,no cuts,any length,"same type, %",both 2023-24,13,6,68.2181,11.4078,56.8102,49.5163,62.6794
+2025 put on the grid,no cuts,any length,"same type, %",both 2025,13,6,60.9280,13.8268,47.1011,41.0311,54.8072
+2025 put on the grid,no cuts,any length,"same type, %",one from each,13,6,59.5174,13.0511,46.4663,41.6955,51.0902
+2025 put on the grid,no cuts,any length,"same type, %",all pairs,18,6,52.8647,13.9547,38.9100,35.7514,42.9905
+2025 put on the grid,no cuts,any length,"same type, %",one player against two,10,6,78.5625,74.7668,3.7957,0.0497,7.3442
+2025 put on the grid,no cuts,any length,gap between types,both 2023-24,13,6,0.3201,1.2469,-0.9268,-0.9891,-0.8356
+2025 put on the grid,no cuts,any length,gap between types,both 2025,13,6,0.3667,1.2775,-0.9109,-1.0078,-0.8236
+2025 put on the grid,no cuts,any length,gap between types,one from each,13,6,0.4186,1.2723,-0.8536,-0.9223,-0.7909
+2025 put on the grid,no cuts,any length,gap between types,all pairs,18,6,0.4680,1.2801,-0.8121,-0.8601,-0.7620
+2025 put on the grid,no cuts,any length,gap between types,one player against two,10,6,0.1881,0.2294,-0.0412,-0.0750,-0.0054
+2025 put on the grid,no cuts,similar length,"same type, %",both 2023-24,13,6,73.0581,12.1529,60.9052,53.1006,70.3830
+2025 put on the grid,no cuts,similar length,"same type, %",both 2025,13,6,62.0522,20.1986,41.8536,29.8414,54.3020
+2025 put on the grid,no cuts,similar length,"same type, %",one from each,12,6,65.7519,13.4674,52.2846,45.9300,57.9709
+2025 put on the grid,no cuts,similar length,"same type, %",all pairs,18,6,57.1448,15.4337,41.7112,38.0645,46.8717
+2025 put on the grid,no cuts,similar length,"same type, %",one player against two,9,6,84.3227,80.7843,3.5385,-0.0479,7.4356
+2025 put on the grid,no cuts,similar length,gap between types,both 2023-24,13,6,0.2489,1.4200,-1.1711,-1.2975,-1.0696
+2025 put on the grid,no cuts,similar length,gap between types,both 2025,13,6,0.3547,1.4969,-1.1423,-1.6446,-0.6660
+2025 put on the grid,no cuts,similar length,gap between types,one from each,12,6,0.3317,1.3387,-1.0071,-1.1084,-0.9327
+2025 put on the grid,no cuts,similar length,gap between types,all pairs,18,6,0.4022,1.3809,-0.9787,-1.0724,-0.8770
+2025 put on the grid,no cuts,similar length,gap between types,one player against two,9,6,0.1404,0.1734,-0.0330,-0.0657,-0.0024

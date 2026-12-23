@@ -30,6 +30,7 @@ __pycache__/
 /out/reports/pilot_smoothing/v1/per_rep.csv
 /out/reports/path/choose/paths.csv
 /out/reports/path/overlap/pairs_all.csv
+/out/reports/speed/combine/same_drill.csv
 
 # Large arrays. The saved type shapes (average_shapes.npz) are kept
 lists.npz
