@@ -1759,3 +1759,11 @@ place. Nothing is imported from there; the V3 logic is ported into `p1/units.py`
 - **Results** (`plain/report.md`): all 71,849 segments already had their type, both gaps and second closest type, and working them out again gives the same values. 9 types under 10 players, made by 27 segments (3 with a jump, and types 155 and 156 are one segment each, both with a jump, 156 from play 119206), 24 more typed afterward.
 - **Short shuttle, last segments:** 51 of 183 don't fit, all on acceleration only, over by 0.16 yd/s^2 in the middle (0.01 to 1.58). Added by Claude: where the miss is. At the last point the player is still speeding up (middle 3.8 yd/s^2), the type's average is near 0, and the last quarter holds 63% of the squared gap in the middle.
 - **Checks:** 353 tests, 4 new. Same 102 example plays and reps as before. No earlier result changed. No set is chosen. **Stopped here.** The user judges.
+
+## 2026-12-23: the speed vocabulary is chosen: the 156 (user's decision)
+- **The user chose the plain-rule set, 156 types** made from games and combine together, in `out/reports/speed/types_shared/`. The speed layer is resolved. Only the docs were changed.
+- **Why:** they fit almost as well as the 205 (97.6 and 98.2% in the combine, 98.3 and 98.7% in games), and match better between two halves of the players (0.58 and 0.51).
+- **Where:** `average_curves.npz` key `plain_rule`, `gaps_between_types_plain.csv`, `segment_types.parquet` columns ending in `_plain` (type: `type_plain`), `types_plain.csv`, drawings in `plain/`. The key `shared`, the columns ending in `_shared`, and `gaps_between_types.csv` and `types.csv` are the 205.
+- **Kept for reference, not used:** the 121 (`types_fixed/`) and the 205.
+- **Rules:** keep last segments apart from finished ones. Keep the 9 types under 10 players (143, 145, 149, 150, 152 to 156), marked as tiny. Use the gaps between types, not only same or different. Don't merge, drop or remake the 156 without the user's OK.
+- **Still open:** play 119206.
