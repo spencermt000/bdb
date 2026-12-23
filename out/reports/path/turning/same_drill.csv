@@ -1,0 +1,49 @@
+length rule,measure,position,1 current,2 re-sorted,3 remade,1 at 3's number,3 at 1's number,3 at 1's detail
+any length,same type,WR,48.6 / 14.9,48.8 / 16.2,62.0 / 31.7,48.6 / 14.9,34.6 / 7.2,49.0 / 15.2
+any length,same type,TE,27.6 / 12.0,29.2 / 11.0,41.5 / 22.6,27.7 / 12.0,22.6 / 2.5,31.9 / 7.1
+any length,same type,DB,40.3 / 9.4,41.5 / 9.5,53.5 / 19.1,40.3 / 9.4,29.0 / 3.1,42.1 / 7.6
+any length,same type,EDGE,24.3 / 7.5,25.8 / 7.0,39.5 / 16.6,24.4 / 7.5,14.2 / 2.0,27.4 / 5.8
+any length,same type,DL,23.1 / 7.8,24.2 / 7.3,36.7 / 15.3,23.1 / 7.8,14.8 / 2.0,25.4 / 5.8
+any length,same type,OL,19.9 / 3.1,21.4 / 3.2,30.5 / 6.4,20.0 / 3.2,12.3 / 1.2,23.3 / 2.9
+any length,"distance between types, %",WR,2.0 / 3.6,2.0 / 3.6,2.0 / 3.5,2.0 / 3.6,2.0 / 3.7,2.0 / 3.6
+any length,"distance between types, %",TE,4.1 / 4.9,4.1 / 5.2,4.1 / 5.2,4.1 / 4.9,4.1 / 5.4,4.1 / 5.3
+any length,"distance between types, %",DB,3.3 / 4.9,3.3 / 4.9,3.3 / 5.0,3.3 / 4.9,3.3 / 5.0,3.3 / 5.0
+any length,"distance between types, %",EDGE,4.0 / 5.4,4.0 / 5.5,3.9 / 5.5,4.0 / 5.4,4.0 / 5.7,4.0 / 5.6
+any length,"distance between types, %",DL,4.0 / 5.6,4.0 / 5.6,4.0 / 5.6,4.0 / 5.6,4.0 / 5.9,4.0 / 5.8
+any length,"distance between types, %",OL,6.1 / 9.6,6.0 / 9.6,6.0 / 9.7,6.1 / 9.5,6.0 / 9.7,6.0 / 9.7
+any length,"same type, closest match",WR,52.1 / 20.0,52.0 / 21.7,65.7 / 40.1,52.1 / 20.0,35.3 / 7.6,50.7 / 18.1
+any length,"same type, closest match",TE,34.2 / 14.9,35.7 / 14.0,51.1 / 28.9,34.3 / 14.9,25.0 / 2.8,37.7 / 9.4
+any length,"same type, closest match",DB,48.4 / 18.0,50.0 / 17.8,65.0 / 36.0,48.4 / 18.0,32.2 / 5.8,49.0 / 15.5
+any length,"same type, closest match",EDGE,34.2 / 15.8,36.1 / 14.9,54.5 / 30.8,34.3 / 15.8,19.5 / 4.1,37.0 / 12.4
+any length,"same type, closest match",DL,36.5 / 15.9,36.2 / 14.6,54.7 / 29.2,36.6 / 16.0,20.5 / 4.2,37.8 / 12.4
+any length,"same type, closest match",OL,31.0 / 9.5,32.8 / 9.8,45.7 / 15.7,31.3 / 9.6,18.6 / 3.4,35.1 / 7.7
+any length,"distance, closest match, %",WR,1.7 / 3.0,1.7 / 3.1,1.6 / 2.8,1.7 / 3.0,1.8 / 3.3,1.7 / 3.2
+any length,"distance, closest match, %",TE,3.0 / 4.1,3.1 / 4.3,3.0 / 4.3,3.0 / 4.1,3.2 / 4.6,3.1 / 4.5
+any length,"distance, closest match, %",DB,2.0 / 3.6,2.0 / 3.5,1.9 / 3.4,2.0 / 3.6,2.2 / 3.8,2.0 / 3.6
+any length,"distance, closest match, %",EDGE,2.6 / 3.9,2.6 / 4.0,2.3 / 3.8,2.6 / 3.9,2.8 / 4.3,2.6 / 4.1
+any length,"distance, closest match, %",DL,2.6 / 4.0,2.6 / 4.0,2.3 / 3.8,2.6 / 3.9,2.8 / 4.2,2.6 / 4.1
+any length,"distance, closest match, %",OL,4.1 / 6.9,4.1 / 6.9,3.9 / 6.9,4.1 / 6.9,4.2 / 7.1,4.0 / 7.1
+within 10% length,same type,WR,59.7 / 27.5,58.0 / 25.8,70.5 / 41.4,59.7 / 27.5,43.6 / 11.5,58.0 / 24.7
+within 10% length,same type,TE,47.2 / 24.5,48.1 / 19.1,62.5 / 33.8,47.2 / 24.6,38.3 / 9.4,50.1 / 15.4
+within 10% length,same type,DB,54.6 / 37.5,54.4 / 31.1,65.9 / 43.1,54.6 / 37.5,40.1 / 16.4,53.8 / 25.8
+within 10% length,same type,EDGE,36.4 / 12.5,38.8 / 12.9,50.8 / 25.9,36.4 / 12.6,23.8 / 6.9,38.2 / 11.8
+within 10% length,same type,DL,34.8 / 10.8,35.4 / 10.8,50.0 / 21.0,34.9 / 10.8,24.4 / 5.2,36.7 / 8.9
+within 10% length,same type,OL,38.0 / 12.4,40.0 / 12.7,50.7 / 21.5,38.1 / 12.5,25.1 / 6.3,42.0 / 11.5
+within 10% length,"distance between types, %",WR,1.2 / 2.5,1.2 / 2.6,1.3 / 2.5,1.2 / 2.5,1.3 / 2.6,1.2 / 2.6
+within 10% length,"distance between types, %",TE,1.7 / 3.2,1.7 / 3.6,1.6 / 3.5,1.7 / 3.1,1.8 / 3.7,1.7 / 3.7
+within 10% length,"distance between types, %",DB,1.5 / 2.9,1.5 / 3.1,1.6 / 3.0,1.5 / 2.9,1.6 / 3.2,1.6 / 3.2
+within 10% length,"distance between types, %",EDGE,2.3 / 4.0,2.2 / 4.2,2.3 / 4.0,2.3 / 4.0,2.3 / 4.2,2.3 / 4.2
+within 10% length,"distance between types, %",DL,2.4 / 4.6,2.4 / 4.6,2.3 / 4.5,2.4 / 4.5,2.3 / 4.8,2.3 / 4.7
+within 10% length,"distance between types, %",OL,3.4 / 6.4,3.3 / 6.4,3.3 / 6.4,3.3 / 6.4,3.4 / 6.6,3.3 / 6.5
+within 10% length,"same type, closest match",WR,58.2 / 29.9,56.2 / 26.8,67.3 / 43.3,58.2 / 29.9,41.1 / 12.3,55.2 / 23.7
+within 10% length,"same type, closest match",TE,45.0 / 26.3,46.1 / 21.1,61.4 / 36.0,45.1 / 26.3,35.3 / 8.6,47.8 / 13.5
+within 10% length,"same type, closest match",DB,52.9 / 28.9,53.0 / 24.6,63.4 / 37.2,52.9 / 28.9,37.3 / 10.9,51.6 / 18.8
+within 10% length,"same type, closest match",EDGE,33.9 / 14.7,34.5 / 13.9,47.6 / 24.4,33.9 / 14.7,21.2 / 6.3,33.9 / 11.9
+within 10% length,"same type, closest match",DL,33.4 / 13.5,33.7 / 12.5,48.1 / 22.9,33.4 / 13.5,21.8 / 5.7,33.6 / 10.5
+within 10% length,"same type, closest match",OL,38.2 / 15.2,39.9 / 15.1,50.5 / 25.1,38.3 / 15.3,24.8 / 7.1,41.4 / 13.1
+within 10% length,"distance, closest match, %",WR,1.3 / 2.4,1.3 / 2.5,1.4 / 2.4,1.3 / 2.4,1.4 / 2.6,1.3 / 2.6
+within 10% length,"distance, closest match, %",TE,1.8 / 3.2,1.9 / 3.5,1.8 / 3.4,1.8 / 3.2,2.0 / 3.8,1.9 / 3.8
+within 10% length,"distance, closest match, %",DB,1.6 / 3.7,1.7 / 3.8,1.7 / 3.7,1.6 / 3.6,1.7 / 3.9,1.7 / 3.9
+within 10% length,"distance, closest match, %",EDGE,2.4 / 4.0,2.4 / 4.1,2.4 / 4.0,2.4 / 4.0,2.5 / 4.2,2.5 / 4.1
+within 10% length,"distance, closest match, %",DL,2.5 / 4.3,2.5 / 4.3,2.4 / 4.2,2.5 / 4.2,2.5 / 4.5,2.5 / 4.4
+within 10% length,"distance, closest match, %",OL,3.4 / 6.1,3.3 / 6.1,3.3 / 6.1,3.4 / 6.1,3.4 / 6.3,3.3 / 6.2

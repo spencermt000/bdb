@@ -1,0 +1,1405 @@
+family,segments of,type,181 types,check,shuffled within,pieces,pieces left out,segments,players,explained %,shuffled %,more than shuffled,p
+181 types that mostly go to one 112 type,combine,1,"1, 2, 8, 11",drill,position,4,0,2310,409,3.5457169865300564,0.6529203176961704,2.8927966688338858,0.001
+181 types that mostly go to one 112 type,combine,2,"3, 4, 12",drill,position,3,0,1330,406,2.673297453007639,0.8469572137718349,1.8263402392358044,0.001
+181 types that mostly go to one 112 type,combine,3,"5, 6",drill,position,2,0,1361,378,2.396974742130631,0.21597453875383163,2.1810002033767995,0.001
+181 types that mostly go to one 112 type,combine,4,"7, 9, 28",drill,position,3,0,642,289,2.4634385007502813,0.40229099597288465,2.0611475047773964,0.001
+181 types that mostly go to one 112 type,combine,9,"23, 31",drill,position,2,0,359,195,3.038516515937062,1.1552909965652778,1.883225519371784,0.007
+181 types that mostly go to one 112 type,combine,10,"20, 42",drill,position,2,0,71,62,1.497252747252742,1.8193745475504361,-0.3221218002976943,0.482
+181 types that mostly go to one 112 type,combine,18,"19, 30, 36, 53",drill,position,0,4,0,0,,,,
+181 types that mostly go to one 112 type,combine,1,"1, 2, 8, 11",drill,position and length,4,0,2064,401,3.447905567062448,2.1345586418262696,1.3133469252361782,0.001
+181 types that mostly go to one 112 type,combine,2,"3, 4, 12",drill,position and length,3,0,1129,391,2.9748341589258875,1.499856506951279,1.4749776519746085,0.001
+181 types that mostly go to one 112 type,combine,3,"5, 6",drill,position and length,2,0,1260,374,2.22162395104869,1.5574543262893532,0.664169624759337,0.001
+181 types that mostly go to one 112 type,combine,4,"7, 9, 28",drill,position and length,3,0,581,270,2.2373980977633323,0.8430847819716909,1.3943133157916414,0.001
+181 types that mostly go to one 112 type,combine,9,"23, 31",drill,position and length,2,0,246,136,1.7457156092281712,0.5067201640294546,1.2389954451987164,0.015
+181 types that mostly go to one 112 type,combine,10,"20, 42",drill,position and length,0,2,0,0,,,,
+181 types that mostly go to one 112 type,combine,18,"19, 30, 36, 53",drill,position and length,0,4,0,0,,,,
+181 types that mostly go to one 112 type,combine,1,"1, 2, 8, 11",length,position,4,0,2382,410,26.315235782264324,2.617620207282174,23.69761557498215,0.001
+181 types that mostly go to one 112 type,combine,2,"3, 4, 12",length,position,3,0,1348,408,34.24192338542809,4.075319504608044,30.16660388082004,0.001
+181 types that mostly go to one 112 type,combine,3,"5, 6",length,position,2,0,1378,379,0.057659985496147606,0.5625595176175211,-0.5048995321213735,0.993
+181 types that mostly go to one 112 type,combine,4,"7, 9, 28",length,position,3,0,649,290,24.195756447437862,0.37883977805944136,23.816916669378422,0.001
+181 types that mostly go to one 112 type,combine,9,"23, 31",length,position,2,0,359,195,17.738861425449564,0.48576640461742376,17.25309502083214,0.001
+181 types that mostly go to one 112 type,combine,10,"20, 42",length,position,2,0,71,62,13.032915543398808,1.7648296127718475,11.26808593062696,0.002
+181 types that mostly go to one 112 type,combine,18,"19, 30, 36, 53",length,position,0,4,0,0,,,,
+181 types that mostly go to one 112 type,combine,1,"1, 2, 8, 11","next segment's length, finished",position,4,0,1268,371,14.00487738700421,1.865701305838067,12.139176081166145,0.001
+181 types that mostly go to one 112 type,combine,2,"3, 4, 12","next segment's length, finished",position,3,0,619,331,10.373447686652755,2.79563091536833,7.577816771284425,0.001
+181 types that mostly go to one 112 type,combine,3,"5, 6","next segment's length, finished",position,2,0,551,297,0.5285104550971996,1.6422449017199086,-1.1137344466227088,0.906
+181 types that mostly go to one 112 type,combine,4,"7, 9, 28","next segment's length, finished",position,2,1,348,218,0.22117196358852906,0.2572075167828283,-0.03603555319429924,0.335
+181 types that mostly go to one 112 type,combine,9,"23, 31","next segment's length, finished",position,2,0,345,191,3.025899909293735,0.5774284157095179,2.448471493584217,0.008
+181 types that mostly go to one 112 type,combine,10,"20, 42","next segment's length, finished",position,2,0,68,60,0.054280371266620116,1.4147835539548923,-1.360503182688272,0.861
+181 types that mostly go to one 112 type,combine,18,"19, 30, 36, 53","next segment's length, finished",position,0,4,0,0,,,,
+181 types that mostly go to one 112 type,combine,1,"1, 2, 8, 11","next segment's length, finished",position and length,4,0,1041,358,10.579431401007584,7.099382894337798,3.480048506669786,0.001
+181 types that mostly go to one 112 type,combine,2,"3, 4, 12","next segment's length, finished",position and length,3,0,498,277,9.657003585773333,4.641225996174315,5.015777589599019,0.001
+181 types that mostly go to one 112 type,combine,3,"5, 6","next segment's length, finished",position and length,2,0,384,243,1.0596096965363924,2.241719111548749,-1.1821094150123568,0.868
+181 types that mostly go to one 112 type,combine,4,"7, 9, 28","next segment's length, finished",position and length,2,1,289,187,2.6337131249923718,0.28080330799426345,2.352909816998108,0.003
+181 types that mostly go to one 112 type,combine,9,"23, 31","next segment's length, finished",position and length,2,0,235,134,4.421297100689691,0.39942881211273334,4.021868288576957,0.003
+181 types that mostly go to one 112 type,combine,10,"20, 42","next segment's length, finished",position and length,0,2,0,0,,,,
+181 types that mostly go to one 112 type,combine,18,"19, 30, 36, 53","next segment's length, finished",position and length,0,4,0,0,,,,
+181 types that mostly go to one 112 type,combine,1,"1, 2, 8, 11","next segment's length, last",position,4,0,1114,362,0.6281306103876707,0.3765544145677039,0.2515761958199668,0.157
+181 types that mostly go to one 112 type,combine,2,"3, 4, 12","next segment's length, last",position,2,1,722,348,12.11979991601073,1.7722507608140992,10.347549155196631,0.001
+181 types that mostly go to one 112 type,combine,3,"5, 6","next segment's length, last",position,2,0,827,317,0.2486432137029275,0.10719764886244068,0.1414455648404868,0.129
+181 types that mostly go to one 112 type,combine,4,"7, 9, 28","next segment's length, last",position,2,1,270,188,5.903720971819318,0.4550427281647217,5.448678243654596,0.002
+181 types that mostly go to one 112 type,combine,9,"23, 31","next segment's length, last",position,0,2,0,0,,,,
+181 types that mostly go to one 112 type,combine,10,"20, 42","next segment's length, last",position,0,2,0,0,,,,
+181 types that mostly go to one 112 type,combine,18,"19, 30, 36, 53","next segment's length, last",position,0,4,0,0,,,,
+181 types that mostly go to one 112 type,combine,1,"1, 2, 8, 11","next segment's length, last",position and length,4,0,923,339,1.0766786527570356,1.416856204714762,-0.34017755195772625,0.766
+181 types that mostly go to one 112 type,combine,2,"3, 4, 12","next segment's length, last",position and length,2,1,423,248,11.316724010527716,2.523963070266703,8.792760940261013,0.001
+181 types that mostly go to one 112 type,combine,3,"5, 6","next segment's length, last",position and length,2,0,744,301,0.10506826359596864,0.06253429329207423,0.04253397030389441,0.188
+181 types that mostly go to one 112 type,combine,4,"7, 9, 28","next segment's length, last",position and length,2,1,156,120,6.846140739321043,3.17216992071881,3.6739708186022324,0.065
+181 types that mostly go to one 112 type,combine,9,"23, 31","next segment's length, last",position and length,0,2,0,0,,,,
+181 types that mostly go to one 112 type,combine,10,"20, 42","next segment's length, last",position and length,0,2,0,0,,,,
+181 types that mostly go to one 112 type,combine,18,"19, 30, 36, 53","next segment's length, last",position and length,0,4,0,0,,,,
+181 types that mostly go to one 112 type,combine,1,"1, 2, 8, 11","next segment's shape, finished",position,4,0,1268,371,7.449443091485941,0.9088078536643442,6.540635237821597,0.001
+181 types that mostly go to one 112 type,combine,2,"3, 4, 12","next segment's shape, finished",position,3,0,619,331,2.1165850162015,0.5747675928847327,1.5418174233167672,0.001
+181 types that mostly go to one 112 type,combine,3,"5, 6","next segment's shape, finished",position,2,0,551,297,0.5282782987462986,0.49392935826173806,0.03434894048456056,0.358
+181 types that mostly go to one 112 type,combine,4,"7, 9, 28","next segment's shape, finished",position,2,1,348,218,0.04411238082721036,0.2510319131760402,-0.20691953234882982,0.904
+181 types that mostly go to one 112 type,combine,9,"23, 31","next segment's shape, finished",position,2,0,345,191,0.754605387567242,0.29790586159470606,0.456699525972536,0.068
+181 types that mostly go to one 112 type,combine,10,"20, 42","next segment's shape, finished",position,2,0,68,60,0.4939825594507563,1.8429891837854009,-1.3490066243346446,0.799
+181 types that mostly go to one 112 type,combine,18,"19, 30, 36, 53","next segment's shape, finished",position,0,4,0,0,,,,
+181 types that mostly go to one 112 type,combine,1,"1, 2, 8, 11","next segment's shape, finished",position and length,4,0,1041,358,7.330381004829167,3.180966029313962,4.149414975515206,0.001
+181 types that mostly go to one 112 type,combine,2,"3, 4, 12","next segment's shape, finished",position and length,3,0,498,277,2.0352371361382904,0.7697563015239604,1.2654808346143303,0.001
+181 types that mostly go to one 112 type,combine,3,"5, 6","next segment's shape, finished",position and length,2,0,384,243,0.07851735866302167,0.3685496642310371,-0.2900323055680154,0.985
+181 types that mostly go to one 112 type,combine,4,"7, 9, 28","next segment's shape, finished",position and length,2,1,289,187,0.562960472892704,0.32129078681558726,0.24166968607711672,0.165
+181 types that mostly go to one 112 type,combine,9,"23, 31","next segment's shape, finished",position and length,2,0,235,134,1.7594141323701962,0.41167848743403224,1.347735644936164,0.008
+181 types that mostly go to one 112 type,combine,10,"20, 42","next segment's shape, finished",position and length,0,2,0,0,,,,
+181 types that mostly go to one 112 type,combine,18,"19, 30, 36, 53","next segment's shape, finished",position and length,0,4,0,0,,,,
+181 types that mostly go to one 112 type,combine,1,"1, 2, 8, 11","next segment's shape, last",position,4,0,1114,362,9.075679002963943,0.6564621216828022,8.419216881281141,0.001
+181 types that mostly go to one 112 type,combine,2,"3, 4, 12","next segment's shape, last",position,2,1,722,348,4.2651769168483895,0.3600468260786095,3.9051300907697803,0.001
+181 types that mostly go to one 112 type,combine,3,"5, 6","next segment's shape, last",position,2,0,827,317,1.9060127889796163,0.1095348565500199,1.7964779324295965,0.001
+181 types that mostly go to one 112 type,combine,4,"7, 9, 28","next segment's shape, last",position,2,1,270,188,1.541682418156054,0.40922153690772106,1.132460881248333,0.047
+181 types that mostly go to one 112 type,combine,9,"23, 31","next segment's shape, last",position,0,2,0,0,,,,
+181 types that mostly go to one 112 type,combine,10,"20, 42","next segment's shape, last",position,0,2,0,0,,,,
+181 types that mostly go to one 112 type,combine,18,"19, 30, 36, 53","next segment's shape, last",position,0,4,0,0,,,,
+181 types that mostly go to one 112 type,combine,1,"1, 2, 8, 11","next segment's shape, last",position and length,4,0,923,339,8.14746928971557,5.481697930863874,2.6657713588516962,0.001
+181 types that mostly go to one 112 type,combine,2,"3, 4, 12","next segment's shape, last",position and length,2,1,423,248,0.9096547307322678,0.40913015443365824,0.5005245762986096,0.025
+181 types that mostly go to one 112 type,combine,3,"5, 6","next segment's shape, last",position and length,2,0,744,301,2.5523520781676856,2.427665632369419,0.12468644579826695,0.382
+181 types that mostly go to one 112 type,combine,4,"7, 9, 28","next segment's shape, last",position and length,2,1,156,120,1.3998517615916306,0.5555555589852076,0.8442962026064229,0.082
+181 types that mostly go to one 112 type,combine,9,"23, 31","next segment's shape, last",position and length,0,2,0,0,,,,
+181 types that mostly go to one 112 type,combine,10,"20, 42","next segment's shape, last",position and length,0,2,0,0,,,,
+181 types that mostly go to one 112 type,combine,18,"19, 30, 36, 53","next segment's shape, last",position and length,0,4,0,0,,,,
+181 types that mostly go to one 112 type,combine,1,"1, 2, 8, 11",position,nothing,4,0,2382,410,3.3950254960738224,0.43919093978188223,2.9558345562919404,0.001
+181 types that mostly go to one 112 type,combine,2,"3, 4, 12",position,nothing,3,0,1348,408,4.4696798179238435,0.40436382592556236,4.065315991998282,0.001
+181 types that mostly go to one 112 type,combine,3,"5, 6",position,nothing,2,0,1378,379,0.7374424301710314,0.20060760374623288,0.5368348264247985,0.012
+181 types that mostly go to one 112 type,combine,4,"7, 9, 28",position,nothing,3,0,649,290,0.7410925609319219,0.5781605652128012,0.16293199571912062,0.253
+181 types that mostly go to one 112 type,combine,9,"23, 31",position,nothing,2,0,359,195,2.1615709465854227,0.43208513725872566,1.729485809326697,0.007
+181 types that mostly go to one 112 type,combine,10,"20, 42",position,nothing,2,0,71,62,1.9290816661919008,1.593572724048307,0.33550894214359367,0.3
+181 types that mostly go to one 112 type,combine,18,"19, 30, 36, 53",position,nothing,2,2,55,48,4.341543513957291,1.9123801519438994,2.4291633620133917,0.068
+181 types that mostly go to one 112 type,games,1,"1, 2, 8, 11",length,position,4,0,6861,331,20.73850148013517,1.4415918767323443,19.296909603402824,0.001
+181 types that mostly go to one 112 type,games,2,"3, 4, 12",length,position,3,0,4039,327,32.41457047372648,0.22662036850060666,32.18795010522587,0.001
+181 types that mostly go to one 112 type,games,3,"5, 6",length,position,2,0,2860,322,0.3053658972416661,0.2078204200226843,0.09754547721898174,0.207
+181 types that mostly go to one 112 type,games,4,"7, 9, 28",length,position,3,0,1588,298,37.70357104875891,0.26479570943689146,37.438775339322014,0.001
+181 types that mostly go to one 112 type,games,9,"23, 31",length,position,2,0,166,121,16.86007465817451,0.5826761250540361,16.277398533120476,0.001
+181 types that mostly go to one 112 type,games,10,"20, 42",length,position,2,0,132,103,20.150826809687093,0.8540365867240891,19.296790222963004,0.001
+181 types that mostly go to one 112 type,games,18,"19, 30, 36, 53",length,position,4,0,239,143,4.021266787063381,1.372263688329722,2.6490030987336595,0.032
+181 types that mostly go to one 112 type,games,1,"1, 2, 8, 11","next segment's length, finished",position,4,0,2304,316,3.101714144118878,1.1576860358710304,1.9440281082478472,0.003
+181 types that mostly go to one 112 type,games,2,"3, 4, 12","next segment's length, finished",position,3,0,1580,314,1.3910640297370445,0.1907102426208359,1.2003537871162084,0.002
+181 types that mostly go to one 112 type,games,3,"5, 6","next segment's length, finished",position,2,0,745,266,0.005446931552212019,0.154288231172729,-0.14884129962051698,0.853
+181 types that mostly go to one 112 type,games,4,"7, 9, 28","next segment's length, finished",position,3,0,671,241,0.6516483007801782,0.328986315305035,0.32266198547514324,0.14
+181 types that mostly go to one 112 type,games,9,"23, 31","next segment's length, finished",position,0,2,0,0,,,,
+181 types that mostly go to one 112 type,games,10,"20, 42","next segment's length, finished",position,0,2,0,0,,,,
+181 types that mostly go to one 112 type,games,18,"19, 30, 36, 53","next segment's length, finished",position,3,1,80,66,6.425136018317682,2.9536373468639114,3.4714986714537694,0.11
+181 types that mostly go to one 112 type,games,1,"1, 2, 8, 11","next segment's length, finished",position and length,4,0,2160,316,2.94755681829242,1.97981970261203,0.96773711568039,0.027
+181 types that mostly go to one 112 type,games,2,"3, 4, 12","next segment's length, finished",position and length,3,0,1356,307,1.2132769992955241,0.4008800549219317,0.8123969443735924,0.009
+181 types that mostly go to one 112 type,games,3,"5, 6","next segment's length, finished",position and length,2,0,678,252,0.09628937108168971,0.20339876561934445,-0.10710939453765472,0.518
+181 types that mostly go to one 112 type,games,4,"7, 9, 28","next segment's length, finished",position and length,3,0,579,219,0.7778486648859297,0.5605279676931663,0.2173206971927635,0.257
+181 types that mostly go to one 112 type,games,9,"23, 31","next segment's length, finished",position and length,0,2,0,0,,,,
+181 types that mostly go to one 112 type,games,10,"20, 42","next segment's length, finished",position and length,0,2,0,0,,,,
+181 types that mostly go to one 112 type,games,18,"19, 30, 36, 53","next segment's length, finished",position and length,0,4,0,0,,,,
+181 types that mostly go to one 112 type,games,1,"1, 2, 8, 11","next segment's length, last",position,4,0,4557,324,0.4553108657964908,0.13222843745115373,0.3230824283453371,0.007
+181 types that mostly go to one 112 type,games,2,"3, 4, 12","next segment's length, last",position,3,0,2459,324,0.7169438746304514,0.1404065299958842,0.5765373446345672,0.005
+181 types that mostly go to one 112 type,games,3,"5, 6","next segment's length, last",position,2,0,2115,319,0.24456521699726014,0.0575568798131962,0.18700833718406396,0.045
+181 types that mostly go to one 112 type,games,4,"7, 9, 28","next segment's length, last",position,3,0,917,272,0.9419732468230841,0.2744764395698449,0.6674968072532392,0.034
+181 types that mostly go to one 112 type,games,9,"23, 31","next segment's length, last",position,2,0,123,93,0.024703085902665657,0.7859620194439418,-0.7612589335412762,0.846
+181 types that mostly go to one 112 type,games,10,"20, 42","next segment's length, last",position,2,0,96,83,4.596358736964874,1.1405582729835586,3.4558004639813156,0.041
+181 types that mostly go to one 112 type,games,18,"19, 30, 36, 53","next segment's length, last",position,2,2,113,81,0.05107474969758875,0.9360610568064434,-0.8849863071088546,0.806
+181 types that mostly go to one 112 type,games,1,"1, 2, 8, 11","next segment's length, last",position and length,4,0,4428,324,0.44570523787745736,0.24842373256862374,0.19728150530883365,0.076
+181 types that mostly go to one 112 type,games,2,"3, 4, 12","next segment's length, last",position and length,3,0,2185,319,0.4865866083102719,0.19911169278036284,0.28747491552990906,0.057
+181 types that mostly go to one 112 type,games,3,"5, 6","next segment's length, last",position and length,2,0,2083,319,0.2701221878467547,0.06921731572142086,0.2009048721253338,0.046
+181 types that mostly go to one 112 type,games,4,"7, 9, 28","next segment's length, last",position and length,3,0,795,260,0.891211273267122,0.9664490575014546,-0.07523778423433256,0.509
+181 types that mostly go to one 112 type,games,9,"23, 31","next segment's length, last",position and length,0,2,0,0,,,,
+181 types that mostly go to one 112 type,games,10,"20, 42","next segment's length, last",position and length,0,2,0,0,,,,
+181 types that mostly go to one 112 type,games,18,"19, 30, 36, 53","next segment's length, last",position and length,2,2,76,61,0.14478050845561347,1.3052809963616274,-1.160500487906014,0.746
+181 types that mostly go to one 112 type,games,1,"1, 2, 8, 11","next segment's shape, finished",position,4,0,2304,316,1.9481899244953915,0.6989271268896893,1.2492627976057022,0.002
+181 types that mostly go to one 112 type,games,2,"3, 4, 12","next segment's shape, finished",position,3,0,1580,314,0.40668921379212186,0.1719301447792932,0.23475906901282867,0.078
+181 types that mostly go to one 112 type,games,3,"5, 6","next segment's shape, finished",position,2,0,745,266,0.01805172724581583,0.13532389778042112,-0.11727217053460529,0.928
+181 types that mostly go to one 112 type,games,4,"7, 9, 28","next segment's shape, finished",position,3,0,671,241,1.8753440885702966,0.2954081515276938,1.579935937042603,0.002
+181 types that mostly go to one 112 type,games,9,"23, 31","next segment's shape, finished",position,0,2,0,0,,,,
+181 types that mostly go to one 112 type,games,10,"20, 42","next segment's shape, finished",position,0,2,0,0,,,,
+181 types that mostly go to one 112 type,games,18,"19, 30, 36, 53","next segment's shape, finished",position,3,1,80,66,2.2945411949343186,2.736630980365043,-0.4420897854307243,0.523
+181 types that mostly go to one 112 type,games,1,"1, 2, 8, 11","next segment's shape, finished",position and length,4,0,2160,316,1.8467717158921704,1.1374526456270582,0.7093190702651122,0.02
+181 types that mostly go to one 112 type,games,2,"3, 4, 12","next segment's shape, finished",position and length,3,0,1356,307,0.28719380402152384,0.2612566154344307,0.025937188587093173,0.335
+181 types that mostly go to one 112 type,games,3,"5, 6","next segment's shape, finished",position and length,2,0,678,252,0.018744216767208055,0.1453414110235069,-0.12659719425629884,0.921
+181 types that mostly go to one 112 type,games,4,"7, 9, 28","next segment's shape, finished",position and length,3,0,579,219,1.3245095838724796,0.4198096816780156,0.9046999021944641,0.009
+181 types that mostly go to one 112 type,games,9,"23, 31","next segment's shape, finished",position and length,0,2,0,0,,,,
+181 types that mostly go to one 112 type,games,10,"20, 42","next segment's shape, finished",position and length,0,2,0,0,,,,
+181 types that mostly go to one 112 type,games,18,"19, 30, 36, 53","next segment's shape, finished",position and length,0,4,0,0,,,,
+181 types that mostly go to one 112 type,games,1,"1, 2, 8, 11","next segment's shape, last",position,4,0,4557,324,1.7226323581837177,0.17159238459920997,1.5510399735845077,0.001
+181 types that mostly go to one 112 type,games,2,"3, 4, 12","next segment's shape, last",position,3,0,2459,324,1.9268796559504642,0.15884786560998335,1.7680317903404807,0.001
+181 types that mostly go to one 112 type,games,3,"5, 6","next segment's shape, last",position,2,0,2115,319,0.695520880394429,0.054170709441213466,0.6413501709532156,0.001
+181 types that mostly go to one 112 type,games,4,"7, 9, 28","next segment's shape, last",position,3,0,917,272,1.403169529793158,0.2865216772790005,1.1166478525141572,0.004
+181 types that mostly go to one 112 type,games,9,"23, 31","next segment's shape, last",position,2,0,123,93,1.4885753082197306,0.773354908249998,0.7152203999697326,0.127
+181 types that mostly go to one 112 type,games,10,"20, 42","next segment's shape, last",position,2,0,96,83,1.3635519923679285,1.0666360193827102,0.29691597298521827,0.261
+181 types that mostly go to one 112 type,games,18,"19, 30, 36, 53","next segment's shape, last",position,2,2,113,81,0.3034387350117518,0.9476149361962471,-0.6441762011844954,0.645
+181 types that mostly go to one 112 type,games,1,"1, 2, 8, 11","next segment's shape, last",position and length,4,0,4428,324,1.0762884815506468,0.5026023760220748,0.573686105528572,0.013
+181 types that mostly go to one 112 type,games,2,"3, 4, 12","next segment's shape, last",position and length,3,0,2185,319,1.4341516444013491,0.49412751714364606,0.940024127257703,0.001
+181 types that mostly go to one 112 type,games,3,"5, 6","next segment's shape, last",position and length,2,0,2083,319,0.6789801961014086,0.054189911038767066,0.6247902850626416,0.001
+181 types that mostly go to one 112 type,games,4,"7, 9, 28","next segment's shape, last",position and length,3,0,795,260,1.8240203848943648,0.7367689890899145,1.0872513958044503,0.015
+181 types that mostly go to one 112 type,games,9,"23, 31","next segment's shape, last",position and length,0,2,0,0,,,,
+181 types that mostly go to one 112 type,games,10,"20, 42","next segment's shape, last",position and length,0,2,0,0,,,,
+181 types that mostly go to one 112 type,games,18,"19, 30, 36, 53","next segment's shape, last",position and length,2,2,76,61,2.5141830786114983,1.1339604214758043,1.380222657135694,0.139
+181 types that mostly go to one 112 type,games,1,"1, 2, 8, 11",position,nothing,4,0,6861,331,1.567265066737633,0.44536080108090764,1.1219042656567253,0.002
+181 types that mostly go to one 112 type,games,2,"3, 4, 12",position,nothing,3,0,4039,327,0.28217680201760853,0.37828621934417395,-0.0961094173265654,0.647
+181 types that mostly go to one 112 type,games,3,"5, 6",position,nothing,2,0,2860,322,0.24723369516919114,0.2068036912944817,0.04043000387470943,0.308
+181 types that mostly go to one 112 type,games,4,"7, 9, 28",position,nothing,3,0,1588,298,0.1570798622677616,0.4914449708898509,-0.3343651086220893,0.944
+181 types that mostly go to one 112 type,games,9,"23, 31",position,nothing,2,0,179,129,0.42457991020583563,0.856679377163482,-0.43209946695764634,0.741
+181 types that mostly go to one 112 type,games,10,"20, 42",position,nothing,2,0,132,103,0.6851255362171571,1.0238868323075103,-0.3387612960903532,0.58
+181 types that mostly go to one 112 type,games,18,"19, 30, 36, 53",position,nothing,4,0,239,143,1.3418348334313546,1.6505068824294662,-0.30867204899811157,0.596
+181 types that mostly go to one 112 type,games,1,"1, 2, 8, 11","route, TE",position,0,4,0,0,,,,
+181 types that mostly go to one 112 type,games,2,"3, 4, 12","route, TE",position,2,1,103,25,2.7730620603098055,1.2147169075029702,1.5583451528068353,0.016
+181 types that mostly go to one 112 type,games,3,"5, 6","route, TE",position,0,2,0,0,,,,
+181 types that mostly go to one 112 type,games,4,"7, 9, 28","route, TE",position,0,3,0,0,,,,
+181 types that mostly go to one 112 type,games,9,"23, 31","route, TE",position,0,2,0,0,,,,
+181 types that mostly go to one 112 type,games,10,"20, 42","route, TE",position,0,2,0,0,,,,
+181 types that mostly go to one 112 type,games,18,"19, 30, 36, 53","route, TE",position,0,4,0,0,,,,
+181 types that mostly go to one 112 type,games,1,"1, 2, 8, 11","route, TE",position and length,0,4,0,0,,,,
+181 types that mostly go to one 112 type,games,2,"3, 4, 12","route, TE",position and length,0,3,0,0,,,,
+181 types that mostly go to one 112 type,games,3,"5, 6","route, TE",position and length,0,2,0,0,,,,
+181 types that mostly go to one 112 type,games,4,"7, 9, 28","route, TE",position and length,0,3,0,0,,,,
+181 types that mostly go to one 112 type,games,9,"23, 31","route, TE",position and length,0,2,0,0,,,,
+181 types that mostly go to one 112 type,games,10,"20, 42","route, TE",position and length,0,2,0,0,,,,
+181 types that mostly go to one 112 type,games,18,"19, 30, 36, 53","route, TE",position and length,0,4,0,0,,,,
+181 types that mostly go to one 112 type,games,1,"1, 2, 8, 11","route, WR",position,3,1,521,67,1.4109947811825285,0.4574262434259609,0.9535685377565675,0.001
+181 types that mostly go to one 112 type,games,2,"3, 4, 12","route, WR",position,2,1,222,62,3.2749961152363727,0.5547565136025776,2.7202396016337946,0.001
+181 types that mostly go to one 112 type,games,3,"5, 6","route, WR",position,2,0,100,53,0.8153429602159479,0.9937744260473838,-0.17843146583143582,0.557
+181 types that mostly go to one 112 type,games,4,"7, 9, 28","route, WR",position,0,3,0,0,,,,
+181 types that mostly go to one 112 type,games,9,"23, 31","route, WR",position,0,2,0,0,,,,
+181 types that mostly go to one 112 type,games,10,"20, 42","route, WR",position,0,2,0,0,,,,
+181 types that mostly go to one 112 type,games,18,"19, 30, 36, 53","route, WR",position,0,4,0,0,,,,
+181 types that mostly go to one 112 type,games,1,"1, 2, 8, 11","route, WR",position and length,3,1,437,65,1.4467620816803306,1.014457054331485,0.43230502734884557,0.062
+181 types that mostly go to one 112 type,games,2,"3, 4, 12","route, WR",position and length,2,1,147,58,3.798471101014611,0.8622628917495476,2.9362082092650637,0.001
+181 types that mostly go to one 112 type,games,3,"5, 6","route, WR",position and length,2,0,81,46,1.0168658983588097,1.0737839265808675,-0.05691802822205792,0.453
+181 types that mostly go to one 112 type,games,4,"7, 9, 28","route, WR",position and length,0,3,0,0,,,,
+181 types that mostly go to one 112 type,games,9,"23, 31","route, WR",position and length,0,2,0,0,,,,
+181 types that mostly go to one 112 type,games,10,"20, 42","route, WR",position and length,0,2,0,0,,,,
+181 types that mostly go to one 112 type,games,18,"19, 30, 36, 53","route, WR",position and length,0,4,0,0,,,,
+181 types that mostly go to one 124 type,combine,12,"9, 28",drill,position,2,0,234,161,1.8310547643646813,0.535895441022292,1.2951593233423893,0.001
+181 types that mostly go to one 124 type,combine,18,"23, 31",drill,position,2,0,342,191,2.882480937665699,1.212551976303834,1.6699289613618649,0.02
+181 types that mostly go to one 124 type,combine,20,"20, 42",drill,position,2,0,71,62,1.497252747252742,1.7983325729333335,-0.30107982568059155,0.49
+181 types that mostly go to one 124 type,combine,12,"9, 28",drill,position and length,2,0,183,130,1.6580870235014422,0.5176530058239988,1.1404340176774435,0.001
+181 types that mostly go to one 124 type,combine,18,"23, 31",drill,position and length,2,0,239,134,1.50692890065397,0.45338446354975015,1.0535444371042197,0.017
+181 types that mostly go to one 124 type,combine,20,"20, 42",drill,position and length,0,2,0,0,,,,
+181 types that mostly go to one 124 type,combine,12,"9, 28",length,position,2,0,239,165,7.185515498196649,0.42197396065360576,6.763541537543043,0.001
+181 types that mostly go to one 124 type,combine,18,"23, 31",length,position,2,0,342,191,16.793875085083883,0.51807461047953,16.275800474604353,0.001
+181 types that mostly go to one 124 type,combine,20,"20, 42",length,position,2,0,71,62,13.032915543398808,1.7616036131784498,11.271311930220357,0.002
+181 types that mostly go to one 124 type,combine,12,"9, 28","next segment's length, finished",position,2,0,116,98,0.9158837515439564,0.8969216930776329,0.01896205846632342,0.31
+181 types that mostly go to one 124 type,combine,18,"23, 31","next segment's length, finished",position,2,0,329,188,2.9958268224015763,0.7286380123912436,2.267188810010332,0.02
+181 types that mostly go to one 124 type,combine,20,"20, 42","next segment's length, finished",position,2,0,68,60,0.054280371266620116,1.3005293685128378,-1.2462489972462176,0.837
+181 types that mostly go to one 124 type,combine,12,"9, 28","next segment's length, finished",position and length,0,2,0,0,,,,
+181 types that mostly go to one 124 type,combine,18,"23, 31","next segment's length, finished",position and length,2,0,229,133,3.630363425015029,0.43787860518286403,3.192484819832165,0.007
+181 types that mostly go to one 124 type,combine,20,"20, 42","next segment's length, finished",position and length,0,2,0,0,,,,
+181 types that mostly go to one 124 type,combine,12,"9, 28","next segment's length, last",position,2,0,117,96,1.132026880138898,0.8558095014136244,0.2762173787252735,0.249
+181 types that mostly go to one 124 type,combine,18,"23, 31","next segment's length, last",position,0,2,0,0,,,,
+181 types that mostly go to one 124 type,combine,20,"20, 42","next segment's length, last",position,0,2,0,0,,,,
+181 types that mostly go to one 124 type,combine,12,"9, 28","next segment's length, last",position and length,0,2,0,0,,,,
+181 types that mostly go to one 124 type,combine,18,"23, 31","next segment's length, last",position and length,0,2,0,0,,,,
+181 types that mostly go to one 124 type,combine,20,"20, 42","next segment's length, last",position and length,0,2,0,0,,,,
+181 types that mostly go to one 124 type,combine,12,"9, 28","next segment's shape, finished",position,2,0,116,98,1.1865675840895151,1.0811586723577615,0.10540891173175353,0.283
+181 types that mostly go to one 124 type,combine,18,"23, 31","next segment's shape, finished",position,2,0,329,188,0.7300704072410014,0.3246657784769242,0.4054046287640772,0.092
+181 types that mostly go to one 124 type,combine,20,"20, 42","next segment's shape, finished",position,2,0,68,60,0.4939825594507563,1.9619864758465646,-1.4680039163958083,0.822
+181 types that mostly go to one 124 type,combine,12,"9, 28","next segment's shape, finished",position and length,0,2,0,0,,,,
+181 types that mostly go to one 124 type,combine,18,"23, 31","next segment's shape, finished",position and length,2,0,229,133,1.5846194215953457,0.43910693030541303,1.1455124912899326,0.018
+181 types that mostly go to one 124 type,combine,20,"20, 42","next segment's shape, finished",position and length,0,2,0,0,,,,
+181 types that mostly go to one 124 type,combine,12,"9, 28","next segment's shape, last",position,2,0,117,96,3.8374874060194353,0.9107401208896936,2.926747285129742,0.032
+181 types that mostly go to one 124 type,combine,18,"23, 31","next segment's shape, last",position,0,2,0,0,,,,
+181 types that mostly go to one 124 type,combine,20,"20, 42","next segment's shape, last",position,0,2,0,0,,,,
+181 types that mostly go to one 124 type,combine,12,"9, 28","next segment's shape, last",position and length,0,2,0,0,,,,
+181 types that mostly go to one 124 type,combine,18,"23, 31","next segment's shape, last",position and length,0,2,0,0,,,,
+181 types that mostly go to one 124 type,combine,20,"20, 42","next segment's shape, last",position and length,0,2,0,0,,,,
+181 types that mostly go to one 124 type,combine,12,"9, 28",position,nothing,2,0,239,165,0.953682267306899,0.6224151970886693,0.3312670702182296,0.18
+181 types that mostly go to one 124 type,combine,18,"23, 31",position,nothing,2,0,342,191,2.215354496602162,0.4326533022194004,1.7827011943827618,0.006
+181 types that mostly go to one 124 type,combine,20,"20, 42",position,nothing,2,0,71,62,1.9290816661919008,1.620133498615522,0.30894816757637866,0.313
+181 types that mostly go to one 124 type,games,12,"9, 28",length,position,2,0,624,251,0.6827720824842803,0.17323192396240675,0.5095401585218736,0.044
+181 types that mostly go to one 124 type,games,18,"23, 31",length,position,2,0,149,110,16.522790678589416,0.7019026075955594,15.820888070993858,0.001
+181 types that mostly go to one 124 type,games,20,"20, 42",length,position,2,0,129,101,19.551300180292742,0.7853130730816414,18.7659871072111,0.001
+181 types that mostly go to one 124 type,games,12,"9, 28","next segment's length, finished",position,2,0,233,142,0.8401806712440205,0.42058698144092466,0.41959368980309586,0.162
+181 types that mostly go to one 124 type,games,18,"23, 31","next segment's length, finished",position,0,2,0,0,,,,
+181 types that mostly go to one 124 type,games,20,"20, 42","next segment's length, finished",position,0,2,0,0,,,,
+181 types that mostly go to one 124 type,games,12,"9, 28","next segment's length, finished",position and length,2,0,174,113,0.5992509327316025,0.44934646127222694,0.14990447145937547,0.254
+181 types that mostly go to one 124 type,games,18,"23, 31","next segment's length, finished",position and length,0,2,0,0,,,,
+181 types that mostly go to one 124 type,games,20,"20, 42","next segment's length, finished",position and length,0,2,0,0,,,,
+181 types that mostly go to one 124 type,games,12,"9, 28","next segment's length, last",position,2,0,391,207,0.33154379798640804,0.2212609590624449,0.11028283892396311,0.214
+181 types that mostly go to one 124 type,games,18,"23, 31","next segment's length, last",position,2,0,110,84,0.017556694232663244,0.7172123428573436,-0.6996556486246803,0.891
+181 types that mostly go to one 124 type,games,20,"20, 42","next segment's length, last",position,2,0,93,81,4.272090240743311,1.17003965973987,3.1020505810034407,0.054
+181 types that mostly go to one 124 type,games,12,"9, 28","next segment's length, last",position and length,2,0,301,170,0.3410938574666314,0.29935860763741234,0.04173524982921907,0.268
+181 types that mostly go to one 124 type,games,18,"23, 31","next segment's length, last",position and length,0,2,0,0,,,,
+181 types that mostly go to one 124 type,games,20,"20, 42","next segment's length, last",position and length,0,2,0,0,,,,
+181 types that mostly go to one 124 type,games,12,"9, 28","next segment's shape, finished",position,2,0,233,142,4.617682773929676,0.5260373392810918,4.091645434648584,0.002
+181 types that mostly go to one 124 type,games,18,"23, 31","next segment's shape, finished",position,0,2,0,0,,,,
+181 types that mostly go to one 124 type,games,20,"20, 42","next segment's shape, finished",position,0,2,0,0,,,,
+181 types that mostly go to one 124 type,games,12,"9, 28","next segment's shape, finished",position and length,2,0,174,113,2.0285916855614983,0.4661873605033357,1.5624043250581625,0.022
+181 types that mostly go to one 124 type,games,18,"23, 31","next segment's shape, finished",position and length,0,2,0,0,,,,
+181 types that mostly go to one 124 type,games,20,"20, 42","next segment's shape, finished",position and length,0,2,0,0,,,,
+181 types that mostly go to one 124 type,games,12,"9, 28","next segment's shape, last",position,2,0,391,207,1.0692141713262382,0.2525822797494283,0.8166318915768099,0.026
+181 types that mostly go to one 124 type,games,18,"23, 31","next segment's shape, last",position,2,0,110,84,1.2076424146336917,0.8816951462414124,0.3259472683922793,0.215
+181 types that mostly go to one 124 type,games,20,"20, 42","next segment's shape, last",position,2,0,93,81,1.3497783153501808,1.0871046210659265,0.2626736942842543,0.249
+181 types that mostly go to one 124 type,games,12,"9, 28","next segment's shape, last",position and length,2,0,301,170,1.0543942864118638,0.3146031943910841,0.7397910920207798,0.047
+181 types that mostly go to one 124 type,games,18,"23, 31","next segment's shape, last",position and length,0,2,0,0,,,,
+181 types that mostly go to one 124 type,games,20,"20, 42","next segment's shape, last",position and length,0,2,0,0,,,,
+181 types that mostly go to one 124 type,games,12,"9, 28",position,nothing,2,0,624,251,0.24118965247623692,0.4613159873819663,-0.22012633490572936,0.711
+181 types that mostly go to one 124 type,games,18,"23, 31",position,nothing,2,0,159,117,0.5881273376421192,0.9517125033240499,-0.3635851656819306,0.624
+181 types that mostly go to one 124 type,games,20,"20, 42",position,nothing,2,0,129,101,0.6668573477681794,1.003938930463822,-0.3370815826956426,0.601
+181 types that mostly go to one 124 type,games,12,"9, 28","route, TE",position,0,2,0,0,,,,
+181 types that mostly go to one 124 type,games,18,"23, 31","route, TE",position,0,2,0,0,,,,
+181 types that mostly go to one 124 type,games,20,"20, 42","route, TE",position,0,2,0,0,,,,
+181 types that mostly go to one 124 type,games,12,"9, 28","route, TE",position and length,0,2,0,0,,,,
+181 types that mostly go to one 124 type,games,18,"23, 31","route, TE",position and length,0,2,0,0,,,,
+181 types that mostly go to one 124 type,games,20,"20, 42","route, TE",position and length,0,2,0,0,,,,
+181 types that mostly go to one 124 type,games,12,"9, 28","route, WR",position,0,2,0,0,,,,
+181 types that mostly go to one 124 type,games,18,"23, 31","route, WR",position,0,2,0,0,,,,
+181 types that mostly go to one 124 type,games,20,"20, 42","route, WR",position,0,2,0,0,,,,
+181 types that mostly go to one 124 type,games,12,"9, 28","route, WR",position and length,0,2,0,0,,,,
+181 types that mostly go to one 124 type,games,18,"23, 31","route, WR",position and length,0,2,0,0,,,,
+181 types that mostly go to one 124 type,games,20,"20, 42","route, WR",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,1,"1, 2, 4, 6, 8, 11, 21",drill,position,7,0,2602,418,4.081144202587761,0.8187052760372024,3.2624389265505584,0.001
+all 181 pieces of a 112 type,combine,2,"1, 2, 3, 4, 11, 12, 30",drill,position,5,2,1745,419,3.1160396621478514,1.062023001569301,2.0540166605785504,0.001
+all 181 pieces of a 112 type,combine,3,"2, 5, 6, 8, 11, 12, 19",drill,position,4,3,1488,378,4.540009158893154,0.49298709239455385,4.0470220664986005,0.001
+all 181 pieces of a 112 type,combine,4,"3, 4, 7, 9, 10, 28",drill,position,6,0,906,328,4.585883427345028,0.7281101413554474,3.8577732859895804,0.001
+all 181 pieces of a 112 type,combine,5,"4, 7, 14, 16, 20",drill,position,3,2,415,278,3.3006403362723313,0.7707166835556225,2.529923652716709,0.001
+all 181 pieces of a 112 type,combine,6,"9, 10, 13, 17, 28, 44",drill,position,2,4,91,80,3.044452790005625,0.9599048113937427,2.0845479786118823,0.001
+all 181 pieces of a 112 type,combine,7,"7, 10, 13, 15, 16",drill,position,3,2,103,87,7.524826518385308,2.767064896020041,4.757761622365267,0.001
+all 181 pieces of a 112 type,combine,8,"4, 6, 8, 19, 33",drill,position,2,3,172,131,4.3168840422167065,1.474233550957751,2.8426504912589556,0.001
+all 181 pieces of a 112 type,combine,9,"4, 5, 8, 21, 23, 31, 33",drill,position,5,2,602,261,4.712911296751043,1.4246366649211468,3.2882746318298963,0.001
+all 181 pieces of a 112 type,combine,10,"20, 42",drill,position,2,0,71,62,1.497252747252742,1.7850757817055685,-0.2878230344528266,0.49
+all 181 pieces of a 112 type,combine,11,"13, 18",drill,position,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,12,"18, 27",drill,position,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,15,"15, 16, 32",drill,position,0,3,0,0,,,,
+all 181 pieces of a 112 type,combine,16,"31, 38",drill,position,2,0,139,104,0.2803773357306638,0.5240175259643512,-0.2436401902336874,0.703
+all 181 pieces of a 112 type,combine,17,"15, 26",drill,position,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,18,"12, 19, 30, 36, 53",drill,position,0,5,0,0,,,,
+all 181 pieces of a 112 type,combine,20,"17, 25",drill,position,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,1,"1, 2, 4, 6, 8, 11, 21",drill,position and length,7,0,2398,413,3.8619786890243035,2.5469033243971335,1.31507536462717,0.001
+all 181 pieces of a 112 type,combine,2,"1, 2, 3, 4, 11, 12, 30",drill,position and length,4,3,1490,409,3.173136889808259,2.040322083304309,1.13281480650395,0.001
+all 181 pieces of a 112 type,combine,3,"2, 5, 6, 8, 11, 12, 19",drill,position and length,4,3,1406,375,4.5321524354821285,3.383707725936974,1.1484447095451544,0.001
+all 181 pieces of a 112 type,combine,4,"3, 4, 7, 9, 10, 28",drill,position and length,6,0,839,313,4.42933990563944,2.894580144400978,1.5347597612384616,0.001
+all 181 pieces of a 112 type,combine,5,"4, 7, 14, 16, 20",drill,position and length,3,2,385,260,3.697692256366081,1.3604398536851665,2.3372524026809143,0.001
+all 181 pieces of a 112 type,combine,6,"9, 10, 13, 17, 28, 44",drill,position and length,0,6,0,0,,,,
+all 181 pieces of a 112 type,combine,7,"7, 10, 13, 15, 16",drill,position and length,0,5,0,0,,,,
+all 181 pieces of a 112 type,combine,8,"4, 6, 8, 19, 33",drill,position and length,0,5,0,0,,,,
+all 181 pieces of a 112 type,combine,9,"4, 5, 8, 21, 23, 31, 33",drill,position and length,5,2,588,255,4.930546333600427,1.9352969856180513,2.995249347982376,0.001
+all 181 pieces of a 112 type,combine,10,"20, 42",drill,position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,11,"13, 18",drill,position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,12,"18, 27",drill,position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,15,"15, 16, 32",drill,position and length,0,3,0,0,,,,
+all 181 pieces of a 112 type,combine,16,"31, 38",drill,position and length,2,0,111,80,0.31039165923589795,0.7514975907122887,-0.44110593147639077,0.75
+all 181 pieces of a 112 type,combine,17,"15, 26",drill,position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,18,"12, 19, 30, 36, 53",drill,position and length,0,5,0,0,,,,
+all 181 pieces of a 112 type,combine,20,"17, 25",drill,position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,1,"1, 2, 4, 6, 8, 11, 21",length,position,7,0,2676,419,41.355961478441706,2.5730631303219953,38.78289834811971,0.001
+all 181 pieces of a 112 type,combine,2,"1, 2, 3, 4, 11, 12, 30",length,position,5,2,1786,420,47.91107238325261,3.5620700869562754,44.349002296296334,0.001
+all 181 pieces of a 112 type,combine,3,"2, 5, 6, 8, 11, 12, 19",length,position,4,3,1507,379,4.808803687849035,0.6827959451903118,4.126007742658723,0.001
+all 181 pieces of a 112 type,combine,4,"3, 4, 7, 9, 10, 28",length,position,6,0,914,328,54.16073564081872,0.7731516872686839,53.38758395355004,0.001
+all 181 pieces of a 112 type,combine,5,"4, 7, 14, 16, 20",length,position,3,2,415,278,31.49926945616668,0.8303647057651865,30.668904750401495,0.001
+all 181 pieces of a 112 type,combine,6,"9, 10, 13, 17, 28, 44",length,position,2,4,91,80,41.29259124440342,1.2208468906608145,40.0717443537426,0.001
+all 181 pieces of a 112 type,combine,7,"7, 10, 13, 15, 16",length,position,3,2,104,88,53.58244967817092,2.7317619659810535,50.85068771218987,0.001
+all 181 pieces of a 112 type,combine,8,"4, 6, 8, 19, 33",length,position,2,3,172,131,24.680399517199795,2.4429237423103123,22.237475774889482,0.001
+all 181 pieces of a 112 type,combine,9,"4, 5, 8, 21, 23, 31, 33",length,position,5,2,604,263,40.361060295723796,1.0141398196883942,39.3469204760354,0.001
+all 181 pieces of a 112 type,combine,10,"20, 42",length,position,2,0,71,62,13.032915543398808,1.9878298550359188,11.045085688362889,0.006
+all 181 pieces of a 112 type,combine,11,"13, 18",length,position,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,12,"18, 27",length,position,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,15,"15, 16, 32",length,position,0,3,0,0,,,,
+all 181 pieces of a 112 type,combine,16,"31, 38",length,position,2,0,139,104,1.9476229303219645,0.6798076074579091,1.2678153228640554,0.085
+all 181 pieces of a 112 type,combine,17,"15, 26",length,position,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,18,"12, 19, 30, 36, 53",length,position,0,5,0,0,,,,
+all 181 pieces of a 112 type,combine,20,"17, 25",length,position,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,1,"1, 2, 4, 6, 8, 11, 21","next segment's length, finished",position,6,1,1450,390,16.406480410680203,1.9840716091716295,14.422408801508574,0.001
+all 181 pieces of a 112 type,combine,2,"1, 2, 3, 4, 11, 12, 30","next segment's length, finished",position,4,3,780,368,13.927773275686716,4.425768808898439,9.502004466788277,0.001
+all 181 pieces of a 112 type,combine,3,"2, 5, 6, 8, 11, 12, 19","next segment's length, finished",position,4,3,645,313,6.808252175040362,1.2708850947831698,5.537367080257193,0.001
+all 181 pieces of a 112 type,combine,4,"3, 4, 7, 9, 10, 28","next segment's length, finished",position,5,1,494,263,5.434255647872198,1.0436078124726842,4.3906478353995135,0.001
+all 181 pieces of a 112 type,combine,5,"4, 7, 14, 16, 20","next segment's length, finished",position,2,3,172,130,8.553351390593471,0.6090425766547342,7.944308813938737,0.001
+all 181 pieces of a 112 type,combine,6,"9, 10, 13, 17, 28, 44","next segment's length, finished",position,0,6,0,0,,,,
+all 181 pieces of a 112 type,combine,7,"7, 10, 13, 15, 16","next segment's length, finished",position,0,5,0,0,,,,
+all 181 pieces of a 112 type,combine,8,"4, 6, 8, 19, 33","next segment's length, finished",position,2,3,129,102,2.376231237816947,0.8309871084409066,1.5452441293760402,0.082
+all 181 pieces of a 112 type,combine,9,"4, 5, 8, 21, 23, 31, 33","next segment's length, finished",position,5,2,584,259,3.590605651384376,1.0098161688385365,2.5807894825458395,0.003
+all 181 pieces of a 112 type,combine,10,"20, 42","next segment's length, finished",position,2,0,68,60,0.054280371266620116,1.3191568677228813,-1.264876496456261,0.849
+all 181 pieces of a 112 type,combine,11,"13, 18","next segment's length, finished",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,12,"18, 27","next segment's length, finished",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,15,"15, 16, 32","next segment's length, finished",position,0,3,0,0,,,,
+all 181 pieces of a 112 type,combine,16,"31, 38","next segment's length, finished",position,2,0,135,100,0.16645806674139246,0.5024176067499373,-0.3359595400085449,0.555
+all 181 pieces of a 112 type,combine,17,"15, 26","next segment's length, finished",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,18,"12, 19, 30, 36, 53","next segment's length, finished",position,0,5,0,0,,,,
+all 181 pieces of a 112 type,combine,20,"17, 25","next segment's length, finished",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,1,"1, 2, 4, 6, 8, 11, 21","next segment's length, finished",position and length,6,1,1225,384,12.428291868116508,8.939737313423223,3.488554554693285,0.001
+all 181 pieces of a 112 type,combine,2,"1, 2, 3, 4, 11, 12, 30","next segment's length, finished",position and length,4,3,595,304,12.253153496065487,6.538608998118539,5.714544497946947,0.001
+all 181 pieces of a 112 type,combine,3,"2, 5, 6, 8, 11, 12, 19","next segment's length, finished",position and length,4,3,522,283,8.28078945920002,4.554114168859831,3.7266752903401894,0.002
+all 181 pieces of a 112 type,combine,4,"3, 4, 7, 9, 10, 28","next segment's length, finished",position and length,5,1,429,234,3.8974120832411994,3.404445111178716,0.4929669720624835,0.279
+all 181 pieces of a 112 type,combine,5,"4, 7, 14, 16, 20","next segment's length, finished",position and length,2,3,136,103,11.100974839148185,5.397661929628547,5.703312909519637,0.039
+all 181 pieces of a 112 type,combine,6,"9, 10, 13, 17, 28, 44","next segment's length, finished",position and length,0,6,0,0,,,,
+all 181 pieces of a 112 type,combine,7,"7, 10, 13, 15, 16","next segment's length, finished",position and length,0,5,0,0,,,,
+all 181 pieces of a 112 type,combine,8,"4, 6, 8, 19, 33","next segment's length, finished",position and length,0,5,0,0,,,,
+all 181 pieces of a 112 type,combine,9,"4, 5, 8, 21, 23, 31, 33","next segment's length, finished",position and length,5,2,570,253,3.6599560973907606,0.7813729332716658,2.8785831641190947,0.001
+all 181 pieces of a 112 type,combine,10,"20, 42","next segment's length, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,11,"13, 18","next segment's length, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,12,"18, 27","next segment's length, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,15,"15, 16, 32","next segment's length, finished",position and length,0,3,0,0,,,,
+all 181 pieces of a 112 type,combine,16,"31, 38","next segment's length, finished",position and length,2,0,108,77,0.14434510937633752,0.8213871238193625,-0.677042014443025,0.676
+all 181 pieces of a 112 type,combine,17,"15, 26","next segment's length, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,18,"12, 19, 30, 36, 53","next segment's length, finished",position and length,0,5,0,0,,,,
+all 181 pieces of a 112 type,combine,20,"17, 25","next segment's length, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,1,"1, 2, 4, 6, 8, 11, 21","next segment's length, last",position,6,1,1210,371,1.8411065155106223,0.6408095896739663,1.200296925836656,0.005
+all 181 pieces of a 112 type,combine,2,"1, 2, 3, 4, 11, 12, 30","next segment's length, last",position,3,4,976,389,16.15972920116245,1.1079099213053203,15.05181927985713,0.001
+all 181 pieces of a 112 type,combine,3,"2, 5, 6, 8, 11, 12, 19","next segment's length, last",position,3,4,852,319,0.44344752852670133,0.21562078294953316,0.22782674557716817,0.127
+all 181 pieces of a 112 type,combine,4,"3, 4, 7, 9, 10, 28","next segment's length, last",position,3,3,377,234,6.24787976425933,0.5456935563296383,5.7021862079296906,0.001
+all 181 pieces of a 112 type,combine,5,"4, 7, 14, 16, 20","next segment's length, last",position,3,2,227,189,0.10036168271501705,0.9369821746073022,-0.8366204918922852,0.943
+all 181 pieces of a 112 type,combine,6,"9, 10, 13, 17, 28, 44","next segment's length, last",position,0,6,0,0,,,,
+all 181 pieces of a 112 type,combine,7,"7, 10, 13, 15, 16","next segment's length, last",position,0,5,0,0,,,,
+all 181 pieces of a 112 type,combine,8,"4, 6, 8, 19, 33","next segment's length, last",position,0,5,0,0,,,,
+all 181 pieces of a 112 type,combine,9,"4, 5, 8, 21, 23, 31, 33","next segment's length, last",position,0,7,0,0,,,,
+all 181 pieces of a 112 type,combine,10,"20, 42","next segment's length, last",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,11,"13, 18","next segment's length, last",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,12,"18, 27","next segment's length, last",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,15,"15, 16, 32","next segment's length, last",position,0,3,0,0,,,,
+all 181 pieces of a 112 type,combine,16,"31, 38","next segment's length, last",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,17,"15, 26","next segment's length, last",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,18,"12, 19, 30, 36, 53","next segment's length, last",position,0,5,0,0,,,,
+all 181 pieces of a 112 type,combine,20,"17, 25","next segment's length, last",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,1,"1, 2, 4, 6, 8, 11, 21","next segment's length, last",position and length,6,1,1043,355,2.4194229251998944,2.1012878686100684,0.3181350565898258,0.22
+all 181 pieces of a 112 type,combine,2,"1, 2, 3, 4, 11, 12, 30","next segment's length, last",position and length,3,4,753,348,9.2126472525651,4.826487158435903,4.386160094129197,0.001
+all 181 pieces of a 112 type,combine,3,"2, 5, 6, 8, 11, 12, 19","next segment's length, last",position and length,3,4,781,307,0.17040283079823226,0.19259611086591327,-0.022193280067681023,0.426
+all 181 pieces of a 112 type,combine,4,"3, 4, 7, 9, 10, 28","next segment's length, last",position and length,3,3,260,184,4.745487352289592,3.825441050457724,0.9200463018318679,0.25
+all 181 pieces of a 112 type,combine,5,"4, 7, 14, 16, 20","next segment's length, last",position and length,3,2,189,162,1.2467730552496514,1.5966211365743794,-0.349848081324728,0.594
+all 181 pieces of a 112 type,combine,6,"9, 10, 13, 17, 28, 44","next segment's length, last",position and length,0,6,0,0,,,,
+all 181 pieces of a 112 type,combine,7,"7, 10, 13, 15, 16","next segment's length, last",position and length,0,5,0,0,,,,
+all 181 pieces of a 112 type,combine,8,"4, 6, 8, 19, 33","next segment's length, last",position and length,0,5,0,0,,,,
+all 181 pieces of a 112 type,combine,9,"4, 5, 8, 21, 23, 31, 33","next segment's length, last",position and length,0,7,0,0,,,,
+all 181 pieces of a 112 type,combine,10,"20, 42","next segment's length, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,11,"13, 18","next segment's length, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,12,"18, 27","next segment's length, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,15,"15, 16, 32","next segment's length, last",position and length,0,3,0,0,,,,
+all 181 pieces of a 112 type,combine,16,"31, 38","next segment's length, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,17,"15, 26","next segment's length, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,18,"12, 19, 30, 36, 53","next segment's length, last",position and length,0,5,0,0,,,,
+all 181 pieces of a 112 type,combine,20,"17, 25","next segment's length, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,1,"1, 2, 4, 6, 8, 11, 21","next segment's shape, finished",position,6,1,1450,390,7.147915630320401,1.2743649353627415,5.873550694957659,0.001
+all 181 pieces of a 112 type,combine,2,"1, 2, 3, 4, 11, 12, 30","next segment's shape, finished",position,4,3,780,368,2.737818864105346,0.9001127178628672,1.8377061462424786,0.001
+all 181 pieces of a 112 type,combine,3,"2, 5, 6, 8, 11, 12, 19","next segment's shape, finished",position,4,3,645,313,6.0477503968983,0.8170659682887488,5.230684428609551,0.001
+all 181 pieces of a 112 type,combine,4,"3, 4, 7, 9, 10, 28","next segment's shape, finished",position,5,1,494,263,2.1179085893794247,0.8459250408744299,1.2719835485049948,0.006
+all 181 pieces of a 112 type,combine,5,"4, 7, 14, 16, 20","next segment's shape, finished",position,2,3,172,130,1.809351705540585,0.6805026195158641,1.128849086024721,0.048
+all 181 pieces of a 112 type,combine,6,"9, 10, 13, 17, 28, 44","next segment's shape, finished",position,0,6,0,0,,,,
+all 181 pieces of a 112 type,combine,7,"7, 10, 13, 15, 16","next segment's shape, finished",position,0,5,0,0,,,,
+all 181 pieces of a 112 type,combine,8,"4, 6, 8, 19, 33","next segment's shape, finished",position,2,3,129,102,2.714903347938613,0.8635526546239827,1.8513506933146302,0.051
+all 181 pieces of a 112 type,combine,9,"4, 5, 8, 21, 23, 31, 33","next segment's shape, finished",position,5,2,584,259,4.270119636286651,0.7015394069933771,3.5685802292932736,0.001
+all 181 pieces of a 112 type,combine,10,"20, 42","next segment's shape, finished",position,2,0,68,60,0.4939825594507563,1.8372984975585287,-1.3433159381077724,0.81
+all 181 pieces of a 112 type,combine,11,"13, 18","next segment's shape, finished",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,12,"18, 27","next segment's shape, finished",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,15,"15, 16, 32","next segment's shape, finished",position,0,3,0,0,,,,
+all 181 pieces of a 112 type,combine,16,"31, 38","next segment's shape, finished",position,2,0,135,100,0.7649951750042572,0.6963438030682528,0.06865137193600435,0.363
+all 181 pieces of a 112 type,combine,17,"15, 26","next segment's shape, finished",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,18,"12, 19, 30, 36, 53","next segment's shape, finished",position,0,5,0,0,,,,
+all 181 pieces of a 112 type,combine,20,"17, 25","next segment's shape, finished",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,1,"1, 2, 4, 6, 8, 11, 21","next segment's shape, finished",position and length,6,1,1225,384,6.813512723816395,3.033035644401193,3.780477079415202,0.001
+all 181 pieces of a 112 type,combine,2,"1, 2, 3, 4, 11, 12, 30","next segment's shape, finished",position and length,4,3,595,304,2.746867267041686,1.1440579928315242,1.6028092742101616,0.003
+all 181 pieces of a 112 type,combine,3,"2, 5, 6, 8, 11, 12, 19","next segment's shape, finished",position and length,4,3,522,283,7.859402673807736,3.8064448974547345,4.052957776353002,0.001
+all 181 pieces of a 112 type,combine,4,"3, 4, 7, 9, 10, 28","next segment's shape, finished",position and length,5,1,429,234,1.4599195452156155,1.4105160605825224,0.04940348463309298,0.387
+all 181 pieces of a 112 type,combine,5,"4, 7, 14, 16, 20","next segment's shape, finished",position and length,2,3,136,103,2.1879191652481422,0.9969952975064329,1.1909238677417093,0.061
+all 181 pieces of a 112 type,combine,6,"9, 10, 13, 17, 28, 44","next segment's shape, finished",position and length,0,6,0,0,,,,
+all 181 pieces of a 112 type,combine,7,"7, 10, 13, 15, 16","next segment's shape, finished",position and length,0,5,0,0,,,,
+all 181 pieces of a 112 type,combine,8,"4, 6, 8, 19, 33","next segment's shape, finished",position and length,0,5,0,0,,,,
+all 181 pieces of a 112 type,combine,9,"4, 5, 8, 21, 23, 31, 33","next segment's shape, finished",position and length,5,2,570,253,4.143236103602909,1.195902635616613,2.947333467986297,0.001
+all 181 pieces of a 112 type,combine,10,"20, 42","next segment's shape, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,11,"13, 18","next segment's shape, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,12,"18, 27","next segment's shape, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,15,"15, 16, 32","next segment's shape, finished",position and length,0,3,0,0,,,,
+all 181 pieces of a 112 type,combine,16,"31, 38","next segment's shape, finished",position and length,2,0,108,77,0.9513833357967738,0.9996097119789882,-0.04822637618221437,0.396
+all 181 pieces of a 112 type,combine,17,"15, 26","next segment's shape, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,18,"12, 19, 30, 36, 53","next segment's shape, finished",position and length,0,5,0,0,,,,
+all 181 pieces of a 112 type,combine,20,"17, 25","next segment's shape, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,1,"1, 2, 4, 6, 8, 11, 21","next segment's shape, last",position,6,1,1210,371,8.491607104926935,0.8391178283777657,7.652489276549169,0.001
+all 181 pieces of a 112 type,combine,2,"1, 2, 3, 4, 11, 12, 30","next segment's shape, last",position,3,4,976,389,8.263488636695593,0.43035007194602926,7.833138564749563,0.001
+all 181 pieces of a 112 type,combine,3,"2, 5, 6, 8, 11, 12, 19","next segment's shape, last",position,3,4,852,319,2.412379542088927,0.21263774623604048,2.1997417958528866,0.001
+all 181 pieces of a 112 type,combine,4,"3, 4, 7, 9, 10, 28","next segment's shape, last",position,3,3,377,234,1.3549591355604629,0.5316163066403659,0.823342828920097,0.076
+all 181 pieces of a 112 type,combine,5,"4, 7, 14, 16, 20","next segment's shape, last",position,3,2,227,189,2.2376182621360097,2.177408839843676,0.0602094222923337,0.402
+all 181 pieces of a 112 type,combine,6,"9, 10, 13, 17, 28, 44","next segment's shape, last",position,0,6,0,0,,,,
+all 181 pieces of a 112 type,combine,7,"7, 10, 13, 15, 16","next segment's shape, last",position,0,5,0,0,,,,
+all 181 pieces of a 112 type,combine,8,"4, 6, 8, 19, 33","next segment's shape, last",position,0,5,0,0,,,,
+all 181 pieces of a 112 type,combine,9,"4, 5, 8, 21, 23, 31, 33","next segment's shape, last",position,0,7,0,0,,,,
+all 181 pieces of a 112 type,combine,10,"20, 42","next segment's shape, last",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,11,"13, 18","next segment's shape, last",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,12,"18, 27","next segment's shape, last",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,15,"15, 16, 32","next segment's shape, last",position,0,3,0,0,,,,
+all 181 pieces of a 112 type,combine,16,"31, 38","next segment's shape, last",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,17,"15, 26","next segment's shape, last",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,18,"12, 19, 30, 36, 53","next segment's shape, last",position,0,5,0,0,,,,
+all 181 pieces of a 112 type,combine,20,"17, 25","next segment's shape, last",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,1,"1, 2, 4, 6, 8, 11, 21","next segment's shape, last",position and length,6,1,1043,355,8.124265220042748,6.5492861105643705,1.5749791094783778,0.04
+all 181 pieces of a 112 type,combine,2,"1, 2, 3, 4, 11, 12, 30","next segment's shape, last",position and length,3,4,753,348,3.152221970596647,3.271032086508895,-0.1188101159122483,0.561
+all 181 pieces of a 112 type,combine,3,"2, 5, 6, 8, 11, 12, 19","next segment's shape, last",position and length,3,4,781,307,2.6706504654192997,2.8421807517562137,-0.17153028633691386,0.583
+all 181 pieces of a 112 type,combine,4,"3, 4, 7, 9, 10, 28","next segment's shape, last",position and length,3,3,260,184,2.7475547266276323,1.291872549358918,1.4556821772687143,0.068
+all 181 pieces of a 112 type,combine,5,"4, 7, 14, 16, 20","next segment's shape, last",position and length,3,2,189,162,2.444949574716282,1.9810288333894057,0.4639207413268762,0.217
+all 181 pieces of a 112 type,combine,6,"9, 10, 13, 17, 28, 44","next segment's shape, last",position and length,0,6,0,0,,,,
+all 181 pieces of a 112 type,combine,7,"7, 10, 13, 15, 16","next segment's shape, last",position and length,0,5,0,0,,,,
+all 181 pieces of a 112 type,combine,8,"4, 6, 8, 19, 33","next segment's shape, last",position and length,0,5,0,0,,,,
+all 181 pieces of a 112 type,combine,9,"4, 5, 8, 21, 23, 31, 33","next segment's shape, last",position and length,0,7,0,0,,,,
+all 181 pieces of a 112 type,combine,10,"20, 42","next segment's shape, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,11,"13, 18","next segment's shape, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,12,"18, 27","next segment's shape, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,15,"15, 16, 32","next segment's shape, last",position and length,0,3,0,0,,,,
+all 181 pieces of a 112 type,combine,16,"31, 38","next segment's shape, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,17,"15, 26","next segment's shape, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,18,"12, 19, 30, 36, 53","next segment's shape, last",position and length,0,5,0,0,,,,
+all 181 pieces of a 112 type,combine,20,"17, 25","next segment's shape, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,1,"1, 2, 4, 6, 8, 11, 21",position,nothing,7,0,2676,419,4.262135375881504,0.7268837833949194,3.5352515924865844,0.001
+all 181 pieces of a 112 type,combine,2,"1, 2, 3, 4, 11, 12, 30",position,nothing,5,2,1786,420,5.294734786223021,0.5707073623844612,4.72402742383856,0.001
+all 181 pieces of a 112 type,combine,3,"2, 5, 6, 8, 11, 12, 19",position,nothing,4,3,1507,379,2.3905468544110464,0.5219384988908604,1.868608355520186,0.001
+all 181 pieces of a 112 type,combine,4,"3, 4, 7, 9, 10, 28",position,nothing,6,0,914,328,1.4469969126491344,0.9757339412560015,0.47126297139313283,0.088
+all 181 pieces of a 112 type,combine,5,"4, 7, 14, 16, 20",position,nothing,3,2,415,278,1.2844718977510161,0.6101589007764209,0.6743129969745952,0.053
+all 181 pieces of a 112 type,combine,6,"9, 10, 13, 17, 28, 44",position,nothing,2,4,100,89,0.6301113438670902,1.1581268243956047,-0.5280154805285144,0.681
+all 181 pieces of a 112 type,combine,7,"7, 10, 13, 15, 16",position,nothing,3,2,104,88,3.6360789375038505,2.0613272634706368,1.5747516740332135,0.086
+all 181 pieces of a 112 type,combine,8,"4, 6, 8, 19, 33",position,nothing,2,3,174,133,1.7895841381256439,0.7953171914471348,0.9942669466785091,0.094
+all 181 pieces of a 112 type,combine,9,"4, 5, 8, 21, 23, 31, 33",position,nothing,5,2,604,263,3.2072786447309043,0.9485546158619771,2.258724028868927,0.001
+all 181 pieces of a 112 type,combine,10,"20, 42",position,nothing,2,0,71,62,1.9290816661919008,1.6539420451066575,0.27513962108524326,0.304
+all 181 pieces of a 112 type,combine,11,"13, 18",position,nothing,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,12,"18, 27",position,nothing,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,15,"15, 16, 32",position,nothing,0,3,0,0,,,,
+all 181 pieces of a 112 type,combine,16,"31, 38",position,nothing,2,0,139,104,0.13275662102641972,0.9238142244016024,-0.7910576033751827,0.983
+all 181 pieces of a 112 type,combine,17,"15, 26",position,nothing,0,2,0,0,,,,
+all 181 pieces of a 112 type,combine,18,"12, 19, 30, 36, 53",position,nothing,2,3,55,48,4.341543513957291,1.9040286048711683,2.4375149090861226,0.087
+all 181 pieces of a 112 type,combine,20,"17, 25",position,nothing,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,1,"1, 2, 4, 6, 8, 11, 21",length,position,7,0,7365,331,31.886275172381744,2.278690584538883,29.60758458784286,0.001
+all 181 pieces of a 112 type,games,2,"1, 2, 3, 4, 11, 12, 30",length,position,7,0,5824,328,48.44903168576075,0.9898907315991918,47.45914095416156,0.001
+all 181 pieces of a 112 type,games,3,"2, 5, 6, 8, 11, 12, 19",length,position,7,0,3491,324,5.121281572073258,0.6755728592681448,4.445708712805113,0.001
+all 181 pieces of a 112 type,games,4,"3, 4, 7, 9, 10, 28",length,position,6,0,2195,312,63.9772181183824,0.5832799512572379,63.393938167125164,0.001
+all 181 pieces of a 112 type,games,5,"4, 7, 14, 16, 20",length,position,5,0,946,274,41.01984644889487,0.5417383881856951,40.478108060709175,0.001
+all 181 pieces of a 112 type,games,6,"9, 10, 13, 17, 28, 44",length,position,6,0,501,225,65.46309029430954,1.1260153441245206,64.33707495018501,0.001
+all 181 pieces of a 112 type,games,7,"7, 10, 13, 15, 16",length,position,5,0,372,201,69.55648954292597,1.2576870580272967,68.29880248489867,0.001
+all 181 pieces of a 112 type,games,8,"4, 6, 8, 19, 33",length,position,5,0,510,205,42.272025450586156,1.1112685693413082,41.16075688124485,0.001
+all 181 pieces of a 112 type,games,9,"4, 5, 8, 21, 23, 31, 33",length,position,7,0,337,190,36.013420510224684,1.9642376736656382,34.04918283655904,0.001
+all 181 pieces of a 112 type,games,10,"20, 42",length,position,2,0,132,103,20.150826809687093,0.8795004648122187,19.271326344874872,0.001
+all 181 pieces of a 112 type,games,11,"13, 18",length,position,2,0,129,104,57.41459917119786,0.8266554787206082,56.587943692477246,0.001
+all 181 pieces of a 112 type,games,12,"18, 27",length,position,2,0,63,59,50.531369809702575,1.8838976612809402,48.647472148421635,0.001
+all 181 pieces of a 112 type,games,15,"15, 16, 32",length,position,3,0,116,98,26.290115314752693,1.8934568051002612,24.396658509652433,0.001
+all 181 pieces of a 112 type,games,16,"31, 38",length,position,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,17,"15, 26",length,position,2,0,68,59,40.58482636699533,1.803196332300822,38.78163003469451,0.001
+all 181 pieces of a 112 type,games,18,"12, 19, 30, 36, 53",length,position,5,0,305,169,16.220329136762373,1.7620354908914542,14.45829364587092,0.001
+all 181 pieces of a 112 type,games,20,"17, 25",length,position,2,0,82,74,3.9240814841901277,1.2187094978564192,2.7053719863337085,0.07
+all 181 pieces of a 112 type,games,1,"1, 2, 4, 6, 8, 11, 21","next segment's length, finished",position,6,1,2470,317,3.2868540488659814,1.493493196098129,1.7933608527678522,0.002
+all 181 pieces of a 112 type,games,2,"1, 2, 3, 4, 11, 12, 30","next segment's length, finished",position,4,3,2108,318,2.9311210878201615,1.2587749274036646,1.6723461604164966,0.003
+all 181 pieces of a 112 type,games,3,"2, 5, 6, 8, 11, 12, 19","next segment's length, finished",position,5,2,901,279,0.2950527469619127,0.5251448987260172,-0.23009215176410455,0.697
+all 181 pieces of a 112 type,games,4,"3, 4, 7, 9, 10, 28","next segment's length, finished",position,4,2,884,269,0.7706023919130816,0.6449909330762752,0.12561145883680636,0.33
+all 181 pieces of a 112 type,games,5,"4, 7, 14, 16, 20","next segment's length, finished",position,4,1,354,189,0.7993077762495782,0.7689521739382682,0.030355602311309907,0.374
+all 181 pieces of a 112 type,games,6,"9, 10, 13, 17, 28, 44","next segment's length, finished",position,2,4,161,116,0.035961606041262535,0.48723845282861644,-0.4512768467873539,0.81
+all 181 pieces of a 112 type,games,7,"7, 10, 13, 15, 16","next segment's length, finished",position,4,1,165,120,0.14715403004811597,1.7490534138933584,-1.6018993838452424,0.977
+all 181 pieces of a 112 type,games,8,"4, 6, 8, 19, 33","next segment's length, finished",position,2,3,132,80,0.33909481778584916,0.613605481195392,-0.2745106634095429,0.451
+all 181 pieces of a 112 type,games,9,"4, 5, 8, 21, 23, 31, 33","next segment's length, finished",position,0,7,0,0,,,,
+all 181 pieces of a 112 type,games,10,"20, 42","next segment's length, finished",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,11,"13, 18","next segment's length, finished",position,2,0,46,45,0.8989571393247502,2.427483676640514,-1.5285265373157637,0.566
+all 181 pieces of a 112 type,games,12,"18, 27","next segment's length, finished",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,15,"15, 16, 32","next segment's length, finished",position,0,3,0,0,,,,
+all 181 pieces of a 112 type,games,16,"31, 38","next segment's length, finished",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,17,"15, 26","next segment's length, finished",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,18,"12, 19, 30, 36, 53","next segment's length, finished",position,3,2,80,66,6.425136018317682,2.869174582931458,3.5559614353862234,0.105
+all 181 pieces of a 112 type,games,20,"17, 25","next segment's length, finished",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,1,"1, 2, 4, 6, 8, 11, 21","next segment's length, finished",position and length,6,1,2393,317,3.3745609086069694,2.4531893219454597,0.92137158666151,0.028
+all 181 pieces of a 112 type,games,2,"1, 2, 3, 4, 11, 12, 30","next segment's length, finished",position and length,4,3,1995,317,2.6530095700033147,2.296590148096365,0.3564194219069495,0.2
+all 181 pieces of a 112 type,games,3,"2, 5, 6, 8, 11, 12, 19","next segment's length, finished",position and length,5,2,858,268,0.3715565789831725,0.7313812655293209,-0.35982468654614846,0.761
+all 181 pieces of a 112 type,games,4,"3, 4, 7, 9, 10, 28","next segment's length, finished",position and length,4,2,769,253,1.2973071512456105,1.0928964350431438,0.20441071620246662,0.27
+all 181 pieces of a 112 type,games,5,"4, 7, 14, 16, 20","next segment's length, finished",position and length,4,1,321,173,0.6594309547360816,0.8054491106798605,-0.14601815594377893,0.488
+all 181 pieces of a 112 type,games,6,"9, 10, 13, 17, 28, 44","next segment's length, finished",position and length,0,6,0,0,,,,
+all 181 pieces of a 112 type,games,7,"7, 10, 13, 15, 16","next segment's length, finished",position and length,3,2,112,90,1.2173509132129616,1.1511758816683246,0.06617503154463714,0.367
+all 181 pieces of a 112 type,games,8,"4, 6, 8, 19, 33","next segment's length, finished",position and length,0,5,0,0,,,,
+all 181 pieces of a 112 type,games,9,"4, 5, 8, 21, 23, 31, 33","next segment's length, finished",position and length,0,7,0,0,,,,
+all 181 pieces of a 112 type,games,10,"20, 42","next segment's length, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,11,"13, 18","next segment's length, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,12,"18, 27","next segment's length, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,15,"15, 16, 32","next segment's length, finished",position and length,0,3,0,0,,,,
+all 181 pieces of a 112 type,games,16,"31, 38","next segment's length, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,17,"15, 26","next segment's length, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,18,"12, 19, 30, 36, 53","next segment's length, finished",position and length,0,5,0,0,,,,
+all 181 pieces of a 112 type,games,20,"17, 25","next segment's length, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,1,"1, 2, 4, 6, 8, 11, 21","next segment's length, last",position,7,0,4882,326,0.5282840791463106,0.25161095514814313,0.2766731239981674,0.026
+all 181 pieces of a 112 type,games,2,"1, 2, 3, 4, 11, 12, 30","next segment's length, last",position,6,1,3657,328,0.8641566440194068,0.31218844464941614,0.5519681993699908,0.005
+all 181 pieces of a 112 type,games,3,"2, 5, 6, 8, 11, 12, 19","next segment's length, last",position,6,1,2552,320,0.3743711298246165,0.21251764283315858,0.1618534869914579,0.116
+all 181 pieces of a 112 type,games,4,"3, 4, 7, 9, 10, 28","next segment's length, last",position,5,1,1257,296,1.2518729812770395,0.35342403378595644,0.8984489474910831,0.006
+all 181 pieces of a 112 type,games,5,"4, 7, 14, 16, 20","next segment's length, last",position,4,1,568,236,1.4836877845330687,0.5401407484644407,0.9435470360686281,0.042
+all 181 pieces of a 112 type,games,6,"9, 10, 13, 17, 28, 44","next segment's length, last",position,4,2,256,160,1.6164361000425513,1.2900220251529564,0.3264140748895949,0.283
+all 181 pieces of a 112 type,games,7,"7, 10, 13, 15, 16","next segment's length, last",position,4,1,185,135,0.3868832055353519,1.9519211421178746,-1.5650379365825227,0.901
+all 181 pieces of a 112 type,games,8,"4, 6, 8, 19, 33","next segment's length, last",position,4,1,296,161,1.4937531805733362,1.0765875995290224,0.41716558104431395,0.239
+all 181 pieces of a 112 type,games,9,"4, 5, 8, 21, 23, 31, 33","next segment's length, last",position,4,3,194,132,1.0023078310549995,1.4950241952487304,-0.4927163641937309,0.574
+all 181 pieces of a 112 type,games,10,"20, 42","next segment's length, last",position,2,0,96,83,4.596358736964874,1.0452335809442215,3.5511251560206527,0.035
+all 181 pieces of a 112 type,games,11,"13, 18","next segment's length, last",position,2,0,78,67,0.09813559903412727,1.4271477838227913,-1.329012184788664,0.809
+all 181 pieces of a 112 type,games,12,"18, 27","next segment's length, last",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,15,"15, 16, 32","next segment's length, last",position,0,3,0,0,,,,
+all 181 pieces of a 112 type,games,16,"31, 38","next segment's length, last",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,17,"15, 26","next segment's length, last",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,18,"12, 19, 30, 36, 53","next segment's length, last",position,3,2,169,117,0.3311084738204651,1.2975350682815696,-0.9664265944611046,0.786
+all 181 pieces of a 112 type,games,20,"17, 25","next segment's length, last",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,1,"1, 2, 4, 6, 8, 11, 21","next segment's length, last",position and length,7,0,4780,326,0.5154546031286267,0.34898911231774776,0.16646549081087897,0.119
+all 181 pieces of a 112 type,games,2,"1, 2, 3, 4, 11, 12, 30","next segment's length, last",position and length,6,1,3600,328,0.8101677077143435,0.7282937515612096,0.08187395615313395,0.3
+all 181 pieces of a 112 type,games,3,"2, 5, 6, 8, 11, 12, 19","next segment's length, last",position and length,6,1,2520,320,0.3961387923784515,0.2101971110556164,0.18594168132283515,0.094
+all 181 pieces of a 112 type,games,4,"3, 4, 7, 9, 10, 28","next segment's length, last",position and length,5,1,1149,280,1.179520172681871,1.3824763817165404,-0.2029562090346694,0.651
+all 181 pieces of a 112 type,games,5,"4, 7, 14, 16, 20","next segment's length, last",position and length,4,1,530,225,1.3201201274773857,0.5552889800218844,0.7648311474555013,0.075
+all 181 pieces of a 112 type,games,6,"9, 10, 13, 17, 28, 44","next segment's length, last",position and length,4,2,187,123,2.170881715577543,2.1409033505081094,0.02997836506943366,0.407
+all 181 pieces of a 112 type,games,7,"7, 10, 13, 15, 16","next segment's length, last",position and length,3,2,120,92,0.5642842914981073,1.586786415724667,-1.0225021242265597,0.727
+all 181 pieces of a 112 type,games,8,"4, 6, 8, 19, 33","next segment's length, last",position and length,4,1,221,133,0.8190296406045479,1.3724932741051628,-0.553463633500615,0.626
+all 181 pieces of a 112 type,games,9,"4, 5, 8, 21, 23, 31, 33","next segment's length, last",position and length,2,5,114,91,1.7448859749692378,0.9049652806670494,0.8399206943021884,0.172
+all 181 pieces of a 112 type,games,10,"20, 42","next segment's length, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,11,"13, 18","next segment's length, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,12,"18, 27","next segment's length, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,15,"15, 16, 32","next segment's length, last",position and length,0,3,0,0,,,,
+all 181 pieces of a 112 type,games,16,"31, 38","next segment's length, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,17,"15, 26","next segment's length, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,18,"12, 19, 30, 36, 53","next segment's length, last",position and length,3,2,133,93,0.2476637950735541,1.1293776989633921,-0.8817139038898381,0.798
+all 181 pieces of a 112 type,games,20,"17, 25","next segment's length, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,1,"1, 2, 4, 6, 8, 11, 21","next segment's shape, finished",position,6,1,2470,317,1.9574955904736568,0.9723369687130471,0.9851586217606098,0.007
+all 181 pieces of a 112 type,games,2,"1, 2, 3, 4, 11, 12, 30","next segment's shape, finished",position,4,3,2108,318,0.9425827891193617,0.5656982148779321,0.37688457424142946,0.072
+all 181 pieces of a 112 type,games,3,"2, 5, 6, 8, 11, 12, 19","next segment's shape, finished",position,5,2,901,279,0.3827229900623008,0.6002222594133059,-0.21749926935100503,0.668
+all 181 pieces of a 112 type,games,4,"3, 4, 7, 9, 10, 28","next segment's shape, finished",position,4,2,884,269,1.3234272677613457,0.4028618309772025,0.9205654367841432,0.012
+all 181 pieces of a 112 type,games,5,"4, 7, 14, 16, 20","next segment's shape, finished",position,4,1,354,189,2.0087209324780364,0.8631788898473661,1.1455420426306702,0.047
+all 181 pieces of a 112 type,games,6,"9, 10, 13, 17, 28, 44","next segment's shape, finished",position,2,4,161,116,0.15251042113246793,0.5396025095520661,-0.3870920884195982,0.842
+all 181 pieces of a 112 type,games,7,"7, 10, 13, 15, 16","next segment's shape, finished",position,4,1,165,120,1.3811687341220957,1.8366099423656252,-0.4554412082435295,0.599
+all 181 pieces of a 112 type,games,8,"4, 6, 8, 19, 33","next segment's shape, finished",position,2,3,132,80,0.07616445807142602,0.776158392117897,-0.6999939340464709,0.967
+all 181 pieces of a 112 type,games,9,"4, 5, 8, 21, 23, 31, 33","next segment's shape, finished",position,0,7,0,0,,,,
+all 181 pieces of a 112 type,games,10,"20, 42","next segment's shape, finished",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,11,"13, 18","next segment's shape, finished",position,2,0,46,45,1.2356429569138183,2.0882623867374126,-0.8526194298235944,0.554
+all 181 pieces of a 112 type,games,12,"18, 27","next segment's shape, finished",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,15,"15, 16, 32","next segment's shape, finished",position,0,3,0,0,,,,
+all 181 pieces of a 112 type,games,16,"31, 38","next segment's shape, finished",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,17,"15, 26","next segment's shape, finished",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,18,"12, 19, 30, 36, 53","next segment's shape, finished",position,3,2,80,66,2.2945411949343186,2.734950019489067,-0.4404088245547482,0.514
+all 181 pieces of a 112 type,games,20,"17, 25","next segment's shape, finished",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,1,"1, 2, 4, 6, 8, 11, 21","next segment's shape, finished",position and length,6,1,2393,317,2.2186823744704265,1.499053901601196,0.7196284728692307,0.022
+all 181 pieces of a 112 type,games,2,"1, 2, 3, 4, 11, 12, 30","next segment's shape, finished",position and length,4,3,1995,317,0.7293636957464211,0.9116402715677235,-0.1822765758213024,0.786
+all 181 pieces of a 112 type,games,3,"2, 5, 6, 8, 11, 12, 19","next segment's shape, finished",position and length,5,2,858,268,0.40871951608870694,0.7078704200662446,-0.29915090397753763,0.743
+all 181 pieces of a 112 type,games,4,"3, 4, 7, 9, 10, 28","next segment's shape, finished",position and length,4,2,769,253,1.6596812139698103,0.4103522615032106,1.2493289524665996,0.003
+all 181 pieces of a 112 type,games,5,"4, 7, 14, 16, 20","next segment's shape, finished",position and length,4,1,321,173,2.048595326111813,0.9674647701345666,1.0811305559772464,0.03
+all 181 pieces of a 112 type,games,6,"9, 10, 13, 17, 28, 44","next segment's shape, finished",position and length,0,6,0,0,,,,
+all 181 pieces of a 112 type,games,7,"7, 10, 13, 15, 16","next segment's shape, finished",position and length,3,2,112,90,3.097477220371525,2.0261680419964727,1.0713091783750524,0.193
+all 181 pieces of a 112 type,games,8,"4, 6, 8, 19, 33","next segment's shape, finished",position and length,0,5,0,0,,,,
+all 181 pieces of a 112 type,games,9,"4, 5, 8, 21, 23, 31, 33","next segment's shape, finished",position and length,0,7,0,0,,,,
+all 181 pieces of a 112 type,games,10,"20, 42","next segment's shape, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,11,"13, 18","next segment's shape, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,12,"18, 27","next segment's shape, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,15,"15, 16, 32","next segment's shape, finished",position and length,0,3,0,0,,,,
+all 181 pieces of a 112 type,games,16,"31, 38","next segment's shape, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,17,"15, 26","next segment's shape, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,18,"12, 19, 30, 36, 53","next segment's shape, finished",position and length,0,5,0,0,,,,
+all 181 pieces of a 112 type,games,20,"17, 25","next segment's shape, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,1,"1, 2, 4, 6, 8, 11, 21","next segment's shape, last",position,7,0,4882,326,1.079153659669907,0.30932237556957926,0.7698312841003278,0.001
+all 181 pieces of a 112 type,games,2,"1, 2, 3, 4, 11, 12, 30","next segment's shape, last",position,6,1,3657,328,2.2369523091091748,0.4164242656622238,1.820528043446951,0.001
+all 181 pieces of a 112 type,games,3,"2, 5, 6, 8, 11, 12, 19","next segment's shape, last",position,6,1,2552,320,1.574239504253494,0.26594805788113923,1.308291446372355,0.001
+all 181 pieces of a 112 type,games,4,"3, 4, 7, 9, 10, 28","next segment's shape, last",position,5,1,1257,296,1.355136293810233,0.3797542415886718,0.975382052221561,0.002
+all 181 pieces of a 112 type,games,5,"4, 7, 14, 16, 20","next segment's shape, last",position,4,1,568,236,0.29499474697258776,0.5493857452412351,-0.25439099826864725,0.731
+all 181 pieces of a 112 type,games,6,"9, 10, 13, 17, 28, 44","next segment's shape, last",position,4,2,256,160,1.8547754480101042,1.191121943524733,0.6636535044853712,0.156
+all 181 pieces of a 112 type,games,7,"7, 10, 13, 15, 16","next segment's shape, last",position,4,1,185,135,1.2549227369617055,1.7088732210485262,-0.4539504840868208,0.65
+all 181 pieces of a 112 type,games,8,"4, 6, 8, 19, 33","next segment's shape, last",position,4,1,296,161,1.3062873977830458,0.9737319077073477,0.33255549007569807,0.229
+all 181 pieces of a 112 type,games,9,"4, 5, 8, 21, 23, 31, 33","next segment's shape, last",position,4,3,194,132,1.655394617021544,1.536089760121425,0.11930485690011886,0.341
+all 181 pieces of a 112 type,games,10,"20, 42","next segment's shape, last",position,2,0,96,83,1.3635519923679285,1.0135075551832808,0.35004443718464756,0.23
+all 181 pieces of a 112 type,games,11,"13, 18","next segment's shape, last",position,2,0,78,67,0.6810407110034555,1.2869200378531083,-0.6058793268496527,0.598
+all 181 pieces of a 112 type,games,12,"18, 27","next segment's shape, last",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,15,"15, 16, 32","next segment's shape, last",position,0,3,0,0,,,,
+all 181 pieces of a 112 type,games,16,"31, 38","next segment's shape, last",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,17,"15, 26","next segment's shape, last",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,18,"12, 19, 30, 36, 53","next segment's shape, last",position,3,2,169,117,0.350296249516302,1.3939416316625137,-1.0436453821462117,0.864
+all 181 pieces of a 112 type,games,20,"17, 25","next segment's shape, last",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,1,"1, 2, 4, 6, 8, 11, 21","next segment's shape, last",position and length,7,0,4780,326,1.7232423364331728,0.9348186885488713,0.7884236478843015,0.024
+all 181 pieces of a 112 type,games,2,"1, 2, 3, 4, 11, 12, 30","next segment's shape, last",position and length,6,1,3600,328,2.497196145656111,1.347358995027877,1.1498371506282339,0.002
+all 181 pieces of a 112 type,games,3,"2, 5, 6, 8, 11, 12, 19","next segment's shape, last",position and length,6,1,2520,320,1.271354917184453,0.2588643190870662,1.0124905980973868,0.001
+all 181 pieces of a 112 type,games,4,"3, 4, 7, 9, 10, 28","next segment's shape, last",position and length,5,1,1149,280,1.2433297786941022,0.565611807029868,0.6777179716642342,0.012
+all 181 pieces of a 112 type,games,5,"4, 7, 14, 16, 20","next segment's shape, last",position and length,4,1,530,225,0.27458933353936565,0.5260613851638849,-0.25147205162451924,0.8
+all 181 pieces of a 112 type,games,6,"9, 10, 13, 17, 28, 44","next segment's shape, last",position and length,4,2,187,123,2.402617053981626,1.5982502633813278,0.8043667906002981,0.158
+all 181 pieces of a 112 type,games,7,"7, 10, 13, 15, 16","next segment's shape, last",position and length,3,2,120,92,1.0463804926907905,1.8260045633094795,-0.779624070618689,0.655
+all 181 pieces of a 112 type,games,8,"4, 6, 8, 19, 33","next segment's shape, last",position and length,4,1,221,133,1.6711264425797179,1.4424683569890926,0.2286580855906252,0.298
+all 181 pieces of a 112 type,games,9,"4, 5, 8, 21, 23, 31, 33","next segment's shape, last",position and length,2,5,114,91,0.538811907384229,0.9187609036318319,-0.3799489962476029,0.549
+all 181 pieces of a 112 type,games,10,"20, 42","next segment's shape, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,11,"13, 18","next segment's shape, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,12,"18, 27","next segment's shape, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,15,"15, 16, 32","next segment's shape, last",position and length,0,3,0,0,,,,
+all 181 pieces of a 112 type,games,16,"31, 38","next segment's shape, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,17,"15, 26","next segment's shape, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,18,"12, 19, 30, 36, 53","next segment's shape, last",position and length,3,2,133,93,0.8022488864034893,2.163224352338645,-1.3609754659351554,0.803
+all 181 pieces of a 112 type,games,20,"17, 25","next segment's shape, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,1,"1, 2, 4, 6, 8, 11, 21",position,nothing,7,0,7365,331,2.1787719726284793,0.7623561320536955,1.4164158405747838,0.001
+all 181 pieces of a 112 type,games,2,"1, 2, 3, 4, 11, 12, 30",position,nothing,7,0,5824,328,1.4021763863946046,0.7602450784687612,0.6419313079258434,0.005
+all 181 pieces of a 112 type,games,3,"2, 5, 6, 8, 11, 12, 19",position,nothing,7,0,3491,324,0.7100087702994751,0.9084749252831721,-0.19846615498369696,0.752
+all 181 pieces of a 112 type,games,4,"3, 4, 7, 9, 10, 28",position,nothing,6,0,2195,312,0.3301380068899573,0.7840206895197034,-0.453882682629746,0.99
+all 181 pieces of a 112 type,games,5,"4, 7, 14, 16, 20",position,nothing,5,0,946,274,0.20243066573094604,0.8810218500277538,-0.6785911842968078,0.998
+all 181 pieces of a 112 type,games,6,"9, 10, 13, 17, 28, 44",position,nothing,6,0,501,225,1.124869317152688,1.71518225682823,-0.590312939675542,0.853
+all 181 pieces of a 112 type,games,7,"7, 10, 13, 15, 16",position,nothing,5,0,372,201,1.2725177010477373,1.4505879125475332,-0.17807021149979593,0.579
+all 181 pieces of a 112 type,games,8,"4, 6, 8, 19, 33",position,nothing,5,0,510,205,1.3686746810896433,1.6556362425877869,-0.2869615614981436,0.617
+all 181 pieces of a 112 type,games,9,"4, 5, 8, 21, 23, 31, 33",position,nothing,7,0,337,190,2.528251711199847,2.460660841148409,0.0675908700514382,0.404
+all 181 pieces of a 112 type,games,10,"20, 42",position,nothing,2,0,132,103,0.6851255362171571,0.9460069230821745,-0.2608813868650174,0.568
+all 181 pieces of a 112 type,games,11,"13, 18",position,nothing,2,0,129,104,0.16835784593165481,0.9340639874216281,-0.7657061414899733,0.955
+all 181 pieces of a 112 type,games,12,"18, 27",position,nothing,2,0,65,61,1.3185170638038035,1.6755222640466063,-0.3570052002428027,0.517
+all 181 pieces of a 112 type,games,15,"15, 16, 32",position,nothing,3,0,116,98,0.6480310496707498,1.9110939683590507,-1.263062918688301,0.949
+all 181 pieces of a 112 type,games,16,"31, 38",position,nothing,2,0,50,47,2.1511017838405033,2.145345314482693,0.00575646935781042,0.399
+all 181 pieces of a 112 type,games,17,"15, 26",position,nothing,2,0,73,64,0.6839862454835921,1.7287549333879038,-1.0447686879043117,0.816
+all 181 pieces of a 112 type,games,18,"12, 19, 30, 36, 53",position,nothing,5,0,305,169,2.0596774156088182,1.6731121808374778,0.3865652347713404,0.241
+all 181 pieces of a 112 type,games,20,"17, 25",position,nothing,2,0,82,74,1.1585751255172805,1.3911313855923542,-0.2325562600750737,0.483
+all 181 pieces of a 112 type,games,1,"1, 2, 4, 6, 8, 11, 21","route, TE",position,0,7,0,0,,,,
+all 181 pieces of a 112 type,games,2,"1, 2, 3, 4, 11, 12, 30","route, TE",position,3,4,144,25,2.7457593910933165,1.6482693483417372,1.0974900427515792,0.043
+all 181 pieces of a 112 type,games,3,"2, 5, 6, 8, 11, 12, 19","route, TE",position,0,7,0,0,,,,
+all 181 pieces of a 112 type,games,4,"3, 4, 7, 9, 10, 28","route, TE",position,0,6,0,0,,,,
+all 181 pieces of a 112 type,games,5,"4, 7, 14, 16, 20","route, TE",position,0,5,0,0,,,,
+all 181 pieces of a 112 type,games,6,"9, 10, 13, 17, 28, 44","route, TE",position,0,6,0,0,,,,
+all 181 pieces of a 112 type,games,7,"7, 10, 13, 15, 16","route, TE",position,0,5,0,0,,,,
+all 181 pieces of a 112 type,games,8,"4, 6, 8, 19, 33","route, TE",position,0,5,0,0,,,,
+all 181 pieces of a 112 type,games,9,"4, 5, 8, 21, 23, 31, 33","route, TE",position,0,7,0,0,,,,
+all 181 pieces of a 112 type,games,10,"20, 42","route, TE",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,11,"13, 18","route, TE",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,12,"18, 27","route, TE",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,15,"15, 16, 32","route, TE",position,0,3,0,0,,,,
+all 181 pieces of a 112 type,games,16,"31, 38","route, TE",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,17,"15, 26","route, TE",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,18,"12, 19, 30, 36, 53","route, TE",position,0,5,0,0,,,,
+all 181 pieces of a 112 type,games,20,"17, 25","route, TE",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,1,"1, 2, 4, 6, 8, 11, 21","route, TE",position and length,0,7,0,0,,,,
+all 181 pieces of a 112 type,games,2,"1, 2, 3, 4, 11, 12, 30","route, TE",position and length,0,7,0,0,,,,
+all 181 pieces of a 112 type,games,3,"2, 5, 6, 8, 11, 12, 19","route, TE",position and length,0,7,0,0,,,,
+all 181 pieces of a 112 type,games,4,"3, 4, 7, 9, 10, 28","route, TE",position and length,0,6,0,0,,,,
+all 181 pieces of a 112 type,games,5,"4, 7, 14, 16, 20","route, TE",position and length,0,5,0,0,,,,
+all 181 pieces of a 112 type,games,6,"9, 10, 13, 17, 28, 44","route, TE",position and length,0,6,0,0,,,,
+all 181 pieces of a 112 type,games,7,"7, 10, 13, 15, 16","route, TE",position and length,0,5,0,0,,,,
+all 181 pieces of a 112 type,games,8,"4, 6, 8, 19, 33","route, TE",position and length,0,5,0,0,,,,
+all 181 pieces of a 112 type,games,9,"4, 5, 8, 21, 23, 31, 33","route, TE",position and length,0,7,0,0,,,,
+all 181 pieces of a 112 type,games,10,"20, 42","route, TE",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,11,"13, 18","route, TE",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,12,"18, 27","route, TE",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,15,"15, 16, 32","route, TE",position and length,0,3,0,0,,,,
+all 181 pieces of a 112 type,games,16,"31, 38","route, TE",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,17,"15, 26","route, TE",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,18,"12, 19, 30, 36, 53","route, TE",position and length,0,5,0,0,,,,
+all 181 pieces of a 112 type,games,20,"17, 25","route, TE",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,1,"1, 2, 4, 6, 8, 11, 21","route, WR",position,3,4,521,67,1.4109947811825285,0.45384832926014146,0.957146451922387,0.001
+all 181 pieces of a 112 type,games,2,"1, 2, 3, 4, 11, 12, 30","route, WR",position,3,4,381,66,3.519140726809755,0.6242657710119351,2.89487495579782,0.001
+all 181 pieces of a 112 type,games,3,"2, 5, 6, 8, 11, 12, 19","route, WR",position,2,5,100,53,0.8153429602159479,1.003741470383259,-0.18839851016731105,0.558
+all 181 pieces of a 112 type,games,4,"3, 4, 7, 9, 10, 28","route, WR",position,2,4,54,37,1.462906709578593,1.803989925665191,-0.3410832160865979,0.602
+all 181 pieces of a 112 type,games,5,"4, 7, 14, 16, 20","route, WR",position,0,5,0,0,,,,
+all 181 pieces of a 112 type,games,6,"9, 10, 13, 17, 28, 44","route, WR",position,0,6,0,0,,,,
+all 181 pieces of a 112 type,games,7,"7, 10, 13, 15, 16","route, WR",position,0,5,0,0,,,,
+all 181 pieces of a 112 type,games,8,"4, 6, 8, 19, 33","route, WR",position,0,5,0,0,,,,
+all 181 pieces of a 112 type,games,9,"4, 5, 8, 21, 23, 31, 33","route, WR",position,0,7,0,0,,,,
+all 181 pieces of a 112 type,games,10,"20, 42","route, WR",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,11,"13, 18","route, WR",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,12,"18, 27","route, WR",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,15,"15, 16, 32","route, WR",position,0,3,0,0,,,,
+all 181 pieces of a 112 type,games,16,"31, 38","route, WR",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,17,"15, 26","route, WR",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,18,"12, 19, 30, 36, 53","route, WR",position,0,5,0,0,,,,
+all 181 pieces of a 112 type,games,20,"17, 25","route, WR",position,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,1,"1, 2, 4, 6, 8, 11, 21","route, WR",position and length,3,4,437,65,1.4467620816803306,1.0121023637125817,0.4346597179677489,0.068
+all 181 pieces of a 112 type,games,2,"1, 2, 3, 4, 11, 12, 30","route, WR",position and length,3,4,283,63,3.025668373947854,1.469638300952835,1.556030072995019,0.002
+all 181 pieces of a 112 type,games,3,"2, 5, 6, 8, 11, 12, 19","route, WR",position and length,2,5,81,46,1.0168658983588097,1.119306077533458,-0.10244017917464837,0.497
+all 181 pieces of a 112 type,games,4,"3, 4, 7, 9, 10, 28","route, WR",position and length,0,6,0,0,,,,
+all 181 pieces of a 112 type,games,5,"4, 7, 14, 16, 20","route, WR",position and length,0,5,0,0,,,,
+all 181 pieces of a 112 type,games,6,"9, 10, 13, 17, 28, 44","route, WR",position and length,0,6,0,0,,,,
+all 181 pieces of a 112 type,games,7,"7, 10, 13, 15, 16","route, WR",position and length,0,5,0,0,,,,
+all 181 pieces of a 112 type,games,8,"4, 6, 8, 19, 33","route, WR",position and length,0,5,0,0,,,,
+all 181 pieces of a 112 type,games,9,"4, 5, 8, 21, 23, 31, 33","route, WR",position and length,0,7,0,0,,,,
+all 181 pieces of a 112 type,games,10,"20, 42","route, WR",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,11,"13, 18","route, WR",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,12,"18, 27","route, WR",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,15,"15, 16, 32","route, WR",position and length,0,3,0,0,,,,
+all 181 pieces of a 112 type,games,16,"31, 38","route, WR",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,17,"15, 26","route, WR",position and length,0,2,0,0,,,,
+all 181 pieces of a 112 type,games,18,"12, 19, 30, 36, 53","route, WR",position and length,0,5,0,0,,,,
+all 181 pieces of a 112 type,games,20,"17, 25","route, WR",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,1,"1, 2, 6, 8, 11",drill,position,4,1,940,300,4.55993059702341,1.118720916726415,3.4412096802969945,0.001
+all 181 pieces of a 124 type,combine,2,"1, 2",drill,position,2,0,790,298,1.9754797937250435,1.0160057548501866,0.9594740388748567,0.001
+all 181 pieces of a 124 type,combine,3,"1, 3",drill,position,2,0,675,325,1.30482260452498,0.3670444760383543,0.9377781284866258,0.001
+all 181 pieces of a 124 type,combine,4,"1, 3, 4",drill,position,3,0,570,304,3.9923929528047464,2.6848200846554477,1.3075728681492986,0.001
+all 181 pieces of a 124 type,combine,5,"1, 4, 8, 23",drill,position,4,0,610,290,3.262399210047129,1.0757235430946985,2.1866756669524303,0.001
+all 181 pieces of a 124 type,combine,6,"1, 2, 11, 21",drill,position,3,1,348,220,2.4988120290335814,1.180946251880923,1.3178657771526583,0.001
+all 181 pieces of a 124 type,combine,7,"5, 6, 11, 12, 19, 21",drill,position,3,3,203,158,2.559362121405917,1.3658065190028919,1.1935556024030252,0.001
+all 181 pieces of a 124 type,combine,8,"3, 4, 7, 9",drill,position,4,0,643,294,6.182783935784785,0.5330619114777463,5.64972202430704,0.001
+all 181 pieces of a 124 type,combine,9,"2, 5, 6, 8, 11",drill,position,4,1,1054,385,3.3166895748257263,0.5749167138631189,2.7417728609626075,0.001
+all 181 pieces of a 124 type,combine,10,"5, 6, 8",drill,position,2,1,361,242,8.648061911839322,3.676099553053183,4.971962358786139,0.001
+all 181 pieces of a 124 type,combine,11,"1, 4",drill,position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,12,"3, 9, 10, 28",drill,position,4,0,295,190,2.5249671099346505,1.096368315008502,1.4285987949261485,0.001
+all 181 pieces of a 124 type,combine,13,"4, 7, 14, 16, 20",drill,position,2,3,171,150,2.502843434474078,0.7651572409709764,1.7376861935031014,0.001
+all 181 pieces of a 124 type,combine,14,"10, 13, 17, 28",drill,position,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,15,"10, 13, 15, 16",drill,position,2,2,85,74,3.438661710037183,1.9164830391596228,1.5221786708775602,0.023
+all 181 pieces of a 124 type,combine,16,"12, 19, 30",drill,position,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,17,"6, 8, 33",drill,position,2,1,82,77,2.2804954243081377,0.8478066405385395,1.4326887837695983,0.013
+all 181 pieces of a 124 type,combine,18,"21, 23, 31, 33",drill,position,3,1,470,232,2.9527265135030234,1.0275821946355117,1.9251443188675117,0.001
+all 181 pieces of a 124 type,combine,19,"1, 3, 12, 30",drill,position,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,20,"20, 42",drill,position,2,0,71,62,1.497252747252742,1.7715665728624068,-0.274313825609665,0.493
+all 181 pieces of a 124 type,combine,21,"13, 18",drill,position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,22,"18, 27",drill,position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,25,"15, 16, 32",drill,position,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,26,"31, 38",drill,position,2,0,139,104,0.2803773357306638,0.5468878282699925,-0.2665104925393287,0.743
+all 181 pieces of a 124 type,combine,27,"15, 26",drill,position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,28,"19, 36",drill,position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,30,"17, 25",drill,position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,1,"1, 2, 6, 8, 11",drill,position and length,4,1,782,278,5.390483982206495,4.019814342255806,1.370669639950689,0.001
+all 181 pieces of a 124 type,combine,2,"1, 2",drill,position and length,2,0,223,154,4.396563434459133,4.700838023266282,-0.3042745888071491,0.782
+all 181 pieces of a 124 type,combine,3,"1, 3",drill,position and length,2,0,188,136,1.3020846618255977,0.9666663081958716,0.33541835362972605,0.064
+all 181 pieces of a 124 type,combine,4,"1, 3, 4",drill,position and length,3,0,465,275,4.497610907310634,4.003402261586551,0.4942086457240827,0.04
+all 181 pieces of a 124 type,combine,5,"1, 4, 8, 23",drill,position and length,4,0,572,276,3.319643364805036,3.101571613214905,0.21807175159013134,0.225
+all 181 pieces of a 124 type,combine,6,"1, 2, 11, 21",drill,position and length,3,1,199,150,2.386633643959757,1.6503233718812869,0.7363102720784699,0.008
+all 181 pieces of a 124 type,combine,7,"5, 6, 11, 12, 19, 21",drill,position and length,3,3,120,104,4.091678203353322,3.39234376144733,0.6993344419059917,0.07
+all 181 pieces of a 124 type,combine,8,"3, 4, 7, 9",drill,position and length,4,0,500,244,4.808446068617467,3.7595764192641474,1.0488696493533192,0.039
+all 181 pieces of a 124 type,combine,9,"2, 5, 6, 8, 11",drill,position and length,4,1,974,378,3.5432174440131803,2.8942840578395206,0.6489333861736595,0.001
+all 181 pieces of a 124 type,combine,10,"5, 6, 8",drill,position and length,2,1,153,131,5.286818444713182,2.3658615943183943,2.9209568503947874,0.001
+all 181 pieces of a 124 type,combine,11,"1, 4",drill,position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,12,"3, 9, 10, 28",drill,position and length,3,1,223,155,1.9813497065991004,0.9018895607914844,1.0794601458076158,0.001
+all 181 pieces of a 124 type,combine,13,"4, 7, 14, 16, 20",drill,position and length,2,3,114,106,2.5939140119953907,0.8388264549696196,1.755087557025771,0.004
+all 181 pieces of a 124 type,combine,14,"10, 13, 17, 28",drill,position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,15,"10, 13, 15, 16",drill,position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,16,"12, 19, 30",drill,position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,17,"6, 8, 33",drill,position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,18,"21, 23, 31, 33",drill,position and length,3,1,448,221,3.1534122636642015,1.1808371776442608,1.9725750860199405,0.002
+all 181 pieces of a 124 type,combine,19,"1, 3, 12, 30",drill,position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,20,"20, 42",drill,position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,21,"13, 18",drill,position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,22,"18, 27",drill,position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,25,"15, 16, 32",drill,position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,26,"31, 38",drill,position and length,2,0,111,80,0.31039165923589795,0.721559348057474,-0.41116768882157606,0.753
+all 181 pieces of a 124 type,combine,27,"15, 26",drill,position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,28,"19, 36",drill,position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,30,"17, 25",drill,position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,1,"1, 2, 6, 8, 11",length,position,4,1,969,306,28.76038252001618,2.3035700329839237,26.456812487032256,0.001
+all 181 pieces of a 124 type,combine,2,"1, 2",length,position,2,0,826,312,37.68868595302624,1.3317532423018668,36.35693271072437,0.001
+all 181 pieces of a 124 type,combine,3,"1, 3",length,position,2,0,690,327,36.183388935131724,0.5285632068906065,35.65482572824112,0.001
+all 181 pieces of a 124 type,combine,4,"1, 3, 4",length,position,3,0,585,305,57.528193234014616,10.668522779081153,46.85967045493346,0.001
+all 181 pieces of a 124 type,combine,5,"1, 4, 8, 23",length,position,4,0,617,290,27.030626229926767,0.8860895390612642,26.144536690865504,0.001
+all 181 pieces of a 124 type,combine,6,"1, 2, 11, 21",length,position,3,1,360,223,21.44309560740157,2.4247265143055277,19.018369093096045,0.001
+all 181 pieces of a 124 type,combine,7,"5, 6, 11, 12, 19, 21",length,position,3,3,208,160,6.691183829893451,1.5533343525492742,5.137849477344178,0.004
+all 181 pieces of a 124 type,combine,8,"3, 4, 7, 9",length,position,4,0,644,294,46.05713899940169,0.6118268052877665,45.44531219411392,0.001
+all 181 pieces of a 124 type,combine,9,"2, 5, 6, 8, 11",length,position,4,1,1065,386,2.279934053583467,1.2003724731324943,1.0795615804509726,0.015
+all 181 pieces of a 124 type,combine,10,"5, 6, 8",length,position,2,1,362,242,48.60243329784997,15.224612633124062,33.3778206647259,0.001
+all 181 pieces of a 124 type,combine,11,"1, 4",length,position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,12,"3, 9, 10, 28",length,position,4,0,300,192,48.780393363818106,1.0002259618312808,47.78016740198683,0.001
+all 181 pieces of a 124 type,combine,13,"4, 7, 14, 16, 20",length,position,2,3,171,150,17.10733980258082,0.898104452256896,16.209235350323926,0.001
+all 181 pieces of a 124 type,combine,14,"10, 13, 17, 28",length,position,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,15,"10, 13, 15, 16",length,position,3,1,108,91,57.14542145395718,3.203884696996004,53.94153675696117,0.001
+all 181 pieces of a 124 type,combine,16,"12, 19, 30",length,position,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,17,"6, 8, 33",length,position,2,1,82,77,28.699519887731363,1.3413045361954594,27.358215351535904,0.001
+all 181 pieces of a 124 type,combine,18,"21, 23, 31, 33",length,position,3,1,470,232,26.337672007119046,0.6579142346730535,25.679757772445992,0.001
+all 181 pieces of a 124 type,combine,19,"1, 3, 12, 30",length,position,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,20,"20, 42",length,position,2,0,71,62,13.032915543398808,1.840946113885437,11.19196942951337,0.003
+all 181 pieces of a 124 type,combine,21,"13, 18",length,position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,22,"18, 27",length,position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,25,"15, 16, 32",length,position,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,26,"31, 38",length,position,2,0,139,104,1.9476229303219645,0.7114039783540013,1.2362189519679632,0.103
+all 181 pieces of a 124 type,combine,27,"15, 26",length,position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,28,"19, 36",length,position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,30,"17, 25",length,position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,1,"1, 2, 6, 8, 11","next segment's length, finished",position,4,1,528,248,12.978385609909008,1.747907249984845,11.230478359924161,0.001
+all 181 pieces of a 124 type,combine,2,"1, 2","next segment's length, finished",position,2,0,330,201,1.0762830533030625,1.4838352128032044,-0.407552159500142,0.562
+all 181 pieces of a 124 type,combine,3,"1, 3","next segment's length, finished",position,2,0,210,161,3.3610470114097244,1.5637034692026084,1.7973435422071158,0.096
+all 181 pieces of a 124 type,combine,4,"1, 3, 4","next segment's length, finished",position,3,0,247,181,15.632463604907935,2.3565080884826597,13.275955516425276,0.001
+all 181 pieces of a 124 type,combine,5,"1, 4, 8, 23","next segment's length, finished",position,4,0,437,248,2.1019970688520275,1.3623815369789156,0.7396155318731119,0.178
+all 181 pieces of a 124 type,combine,6,"1, 2, 11, 21","next segment's length, finished",position,3,1,230,173,2.7048762956875283,1.0074380670853034,1.6974382286022252,0.068
+all 181 pieces of a 124 type,combine,7,"5, 6, 11, 12, 19, 21","next segment's length, finished",position,2,4,78,72,1.331635542040942,0.9200339183831545,0.41160162365778735,0.22
+all 181 pieces of a 124 type,combine,8,"3, 4, 7, 9","next segment's length, finished",position,4,0,375,224,4.638963551791003,0.7575928535488193,3.8813706982421836,0.003
+all 181 pieces of a 124 type,combine,9,"2, 5, 6, 8, 11","next segment's length, finished",position,2,3,423,265,0.8243818941608302,1.3446235847534282,-0.520241690592598,0.703
+all 181 pieces of a 124 type,combine,10,"5, 6, 8","next segment's length, finished",position,2,1,142,117,27.5522920290186,0.9866595821717543,26.56563244684684,0.001
+all 181 pieces of a 124 type,combine,11,"1, 4","next segment's length, finished",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,12,"3, 9, 10, 28","next segment's length, finished",position,2,2,116,98,0.9158837515439564,0.932078145266732,-0.016194393722775667,0.337
+all 181 pieces of a 124 type,combine,13,"4, 7, 14, 16, 20","next segment's length, finished",position,0,5,0,0,,,,
+all 181 pieces of a 124 type,combine,14,"10, 13, 17, 28","next segment's length, finished",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,15,"10, 13, 15, 16","next segment's length, finished",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,16,"12, 19, 30","next segment's length, finished",position,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,17,"6, 8, 33","next segment's length, finished",position,2,1,67,65,4.4148359593911755,1.3395069588479696,3.0753290005432055,0.068
+all 181 pieces of a 124 type,combine,18,"21, 23, 31, 33","next segment's length, finished",position,3,1,454,229,2.549038514715869,0.7314408404558571,1.8175976742600117,0.013
+all 181 pieces of a 124 type,combine,19,"1, 3, 12, 30","next segment's length, finished",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,20,"20, 42","next segment's length, finished",position,2,0,68,60,0.054280371266620116,1.2658765629219684,-1.2115961916553482,0.866
+all 181 pieces of a 124 type,combine,21,"13, 18","next segment's length, finished",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,22,"18, 27","next segment's length, finished",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,25,"15, 16, 32","next segment's length, finished",position,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,26,"31, 38","next segment's length, finished",position,2,0,135,100,0.16645806674139246,0.5283928778333444,-0.3619348110919519,0.57
+all 181 pieces of a 124 type,combine,27,"15, 26","next segment's length, finished",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,28,"19, 36","next segment's length, finished",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,30,"17, 25","next segment's length, finished",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,1,"1, 2, 6, 8, 11","next segment's length, finished",position and length,3,2,166,124,1.5802645836163354,1.3036568473080452,0.2766077363082903,0.316
+all 181 pieces of a 124 type,combine,2,"1, 2","next segment's length, finished",position and length,2,0,124,97,8.003151941784822,10.001507208756312,-1.9983552669714897,0.683
+all 181 pieces of a 124 type,combine,3,"1, 3","next segment's length, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,4,"1, 3, 4","next segment's length, finished",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,5,"1, 4, 8, 23","next segment's length, finished",position and length,4,0,393,232,2.1673337455703496,0.9853550362323868,1.1819787093379628,0.046
+all 181 pieces of a 124 type,combine,6,"1, 2, 11, 21","next segment's length, finished",position and length,3,1,120,95,0.9822163243924386,1.2520197684641792,-0.26980344407174056,0.497
+all 181 pieces of a 124 type,combine,7,"5, 6, 11, 12, 19, 21","next segment's length, finished",position and length,0,6,0,0,,,,
+all 181 pieces of a 124 type,combine,8,"3, 4, 7, 9","next segment's length, finished",position and length,4,0,298,192,1.237674388643275,0.9873045072359609,0.25036988140731425,0.282
+all 181 pieces of a 124 type,combine,9,"2, 5, 6, 8, 11","next segment's length, finished",position and length,2,3,285,207,3.1828139112313263,4.598919430970783,-1.4161055197394572,0.779
+all 181 pieces of a 124 type,combine,10,"5, 6, 8","next segment's length, finished",position and length,2,1,89,87,12.383174143710649,1.767939558688799,10.615234585021849,0.003
+all 181 pieces of a 124 type,combine,11,"1, 4","next segment's length, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,12,"3, 9, 10, 28","next segment's length, finished",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,13,"4, 7, 14, 16, 20","next segment's length, finished",position and length,0,5,0,0,,,,
+all 181 pieces of a 124 type,combine,14,"10, 13, 17, 28","next segment's length, finished",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,15,"10, 13, 15, 16","next segment's length, finished",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,16,"12, 19, 30","next segment's length, finished",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,17,"6, 8, 33","next segment's length, finished",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,18,"21, 23, 31, 33","next segment's length, finished",position and length,3,1,433,218,2.733758225323231,0.5191259512132496,2.2146322741099813,0.001
+all 181 pieces of a 124 type,combine,19,"1, 3, 12, 30","next segment's length, finished",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,20,"20, 42","next segment's length, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,21,"13, 18","next segment's length, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,22,"18, 27","next segment's length, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,25,"15, 16, 32","next segment's length, finished",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,26,"31, 38","next segment's length, finished",position and length,2,0,108,77,0.14434510937633752,0.8411800280036014,-0.6968349186272639,0.667
+all 181 pieces of a 124 type,combine,27,"15, 26","next segment's length, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,28,"19, 36","next segment's length, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,30,"17, 25","next segment's length, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,1,"1, 2, 6, 8, 11","next segment's length, last",position,4,1,441,233,0.2602956202809795,0.9600034011279222,-0.6997077808469426,0.877
+all 181 pieces of a 124 type,combine,2,"1, 2","next segment's length, last",position,2,0,453,213,4.319637412479206,0.2230666263816339,4.096570786097572,0.001
+all 181 pieces of a 124 type,combine,3,"1, 3","next segment's length, last",position,2,0,480,287,5.40421242056514,0.20536158309731584,5.198850837467824,0.001
+all 181 pieces of a 124 type,combine,4,"1, 3, 4","next segment's length, last",position,3,0,338,231,17.743860875875196,6.23813661305006,11.505724262825135,0.001
+all 181 pieces of a 124 type,combine,5,"1, 4, 8, 23","next segment's length, last",position,3,1,179,130,8.111372114693454,1.2646334195656777,6.846738695127776,0.001
+all 181 pieces of a 124 type,combine,6,"1, 2, 11, 21","next segment's length, last",position,2,2,128,108,0.1341519679825736,0.648228732379302,-0.5140767643967284,0.639
+all 181 pieces of a 124 type,combine,7,"5, 6, 11, 12, 19, 21","next segment's length, last",position,0,6,0,0,,,,
+all 181 pieces of a 124 type,combine,8,"3, 4, 7, 9","next segment's length, last",position,3,1,257,192,13.491921308637817,0.9134703101252558,12.578450998512562,0.001
+all 181 pieces of a 124 type,combine,9,"2, 5, 6, 8, 11","next segment's length, last",position,3,2,601,307,3.0213561054069484,0.3416807706095819,2.6796753347973667,0.001
+all 181 pieces of a 124 type,combine,10,"5, 6, 8","next segment's length, last",position,2,1,195,144,0.3082399686951263,0.7894793635649122,-0.48123939486978595,0.672
+all 181 pieces of a 124 type,combine,11,"1, 4","next segment's length, last",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,12,"3, 9, 10, 28","next segment's length, last",position,3,1,144,116,2.0458702629596806,1.4378124971239692,0.6080577658357116,0.258
+all 181 pieces of a 124 type,combine,13,"4, 7, 14, 16, 20","next segment's length, last",position,2,3,100,93,0.07549469160125079,0.5163227477373001,-0.44082805613604936,0.703
+all 181 pieces of a 124 type,combine,14,"10, 13, 17, 28","next segment's length, last",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,15,"10, 13, 15, 16","next segment's length, last",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,16,"12, 19, 30","next segment's length, last",position,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,17,"6, 8, 33","next segment's length, last",position,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,18,"21, 23, 31, 33","next segment's length, last",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,19,"1, 3, 12, 30","next segment's length, last",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,20,"20, 42","next segment's length, last",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,21,"13, 18","next segment's length, last",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,22,"18, 27","next segment's length, last",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,25,"15, 16, 32","next segment's length, last",position,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,26,"31, 38","next segment's length, last",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,27,"15, 26","next segment's length, last",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,28,"19, 36","next segment's length, last",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,30,"17, 25","next segment's length, last",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,1,"1, 2, 6, 8, 11","next segment's length, last",position and length,4,1,313,187,2.224982904873211,0.9298544933836197,1.2951284114895911,0.043
+all 181 pieces of a 124 type,combine,2,"1, 2","next segment's length, last",position and length,2,0,70,60,0.3586682929152725,1.2231996157280196,-0.864531322812747,0.622
+all 181 pieces of a 124 type,combine,3,"1, 3","next segment's length, last",position and length,2,0,78,68,0.059274132205469884,0.591083817238688,-0.5318096850332181,0.724
+all 181 pieces of a 124 type,combine,4,"1, 3, 4","next segment's length, last",position and length,3,0,244,185,14.669298340032014,13.502922039824986,1.1663763002070282,0.258
+all 181 pieces of a 124 type,combine,5,"1, 4, 8, 23","next segment's length, last",position and length,3,1,138,98,14.869235934295336,14.138565513088222,0.7306704212071136,0.372
+all 181 pieces of a 124 type,combine,6,"1, 2, 11, 21","next segment's length, last",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,7,"5, 6, 11, 12, 19, 21","next segment's length, last",position and length,0,6,0,0,,,,
+all 181 pieces of a 124 type,combine,8,"3, 4, 7, 9","next segment's length, last",position and length,3,1,129,106,3.5450989946683125,1.9847316279633265,1.5603673667049858,0.126
+all 181 pieces of a 124 type,combine,9,"2, 5, 6, 8, 11","next segment's length, last",position and length,3,2,535,295,3.5504714381871887,1.824891011662701,1.7255804265244878,0.071
+all 181 pieces of a 124 type,combine,10,"5, 6, 8","next segment's length, last",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,11,"1, 4","next segment's length, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,12,"3, 9, 10, 28","next segment's length, last",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,13,"4, 7, 14, 16, 20","next segment's length, last",position and length,2,3,59,59,0.09756386285280376,0.7530261754010433,-0.6554623125482395,0.686
+all 181 pieces of a 124 type,combine,14,"10, 13, 17, 28","next segment's length, last",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,15,"10, 13, 15, 16","next segment's length, last",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,16,"12, 19, 30","next segment's length, last",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,17,"6, 8, 33","next segment's length, last",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,18,"21, 23, 31, 33","next segment's length, last",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,19,"1, 3, 12, 30","next segment's length, last",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,20,"20, 42","next segment's length, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,21,"13, 18","next segment's length, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,22,"18, 27","next segment's length, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,25,"15, 16, 32","next segment's length, last",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,26,"31, 38","next segment's length, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,27,"15, 26","next segment's length, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,28,"19, 36","next segment's length, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,30,"17, 25","next segment's length, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,1,"1, 2, 6, 8, 11","next segment's shape, finished",position,4,1,528,248,8.44582934765523,1.3083932449995557,7.137436102655675,0.001
+all 181 pieces of a 124 type,combine,2,"1, 2","next segment's shape, finished",position,2,0,330,201,0.32838517638779097,0.37575956987391096,-0.04737439348612002,0.483
+all 181 pieces of a 124 type,combine,3,"1, 3","next segment's shape, finished",position,2,0,210,161,1.7619704567917283,0.6257368295644743,1.136233627227254,0.034
+all 181 pieces of a 124 type,combine,4,"1, 3, 4","next segment's shape, finished",position,3,0,247,181,3.123715764232149,0.9137596147110248,2.209956149521124,0.008
+all 181 pieces of a 124 type,combine,5,"1, 4, 8, 23","next segment's shape, finished",position,4,0,437,248,1.6532805705158693,1.9085588213926357,-0.25527825087676637,0.579
+all 181 pieces of a 124 type,combine,6,"1, 2, 11, 21","next segment's shape, finished",position,3,1,230,173,1.4426859969157935,1.166317026594071,0.27636897032172236,0.253
+all 181 pieces of a 124 type,combine,7,"5, 6, 11, 12, 19, 21","next segment's shape, finished",position,2,4,78,72,1.1951838401865977,1.3682257662524362,-0.1730419260658384,0.357
+all 181 pieces of a 124 type,combine,8,"3, 4, 7, 9","next segment's shape, finished",position,4,0,375,224,2.4158023113548976,0.7774069618382969,1.6383953495166006,0.004
+all 181 pieces of a 124 type,combine,9,"2, 5, 6, 8, 11","next segment's shape, finished",position,2,3,423,265,0.41628815073357917,0.7938051596530123,-0.3775170089194332,0.782
+all 181 pieces of a 124 type,combine,10,"5, 6, 8","next segment's shape, finished",position,2,1,142,117,18.13707440706789,0.8467312465590869,17.2903431605088,0.001
+all 181 pieces of a 124 type,combine,11,"1, 4","next segment's shape, finished",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,12,"3, 9, 10, 28","next segment's shape, finished",position,2,2,116,98,1.1865675840895151,1.131699127422769,0.05486845666674619,0.299
+all 181 pieces of a 124 type,combine,13,"4, 7, 14, 16, 20","next segment's shape, finished",position,0,5,0,0,,,,
+all 181 pieces of a 124 type,combine,14,"10, 13, 17, 28","next segment's shape, finished",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,15,"10, 13, 15, 16","next segment's shape, finished",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,16,"12, 19, 30","next segment's shape, finished",position,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,17,"6, 8, 33","next segment's shape, finished",position,2,1,67,65,8.040226853347775,1.4604946580391993,6.579732195308577,0.009
+all 181 pieces of a 124 type,combine,18,"21, 23, 31, 33","next segment's shape, finished",position,3,1,454,229,1.7232519044297012,0.4504349431024252,1.272816961327276,0.005
+all 181 pieces of a 124 type,combine,19,"1, 3, 12, 30","next segment's shape, finished",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,20,"20, 42","next segment's shape, finished",position,2,0,68,60,0.4939825594507563,1.791672147993472,-1.2976895885427158,0.804
+all 181 pieces of a 124 type,combine,21,"13, 18","next segment's shape, finished",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,22,"18, 27","next segment's shape, finished",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,25,"15, 16, 32","next segment's shape, finished",position,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,26,"31, 38","next segment's shape, finished",position,2,0,135,100,0.7649951750042572,0.696168137415149,0.06882703758910816,0.341
+all 181 pieces of a 124 type,combine,27,"15, 26","next segment's shape, finished",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,28,"19, 36","next segment's shape, finished",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,30,"17, 25","next segment's shape, finished",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,1,"1, 2, 6, 8, 11","next segment's shape, finished",position and length,3,2,166,124,3.3666275787512467,2.295747701940749,1.0708798768104977,0.176
+all 181 pieces of a 124 type,combine,2,"1, 2","next segment's shape, finished",position and length,2,0,124,97,1.8927216630252763,2.5261155729290348,-0.6333939099037584,0.684
+all 181 pieces of a 124 type,combine,3,"1, 3","next segment's shape, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,4,"1, 3, 4","next segment's shape, finished",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,5,"1, 4, 8, 23","next segment's shape, finished",position and length,4,0,393,232,1.8599946773118048,0.974573356088204,0.8854213212236008,0.02
+all 181 pieces of a 124 type,combine,6,"1, 2, 11, 21","next segment's shape, finished",position and length,3,1,120,95,1.9163157082599747,1.5962885674850353,0.32002714077493943,0.282
+all 181 pieces of a 124 type,combine,7,"5, 6, 11, 12, 19, 21","next segment's shape, finished",position and length,0,6,0,0,,,,
+all 181 pieces of a 124 type,combine,8,"3, 4, 7, 9","next segment's shape, finished",position and length,4,0,298,192,2.29492326195585,1.2639425722244246,1.0309806897314255,0.055
+all 181 pieces of a 124 type,combine,9,"2, 5, 6, 8, 11","next segment's shape, finished",position and length,2,3,285,207,0.2495671531406507,0.6732176694180723,-0.42365051627742156,0.892
+all 181 pieces of a 124 type,combine,10,"5, 6, 8","next segment's shape, finished",position and length,2,1,89,87,6.150083053024591,1.48379782753968,4.666285225484911,0.02
+all 181 pieces of a 124 type,combine,11,"1, 4","next segment's shape, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,12,"3, 9, 10, 28","next segment's shape, finished",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,13,"4, 7, 14, 16, 20","next segment's shape, finished",position and length,0,5,0,0,,,,
+all 181 pieces of a 124 type,combine,14,"10, 13, 17, 28","next segment's shape, finished",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,15,"10, 13, 15, 16","next segment's shape, finished",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,16,"12, 19, 30","next segment's shape, finished",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,17,"6, 8, 33","next segment's shape, finished",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,18,"21, 23, 31, 33","next segment's shape, finished",position and length,3,1,433,218,1.5834559441980312,0.6643136446052466,0.9191422995927845,0.018
+all 181 pieces of a 124 type,combine,19,"1, 3, 12, 30","next segment's shape, finished",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,20,"20, 42","next segment's shape, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,21,"13, 18","next segment's shape, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,22,"18, 27","next segment's shape, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,25,"15, 16, 32","next segment's shape, finished",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,26,"31, 38","next segment's shape, finished",position and length,2,0,108,77,0.9513833357967738,1.0050949841355263,-0.05371164833875251,0.405
+all 181 pieces of a 124 type,combine,27,"15, 26","next segment's shape, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,28,"19, 36","next segment's shape, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,30,"17, 25","next segment's shape, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,1,"1, 2, 6, 8, 11","next segment's shape, last",position,4,1,441,233,4.502856132224419,1.1822142168201435,3.3206419154042766,0.002
+all 181 pieces of a 124 type,combine,2,"1, 2","next segment's shape, last",position,2,0,453,213,11.355290671270712,0.2655553380303151,11.089735333240396,0.001
+all 181 pieces of a 124 type,combine,3,"1, 3","next segment's shape, last",position,2,0,480,287,4.421808541563587,0.20587491910387307,4.215933622459715,0.001
+all 181 pieces of a 124 type,combine,4,"1, 3, 4","next segment's shape, last",position,3,0,338,231,7.300286520697452,2.8346914358349595,4.465595084862493,0.001
+all 181 pieces of a 124 type,combine,5,"1, 4, 8, 23","next segment's shape, last",position,3,1,179,130,10.357482181642686,1.031399970764471,9.326082210878214,0.001
+all 181 pieces of a 124 type,combine,6,"1, 2, 11, 21","next segment's shape, last",position,2,2,128,108,0.10705302433171582,0.6446024805619871,-0.5375494562302713,0.775
+all 181 pieces of a 124 type,combine,7,"5, 6, 11, 12, 19, 21","next segment's shape, last",position,0,6,0,0,,,,
+all 181 pieces of a 124 type,combine,8,"3, 4, 7, 9","next segment's shape, last",position,3,1,257,192,6.206323646073741,0.8752018956839475,5.331121750389793,0.001
+all 181 pieces of a 124 type,combine,9,"2, 5, 6, 8, 11","next segment's shape, last",position,3,2,601,307,1.8247708211754698,0.35341451602237106,1.471356305153099,0.006
+all 181 pieces of a 124 type,combine,10,"5, 6, 8","next segment's shape, last",position,2,1,195,144,13.39598873154564,8.397659680647664,4.998329050897975,0.037
+all 181 pieces of a 124 type,combine,11,"1, 4","next segment's shape, last",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,12,"3, 9, 10, 28","next segment's shape, last",position,3,1,144,116,4.180870020818295,1.6842408978060657,2.4966291230122293,0.081
+all 181 pieces of a 124 type,combine,13,"4, 7, 14, 16, 20","next segment's shape, last",position,2,3,100,93,1.5498140193959231,1.5745769773748313,-0.024762957978908054,0.433
+all 181 pieces of a 124 type,combine,14,"10, 13, 17, 28","next segment's shape, last",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,15,"10, 13, 15, 16","next segment's shape, last",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,16,"12, 19, 30","next segment's shape, last",position,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,17,"6, 8, 33","next segment's shape, last",position,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,18,"21, 23, 31, 33","next segment's shape, last",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,19,"1, 3, 12, 30","next segment's shape, last",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,20,"20, 42","next segment's shape, last",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,21,"13, 18","next segment's shape, last",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,22,"18, 27","next segment's shape, last",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,25,"15, 16, 32","next segment's shape, last",position,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,26,"31, 38","next segment's shape, last",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,27,"15, 26","next segment's shape, last",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,28,"19, 36","next segment's shape, last",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,30,"17, 25","next segment's shape, last",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,1,"1, 2, 6, 8, 11","next segment's shape, last",position and length,4,1,313,187,5.152827210146227,3.46540990188067,1.687417308265557,0.018
+all 181 pieces of a 124 type,combine,2,"1, 2","next segment's shape, last",position and length,2,0,70,60,0.010275452672414698,2.1890282441713307,-2.178752791498916,0.996
+all 181 pieces of a 124 type,combine,3,"1, 3","next segment's shape, last",position and length,2,0,78,68,0.10852874174646088,1.4727319852965473,-1.3642032435500864,0.872
+all 181 pieces of a 124 type,combine,4,"1, 3, 4","next segment's shape, last",position and length,3,0,244,185,4.572843270353111,5.020663140348679,-0.44781986999556866,0.61
+all 181 pieces of a 124 type,combine,5,"1, 4, 8, 23","next segment's shape, last",position and length,3,1,138,98,10.888662849014342,17.373302362628927,-6.484639513614587,0.995
+all 181 pieces of a 124 type,combine,6,"1, 2, 11, 21","next segment's shape, last",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,7,"5, 6, 11, 12, 19, 21","next segment's shape, last",position and length,0,6,0,0,,,,
+all 181 pieces of a 124 type,combine,8,"3, 4, 7, 9","next segment's shape, last",position and length,3,1,129,106,14.891952910961292,8.594474873995066,6.2974780369662255,0.02
+all 181 pieces of a 124 type,combine,9,"2, 5, 6, 8, 11","next segment's shape, last",position and length,3,2,535,295,2.8589136139387517,3.4753645233950294,-0.616450909456278,0.791
+all 181 pieces of a 124 type,combine,10,"5, 6, 8","next segment's shape, last",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,11,"1, 4","next segment's shape, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,12,"3, 9, 10, 28","next segment's shape, last",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,13,"4, 7, 14, 16, 20","next segment's shape, last",position and length,2,3,59,59,0.8798054434669078,1.567897548430917,-0.6880921049640092,0.668
+all 181 pieces of a 124 type,combine,14,"10, 13, 17, 28","next segment's shape, last",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,15,"10, 13, 15, 16","next segment's shape, last",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,16,"12, 19, 30","next segment's shape, last",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,17,"6, 8, 33","next segment's shape, last",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,18,"21, 23, 31, 33","next segment's shape, last",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,19,"1, 3, 12, 30","next segment's shape, last",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,20,"20, 42","next segment's shape, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,21,"13, 18","next segment's shape, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,22,"18, 27","next segment's shape, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,25,"15, 16, 32","next segment's shape, last",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,26,"31, 38","next segment's shape, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,27,"15, 26","next segment's shape, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,28,"19, 36","next segment's shape, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,30,"17, 25","next segment's shape, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,1,"1, 2, 6, 8, 11",position,nothing,4,1,969,306,3.630706843374032,0.767144596579129,2.863562246794903,0.002
+all 181 pieces of a 124 type,combine,2,"1, 2",position,nothing,2,0,826,312,5.177059011025753,0.30053504275801934,4.876523968267734,0.001
+all 181 pieces of a 124 type,combine,3,"1, 3",position,nothing,2,0,690,327,1.347586667908851,0.30275515536771036,1.0448315125411407,0.006
+all 181 pieces of a 124 type,combine,4,"1, 3, 4",position,nothing,3,0,585,305,7.997540631819511,0.590518679964726,7.407021951854785,0.001
+all 181 pieces of a 124 type,combine,5,"1, 4, 8, 23",position,nothing,4,0,617,290,2.9360593929333434,0.8283264394856475,2.107732953447696,0.002
+all 181 pieces of a 124 type,combine,6,"1, 2, 11, 21",position,nothing,3,1,360,223,3.3880466574347956,0.8513863342876685,2.536660323147127,0.001
+all 181 pieces of a 124 type,combine,7,"5, 6, 11, 12, 19, 21",position,nothing,3,3,208,160,3.0206308390789416,1.215479853300897,1.8051509857780443,0.016
+all 181 pieces of a 124 type,combine,8,"3, 4, 7, 9",position,nothing,4,0,644,294,0.7126647765940186,0.7938808905973818,-0.0812161140033631,0.53
+all 181 pieces of a 124 type,combine,9,"2, 5, 6, 8, 11",position,nothing,4,1,1065,386,1.1777643703776652,0.5968144774262554,0.5809498929514099,0.022
+all 181 pieces of a 124 type,combine,10,"5, 6, 8",position,nothing,2,1,362,242,8.950174319923288,0.4612536439959245,8.488920675927362,0.001
+all 181 pieces of a 124 type,combine,11,"1, 4",position,nothing,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,12,"3, 9, 10, 28",position,nothing,4,0,300,192,1.3477140482182737,1.39246967242905,-0.044755624210776265,0.46
+all 181 pieces of a 124 type,combine,13,"4, 7, 14, 16, 20",position,nothing,2,3,171,150,1.127788668617813,0.694580880562942,0.433207788054871,0.174
+all 181 pieces of a 124 type,combine,14,"10, 13, 17, 28",position,nothing,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,15,"10, 13, 15, 16",position,nothing,3,1,108,91,4.445685752405604,1.9398706388195963,2.5058151135860074,0.017
+all 181 pieces of a 124 type,combine,16,"12, 19, 30",position,nothing,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,17,"6, 8, 33",position,nothing,2,1,84,79,0.5412825509783059,1.2704296530492611,-0.7291471020709552,0.725
+all 181 pieces of a 124 type,combine,18,"21, 23, 31, 33",position,nothing,3,1,470,232,2.0977252684345693,0.63560346567687,1.4621218027576994,0.005
+all 181 pieces of a 124 type,combine,19,"1, 3, 12, 30",position,nothing,0,4,0,0,,,,
+all 181 pieces of a 124 type,combine,20,"20, 42",position,nothing,2,0,71,62,1.9290816661919008,1.5630476778867153,0.3660339883051856,0.275
+all 181 pieces of a 124 type,combine,21,"13, 18",position,nothing,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,22,"18, 27",position,nothing,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,25,"15, 16, 32",position,nothing,0,3,0,0,,,,
+all 181 pieces of a 124 type,combine,26,"31, 38",position,nothing,2,0,139,104,0.13275662102641972,0.906724228658334,-0.7739676076319143,0.978
+all 181 pieces of a 124 type,combine,27,"15, 26",position,nothing,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,28,"19, 36",position,nothing,0,2,0,0,,,,
+all 181 pieces of a 124 type,combine,30,"17, 25",position,nothing,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,1,"1, 2, 6, 8, 11",length,position,5,0,2441,316,30.470553195606303,3.2903975379900934,27.18015565761621,0.001
+all 181 pieces of a 124 type,games,2,"1, 2",length,position,2,0,2856,315,19.125096915795705,0.2665724009726195,18.858524514823085,0.001
+all 181 pieces of a 124 type,games,3,"1, 3",length,position,2,0,2085,320,33.79579168980188,0.19468958786330048,33.60110210193858,0.001
+all 181 pieces of a 124 type,games,4,"1, 3, 4",length,position,3,0,2163,321,49.7825129097485,0.5375201998580137,49.24499270989048,0.001
+all 181 pieces of a 124 type,games,5,"1, 4, 8, 23",length,position,4,0,1265,295,27.76471232868768,0.33369052575295455,27.431021802934723,0.001
+all 181 pieces of a 124 type,games,6,"1, 2, 11, 21",length,position,4,0,1347,311,14.39875759879548,1.7325206348703732,12.666236963925106,0.001
+all 181 pieces of a 124 type,games,7,"5, 6, 11, 12, 19, 21",length,position,6,0,1101,308,17.179224426508874,2.4484241001099365,14.730800326398938,0.001
+all 181 pieces of a 124 type,games,8,"3, 4, 7, 9",length,position,4,0,1434,296,55.48430763488463,0.43261001164863,55.05169762323601,0.001
+all 181 pieces of a 124 type,games,9,"2, 5, 6, 8, 11",length,position,5,0,1463,307,2.3396175772612637,0.4997680482018986,1.8398495290593655,0.001
+all 181 pieces of a 124 type,games,10,"5, 6, 8",length,position,3,0,1214,300,31.837005376741523,1.674121561195422,30.1628838155461,0.001
+all 181 pieces of a 124 type,games,11,"1, 4",length,position,2,0,959,252,0.18889455016347736,0.10445122487598636,0.08444332528749099,0.178
+all 181 pieces of a 124 type,games,12,"3, 9, 10, 28",length,position,4,0,822,270,53.53255609832808,0.44515798799759,53.08739811033048,0.001
+all 181 pieces of a 124 type,games,13,"4, 7, 14, 16, 20",length,position,5,0,474,227,24.765532725768356,0.9268943075028376,23.838638418265518,0.001
+all 181 pieces of a 124 type,games,14,"10, 13, 17, 28",length,position,4,0,414,210,60.51210928079325,0.9265365110824434,59.5855727697108,0.001
+all 181 pieces of a 124 type,games,15,"10, 13, 15, 16",length,position,4,0,349,195,68.27324971587161,1.0887647825354303,67.18448493333618,0.001
+all 181 pieces of a 124 type,games,16,"12, 19, 30",length,position,3,0,288,180,15.38056387955693,0.7772685540702599,14.60329532548667,0.001
+all 181 pieces of a 124 type,games,17,"6, 8, 33",length,position,3,0,262,149,49.24619863126517,1.0190989532768837,48.22709967798829,0.001
+all 181 pieces of a 124 type,games,18,"21, 23, 31, 33",length,position,4,0,226,152,15.799557347427449,1.3778000904929462,14.421757256934503,0.001
+all 181 pieces of a 124 type,games,19,"1, 3, 12, 30",length,position,4,0,281,177,13.67574239904729,1.1101426965980326,12.565599702449259,0.001
+all 181 pieces of a 124 type,games,20,"20, 42",length,position,2,0,129,101,19.551300180292742,0.8587673689686378,18.692532811324103,0.001
+all 181 pieces of a 124 type,games,21,"13, 18",length,position,2,0,129,104,57.41459917119786,0.8793382032380549,56.5352609679598,0.001
+all 181 pieces of a 124 type,games,22,"18, 27",length,position,2,0,63,59,50.531369809702575,1.92780115073503,48.603568658967546,0.001
+all 181 pieces of a 124 type,games,25,"15, 16, 32",length,position,3,0,116,98,26.290115314752693,1.8057860363401672,24.484329278412524,0.001
+all 181 pieces of a 124 type,games,26,"31, 38",length,position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,27,"15, 26",length,position,2,0,68,59,40.58482636699533,1.693616052277211,38.891210314718116,0.001
+all 181 pieces of a 124 type,games,28,"19, 36",length,position,2,0,78,63,17.016683362665365,1.5520769078908057,15.464606454774557,0.001
+all 181 pieces of a 124 type,games,30,"17, 25",length,position,2,0,82,74,3.9240814841901277,1.0952148617214776,2.82886662246865,0.056
+all 181 pieces of a 124 type,games,1,"1, 2, 6, 8, 11","next segment's length, finished",position,4,1,856,258,7.227136368600232,2.2312314799288857,4.995904888671346,0.001
+all 181 pieces of a 124 type,games,2,"1, 2","next segment's length, finished",position,2,0,1020,267,0.3832718765567118,0.5052314642606893,-0.12195958770397754,0.544
+all 181 pieces of a 124 type,games,3,"1, 3","next segment's length, finished",position,2,0,708,260,0.3023565826753621,0.47380515743919405,-0.17144857476383196,0.543
+all 181 pieces of a 124 type,games,4,"1, 3, 4","next segment's length, finished",position,3,0,896,282,1.4402273502560137,0.8757177328434467,0.5645096174125669,0.143
+all 181 pieces of a 124 type,games,5,"1, 4, 8, 23","next segment's length, finished",position,3,1,444,221,1.2527273334327031,0.474453889121734,0.7782734443109691,0.079
+all 181 pieces of a 124 type,games,6,"1, 2, 11, 21","next segment's length, finished",position,2,2,291,184,0.26489916406490444,0.3513788339277541,-0.08647966986284963,0.384
+all 181 pieces of a 124 type,games,7,"5, 6, 11, 12, 19, 21","next segment's length, finished",position,4,2,281,183,4.255195662185344,1.5214028515483566,2.733792810636988,0.034
+all 181 pieces of a 124 type,games,8,"3, 4, 7, 9","next segment's length, finished",position,4,0,668,251,0.3591397749533397,0.5138045267837312,-0.1546647518303915,0.564
+all 181 pieces of a 124 type,games,9,"2, 5, 6, 8, 11","next segment's length, finished",position,3,2,311,189,0.3781273486496941,0.6643407404437282,-0.286213391794034,0.568
+all 181 pieces of a 124 type,games,10,"5, 6, 8","next segment's length, finished",position,2,1,404,208,2.520563190170406,1.6376480007567171,0.882915189413689,0.214
+all 181 pieces of a 124 type,games,11,"1, 4","next segment's length, finished",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,12,"3, 9, 10, 28","next segment's length, finished",position,4,0,300,164,2.4722314793994045,1.230945247099771,1.2412862322996334,0.099
+all 181 pieces of a 124 type,games,13,"4, 7, 14, 16, 20","next segment's length, finished",position,3,2,156,115,0.5380855632324446,1.3744322480080027,-0.8363466847755581,0.678
+all 181 pieces of a 124 type,games,14,"10, 13, 17, 28","next segment's length, finished",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,15,"10, 13, 15, 16","next segment's length, finished",position,4,0,165,121,0.2850020678745784,1.6369812001634805,-1.351979132288902,0.909
+all 181 pieces of a 124 type,games,16,"12, 19, 30","next segment's length, finished",position,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,17,"6, 8, 33","next segment's length, finished",position,2,1,78,58,0.060211624458195126,0.9633180972269959,-0.9031064727688007,0.801
+all 181 pieces of a 124 type,games,18,"21, 23, 31, 33","next segment's length, finished",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,19,"1, 3, 12, 30","next segment's length, finished",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,20,"20, 42","next segment's length, finished",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,21,"13, 18","next segment's length, finished",position,2,0,46,45,0.8989571393247502,2.578913148904347,-1.679956009579597,0.564
+all 181 pieces of a 124 type,games,22,"18, 27","next segment's length, finished",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,25,"15, 16, 32","next segment's length, finished",position,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,26,"31, 38","next segment's length, finished",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,27,"15, 26","next segment's length, finished",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,28,"19, 36","next segment's length, finished",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,30,"17, 25","next segment's length, finished",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,1,"1, 2, 6, 8, 11","next segment's length, finished",position and length,4,1,769,252,6.745039389653029,5.506578383701626,1.238461005951403,0.121
+all 181 pieces of a 124 type,games,2,"1, 2","next segment's length, finished",position and length,2,0,476,176,0.4592724367857993,0.1633058497160534,0.295966587069746,0.087
+all 181 pieces of a 124 type,games,3,"1, 3","next segment's length, finished",position and length,2,0,239,147,0.8154493549193733,0.6722270155003492,0.14322233941902401,0.307
+all 181 pieces of a 124 type,games,4,"1, 3, 4","next segment's length, finished",position and length,3,0,799,275,0.9252160154584179,1.0801517461027552,-0.15493573064433735,0.581
+all 181 pieces of a 124 type,games,5,"1, 4, 8, 23","next segment's length, finished",position and length,3,1,371,196,1.237821541500921,0.5449610567726876,0.6928604847282335,0.105
+all 181 pieces of a 124 type,games,6,"1, 2, 11, 21","next segment's length, finished",position and length,2,2,189,129,0.24760315156906965,0.47051439118727156,-0.22291123961820192,0.464
+all 181 pieces of a 124 type,games,7,"5, 6, 11, 12, 19, 21","next segment's length, finished",position and length,4,2,219,150,3.9208468649235906,1.7679140137667606,2.1529328511568298,0.061
+all 181 pieces of a 124 type,games,8,"3, 4, 7, 9","next segment's length, finished",position and length,4,0,485,211,0.4561690640038992,0.4289516794870416,0.02721738451685763,0.365
+all 181 pieces of a 124 type,games,9,"2, 5, 6, 8, 11","next segment's length, finished",position and length,3,2,250,155,0.06882118266846105,0.8022997718409957,-0.7334785891725346,0.913
+all 181 pieces of a 124 type,games,10,"5, 6, 8","next segment's length, finished",position and length,2,1,202,133,3.1094171830482957,0.9992940681536059,2.11012311489469,0.046
+all 181 pieces of a 124 type,games,11,"1, 4","next segment's length, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,12,"3, 9, 10, 28","next segment's length, finished",position and length,3,1,207,127,1.5567659782472354,0.7778720257249893,0.7788939525222461,0.125
+all 181 pieces of a 124 type,games,13,"4, 7, 14, 16, 20","next segment's length, finished",position and length,3,2,130,95,0.02951621989307946,1.28586329321882,-1.2563470733257407,0.981
+all 181 pieces of a 124 type,games,14,"10, 13, 17, 28","next segment's length, finished",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,15,"10, 13, 15, 16","next segment's length, finished",position and length,3,1,111,90,1.6783811240559368,1.3508762033923165,0.32750492066362014,0.295
+all 181 pieces of a 124 type,games,16,"12, 19, 30","next segment's length, finished",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,17,"6, 8, 33","next segment's length, finished",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,18,"21, 23, 31, 33","next segment's length, finished",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,19,"1, 3, 12, 30","next segment's length, finished",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,20,"20, 42","next segment's length, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,21,"13, 18","next segment's length, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,22,"18, 27","next segment's length, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,25,"15, 16, 32","next segment's length, finished",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,26,"31, 38","next segment's length, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,27,"15, 26","next segment's length, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,28,"19, 36","next segment's length, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,30,"17, 25","next segment's length, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,1,"1, 2, 6, 8, 11","next segment's length, last",position,4,1,1563,305,0.2210914757414471,0.23528579429134586,-0.014194318549898754,0.441
+all 181 pieces of a 124 type,games,2,"1, 2","next segment's length, last",position,2,0,1836,307,0.027585371394396964,0.08748784438993312,-0.05990247299553615,0.608
+all 181 pieces of a 124 type,games,3,"1, 3","next segment's length, last",position,2,0,1377,312,0.0019114009303674263,0.07285311646332873,-0.0709417155329613,0.877
+all 181 pieces of a 124 type,games,4,"1, 3, 4","next segment's length, last",position,3,0,1267,308,0.10517071712758681,0.308628847230011,-0.20345813010242417,0.775
+all 181 pieces of a 124 type,games,5,"1, 4, 8, 23","next segment's length, last",position,4,0,814,270,1.118315311818451,0.462607062542864,0.655708249275587,0.06
+all 181 pieces of a 124 type,games,6,"1, 2, 11, 21","next segment's length, last",position,4,0,1036,302,0.7930257911093694,0.26941810667042426,0.5236076844389451,0.037
+all 181 pieces of a 124 type,games,7,"5, 6, 11, 12, 19, 21","next segment's length, last",position,5,1,787,287,0.22228786714762963,0.5999722338023405,-0.377684366654711,0.832
+all 181 pieces of a 124 type,games,8,"3, 4, 7, 9","next segment's length, last",position,4,0,766,258,0.590188681444399,0.43626654462472475,0.15392213681967418,0.264
+all 181 pieces of a 124 type,games,9,"2, 5, 6, 8, 11","next segment's length, last",position,4,1,1125,301,0.2639653768199348,0.29062601420465595,-0.026660637384721096,0.449
+all 181 pieces of a 124 type,games,10,"5, 6, 8","next segment's length, last",position,3,0,797,279,0.0009079511347842883,0.2502148253400915,-0.2493068742053072,0.997
+all 181 pieces of a 124 type,games,11,"1, 4","next segment's length, last",position,2,0,573,229,0.1750053543794229,0.21554858875022886,-0.040543234370805946,0.363
+all 181 pieces of a 124 type,games,12,"3, 9, 10, 28","next segment's length, last",position,4,0,522,237,0.3068953929890179,0.5795513844497928,-0.27265599146077496,0.657
+all 181 pieces of a 124 type,games,13,"4, 7, 14, 16, 20","next segment's length, last",position,3,2,270,166,1.0323926253249927,0.7959022399864232,0.23649038533856953,0.28
+all 181 pieces of a 124 type,games,14,"10, 13, 17, 28","next segment's length, last",position,3,1,216,146,1.1050271090451789,1.080200936204727,0.024826172840452035,0.363
+all 181 pieces of a 124 type,games,15,"10, 13, 15, 16","next segment's length, last",position,4,0,184,134,0.6543819648279641,2.006025551520687,-1.3516435866927228,0.811
+all 181 pieces of a 124 type,games,16,"12, 19, 30","next segment's length, last",position,3,0,207,141,2.0663380398011273,1.2172273485112188,0.8491106912899085,0.186
+all 181 pieces of a 124 type,games,17,"6, 8, 33","next segment's length, last",position,2,1,150,109,4.091919968075953,0.6722601838767792,3.419659784199173,0.018
+all 181 pieces of a 124 type,games,18,"21, 23, 31, 33","next segment's length, last",position,4,0,169,121,3.4664568430868035,1.734315793311776,1.7321410497750274,0.108
+all 181 pieces of a 124 type,games,19,"1, 3, 12, 30","next segment's length, last",position,2,2,168,129,1.6661440977757198,0.7670515645788267,0.8990925331968932,0.14
+all 181 pieces of a 124 type,games,20,"20, 42","next segment's length, last",position,2,0,93,81,4.272090240743311,1.257602442666194,3.0144877980771168,0.067
+all 181 pieces of a 124 type,games,21,"13, 18","next segment's length, last",position,2,0,78,67,0.09813559903412727,1.3376886946936373,-1.23955309565951,0.804
+all 181 pieces of a 124 type,games,22,"18, 27","next segment's length, last",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,25,"15, 16, 32","next segment's length, last",position,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,26,"31, 38","next segment's length, last",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,27,"15, 26","next segment's length, last",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,28,"19, 36","next segment's length, last",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,30,"17, 25","next segment's length, last",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,1,"1, 2, 6, 8, 11","next segment's length, last",position and length,4,1,1443,301,0.2769034490880432,0.7568597679182939,-0.4799563188302507,0.961
+all 181 pieces of a 124 type,games,2,"1, 2","next segment's length, last",position and length,2,0,1265,287,1.1558696297609528,0.05590932633637698,1.0999603034245757,0.001
+all 181 pieces of a 124 type,games,3,"1, 3","next segment's length, last",position and length,2,0,870,259,0.2586235238260096,0.08415801858324534,0.17446550524276427,0.082
+all 181 pieces of a 124 type,games,4,"1, 3, 4","next segment's length, last",position and length,3,0,1026,302,0.17771138614747595,0.25505317155814433,-0.07734178541066836,0.567
+all 181 pieces of a 124 type,games,5,"1, 4, 8, 23","next segment's length, last",position and length,3,1,741,257,0.6719059843367879,0.3288331336050876,0.34307285073170035,0.135
+all 181 pieces of a 124 type,games,6,"1, 2, 11, 21","next segment's length, last",position and length,3,1,934,294,0.6258325990962499,0.1841272515696301,0.4417053475266198,0.029
+all 181 pieces of a 124 type,games,7,"5, 6, 11, 12, 19, 21","next segment's length, last",position and length,5,1,720,280,0.21074440566300387,0.5110869720052216,-0.3003425663422177,0.804
+all 181 pieces of a 124 type,games,8,"3, 4, 7, 9","next segment's length, last",position and length,4,0,565,221,0.880961159494313,0.7533140112696463,0.12764714822466666,0.317
+all 181 pieces of a 124 type,games,9,"2, 5, 6, 8, 11","next segment's length, last",position and length,4,1,1073,299,0.4035812947387805,0.3385165250517429,0.06506476968703764,0.317
+all 181 pieces of a 124 type,games,10,"5, 6, 8","next segment's length, last",position and length,3,0,566,259,0.11258160321001831,0.30213666557902213,-0.18955506236900382,0.681
+all 181 pieces of a 124 type,games,11,"1, 4","next segment's length, last",position and length,2,0,235,133,1.271339751433843,0.4452142894915247,0.8261254619423182,0.083
+all 181 pieces of a 124 type,games,12,"3, 9, 10, 28","next segment's length, last",position and length,4,0,446,209,1.2310824473148525,0.9982118900758166,0.23287055723903594,0.305
+all 181 pieces of a 124 type,games,13,"4, 7, 14, 16, 20","next segment's length, last",position and length,3,2,215,139,1.2652627673329038,0.9973509454021395,0.26791182193076424,0.294
+all 181 pieces of a 124 type,games,14,"10, 13, 17, 28","next segment's length, last",position and length,3,1,103,82,5.801309937565653,4.099346111518466,1.701963826047187,0.211
+all 181 pieces of a 124 type,games,15,"10, 13, 15, 16","next segment's length, last",position and length,3,1,117,89,0.93451992451277,1.9087358894692,-0.97421596495643,0.634
+all 181 pieces of a 124 type,games,16,"12, 19, 30","next segment's length, last",position and length,3,0,141,97,4.430043590905673,2.3962571601400464,2.033786430765627,0.156
+all 181 pieces of a 124 type,games,17,"6, 8, 33","next segment's length, last",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,18,"21, 23, 31, 33","next segment's length, last",position and length,2,2,86,71,4.810938940902744,1.0641909277586399,3.746748013144105,0.038
+all 181 pieces of a 124 type,games,19,"1, 3, 12, 30","next segment's length, last",position and length,2,2,83,66,0.03547944922153367,1.2799792278636526,-1.244499778642119,0.858
+all 181 pieces of a 124 type,games,20,"20, 42","next segment's length, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,21,"13, 18","next segment's length, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,22,"18, 27","next segment's length, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,25,"15, 16, 32","next segment's length, last",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,26,"31, 38","next segment's length, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,27,"15, 26","next segment's length, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,28,"19, 36","next segment's length, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,30,"17, 25","next segment's length, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,1,"1, 2, 6, 8, 11","next segment's shape, finished",position,4,1,856,258,4.685254899898938,1.5451846594861032,3.140070240412835,0.001
+all 181 pieces of a 124 type,games,2,"1, 2","next segment's shape, finished",position,2,0,1020,267,0.27853681038542133,0.28798494794851637,-0.009448137563095038,0.441
+all 181 pieces of a 124 type,games,3,"1, 3","next segment's shape, finished",position,2,0,708,260,0.18565082208941153,0.2914400433506372,-0.10578922126122572,0.598
+all 181 pieces of a 124 type,games,4,"1, 3, 4","next segment's shape, finished",position,3,0,896,282,0.5343909492669385,0.4493669663366098,0.08502398293032876,0.322
+all 181 pieces of a 124 type,games,5,"1, 4, 8, 23","next segment's shape, finished",position,3,1,444,221,0.7563830012909278,0.4467143401598651,0.30966866113106273,0.144
+all 181 pieces of a 124 type,games,6,"1, 2, 11, 21","next segment's shape, finished",position,2,2,291,184,0.604536051324911,0.3428830162205244,0.26165303510438653,0.16
+all 181 pieces of a 124 type,games,7,"5, 6, 11, 12, 19, 21","next segment's shape, finished",position,4,2,281,183,3.1928419924250995,1.7469292819293054,1.445912710495794,0.115
+all 181 pieces of a 124 type,games,8,"3, 4, 7, 9","next segment's shape, finished",position,4,0,668,251,0.43283851339656065,0.43689687283813944,-0.004058359441578771,0.404
+all 181 pieces of a 124 type,games,9,"2, 5, 6, 8, 11","next segment's shape, finished",position,3,2,311,189,0.5778114722039152,0.7290459521126329,-0.15123447990871772,0.479
+all 181 pieces of a 124 type,games,10,"5, 6, 8","next segment's shape, finished",position,2,1,404,208,1.6145674009864441,1.2138223415243465,0.40074505946209765,0.266
+all 181 pieces of a 124 type,games,11,"1, 4","next segment's shape, finished",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,12,"3, 9, 10, 28","next segment's shape, finished",position,4,0,300,164,5.040479263133224,1.1549384167151218,3.885540846418102,0.004
+all 181 pieces of a 124 type,games,13,"4, 7, 14, 16, 20","next segment's shape, finished",position,3,2,156,115,0.5219518434935733,1.4196011071692252,-0.897649263675652,0.849
+all 181 pieces of a 124 type,games,14,"10, 13, 17, 28","next segment's shape, finished",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,15,"10, 13, 15, 16","next segment's shape, finished",position,4,0,165,121,1.4960717693076164,1.813216714194526,-0.3171449448869095,0.541
+all 181 pieces of a 124 type,games,16,"12, 19, 30","next segment's shape, finished",position,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,17,"6, 8, 33","next segment's shape, finished",position,2,1,78,58,0.33262810937920717,1.1566016034385425,-0.8239734940593352,0.769
+all 181 pieces of a 124 type,games,18,"21, 23, 31, 33","next segment's shape, finished",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,19,"1, 3, 12, 30","next segment's shape, finished",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,20,"20, 42","next segment's shape, finished",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,21,"13, 18","next segment's shape, finished",position,2,0,46,45,1.2356429569138183,2.15642805434118,-0.9207850974273617,0.584
+all 181 pieces of a 124 type,games,22,"18, 27","next segment's shape, finished",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,25,"15, 16, 32","next segment's shape, finished",position,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,26,"31, 38","next segment's shape, finished",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,27,"15, 26","next segment's shape, finished",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,28,"19, 36","next segment's shape, finished",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,30,"17, 25","next segment's shape, finished",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,1,"1, 2, 6, 8, 11","next segment's shape, finished",position and length,4,1,769,252,4.403566705030293,2.919205505045203,1.4843611999850903,0.022
+all 181 pieces of a 124 type,games,2,"1, 2","next segment's shape, finished",position and length,2,0,476,176,0.7813708087000104,0.14009335999962325,0.6412774487003872,0.002
+all 181 pieces of a 124 type,games,3,"1, 3","next segment's shape, finished",position and length,2,0,239,147,0.1517507613793767,0.37657919487082064,-0.2248284334914439,0.758
+all 181 pieces of a 124 type,games,4,"1, 3, 4","next segment's shape, finished",position and length,3,0,799,275,0.2926915071910896,0.4858595888155419,-0.19316808162445231,0.756
+all 181 pieces of a 124 type,games,5,"1, 4, 8, 23","next segment's shape, finished",position and length,3,1,371,196,0.6685656531771111,0.48231348335310625,0.1862521698240049,0.235
+all 181 pieces of a 124 type,games,6,"1, 2, 11, 21","next segment's shape, finished",position and length,2,2,189,129,0.37558827848387377,0.45059080252883255,-0.07500252404495879,0.423
+all 181 pieces of a 124 type,games,7,"5, 6, 11, 12, 19, 21","next segment's shape, finished",position and length,4,2,219,150,2.896462661296262,1.5321557788171432,1.3643068824791187,0.076
+all 181 pieces of a 124 type,games,8,"3, 4, 7, 9","next segment's shape, finished",position and length,4,0,485,211,0.6081949547088628,0.5559074700289024,0.052287484679960305,0.346
+all 181 pieces of a 124 type,games,9,"2, 5, 6, 8, 11","next segment's shape, finished",position and length,3,2,250,155,0.7215956395397849,0.816186916749846,-0.09459127721006111,0.449
+all 181 pieces of a 124 type,games,10,"5, 6, 8","next segment's shape, finished",position and length,2,1,202,133,1.8953094091403333,0.6796020853414534,1.21570732379888,0.061
+all 181 pieces of a 124 type,games,11,"1, 4","next segment's shape, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,12,"3, 9, 10, 28","next segment's shape, finished",position and length,3,1,207,127,4.357463383177896,0.704136128222546,3.6533272549553493,0.002
+all 181 pieces of a 124 type,games,13,"4, 7, 14, 16, 20","next segment's shape, finished",position and length,3,2,130,95,0.25918816108626563,1.656728093654916,-1.3975399325686504,0.992
+all 181 pieces of a 124 type,games,14,"10, 13, 17, 28","next segment's shape, finished",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,15,"10, 13, 15, 16","next segment's shape, finished",position and length,3,1,111,90,3.6482026158376923,2.2530041320093392,1.395198483828353,0.186
+all 181 pieces of a 124 type,games,16,"12, 19, 30","next segment's shape, finished",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,17,"6, 8, 33","next segment's shape, finished",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,18,"21, 23, 31, 33","next segment's shape, finished",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,19,"1, 3, 12, 30","next segment's shape, finished",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,20,"20, 42","next segment's shape, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,21,"13, 18","next segment's shape, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,22,"18, 27","next segment's shape, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,25,"15, 16, 32","next segment's shape, finished",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,26,"31, 38","next segment's shape, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,27,"15, 26","next segment's shape, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,28,"19, 36","next segment's shape, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,30,"17, 25","next segment's shape, finished",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,1,"1, 2, 6, 8, 11","next segment's shape, last",position,4,1,1563,305,1.4404584145109811,0.212571942900427,1.2278864716105542,0.001
+all 181 pieces of a 124 type,games,2,"1, 2","next segment's shape, last",position,2,0,1836,307,1.0061202524058954,0.060715172605167775,0.9454050798007276,0.001
+all 181 pieces of a 124 type,games,3,"1, 3","next segment's shape, last",position,2,0,1377,312,1.1320750513051259,0.0854385392649213,1.0466365120402046,0.001
+all 181 pieces of a 124 type,games,4,"1, 3, 4","next segment's shape, last",position,3,0,1267,308,1.0725085225864461,0.2687438838772061,0.8037646387092401,0.002
+all 181 pieces of a 124 type,games,5,"1, 4, 8, 23","next segment's shape, last",position,4,0,814,270,0.6115138152509969,0.38153874772798174,0.22997506752301514,0.152
+all 181 pieces of a 124 type,games,6,"1, 2, 11, 21","next segment's shape, last",position,4,0,1036,302,2.509779009440738,0.2996261449114554,2.2101528645292823,0.001
+all 181 pieces of a 124 type,games,7,"5, 6, 11, 12, 19, 21","next segment's shape, last",position,5,1,787,287,5.048655658147416,0.6127824771826034,4.435873180964813,0.001
+all 181 pieces of a 124 type,games,8,"3, 4, 7, 9","next segment's shape, last",position,4,0,766,258,0.7120501972946669,0.40525124852668887,0.30679894876797803,0.115
+all 181 pieces of a 124 type,games,9,"2, 5, 6, 8, 11","next segment's shape, last",position,4,1,1125,301,0.8646584416286407,0.28600094418237043,0.5786574974462703,0.018
+all 181 pieces of a 124 type,games,10,"5, 6, 8","next segment's shape, last",position,3,0,797,279,0.5914742050015409,0.2745235002629243,0.3169507047386166,0.103
+all 181 pieces of a 124 type,games,11,"1, 4","next segment's shape, last",position,2,0,573,229,0.3811016225608421,0.202542901660269,0.17855872090057312,0.129
+all 181 pieces of a 124 type,games,12,"3, 9, 10, 28","next segment's shape, last",position,4,0,522,237,2.2274398819134955,0.6151812788142439,1.6122586030992516,0.01
+all 181 pieces of a 124 type,games,13,"4, 7, 14, 16, 20","next segment's shape, last",position,3,2,270,166,0.6008930148327707,0.7453045405446901,-0.14441152571191943,0.47
+all 181 pieces of a 124 type,games,14,"10, 13, 17, 28","next segment's shape, last",position,3,1,216,146,1.8690775922132752,0.9006662850400612,0.968411307173214,0.088
+all 181 pieces of a 124 type,games,15,"10, 13, 15, 16","next segment's shape, last",position,4,0,184,134,1.360099359186795,1.6841507103970543,-0.32405135121025935,0.579
+all 181 pieces of a 124 type,games,16,"12, 19, 30","next segment's shape, last",position,3,0,207,141,0.5398186430384921,1.0234803392842569,-0.48366169624576466,0.689
+all 181 pieces of a 124 type,games,17,"6, 8, 33","next segment's shape, last",position,2,1,150,109,1.0618449479075975,0.6998732879919528,0.3619716599156447,0.198
+all 181 pieces of a 124 type,games,18,"21, 23, 31, 33","next segment's shape, last",position,4,0,169,121,1.7828673814235696,1.7837803581238494,-0.0009129767002798161,0.384
+all 181 pieces of a 124 type,games,19,"1, 3, 12, 30","next segment's shape, last",position,2,2,168,129,2.9495202889650574,0.7561046103113281,2.1934156786537296,0.034
+all 181 pieces of a 124 type,games,20,"20, 42","next segment's shape, last",position,2,0,93,81,1.3497783153501808,1.0205312514875486,0.32924706386263225,0.248
+all 181 pieces of a 124 type,games,21,"13, 18","next segment's shape, last",position,2,0,78,67,0.6810407110034555,1.3364047599687823,-0.6553640489653267,0.608
+all 181 pieces of a 124 type,games,22,"18, 27","next segment's shape, last",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,25,"15, 16, 32","next segment's shape, last",position,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,26,"31, 38","next segment's shape, last",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,27,"15, 26","next segment's shape, last",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,28,"19, 36","next segment's shape, last",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,30,"17, 25","next segment's shape, last",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,1,"1, 2, 6, 8, 11","next segment's shape, last",position and length,4,1,1443,301,1.3049617414262027,0.7533495120537945,0.5516122293724082,0.027
+all 181 pieces of a 124 type,games,2,"1, 2","next segment's shape, last",position and length,2,0,1265,287,0.18750081074105918,0.1972630264070022,-0.009762215665943012,0.428
+all 181 pieces of a 124 type,games,3,"1, 3","next segment's shape, last",position and length,2,0,870,259,0.9059830761765197,0.603325174019515,0.30265790215700467,0.158
+all 181 pieces of a 124 type,games,4,"1, 3, 4","next segment's shape, last",position and length,3,0,1026,302,0.524619653094549,0.4287434603003011,0.09587619279424796,0.275
+all 181 pieces of a 124 type,games,5,"1, 4, 8, 23","next segment's shape, last",position and length,3,1,741,257,0.6585541017657071,0.4806636552849252,0.17789044648078184,0.232
+all 181 pieces of a 124 type,games,6,"1, 2, 11, 21","next segment's shape, last",position and length,3,1,934,294,2.142758406449763,0.33248542392044383,1.810272982529319,0.001
+all 181 pieces of a 124 type,games,7,"5, 6, 11, 12, 19, 21","next segment's shape, last",position and length,5,1,720,280,5.340909685665373,0.6229462046514613,4.717963481013912,0.001
+all 181 pieces of a 124 type,games,8,"3, 4, 7, 9","next segment's shape, last",position and length,4,0,565,221,0.8732121989126429,0.5630901088427919,0.31012209006985103,0.122
+all 181 pieces of a 124 type,games,9,"2, 5, 6, 8, 11","next segment's shape, last",position and length,4,1,1073,299,0.8570533113201995,0.2553194881601216,0.6017338231600778,0.005
+all 181 pieces of a 124 type,games,10,"5, 6, 8","next segment's shape, last",position and length,3,0,566,259,0.721947904221143,0.620035975730864,0.10191192849027894,0.329
+all 181 pieces of a 124 type,games,11,"1, 4","next segment's shape, last",position and length,2,0,235,133,1.7970252593692004,0.47501132681725156,1.3220139325519489,0.03
+all 181 pieces of a 124 type,games,12,"3, 9, 10, 28","next segment's shape, last",position and length,4,0,446,209,2.333949278083003,1.9288550778078493,0.4050942002751537,0.276
+all 181 pieces of a 124 type,games,13,"4, 7, 14, 16, 20","next segment's shape, last",position and length,3,2,215,139,0.6445866353444907,0.958106812628434,-0.3135201772839434,0.589
+all 181 pieces of a 124 type,games,14,"10, 13, 17, 28","next segment's shape, last",position and length,3,1,103,82,4.630974815670164,1.7858950935764308,2.845079722093733,0.047
+all 181 pieces of a 124 type,games,15,"10, 13, 15, 16","next segment's shape, last",position and length,3,1,117,89,1.117893779575807,1.876032535667753,-0.7581387560919459,0.631
+all 181 pieces of a 124 type,games,16,"12, 19, 30","next segment's shape, last",position and length,3,0,141,97,0.41788833499168954,1.554439770541833,-1.1365514355501434,0.882
+all 181 pieces of a 124 type,games,17,"6, 8, 33","next segment's shape, last",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,18,"21, 23, 31, 33","next segment's shape, last",position and length,2,2,86,71,0.8548746599235324,1.1172494280600844,-0.26237476813655203,0.437
+all 181 pieces of a 124 type,games,19,"1, 3, 12, 30","next segment's shape, last",position and length,2,2,83,66,3.0748364946876716,1.0905735413562851,1.9842629533313865,0.043
+all 181 pieces of a 124 type,games,20,"20, 42","next segment's shape, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,21,"13, 18","next segment's shape, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,22,"18, 27","next segment's shape, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,25,"15, 16, 32","next segment's shape, last",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,26,"31, 38","next segment's shape, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,27,"15, 26","next segment's shape, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,28,"19, 36","next segment's shape, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,30,"17, 25","next segment's shape, last",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,1,"1, 2, 6, 8, 11",position,nothing,5,0,2441,316,3.3971595168848734,0.7781066154127083,2.6190529014721653,0.001
+all 181 pieces of a 124 type,games,2,"1, 2",position,nothing,2,0,2856,315,0.6234742975235075,0.32764842329457583,0.29582587422893164,0.116
+all 181 pieces of a 124 type,games,3,"1, 3",position,nothing,2,0,2085,320,0.27828101530393834,0.29510843044262713,-0.016827415138688823,0.445
+all 181 pieces of a 124 type,games,4,"1, 3, 4",position,nothing,3,0,2163,321,1.0940797282099846,0.34325499761845485,0.7508247305915298,0.001
+all 181 pieces of a 124 type,games,5,"1, 4, 8, 23",position,nothing,4,0,1265,295,0.5159675033459488,0.6778076406729681,-0.16184013732701927,0.664
+all 181 pieces of a 124 type,games,6,"1, 2, 11, 21",position,nothing,4,0,1347,311,1.1667312589656365,0.7074959162589013,0.45923534270673516,0.078
+all 181 pieces of a 124 type,games,7,"5, 6, 11, 12, 19, 21",position,nothing,6,0,1101,308,1.766304817642983,1.141822853791913,0.6244819638510699,0.055
+all 181 pieces of a 124 type,games,8,"3, 4, 7, 9",position,nothing,4,0,1434,296,0.21255507640535187,0.6905120209743356,-0.47795694456898374,0.981
+all 181 pieces of a 124 type,games,9,"2, 5, 6, 8, 11",position,nothing,5,0,1463,307,0.5651596965519534,0.852987063891292,-0.2878273673393385,0.847
+all 181 pieces of a 124 type,games,10,"5, 6, 8",position,nothing,3,0,1214,300,1.6352970695260982,0.554723916826831,1.0805731526992672,0.003
+all 181 pieces of a 124 type,games,11,"1, 4",position,nothing,2,0,1002,270,0.18914746247862269,0.4517498625092132,-0.2626024000305905,0.776
+all 181 pieces of a 124 type,games,12,"3, 9, 10, 28",position,nothing,4,0,822,270,0.49738598525002065,0.8840106228134751,-0.38662463756345444,0.87
+all 181 pieces of a 124 type,games,13,"4, 7, 14, 16, 20",position,nothing,5,0,474,227,0.3874999762052189,1.380281199188445,-0.992781222983226,0.994
+all 181 pieces of a 124 type,games,14,"10, 13, 17, 28",position,nothing,4,0,414,210,0.8391111586823041,1.2794402400717049,-0.44032908138940086,0.778
+all 181 pieces of a 124 type,games,15,"10, 13, 15, 16",position,nothing,4,0,349,195,0.9526918288038977,1.1906688295796821,-0.23797700077578446,0.626
+all 181 pieces of a 124 type,games,16,"12, 19, 30",position,nothing,3,0,288,180,1.336529052204638,1.0610330748335806,0.2754959773710574,0.263
+all 181 pieces of a 124 type,games,17,"6, 8, 33",position,nothing,3,0,262,149,1.3636499496372134,1.1542616635472676,0.20938828608994595,0.306
+all 181 pieces of a 124 type,games,18,"21, 23, 31, 33",position,nothing,4,0,226,152,1.8285837659327564,1.8341744120805668,-0.005590646147810366,0.44
+all 181 pieces of a 124 type,games,19,"1, 3, 12, 30",position,nothing,4,0,291,187,0.7043339664600357,1.611109247427632,-0.9067752809675964,0.946
+all 181 pieces of a 124 type,games,20,"20, 42",position,nothing,2,0,129,101,0.6668573477681794,1.0357653465690608,-0.3689079988008813,0.611
+all 181 pieces of a 124 type,games,21,"13, 18",position,nothing,2,0,129,104,0.16835784593165481,0.9348248026139576,-0.7664669566823028,0.951
+all 181 pieces of a 124 type,games,22,"18, 27",position,nothing,2,0,65,61,1.3185170638038035,1.564027439702641,-0.24551037589883756,0.497
+all 181 pieces of a 124 type,games,25,"15, 16, 32",position,nothing,3,0,116,98,0.6480310496707498,1.9400858467071218,-1.292054797036372,0.956
+all 181 pieces of a 124 type,games,26,"31, 38",position,nothing,2,0,50,47,2.1511017838405033,2.105439976760618,0.04566180707988553,0.384
+all 181 pieces of a 124 type,games,27,"15, 26",position,nothing,2,0,73,64,0.6839862454835921,1.6651756019276893,-0.9811893564440972,0.794
+all 181 pieces of a 124 type,games,28,"19, 36",position,nothing,2,0,79,64,3.0726096873530007,1.494041190869239,1.5785684964837616,0.118
+all 181 pieces of a 124 type,games,30,"17, 25",position,nothing,2,0,82,74,1.1585751255172805,1.4423616996986037,-0.28378657418132325,0.494
+all 181 pieces of a 124 type,games,1,"1, 2, 6, 8, 11","route, TE",position,0,5,0,0,,,,
+all 181 pieces of a 124 type,games,2,"1, 2","route, TE",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,3,"1, 3","route, TE",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,4,"1, 3, 4","route, TE",position,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,5,"1, 4, 8, 23","route, TE",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,6,"1, 2, 11, 21","route, TE",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,7,"5, 6, 11, 12, 19, 21","route, TE",position,0,6,0,0,,,,
+all 181 pieces of a 124 type,games,8,"3, 4, 7, 9","route, TE",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,9,"2, 5, 6, 8, 11","route, TE",position,0,5,0,0,,,,
+all 181 pieces of a 124 type,games,10,"5, 6, 8","route, TE",position,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,11,"1, 4","route, TE",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,12,"3, 9, 10, 28","route, TE",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,13,"4, 7, 14, 16, 20","route, TE",position,0,5,0,0,,,,
+all 181 pieces of a 124 type,games,14,"10, 13, 17, 28","route, TE",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,15,"10, 13, 15, 16","route, TE",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,16,"12, 19, 30","route, TE",position,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,17,"6, 8, 33","route, TE",position,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,18,"21, 23, 31, 33","route, TE",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,19,"1, 3, 12, 30","route, TE",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,20,"20, 42","route, TE",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,21,"13, 18","route, TE",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,22,"18, 27","route, TE",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,25,"15, 16, 32","route, TE",position,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,26,"31, 38","route, TE",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,27,"15, 26","route, TE",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,28,"19, 36","route, TE",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,30,"17, 25","route, TE",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,1,"1, 2, 6, 8, 11","route, TE",position and length,0,5,0,0,,,,
+all 181 pieces of a 124 type,games,2,"1, 2","route, TE",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,3,"1, 3","route, TE",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,4,"1, 3, 4","route, TE",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,5,"1, 4, 8, 23","route, TE",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,6,"1, 2, 11, 21","route, TE",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,7,"5, 6, 11, 12, 19, 21","route, TE",position and length,0,6,0,0,,,,
+all 181 pieces of a 124 type,games,8,"3, 4, 7, 9","route, TE",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,9,"2, 5, 6, 8, 11","route, TE",position and length,0,5,0,0,,,,
+all 181 pieces of a 124 type,games,10,"5, 6, 8","route, TE",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,11,"1, 4","route, TE",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,12,"3, 9, 10, 28","route, TE",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,13,"4, 7, 14, 16, 20","route, TE",position and length,0,5,0,0,,,,
+all 181 pieces of a 124 type,games,14,"10, 13, 17, 28","route, TE",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,15,"10, 13, 15, 16","route, TE",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,16,"12, 19, 30","route, TE",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,17,"6, 8, 33","route, TE",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,18,"21, 23, 31, 33","route, TE",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,19,"1, 3, 12, 30","route, TE",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,20,"20, 42","route, TE",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,21,"13, 18","route, TE",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,22,"18, 27","route, TE",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,25,"15, 16, 32","route, TE",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,26,"31, 38","route, TE",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,27,"15, 26","route, TE",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,28,"19, 36","route, TE",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,30,"17, 25","route, TE",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,1,"1, 2, 6, 8, 11","route, WR",position,3,2,208,64,2.1903515975930876,1.0643224705886725,1.1260291270044152,0.022
+all 181 pieces of a 124 type,games,2,"1, 2","route, WR",position,2,0,324,63,1.0184422240574809,0.33702576307592585,0.681416460981555,0.01
+all 181 pieces of a 124 type,games,3,"1, 3","route, WR",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,4,"1, 3, 4","route, WR",position,3,0,178,58,2.1774606331587565,1.308384900048723,0.8690757331100333,0.061
+all 181 pieces of a 124 type,games,5,"1, 4, 8, 23","route, WR",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,6,"1, 2, 11, 21","route, WR",position,2,2,50,36,5.897919927358752,2.1223189790929915,3.775600948265761,0.006
+all 181 pieces of a 124 type,games,7,"5, 6, 11, 12, 19, 21","route, WR",position,0,6,0,0,,,,
+all 181 pieces of a 124 type,games,8,"3, 4, 7, 9","route, WR",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,9,"2, 5, 6, 8, 11","route, WR",position,0,5,0,0,,,,
+all 181 pieces of a 124 type,games,10,"5, 6, 8","route, WR",position,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,11,"1, 4","route, WR",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,12,"3, 9, 10, 28","route, WR",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,13,"4, 7, 14, 16, 20","route, WR",position,0,5,0,0,,,,
+all 181 pieces of a 124 type,games,14,"10, 13, 17, 28","route, WR",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,15,"10, 13, 15, 16","route, WR",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,16,"12, 19, 30","route, WR",position,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,17,"6, 8, 33","route, WR",position,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,18,"21, 23, 31, 33","route, WR",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,19,"1, 3, 12, 30","route, WR",position,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,20,"20, 42","route, WR",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,21,"13, 18","route, WR",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,22,"18, 27","route, WR",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,25,"15, 16, 32","route, WR",position,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,26,"31, 38","route, WR",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,27,"15, 26","route, WR",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,28,"19, 36","route, WR",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,30,"17, 25","route, WR",position,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,1,"1, 2, 6, 8, 11","route, WR",position and length,3,2,142,57,2.0862435784339217,2.456174933768598,-0.36993135533467636,0.633
+all 181 pieces of a 124 type,games,2,"1, 2","route, WR",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,3,"1, 3","route, WR",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,4,"1, 3, 4","route, WR",position and length,3,0,144,53,1.649453464870132,1.8630692420449262,-0.2136157771747943,0.605
+all 181 pieces of a 124 type,games,5,"1, 4, 8, 23","route, WR",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,6,"1, 2, 11, 21","route, WR",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,7,"5, 6, 11, 12, 19, 21","route, WR",position and length,0,6,0,0,,,,
+all 181 pieces of a 124 type,games,8,"3, 4, 7, 9","route, WR",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,9,"2, 5, 6, 8, 11","route, WR",position and length,0,5,0,0,,,,
+all 181 pieces of a 124 type,games,10,"5, 6, 8","route, WR",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,11,"1, 4","route, WR",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,12,"3, 9, 10, 28","route, WR",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,13,"4, 7, 14, 16, 20","route, WR",position and length,0,5,0,0,,,,
+all 181 pieces of a 124 type,games,14,"10, 13, 17, 28","route, WR",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,15,"10, 13, 15, 16","route, WR",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,16,"12, 19, 30","route, WR",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,17,"6, 8, 33","route, WR",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,18,"21, 23, 31, 33","route, WR",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,19,"1, 3, 12, 30","route, WR",position and length,0,4,0,0,,,,
+all 181 pieces of a 124 type,games,20,"20, 42","route, WR",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,21,"13, 18","route, WR",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,22,"18, 27","route, WR",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,25,"15, 16, 32","route, WR",position and length,0,3,0,0,,,,
+all 181 pieces of a 124 type,games,26,"31, 38","route, WR",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,27,"15, 26","route, WR",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,28,"19, 36","route, WR",position and length,0,2,0,0,,,,
+all 181 pieces of a 124 type,games,30,"17, 25","route, WR",position and length,0,2,0,0,,,,

@@ -1,0 +1,519 @@
+drills: 5219 development reps (5218 in the naming task)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+  drills featurised, 46s
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+  games featurised (3370 plays), 87s
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+  FS4 windows 2573, 93s
+  steps: 533016 rows x 52 dims; 8589 units
+  complete shuttle reps for the boundary part: 175
+  drill distance matrices: 1.11 GB, 2s
+  game windows 10068, copies 3314 (skipped: {'ok': 3314, 'copy_unlocated': 42, 'short': 14}); matching matrices 1.08 GB, 2s
+fold 0: 346 training players
+    f0 A-E forward 1: +D3_w5 score 0.645 (50 evals, 8s)
+    f0 A-E forward 2: +B3_w5 score 0.704 (47 evals, 14s)

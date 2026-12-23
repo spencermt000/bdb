@@ -1,0 +1,128 @@
+feature set (S1): ['B2', 'B3_w1.5', 'C2', 'C3_w1.5', 'D1'] (Part 2 pick: L1.5)
+real development plays: 17336 from 336 players
+  featurised 2000 plays, 5s
+null paths 4000; q95(n) at n = 5, 10, 20, 40, 80: [np.float64(9.82), np.float64(7.9), np.float64(7.05), np.float64(12.37), np.float64(29.5)]
+# Cutting tested against tracking noise: made-up paths
+
+## Null penalty q95(n) (95th percentile of the best-cut gain on no-cut null paths)
+
+|   log_n |     q95 |
+|--------:|--------:|
+|   2.098 |   9.824 |
+|   2.403 |   6.957 |
+|   2.572 |   6.84  |
+|   2.706 |   6.104 |
+|   2.805 |   6.953 |
+|   2.89  |   6.387 |
+|   2.97  |   6.795 |
+|   3.037 |   7.468 |
+|   3.145 |   8.475 |
+|   3.295 |   9.792 |
+|   3.445 |  10.5   |
+|   3.622 |  11.494 |
+|   3.793 |  13.718 |
+|   3.958 |  16.013 |
+|   4.105 |  17.018 |
+|   4.264 |  22.918 |
+|   4.452 |  33.431 |
+|   4.627 |  43.155 |
+|   4.819 |  54.583 |
+|   5.108 | 125.684 |
+
+Smoothed q95 at n = 5, 10, 20, 40, 80 steps: [9.82, 7.9, 7.05, 12.37, 29.5]
+
+## Held-out no-cut null paths (independent of the fit)
+
+- paths with any cut: 0.059 (expected about 0.05 for the first test; deeper tests add a little)
+- cuts per 10 yd: 0.027
+
+## Smooth paths with gradual (non-linear) changes and no true cuts
+
+| kind           |   paths |   share_with_cuts |   cuts_per_10yd |
+|:---------------|--------:|------------------:|----------------:|
+| gentle_curve   |     250 |             0     |           0     |
+| quadratic_turn |     250 |             0.024 |           0.009 |
+| sigmoid_speed  |     250 |             0     |           0     |
+| sine_turn      |     250 |             0.484 |           0.189 |
+
+## Made-up plays with known cuts
+
+- within ±0.5 yd: recall 0.284, precision 0.449 (3020 true cuts, 1919 found)
+- within ±1.0 yd: recall 0.427, precision 0.685 (3020 true cuts, 1919 found)
+
+Recall (±1 yd) by size of the turn-rate jump (rad/s) and acceleration jump (yd/s²):
+
+| turn_jump     |   (-0.01, 0.05] |   (0.05, 1.0] |   (1.0, 2.0] |   (2.0, 4.0] |   (4.0, 8.0] |
+|:--------------|----------------:|--------------:|-------------:|-------------:|-------------:|
+| (-0.01, 0.05] |          nan    |          0.02 |         0.13 |         0.3  |         0.53 |
+| (0.05, 0.5]   |            0.13 |          0    |         0.18 |         0.29 |         0.48 |
+| (0.5, 1.0]    |            0.19 |          0.25 |         0.29 |         0.45 |         0.6  |
+| (1.0, 2.0]    |            0.52 |          0.49 |         0.47 |         0.63 |         0.61 |
+| (2.0, 5.0]    |            0.82 |          0.68 |         0.66 |         0.68 |         0.71 |
+
+Recall (±1 yd) by kind of change at the join:
+
+| kind   |   count |   mean |
+|:-------|--------:|-------:|
+| acc    |     995 |  0.272 |
+| both   |    1040 |  0.556 |
+| turn   |     985 |  0.447 |
+
+feature set (S1): ['B2', 'B3_w1.5', 'C2', 'C3_w1.5', 'D1'] (Part 2 pick: L1.5)
+real development plays: 17336 from 336 players
+  featurised 2000 plays, 12s
+  featurised 4000 plays, 22s
+  featurised 6000 plays, 31s
+  featurised 8000 plays, 40s
+  featurised 10000 plays, 51s
+  featurised 12000 plays, 62s
+  featurised 14000 plays, 71s
+  featurised 16000 plays, 80s
+# Cutting real development plays (noise-tested cuts; no preset rate)
+
+Features: ['B2', 'B3_w1.5', 'C2', 'C3_w1.5', 'D1']. Noise: AR(2) fitted to still-span wander, phi = (1.010, -0.208), SD 0.0351 yd x 1, positions rounded to 0.01 yd.
+
+## Cuts per 10 yd: **1.39** over 17311 plays; share of segments at the minimum length (2 steps = 1 yd): **0.042**; mean segment 5.22 yd
+
+| g    |   plays |      yd |   cuts_per_10yd |   share_min_len |   mean_seg_yd |
+|:-----|--------:|--------:|----------------:|----------------:|--------------:|
+| DB   |    3907 | 82676.5 |           1.29  |           0.036 |         5.656 |
+| DL   |    3289 | 57085   |           1.786 |           0.036 |         4.196 |
+| EDGE |    1080 | 20605.5 |           1.672 |           0.026 |         4.521 |
+| LB   |     120 |  2324.5 |           1.454 |           0.05  |         5.075 |
+| OL   |    3933 | 50647   |           2.059 |           0.057 |         3.446 |
+| TE   |    1295 | 30646   |           1.142 |           0.042 |         6.369 |
+| WR   |    3687 | 98720.5 |           0.925 |           0.046 |         7.666 |
+
+## How often cuts come back when noise is re-added (1999 plays x 20 replicates; a cut comes back if a replicate has a cut within ±0.5 yd)
+
+|       |   recurrence |
+|:------|-------------:|
+| count |     5491     |
+| mean  |        0.655 |
+| std   |        0.237 |
+| min   |        0     |
+| 10%   |        0.3   |
+| 25%   |        0.5   |
+| 50%   |        0.7   |
+| 75%   |        0.85  |
+| 90%   |        0.95  |
+| max   |        1     |
+
+- share of cuts recurring in ≥ 80% of replicates: 0.372; ≥ 50%: 0.763; < 20%: 0.033
+- cuts per 10 yd on these plays: original 1.38, re-noised replicates 1.73 (re-noising adds noise on top of the recorded noise)
+
+Recurrence by group:
+
+| g    |   count |   mean |   median |
+|:-----|--------:|-------:|---------:|
+| DB   |    1247 |  0.655 |     0.7  |
+| DL   |    1081 |  0.692 |     0.7  |
+| EDGE |     397 |  0.648 |     0.65 |
+| LB   |      56 |  0.676 |     0.7  |
+| OL   |    1166 |  0.658 |     0.7  |
+| TE   |     436 |  0.623 |     0.65 |
+| WR   |    1108 |  0.632 |     0.65 |
+
+## 20 random plays with their cuts: plays.png
+

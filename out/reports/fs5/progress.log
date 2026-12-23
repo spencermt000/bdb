@@ -1,0 +1,16 @@
+fold 0: 346 training players
+    f0 A-E forward 1: +D3_w5 score 0.645 (50 evals, 8s)
+    f0 A-E forward 2: +B3_w5 score 0.704 (47 evals, 14s)
+{
+ "forward_step_1_s": 7.341580867767334,
+ "evals_in_step": 50,
+ "per_eval_s_by_size": {
+  "1": 0.14683161735534667,
+  "5": 0.18986177444458008,
+  "10": 0.2469191551208496,
+  "20": 0.3529837131500244,
+  "27": 0.5319769382476807
+ },
+ "fold_agreement_s": 10.853166818618774,
+ "projected_total_h": 1.1085415810015466
+}

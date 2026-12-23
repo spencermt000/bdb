@@ -1,0 +1,47 @@
+# Phase 1 movement language (phase1_spec.md). Values marked "†" are spec starting guesses to tune on pilot data.
+paths:
+  raw: /Users/spencerthompson/Desktop/Projects/01.core/BigDataBowl/raw          # read-only
+  v3_data: /Users/spencerthompson/Desktop/Projects/01.core/bdb-27-passing/codebase_v2/out/v3/data   # read-only, regression only
+  out: out                                                                      # relative to this file
+
+groups:                      # spec §3: V3's six (nfl_position) + LB
+  WR: [WR]
+  DB: [CB, SS, FS, DB]
+  TE: [TE]
+  OL: [T, G, C]
+  DL: [DT, DE, NT]
+  EDGE: [OLB]
+  LB: [ILB, MLB]
+
+units:                       # V3 / v1 unit rules, ported unchanged (p1/units.py)
+  seasons: [2023, 2024, 2025]
+  season_types: [REG, POST]
+  dt: 0.1
+  pre_snap_keep: 10
+  pre_snap_min: 9
+  post_snap_min: 15
+  per_player_rule: {WR: route_ran, DB: coverage_assignment_at_snap}   # other groups: play charted
+  glitch: {s_max: 12.0, a_max: 20.0, step_max: 1.5, dis_step_max: 0.5, from_k: -9}
+
+combine:
+  # Combine dis is ~2.2x too small (measured 2026-12-21), so the dis_step glitch rule is not applied to drills.
+  glitch_rules: [s, a, step]
+  min_frames: 10
+
+splits:                      # spec §3
+  seed: 20261221
+  test_share: 0.15           # †
+  test_min_per_group: 4      # †
+  dev_only_groups: [LB]      # user 2026-12-21: LB has 3 players; all in development, none in test
+  n_folds: 5
+
+preprocess:                  # spec §4; p1.preprocess.DEFAULTS mirrors these
+  smoothing: S1              # user 2026-12-21 (post hoc, see LOG.md); Savitzky-Golay on x / y
+  sg_window: 5
+  sg_order: 2
+  v_move: 0.5                # yd/s †
+  still_min_frames: 5        # †
+  acc_flag: 12.0             # yd/s^2 †
+  L: 1.0                     # yd / rad †
+  step_yd: 0.5               # †
+  complete_shuttle_span: 6.0 # yd (user 2026-12-21); pilot + acceptance test 1

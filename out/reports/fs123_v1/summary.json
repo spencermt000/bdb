@@ -1,0 +1,32 @@
+{
+ "fs1_dropped_columns": [
+  "A7",
+  "B1_w1.5",
+  "D2",
+  "E_acc_sd_w1.5",
+  "E_alat_sd_w1.5",
+  "E_alat_sd_w3",
+  "E_jerk",
+  "E_turnacc",
+  "F3_w5"
+ ],
+ "fs1_dropped_candidates": [
+  "A7",
+  "D2",
+  "E_jerk",
+  "E_turnacc"
+ ],
+ "fs1_flagged": [
+  "D1"
+ ],
+ "fs2_flagged": [
+  "A7",
+  "B1_w1.5",
+  "B1_w3",
+  "C7",
+  "E_alat_sd_w1.5",
+  "E_acc_sd_w1.5",
+  "E_jerk",
+  "E_turnacc"
+ ]
+}

@@ -1,0 +1,78 @@
+feature set (S1): ['B2', 'B3_w1.5', 'C2', 'C3_w1.5', 'D1'] (Part 2 pick: L1.5)
+real development plays: 17336 from 336 players
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+  featurised 2000 plays, 5s
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+null paths 4000; q95(n) at n = 5, 10, 20, 40, 80: [np.float64(9.82), np.float64(7.9), np.float64(7.05), np.float64(12.37), np.float64(29.5)]
+# Cutting tested against tracking noise: made-up paths
+
+## Null penalty q95(n) (95th percentile of the best-cut gain on no-cut null paths)
+
+|   log_n |     q95 |
+|--------:|--------:|
+|   2.098 |   9.824 |
+|   2.403 |   6.957 |
+|   2.572 |   6.84  |
+|   2.706 |   6.104 |
+|   2.805 |   6.953 |
+|   2.89  |   6.387 |
+|   2.97  |   6.795 |
+|   3.037 |   7.468 |
+|   3.145 |   8.475 |
+|   3.295 |   9.792 |
+|   3.445 |  10.5   |
+|   3.622 |  11.494 |
+|   3.793 |  13.718 |
+|   3.958 |  16.013 |
+|   4.105 |  17.018 |
+|   4.264 |  22.918 |
+|   4.452 |  33.431 |
+|   4.627 |  43.155 |
+|   4.819 |  54.583 |
+|   5.108 | 125.684 |
+
+Smoothed q95 at n = 5, 10, 20, 40, 80 steps: [9.82, 7.9, 7.05, 12.37, 29.5]
+
+## Held-out no-cut null paths (independent of the fit)
+
+- paths with any cut: 0.059 (expected about 0.05 for the first test; deeper tests add a little)
+- cuts per 10 yd: 0.027
+
+## Smooth paths with gradual (non-linear) changes and no true cuts
+
+| kind           |   paths |   share_with_cuts |   cuts_per_10yd |
+|:---------------|--------:|------------------:|----------------:|
+| gentle_curve   |     250 |             0     |           0     |
+| quadratic_turn |     250 |             0.024 |           0.009 |
+| sigmoid_speed  |     250 |             0     |           0     |
+| sine_turn      |     250 |             0.484 |           0.189 |
+
+## Made-up plays with known cuts
+
+- within ±0.5 yd: recall 0.284, precision 0.449 (3020 true cuts, 1919 found)
+- within ±1.0 yd: recall 0.427, precision 0.685 (3020 true cuts, 1919 found)
+
+Recall (±1 yd) by size of the turn-rate jump (rad/s) and acceleration jump (yd/s²):
+
+| turn_jump     |   (-0.01, 0.05] |   (0.05, 1.0] |   (1.0, 2.0] |   (2.0, 4.0] |   (4.0, 8.0] |
+|:--------------|----------------:|--------------:|-------------:|-------------:|-------------:|
+| (-0.01, 0.05] |          nan    |          0.02 |         0.13 |         0.3  |         0.53 |
+| (0.05, 0.5]   |            0.13 |          0    |         0.18 |         0.29 |         0.48 |
+| (0.5, 1.0]    |            0.19 |          0.25 |         0.29 |         0.45 |         0.6  |
+| (1.0, 2.0]    |            0.52 |          0.49 |         0.47 |         0.63 |         0.61 |
+| (2.0, 5.0]    |            0.82 |          0.68 |         0.66 |         0.68 |         0.71 |
+
+Recall (±1 yd) by kind of change at the join:
+
+| kind   |   count |   mean |
+|:-------|--------:|-------:|
+| acc    |     995 |  0.272 |
+| both   |    1040 |  0.556 |
+| turn   |     985 |  0.447 |
+

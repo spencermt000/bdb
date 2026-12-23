@@ -1,0 +1,76 @@
+feature set (S1): ['B2', 'B3_w1.5', 'C2', 'C3_w1.5', 'D1'] (Part 2 pick: L1.5)
+real development plays: 17336 from 336 players
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+  featurised 2000 plays, 12s
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+  featurised 4000 plays, 21s
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+  featurised 6000 plays, 31s
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+  featurised 8000 plays, 40s
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+  featurised 10000 plays, 52s
+  featurised 12000 plays, 62s
+  featurised 14000 plays, 71s
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+  featurised 16000 plays, 80s
+# Cutting real development plays (noise-tested cuts; no preset rate)
+
+Features: ['B2', 'B3_w1.5', 'C2', 'C3_w1.5', 'D1']. Noise: AR(2) fitted to still-span wander, phi = (1.010, -0.208), SD 0.0351 yd x 2, positions rounded to 0.01 yd.
+
+## Cuts per 10 yd: **1.11** over 17311 plays; share of segments at the minimum length (2 steps = 1 yd): **0.021**; mean segment 6.13 yd
+
+| g    |   plays |      yd |   cuts_per_10yd |   share_min_len |   mean_seg_yd |
+|:-----|--------:|--------:|----------------:|----------------:|--------------:|
+| DB   |    3907 | 82676.5 |           1.019 |           0.017 |         6.679 |
+| DL   |    3289 | 57085   |           1.412 |           0.019 |         4.976 |
+| EDGE |    1080 | 20605.5 |           1.328 |           0.013 |         5.353 |
+| LB   |     120 |  2324.5 |           1.183 |           0.013 |         5.885 |
+| OL   |    3933 | 50647   |           1.567 |           0.032 |         4.149 |
+| TE   |    1295 | 30646   |           0.924 |           0.018 |         7.397 |
+| WR   |    3687 | 98720.5 |           0.78  |           0.021 |         8.629 |
+
+## How often cuts come back when noise is re-added (1999 plays x 20 replicates; a cut comes back if a replicate has a cut within ±0.5 yd)
+
+|       |   recurrence |
+|:------|-------------:|
+| count |     4356     |
+| mean  |        0.418 |
+| std   |        0.198 |
+| min   |        0     |
+| 10%   |        0.15  |
+| 25%   |        0.25  |
+| 50%   |        0.4   |
+| 75%   |        0.55  |
+| 90%   |        0.7   |
+| max   |        1     |
+
+- share of cuts recurring in ≥ 80% of replicates: 0.042; ≥ 50%: 0.381; < 20%: 0.116
+- cuts per 10 yd on these plays: original 1.10, re-noised replicates 1.55 (re-noising adds noise on top of the recorded noise)
+
+Recurrence by group:
+
+| g    |   count |   mean |   median |
+|:-----|--------:|-------:|---------:|
+| DB   |     986 |  0.421 |     0.4  |
+| DL   |     865 |  0.461 |     0.45 |
+| EDGE |     312 |  0.449 |     0.45 |
+| LB   |      45 |  0.428 |     0.4  |
+| OL   |     878 |  0.414 |     0.4  |
+| TE   |     343 |  0.373 |     0.35 |
+| WR   |     927 |  0.387 |     0.4  |
+
+## 20 random plays with their cuts: plays.png
+

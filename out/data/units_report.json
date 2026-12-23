@@ -1,0 +1,89 @@
+{
+ "games": {
+  "WR": {
+   "population": 36706,
+   "tracked": 36634,
+   "no_snap": 11,
+   "pre_lt9": 218,
+   "kept": 36221
+  },
+  "DB": {
+   "population": 41433,
+   "tracked": 41433,
+   "no_snap": 18,
+   "pre_lt9": 1,
+   "gap_in_window": 1,
+   "kept": 41360
+  },
+  "TE": {
+   "population": 8586,
+   "tracked": 8337,
+   "no_snap": 2,
+   "pre_lt9": 45,
+   "kept": 8257
+  },
+  "OL": {
+   "population": 45081,
+   "tracked": 45081,
+   "no_snap": 18,
+   "pre_lt9": 210,
+   "kept": 44843
+  },
+  "DL": {
+   "population": 19931,
+   "tracked": 19931,
+   "no_snap": 8,
+   "pre_lt9": 80,
+   "gap_in_window": 1,
+   "kept": 19836
+  },
+  "EDGE": {
+   "population": 10642,
+   "tracked": 10642,
+   "pre_lt9": 35,
+   "no_snap": 1,
+   "kept": 10602
+  },
+  "LB": {
+   "population": 185,
+   "tracked": 185,
+   "kept": 185
+  },
+  "glitch": {
+   "by_rule": {
+    "s": 6,
+    "a": 43,
+    "step": 263,
+    "dis_step": 8
+   },
+   "by_group": {
+    "WR": 184,
+    "DB": 53,
+    "TE": 33,
+    "OL": 10,
+    "DL": 6,
+    "EDGE": 4
+   }
+  }
+ },
+ "drills": {
+  "reps_raw": 6310,
+  "dropped": {
+   "nan": 0,
+   "gap": 0,
+   "short": 0,
+   "glitch": 0
+  },
+  "glitch_by_rule": {
+   "s": 0,
+   "a": 0,
+   "step": 0
+  },
+  "glitch_by_drill": {},
+  "reps_excluded_position": {
+   "FB": 15,
+   "RB": 12
+  },
+  "reps_kept": 6283
+ }
+}

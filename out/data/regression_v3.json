@@ -1,0 +1,21 @@
+{
+ "units_v3": 161119,
+ "units_p1_six_groups": 161119,
+ "only_p1": 0,
+ "only_v3": 0,
+ "mismatch_snap_fi": 0,
+ "mismatch_n": 0,
+ "mismatch_pos_group": 0,
+ "frames_v3": 12197155,
+ "frames_p1": 12197155,
+ "frame_mismatch_unit_id": 0,
+ "frame_mismatch_k": 0,
+ "frame_mismatch_x": 0,
+ "frame_mismatch_y": 0,
+ "frame_mismatch_s": 0,
+ "frame_mismatch_dis": 0,
+ "frame_mismatch_o": 0,
+ "frame_mismatch_dir": 0,
+ "frame_mismatch_I2": 0,
+ "pass": true
+}

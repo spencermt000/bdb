@@ -1,0 +1,21 @@
+fold,option,full_shuttle_pass,shuttle_ok,worst_corr_gap,worst_cell,corr_ok,chosen
+0,R1,0.9861111111111112,True,0.1537455552777206,"('drill', 'noise0.03', 'turn')",False,False
+0,R2,0.9722222222222222,False,0.36505246098010047,"('drill', 'noise0.03', 'turn')",False,False
+0,S1,0.9861111111111112,True,0.0224022056759432,"('drill', 'noise0.03', 'turn')",False,False
+0,S2,0.9930555555555556,True,0.06632248535465168,"('drill', 'warp1.2', 'turn')",False,False
+1,R1,0.984375,True,0.1572412227641824,"('drill', 'noise0.03', 'turn')",False,False
+1,R2,0.96875,False,0.3705166891141094,"('drill', 'noise0.03', 'turn')",False,False
+1,S1,0.9921875,True,0.016997136726877082,"('drill', 'noise0.03', 'turn')",True,True
+1,S2,1.0,True,0.06666350344195582,"('drill', 'warp1.2', 'turn')",False,False
+2,R1,0.9862068965517241,True,0.14844447202233535,"('game', 'noise0.03', 'turn')",False,False
+2,R2,0.9724137931034482,False,0.3601826604196955,"('game', 'noise0.03', 'turn')",False,False
+2,S1,0.9862068965517241,True,0.01650477586264487,"('drill', 'noise0.03', 'dlogv')",True,True
+2,S2,0.993103448275862,True,0.0682656565551043,"('drill', 'warp1.2', 'turn')",False,False
+3,R1,1.0,True,0.15089139820261732,"('game', 'noise0.03', 'turn')",False,False
+3,R2,0.9703703703703703,False,0.36298961763200177,"('game', 'noise0.03', 'turn')",False,False
+3,S1,0.9851851851851852,True,0.016608836209697442,"('drill', 'noise0.03', 'dlogv')",True,True
+3,S2,0.9925925925925926,True,0.06527462625375458,"('drill', 'warp1.2', 'turn')",False,False
+4,R1,0.9864864864864865,True,0.15038636990147114,"('drill', 'noise0.03', 'turn')",False,False
+4,R2,0.972972972972973,False,0.36718892795730673,"('drill', 'noise0.03', 'turn')",False,False
+4,S1,0.9932432432432432,True,0.02001842482979288,"('drill', 'noise0.03', 'turn')",False,False
+4,S2,0.9932432432432432,True,0.06981521265754287,"('drill', 'warp1.2', 'turn')",False,False

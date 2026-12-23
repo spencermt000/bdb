@@ -1,0 +1,7 @@
+kind,group,columns
+game,1,A1 A3_w1.5 A3_w3 A3_w5
+game,2,A2 A4_w1.5 A4_w3 A4_w5 A5_w1.5 A5_w3 A5_w5 A6_w1.5
+game,3,B4_w3 B4_w5
+game,4,C3_w3 C3_w5
+game,5,F4_w1.5 F4_w3 F4_w5
+game,6,F5_w1.5 F5_w3 F5_w5

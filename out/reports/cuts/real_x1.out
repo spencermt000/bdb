@@ -1,0 +1,88 @@
+feature set (S1): ['B2', 'B3_w1.5', 'C2', 'C3_w1.5', 'D1'] (Part 2 pick: L1.5)
+real development plays: 17336 from 336 players
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+  featurised 2000 plays, 12s
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+  featurised 4000 plays, 22s
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+  featurised 6000 plays, 31s
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+  featurised 8000 plays, 40s
+  featurised 10000 plays, 51s
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+  featurised 12000 plays, 62s
+  featurised 14000 plays, 71s
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+/Users/spencerthompson/Desktop/bdb/p1/features.py:136: RuntimeWarning: invalid value encountered in divide
+  out["D2"] = np.abs(dpsi) / np.sqrt(dpsi ** 2 + dlogv ** 2)
+  featurised 16000 plays, 80s
+# Cutting real development plays (noise-tested cuts; no preset rate)
+
+Features: ['B2', 'B3_w1.5', 'C2', 'C3_w1.5', 'D1']. Noise: AR(2) fitted to still-span wander, phi = (1.010, -0.208), SD 0.0351 yd x 1, positions rounded to 0.01 yd.
+
+## Cuts per 10 yd: **1.39** over 17311 plays; share of segments at the minimum length (2 steps = 1 yd): **0.042**; mean segment 5.22 yd
+
+| g    |   plays |      yd |   cuts_per_10yd |   share_min_len |   mean_seg_yd |
+|:-----|--------:|--------:|----------------:|----------------:|--------------:|
+| DB   |    3907 | 82676.5 |           1.29  |           0.036 |         5.656 |
+| DL   |    3289 | 57085   |           1.786 |           0.036 |         4.196 |
+| EDGE |    1080 | 20605.5 |           1.672 |           0.026 |         4.521 |
+| LB   |     120 |  2324.5 |           1.454 |           0.05  |         5.075 |
+| OL   |    3933 | 50647   |           2.059 |           0.057 |         3.446 |
+| TE   |    1295 | 30646   |           1.142 |           0.042 |         6.369 |
+| WR   |    3687 | 98720.5 |           0.925 |           0.046 |         7.666 |
+
+## How often cuts come back when noise is re-added (1999 plays x 20 replicates; a cut comes back if a replicate has a cut within ±0.5 yd)
+
+|       |   recurrence |
+|:------|-------------:|
+| count |     5491     |
+| mean  |        0.655 |
+| std   |        0.237 |
+| min   |        0     |
+| 10%   |        0.3   |
+| 25%   |        0.5   |
+| 50%   |        0.7   |
+| 75%   |        0.85  |
+| 90%   |        0.95  |
+| max   |        1     |
+
+- share of cuts recurring in ≥ 80% of replicates: 0.372; ≥ 50%: 0.763; < 20%: 0.033
+- cuts per 10 yd on these plays: original 1.38, re-noised replicates 1.73 (re-noising adds noise on top of the recorded noise)
+
+Recurrence by group:
+
+| g    |   count |   mean |   median |
+|:-----|--------:|-------:|---------:|
+| DB   |    1247 |  0.655 |     0.7  |
+| DL   |    1081 |  0.692 |     0.7  |
+| EDGE |     397 |  0.648 |     0.65 |
+| LB   |      56 |  0.676 |     0.7  |
+| OL   |    1166 |  0.658 |     0.7  |
+| TE   |     436 |  0.623 |     0.65 |
+| WR   |    1108 |  0.632 |     0.65 |
+
+## 20 random plays with their cuts: plays.png
+

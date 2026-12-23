@@ -1,0 +1,182 @@
+time none_gauss: 31s, {'scen': 'none_gauss', 'data': 0, 'n': 19987, 'trees': 20, 'tree_any_pass_rate': 0.0, 'tree_kept_rate': 0.0, 'mean_tree_leaves': 1.0, 'consensus_leaves': 1, 'consensus_ari': 1.0, 'true_types': 1, 'possible_types': 0, 'mean_holdup': nan, 'hdb_clusters': 0, 'hdb_noise': 1.0, 'hdb_ari_nonnoise': nan, 'hdb_vs_consensus_ari': nan, 'secs': 31.327924966812134}
+time clear4: 63s, {'scen': 'clear4', 'data': 0, 'n': 19733, 'trees': 20, 'tree_any_pass_rate': 1.0, 'tree_kept_rate': 1.0, 'mean_tree_leaves': 12.4, 'consensus_leaves': 5, 'consensus_ari': 0.7864509576217641, 'true_types': 4, 'possible_types': 31, 'mean_holdup': 0.31625115420129274, 'hdb_clusters': 2, 'hdb_noise': 0.943, 'hdb_ari_nonnoise': 0.3726044303575561, 'hdb_vs_consensus_ari': 0.3007618566851954, 'secs': 63.33742904663086}
+time none_gauss: 21s, {'scen': 'none_gauss', 'data': 0, 'n': 19987, 'trees': 20, 'tree_any_pass_rate': 0.0, 'tree_kept_rate': 0.0, 'mean_tree_leaves': 1.0, 'consensus_leaves': 1, 'consensus_ari': 1.0, 'true_types': 1, 'possible_types': 0, 'mean_holdup': nan, 'hdb_clusters': 0, 'hdb_noise': 1.0, 'hdb_ari_nonnoise': nan, 'hdb_vs_consensus_ari': nan, 'secs': 21.252254962921143}
+time clear4: 36s, {'scen': 'clear4', 'data': 0, 'n': 19733, 'trees': 20, 'tree_any_pass_rate': 0.95, 'tree_kept_rate': 0.95, 'mean_tree_leaves': 3.85, 'consensus_leaves': 4, 'consensus_ari': 0.8412707460454176, 'true_types': 4, 'possible_types': 0, 'mean_holdup': 0.7313019390581718, 'hdb_clusters': 2, 'hdb_noise': 0.943, 'hdb_ari_nonnoise': 0.3726044303575561, 'hdb_vs_consensus_ari': 0.35908550244189985, 'secs': 36.2454891204834}
+[1/145] none_gauss #2: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (32s; 34s total)
+[2/145] none_gauss #1: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (33s; 35s total)
+[3/145] none_gauss #0: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (38s; 39s total)
+[4/145] none_gauss #3: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (43s; 77s total)
+[5/145] none_gauss #4: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (46s; 81s total)
+[6/145] none_gauss #5: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (46s; 85s total)
+[7/145] none_gauss #6: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (43s; 120s total)
+[8/145] none_gauss #7: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (52s; 132s total)
+[9/145] none_gauss #8: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (51s; 136s total)
+[10/145] none_gauss #9: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (56s; 176s total)
+[11/145] none_gauss #10: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (57s; 189s total)
+[12/145] none_gauss #11: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (60s; 196s total)
+[13/145] none_gauss #12: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (55s; 231s total)
+[14/145] none_gauss #13: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (47s; 236s total)
+[15/145] none_gauss #14: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (54s; 250s total)
+[16/145] none_gauss #16: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (42s; 278s total)
+[17/145] none_gauss #15: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (49s; 280s total)
+[18/145] none_gauss #17: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (54s; 304s total)
+[19/145] none_gauss #19: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (50s; 330s total)
+[20/145] none_gauss #18: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (56s; 334s total)
+[21/145] none_skew #0: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (39s; 343s total)
+[22/145] none_skew #1: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (18s; 348s total)
+[23/145] none_skew #2: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (18s; 351s total)
+[24/145] none_skew #3: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (19s; 362s total)
+[25/145] none_skew #4: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (17s; 366s total)
+[26/145] none_skew #5: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (19s; 371s total)
+[27/145] none_skew #6: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (21s; 383s total)
+[28/145] none_skew #7: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (20s; 386s total)
+[29/145] none_skew #8: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (21s; 391s total)
+[30/145] none_skew #9: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (19s; 402s total)
+[31/145] none_skew #10: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (19s; 405s total)
+[32/145] none_skew #11: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (17s; 409s total)
+[33/145] none_skew #12: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (18s; 420s total)
+[34/145] none_skew #13: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (21s; 425s total)
+[35/145] none_skew #14: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (18s; 427s total)
+[36/145] none_skew #15: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (19s; 439s total)
+[37/145] none_skew #16: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (21s; 446s total)
+[38/145] none_skew #17: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (21s; 448s total)
+[39/145] none_skew #18: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (21s; 460s total)
+[40/145] mirror_only #0: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (18s; 466s total)
+[41/145] none_skew #19: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (20s; 466s total)
+[42/145] mirror_only #1: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (20s; 480s total)
+[43/145] mirror_only #2: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (17s; 482s total)
+[44/145] mirror_only #3: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (17s; 484s total)
+[45/145] mirror_only #4: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (18s; 498s total)
+[46/145] mirror_only #5: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (17s; 499s total)
+[47/145] mirror_only #6: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (17s; 501s total)
+[48/145] mirror_only #9: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (15s; 516s total)
+[49/145] mirror_only #7: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (18s; 516s total)
+[50/145] mirror_only #8: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (19s; 519s total)
+[51/145] mirror_only #10: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (19s; 535s total)
+[52/145] mirror_only #11: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (20s; 536s total)
+[53/145] mirror_only #12: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (18s; 536s total)
+[54/145] mirror_only #13: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (18s; 553s total)
+[55/145] mirror_only #15: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (17s; 554s total)
+[56/145] mirror_only #14: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (19s; 554s total)
+[57/145] mirror_only #17: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (15s; 568s total)
+[58/145] mirror_only #16: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (17s; 570s total)
+[59/145] mirror_only #18: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (17s; 572s total)
+[60/145] styles_1 #0: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (13s; 582s total)
+[61/145] styles_1 #1: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (12s; 584s total)
+[62/145] mirror_only #19: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (19s; 587s total)
+[63/145] styles_1 #4: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (14s; 601s total)
+[64/145] styles_1 #3: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (18s; 602s total)
+[65/145] styles_1 #2: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (20s; 602s total)
+[66/145] styles_1 #7: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (12s; 614s total)
+[67/145] styles_1 #5: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (15s; 617s total)
+[68/145] styles_1 #6: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (16s; 618s total)
+[69/145] styles_1 #9: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (15s; 632s total)
+[70/145] styles_1 #10: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (14s; 632s total)
+[71/145] styles_1 #8: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (19s; 633s total)
+[72/145] styles_1 #12: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (14s; 646s total)
+[73/145] styles_1 #11: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (17s; 649s total)
+[74/145] styles_1 #13: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (16s; 650s total)
+[75/145] styles_1 #14: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (14s; 660s total)
+[76/145] styles_1 #16: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (15s; 664s total)
+[77/145] styles_1 #15: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (16s; 666s total)
+[78/145] styles_1 #17: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (13s; 673s total)
+[79/145] styles_1 #18: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (16s; 680s total)
+[80/145] styles_1 #19: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (18s; 684s total)
+[81/145] styles_2 #0: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 2 (12s; 686s total)
+[82/145] styles_2 #1: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 2 (11s; 691s total)
+[83/145] styles_2 #2: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 2 (11s; 694s total)
+[84/145] styles_2 #3: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 2 (14s; 699s total)
+[85/145] styles_2 #5: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 2 (11s; 705s total)
+[86/145] styles_2 #4: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 2 (15s; 706s total)
+[87/145] styles_2 #6: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 4 (14s; 714s total)
+[88/145] styles_2 #7: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 2 (10s; 715s total)
+[89/145] styles_2 #8: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 0 (10s; 716s total)
+[90/145] styles_2 #9: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 3 (8s; 722s total)
+[91/145] styles_2 #11: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 2 (7s; 723s total)
+[92/145] styles_2 #10: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 3 (12s; 727s total)
+[93/145] styles_2 #13: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 3 (10s; 733s total)
+[94/145] styles_2 #12: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 2 (13s; 735s total)
+[95/145] styles_2 #14: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 5 (12s; 739s total)
+[96/145] styles_2 #15: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 3 (10s; 743s total)
+[97/145] styles_2 #16: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 2 (12s; 747s total)
+[98/145] styles_2 #17: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 2 (10s; 750s total)
+[99/145] styles_2 #18: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 3 (13s; 756s total)
+[100/145] styles_2 #19: tree pass rate 0.00, consensus leaves 1 (true 1), ARI 1.00, possible 0, HDBSCAN 2 (11s; 758s total)
+[101/145] clear4 #0: tree pass rate 1.00, consensus leaves 4 (true 4), ARI 0.87, possible 0, HDBSCAN 2 (28s; 778s total)
+[102/145] clear4 #2: tree pass rate 1.00, consensus leaves 4 (true 4), ARI 0.92, possible 0, HDBSCAN 4 (26s; 784s total)
+[103/145] clear4 #1: tree pass rate 1.00, consensus leaves 5 (true 4), ARI 0.86, possible 0, HDBSCAN 2 (32s; 788s total)
+[104/145] clear4 #3: tree pass rate 1.00, consensus leaves 4 (true 4), ARI 0.88, possible 0, HDBSCAN 3 (29s; 807s total)
+[105/145] overlap_1 #0: tree pass rate 0.00, consensus leaves 1 (true 2), ARI 0.00, possible 0, HDBSCAN 0 (21s; 809s total)
+[106/145] clear4 #4: tree pass rate 1.00, consensus leaves 5 (true 4), ARI 0.87, possible 0, HDBSCAN 2 (26s; 810s total)
+[107/145] overlap_1 #2: tree pass rate 0.00, consensus leaves 1 (true 2), ARI 0.00, possible 0, HDBSCAN 0 (18s; 828s total)
+[108/145] overlap_1 #1: tree pass rate 0.00, consensus leaves 1 (true 2), ARI 0.00, possible 0, HDBSCAN 0 (21s; 828s total)
+[109/145] overlap_1 #3: tree pass rate 0.00, consensus leaves 1 (true 2), ARI 0.00, possible 0, HDBSCAN 0 (21s; 831s total)
+[110/145] overlap_1 #4: tree pass rate 0.00, consensus leaves 1 (true 2), ARI 0.00, possible 0, HDBSCAN 0 (20s; 848s total)
+[111/145] overlap_2 #1: tree pass rate 0.00, consensus leaves 1 (true 2), ARI 0.00, possible 0, HDBSCAN 0 (18s; 849s total)
+[112/145] overlap_2 #0: tree pass rate 0.00, consensus leaves 1 (true 2), ARI 0.00, possible 0, HDBSCAN 0 (21s; 849s total)
+[113/145] overlap_2 #3: tree pass rate 0.00, consensus leaves 1 (true 2), ARI 0.00, possible 0, HDBSCAN 0 (19s; 867s total)
+[114/145] overlap_2 #4: tree pass rate 0.00, consensus leaves 1 (true 2), ARI 0.00, possible 0, HDBSCAN 0 (19s; 868s total)
+[115/145] overlap_2 #2: tree pass rate 0.00, consensus leaves 1 (true 2), ARI 0.00, possible 0, HDBSCAN 0 (20s; 868s total)
+[116/145] overlap_3 #1: tree pass rate 0.00, consensus leaves 1 (true 2), ARI 0.00, possible 0, HDBSCAN 0 (14s; 882s total)
+[117/145] overlap_3 #0: tree pass rate 0.00, consensus leaves 1 (true 2), ARI 0.00, possible 0, HDBSCAN 0 (15s; 882s total)
+[118/145] overlap_3 #2: tree pass rate 0.00, consensus leaves 1 (true 2), ARI 0.00, possible 0, HDBSCAN 0 (15s; 883s total)
+[119/145] overlap_3 #4: tree pass rate 0.00, consensus leaves 1 (true 2), ARI 0.00, possible 0, HDBSCAN 0 (11s; 893s total)
+[120/145] overlap_4 #0: tree pass rate 0.00, consensus leaves 1 (true 2), ARI 0.00, possible 0, HDBSCAN 0 (12s; 895s total)
+[121/145] overlap_3 #3: tree pass rate 0.00, consensus leaves 1 (true 2), ARI 0.00, possible 0, HDBSCAN 0 (14s; 896s total)
+[122/145] overlap_4 #1: tree pass rate 1.00, consensus leaves 2 (true 2), ARI 0.70, possible 0, HDBSCAN 0 (26s; 920s total)
+[123/145] overlap_4 #2: tree pass rate 1.00, consensus leaves 2 (true 2), ARI 0.72, possible 0, HDBSCAN 0 (26s; 921s total)
+[124/145] overlap_4 #3: tree pass rate 1.00, consensus leaves 2 (true 2), ARI 0.82, possible 0, HDBSCAN 2 (29s; 925s total)
+[125/145] overlap_4 #4: tree pass rate 0.35, consensus leaves 1 (true 2), ARI 0.00, possible 0, HDBSCAN 0 (21s; 940s total)
+[126/145] rare_0.5 #0: tree pass rate 1.00, consensus leaves 3 (true 4), ARI 0.93, possible 0, HDBSCAN 2 (22s; 943s total)
+[127/145] rare_0.5 #1: tree pass rate 1.00, consensus leaves 3 (true 4), ARI 0.94, possible 0, HDBSCAN 2 (24s; 949s total)
+[128/145] rare_0.5 #2: tree pass rate 1.00, consensus leaves 3 (true 4), ARI 0.94, possible 0, HDBSCAN 3 (23s; 963s total)
+[129/145] rare_0.5 #3: tree pass rate 1.00, consensus leaves 3 (true 4), ARI 0.93, possible 0, HDBSCAN 2 (23s; 966s total)
+[130/145] rare_0.5 #4: tree pass rate 1.00, consensus leaves 3 (true 4), ARI 0.91, possible 0, HDBSCAN 2 (22s; 971s total)
+[131/145] rare_1 #0: tree pass rate 1.00, consensus leaves 3 (true 4), ARI 0.95, possible 0, HDBSCAN 3 (22s; 986s total)
+[132/145] rare_1 #1: tree pass rate 1.00, consensus leaves 3 (true 4), ARI 0.91, possible 0, HDBSCAN 2 (24s; 991s total)
+[133/145] rare_1 #2: tree pass rate 1.00, consensus leaves 3 (true 4), ARI 0.91, possible 0, HDBSCAN 3 (24s; 995s total)
+[134/145] rare_1 #3: tree pass rate 1.00, consensus leaves 3 (true 4), ARI 0.91, possible 0, HDBSCAN 2 (23s; 1009s total)
+[135/145] rare_1 #4: tree pass rate 1.00, consensus leaves 3 (true 4), ARI 0.93, possible 0, HDBSCAN 3 (22s; 1013s total)
+[136/145] rare_2 #0: tree pass rate 1.00, consensus leaves 4 (true 4), ARI 0.92, possible 0, HDBSCAN 2 (24s; 1018s total)
+[137/145] rare_2 #1: tree pass rate 1.00, consensus leaves 3 (true 4), ARI 0.92, possible 0, HDBSCAN 2 (22s; 1031s total)
+[138/145] rare_2 #2: tree pass rate 1.00, consensus leaves 3 (true 4), ARI 0.89, possible 0, HDBSCAN 2 (22s; 1035s total)
+[139/145] rare_2 #3: tree pass rate 1.00, consensus leaves 3 (true 4), ARI 0.88, possible 0, HDBSCAN 2 (21s; 1040s total)
+[140/145] rare_2 #4: tree pass rate 1.00, consensus leaves 3 (true 4), ARI 0.86, possible 0, HDBSCAN 2 (25s; 1056s total)
+[141/145] rare_5 #0: tree pass rate 1.00, consensus leaves 3 (true 4), ARI 0.87, possible 0, HDBSCAN 3 (22s; 1057s total)
+[142/145] rare_5 #1: tree pass rate 1.00, consensus leaves 3 (true 4), ARI 0.86, possible 0, HDBSCAN 2 (22s; 1062s total)
+[143/145] rare_5 #3: tree pass rate 1.00, consensus leaves 3 (true 4), ARI 0.82, possible 0, HDBSCAN 2 (20s; 1077s total)
+[144/145] rare_5 #2: tree pass rate 1.00, consensus leaves 3 (true 4), ARI 0.84, possible 0, HDBSCAN 2 (22s; 1078s total)
+[145/145] rare_5 #4: tree pass rate 1.00, consensus leaves 3 (true 4), ARI 0.84, possible 0, HDBSCAN 2 (23s; 1084s total)
+# Made-up data: types by splitting
+
+20 dims (8 signed), 200 players in 7 groups, ~100 segments per player, plays of 7; player offsets SD 0.3 (styles: 1.0 / 2.0), play offsets SD 0.2; every segment mirrored at random. Separations in within-type Mahalanobis SD. 10 halvings x 2 = 20 trees per dataset.
+
+## Stop rules (R4): **pass**
+
+|             |   datasets |   tree_pass_rate |   se |   datasets_with_types | rate_fail   | consensus_fail   | STOP   |
+|:------------|-----------:|-----------------:|-----:|----------------------:|:------------|:-----------------|:-------|
+| none_gauss  |         20 |                0 |    0 |                     0 | False       | False            | False  |
+| none_skew   |         20 |                0 |    0 |                     0 | False       | False            | False  |
+| mirror_only |         20 |                0 |    0 |                     0 | False       | False            | False  |
+| styles_1    |         20 |                0 |    0 |                     0 | False       | False            | False  |
+| styles_2    |         20 |                0 |    0 |                     0 | False       | False            | False  |
+
+## All scenarios
+
+| scen        |   datasets |       n |   true_types |   tree_pass_rate |   consensus_leaves |   consensus_leaves_max |   consensus_ari |   possible |   holdup |   hdb_clusters |   hdb_noise |   hdb_ari |   hdb_vs_cons |   secs |
+|:------------|-----------:|--------:|-------------:|-----------------:|-------------------:|-----------------------:|----------------:|-----------:|---------:|---------------:|------------:|----------:|--------------:|-------:|
+| none_gauss  |         20 | 20013.6 |            1 |             0    |                1   |                      1 |           1     |          0 |  nan     |            0   |       1     |   nan     |       nan     | 48.156 |
+| none_skew   |         20 | 19997.7 |            1 |             0    |                1   |                      1 |           1     |          0 |  nan     |            0   |       1     |   nan     |       nan     | 20.296 |
+| mirror_only |         20 | 19973.2 |            1 |             0    |                1   |                      1 |           1     |          0 |  nan     |            0   |       1     |   nan     |       nan     | 17.681 |
+| styles_1    |         20 | 20026.6 |            1 |             0    |                1   |                      1 |           1     |          0 |  nan     |            0   |       1     |   nan     |       nan     | 15.432 |
+| styles_2    |         20 | 19986   |            1 |             0    |                1   |                      1 |           1     |          0 |  nan     |            2.4 |       0.689 |     0     |         0     | 11.332 |
+| clear4      |          5 | 19940.8 |            4 |             1    |                4.4 |                      5 |           0.88  |          0 |    0.857 |            2.6 |       0.902 |     0.57  |         0.562 | 28.281 |
+| overlap_1   |          5 | 20163.8 |            2 |             0    |                1   |                      1 |           0     |          0 |  nan     |            0   |       1     |   nan     |       nan     | 20.426 |
+| overlap_2   |          5 | 19978.8 |            2 |             0    |                1   |                      1 |           0     |          0 |  nan     |            0   |       1     |   nan     |       nan     | 19.192 |
+| overlap_3   |          5 | 19939   |            2 |             0    |                1   |                      1 |           0     |          0 |  nan     |            0   |       1     |   nan     |       nan     | 13.911 |
+| overlap_4   |          5 | 20065.6 |            2 |             0.67 |                1.6 |                      2 |           0.448 |          0 |    0.829 |            0.4 |       0.995 |     0.893 |         0.893 | 22.704 |
+| rare_0.5    |          5 | 20020.8 |            4 |             1    |                3   |                      3 |           0.928 |          0 |    1     |            2.2 |       0.928 |     0.622 |         0.622 | 22.842 |
+| rare_1      |          5 | 20097   |            4 |             1    |                3   |                      3 |           0.92  |          0 |    0.971 |            2.6 |       0.909 |     0.821 |         0.827 | 23.113 |
+| rare_2      |          5 | 20145   |            4 |             1    |                3.2 |                      4 |           0.893 |          0 |    0.939 |            2   |       0.93  |     0.639 |         0.631 | 22.9   |
+| rare_5      |          5 | 20024.8 |            4 |             1    |                3   |                      3 |           0.848 |          0 |    0.966 |            2.2 |       0.923 |     0.658 |         0.652 | 21.596 |
+

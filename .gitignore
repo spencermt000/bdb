@@ -1,0 +1,40 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# Secrets
+.env
+.env.*
+
+# Documents
+*.pdf
+*.md
+
+# Drawings made by the code
+*.png
+
+# Parquet: ignored by default, small ones kept by name
+*.parquet
+!/out/data/splits.parquet
+!/out/data/drill_reps.parquet
+!/out/reports/structure_check/per_rep.parquet
+!/out/reports/path/choose/catch_events.parquet
+!/out/reports/path/overlap/game_segments.parquet
+!/out/reports/path/step2/pilot/plays.parquet
+
+# Large CSVs (over 1 MB). Git can't filter by size, so add new ones here
+/out/reports/pilot_smoothing/v1/per_rep.csv
+/out/reports/path/choose/paths.csv
+/out/reports/path/overlap/pairs_all.csv
+
+# Large arrays. The saved type shapes (average_shapes.npz) are kept
+lists.npz
+stats_drill.npz
+stats_game.npz
+/out/data/dip_null.npz
+/out/reports/path/choose/types_without_players.npz
+/out/reports/path/overlap/half_and_start_types.npz
+/out/reports/path/step4/pilot/old_rule/average_shapes.npz

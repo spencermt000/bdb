@@ -1,0 +1,41 @@
+,check,score,position,181,124,124 minus 181,versions where the 124 is higher,saved: 124 minus 181
+games,check 1,share with the same type,all,51.5 (51.2 to 51.7),51.7 (51.4 to 51.9),+0.2 (-0.2 to +0.5),49 of 55,+0.3
+games,check 1,share with the same type,WR,51.6 (51.4 to 51.9),51.8 (51.6 to 52.0),+0.2 (-0.2 to +0.5),49 of 55,+0.3
+games,check 1,share with the same type,TE,51.3 (51.0 to 51.6),51.5 (51.3 to 51.8),+0.2 (-0.2 to +0.7),48 of 55,+0.3
+games,check 1,distance between types,all,51.7 (51.5 to 51.9),51.9 (51.7 to 52.0),+0.1 (-0.1 to +0.4),49 of 55,+0.2
+games,check 1,distance between types,WR,52.0 (51.8 to 52.2),52.2 (52.0 to 52.4),+0.1 (-0.1 to +0.4),52 of 55,+0.2
+games,check 1,distance between types,TE,51.4 (51.1 to 51.7),51.5 (51.4 to 51.7),+0.1 (-0.2 to +0.4),40 of 55,+0.2
+games,check 2,share with the same type,all,14.8 (14.3 to 15.3),15.0 (14.7 to 15.4),+0.2 (-0.4 to +1.0),38 of 55,+0.5
+games,check 2,share with the same type,WR,15.3 (14.8 to 15.8),15.6 (15.1 to 16.2),+0.4 (-0.4 to +1.2),47 of 55,+1.0
+games,check 2,share with the same type,TE,14.3 (13.7 to 14.7),14.3 (13.8 to 15.1),+0.0 (-0.6 to +1.0),27 of 55,+0.0
+games,check 2,distance between types,all,15.2 (14.7 to 15.6),15.4 (15.0 to 15.9),+0.2 (-0.3 to +1.0),40 of 55,+0.6
+games,check 2,distance between types,WR,15.6 (15.1 to 16.2),15.9 (15.3 to 16.5),+0.3 (-0.4 to +1.2),44 of 55,+0.9
+games,check 2,distance between types,TE,14.8 (14.3 to 15.2),14.9 (14.4 to 15.5),+0.1 (-0.6 to +1.0),38 of 55,+0.4
+combine,check 1,share with the same type,all,67.5 (66.8 to 69.1),69.1 (68.1 to 70.4),+1.6 (-0.2 to +3.3),54 of 55,+2.2
+combine,check 1,share with the same type,WR,67.9 (65.9 to 69.7),68.2 (65.5 to 69.9),+0.3 (-2.2 to +2.7),30 of 55,+0.2
+combine,check 1,share with the same type,TE,66.1 (64.0 to 68.2),67.9 (65.1 to 70.5),+1.8 (-1.4 to +4.8),51 of 55,+6.0
+combine,check 1,share with the same type,DB,72.1 (70.8 to 73.8),72.8 (71.1 to 75.3),+0.8 (-2.2 to +3.5),43 of 55,+2.1
+combine,check 1,share with the same type,EDGE,65.8 (64.0 to 68.4),68.4 (67.1 to 70.1),+2.6 (-0.7 to +5.9),51 of 55,+0.6
+combine,check 1,share with the same type,DL,67.0 (65.2 to 69.1),68.3 (66.7 to 70.0),+1.3 (-0.7 to +4.0),47 of 55,+1.0
+combine,check 1,share with the same type,OL,66.0 (64.6 to 67.7),69.0 (66.9 to 69.9),+3.0 (+0.5 to +4.3),55 of 55,+3.5
+combine,check 1,distance between types,all,70.3 (69.4 to 71.5),70.9 (69.9 to 72.2),+0.6 (-0.8 to +2.5),47 of 55,+1.3
+combine,check 1,distance between types,WR,68.8 (67.3 to 70.1),68.8 (66.9 to 70.5),+0.0 (-1.6 to +2.7),26 of 55,+0.2
+combine,check 1,distance between types,TE,68.0 (66.6 to 69.3),69.2 (66.0 to 71.6),+1.1 (-2.9 to +4.3),44 of 55,+4.5
+combine,check 1,distance between types,DB,75.1 (73.9 to 76.1),73.7 (72.5 to 76.5),-1.3 (-2.7 to +1.9),5 of 55,+0.1
+combine,check 1,distance between types,EDGE,68.8 (67.2 to 71.0),70.9 (69.9 to 72.2),+2.1 (-0.3 to +5.0),53 of 55,+1.1
+combine,check 1,distance between types,DL,69.0 (67.1 to 70.8),69.7 (68.7 to 70.7),+0.8 (-1.3 to +3.2),42 of 55,+0.6
+combine,check 1,distance between types,OL,71.8 (71.3 to 72.8),72.9 (71.9 to 73.5),+1.0 (+0.3 to +1.8),55 of 55,+1.5
+combine,check 2,share with the same type,all,46.5 (44.9 to 49.0),47.4 (45.5 to 50.7),+1.0 (-3.0 to +4.0),44 of 55,+2.6
+combine,check 2,share with the same type,WR,42.8 (39.4 to 45.6),43.0 (39.9 to 45.7),+0.2 (-2.7 to +3.3),28 of 55,+2.0
+combine,check 2,share with the same type,TE,37.7 (35.7 to 40.0),40.3 (33.6 to 46.7),+2.5 (-5.5 to +8.2),45 of 55,+8.5
+combine,check 2,share with the same type,DB,61.7 (58.8 to 64.0),58.0 (55.2 to 64.6),-3.7 (-7.5 to +2.5),4 of 55,-1.6
+combine,check 2,share with the same type,EDGE,38.9 (36.8 to 41.7),40.8 (37.4 to 44.6),+1.8 (-4.3 to +5.4),45 of 55,+1.1
+combine,check 2,share with the same type,DL,48.2 (44.6 to 52.7),49.5 (47.2 to 52.6),+1.2 (-3.8 to +6.1),37 of 55,+1.7
+combine,check 2,share with the same type,OL,49.3 (47.4 to 51.2),52.9 (50.2 to 56.3),+3.7 (-0.9 to +6.5),54 of 55,+4.1
+combine,check 2,distance between types,all,49.5 (47.7 to 51.6),49.9 (47.7 to 53.4),+0.5 (-2.3 to +3.4),37 of 55,+2.5
+combine,check 2,distance between types,WR,45.0 (41.7 to 48.3),44.4 (41.3 to 47.5),-0.6 (-3.9 to +3.5),18 of 55,+1.4
+combine,check 2,distance between types,TE,39.8 (37.4 to 41.9),42.0 (34.9 to 48.5),+2.2 (-6.1 to +7.7),45 of 55,+8.6
+combine,check 2,distance between types,DB,64.4 (61.0 to 67.0),60.8 (58.2 to 66.9),-3.6 (-6.7 to +2.3),4 of 55,-2.5
+combine,check 2,distance between types,EDGE,41.5 (38.9 to 44.4),43.5 (40.6 to 47.9),+2.0 (-2.9 to +5.9),46 of 55,+2.3
+combine,check 2,distance between types,DL,50.3 (46.8 to 53.8),51.2 (49.3 to 54.4),+1.0 (-2.5 to +5.4),36 of 55,+2.7
+combine,check 2,distance between types,OL,55.8 (54.3 to 57.6),57.7 (56.5 to 60.8),+1.9 (-0.8 to +4.1),53 of 55,+2.5
