@@ -40,3 +40,6 @@ stats_game.npz
 /out/reports/path/choose/types_without_players.npz
 /out/reports/path/overlap/half_and_start_types.npz
 /out/reports/path/step4/pilot/old_rule/average_shapes.npz
+
+# Working files of the shared speed types (made again by p1.speedshared)
+/out/reports/speed/types_shared/work/

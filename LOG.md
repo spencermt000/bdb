@@ -1716,3 +1716,37 @@ place. Nothing is imported from there; the V3 logic is ported into `p1/units.py`
 - **Changes while running:** the averages of same and other drills now use only drills that have both (differences unchanged). Two columns added to the misfits table after seeing the drawings: whether the acceleration is stronger than the type's average, and whether the segment ends faster than it starts.
 - **Checks:** 337 tests, 9 new. Reruns give the same tables and drawings. Earlier files in out/, p1/ and tests/ unchanged, except the text of `speedcombine_grid.py`, and `report.md` in combine/, whose Part 0 page is now `part0_grid.md`. No test players. Drawings looked at.
 - **Stopped here.** The user judges.
+
+## 2026-12-23: speed layer, one shared set of types for games and combine, step 1 (logged before the full run)
+- **User:** wants one shared base vocabulary for games and combine, and OK'd making a new set. The 121 stay saved and unchanged. Neither set is chosen until the user judges. Saved in `out/reports/speed/types_shared/`.
+- **Repo:** clean before starting, one branch (main), no remote.
+- **Step 1, settings** (chosen after a scratch look at the first frames):
+  - Sudden slowdown at the start = average smoothed acceleration over the first 3 frames of -2 yd/s^2 or lower. Counts at -3 and -4 are also shown.
+  - Check = the vendor's speed, only to compare, never as a value. Drop = the biggest fall within the first 9 frames, starting in the first 3. Ratio = the vendor's drop / ours.
+  - Known slowdowns to compare with: 5,000 random game plays and all combine reps, cut at 8 random later moments each, so smoothing has the same kind of edge. Known real = the drop with all frames is at least 60% of the drop at the edge.
+  - Real: ratio of 0.5 or more. Not real: under 0.25. In between: can't tell.
+
+### 2026-12-23: shared types, step 1 result and settings for steps 2 and 3 (logged before running)
+- **Step 1:** 45 of 5,344 reps begin with a sudden slowdown (0.84%): 11 real, 31 not real, 3 can't tell (reps 2472, 1573, 3294). 37 have a finished first segment without LB: 11 real, 23 not, 3 can't tell. The edge alone makes such a start in 0.27% (games) and 0.48% (combine) of random moments. At a rep's first frames the vendor's speed and the raw steps agree within about 0.3 yd/s in 95% of reps, so the vendor can be used to check there.
+- **User's answers (asked before running):**
+  1. The first segments of the 23 and the 3 are left out of making types, typed afterward and marked. The 11 real ones stay in.
+  2. Stop rule when one side is small: split if over 5% of the side with 10 or more players doesn't fit, or over 5% of the whole group doesn't fit. If both are small, only the whole group counts.
+  3. Hard burst = a finished segment that ends faster than it starts, is over 1.25 yd/s^2 with the 121, and has stronger acceleration (average size) than its type's average. Combine-made = over half of the type's weight in such bursts is from the combine.
+  4. Mostly from games or from the combine = over half with the weights used to make the types, raw counts next to it. Step 1 reps: over half of all the type's segments. One drill: over half of its combine segments, in types mostly from the combine. No close match = the closest 121 average is over 12.5% or 1.25 yd/s^2.
+- **Weights:** positions equal inside each side, then each side half. The 5% shares use these weights, inside a side too.
+- **Halves:** all three sets are made again on the same halves: players of games and combine together, stratified by position (the game position if he has one), step 4's seed and first 5 halvings (10 halves). LB out. Segments are scored only with the sets their player didn't help make (5 of 10). The 121's half sets use only the game segments of the half. So its numbers differ a little from types_fixed, whose halves had game players only.
+- **Noise:** the same draws as before (seed [20261223, play]), games only, 0.5x and 1x, cuts kept.
+- **Same drill, same type:** the combine check's code with each set's own types and gaps. Combine reps only, finished, one rep from each year group.
+- **Rest as in types_fixed and the combine check.** Position jumps stay in, as there.
+
+### 2026-12-23: shared types, results (`out/reports/speed/types_shared/report.md`)
+- **Types:** 121 (games only, exactly the saved ones), 205 (shared, new rule), 156 (plain 5% rule). From half the players: 116 (110 to 127), 187 (167 to 216), 142 (132 to 151). Hold 90% in games 63, 106, 87, in the combine 50, 90, 79. Under 10 players 16, 23, 9. Made from 35,502 game and 13,323 combine segments, 26 left out.
+- **Fit on players who didn't make the types** (positions equal; 121, shared, plain): games finished 97.7, 98.7, 98.3, last 87.8, 91.0, 90.3, no cuts 90.5, 94.4, 91.9. Combine finished 89.7, 98.2, 97.6, last 84.1, 92.0, 90.9, no cuts 86.4, 94.3, 92.8.
+- **Games-only types stopped at the shared set's number** (added by Claude): combine 92.9%, games 98.8%.
+- **Four worst drills,** finished, 121 to shared: Teryl Austin 2 70.2 to 97.2, short shuttle 74.6 to 97.3, three-cone 75.8 to 95.6, front start wave 76.1 to 98.0. Short shuttle's last segments 17.0 to 71.9.
+- **Games:** same type after 0.5x noise 89.5, 87.1, 87.6%, after 1x 79.6, 75.2, 76.7. Second type within 1.25x 44.6, 48.6, 47.7. Halves match 0.51, 0.51, 0.58. WR same type, same route +5.4, +6.3, +5.9 points.
+- **Same drill,** one rep from each year group, finished: same type 23.5 and 5.8% (121), 19.4 and 4.1 (shared), 21.1 and 4.4 (plain). Gap 1.34 and 2.36, 1.43 and 2.48, 1.42 and 2.48. With half-player types on players who didn't make them: 4.8, 6.0 and 5.3 times chance.
+- **Shared types:** 114 mostly from games, 91 mostly from the combine. 23 only games, 5 only combine. 18 with no close match in the 121 (14 mostly from the combine). 36 mostly from the combine and one drill. None mostly from slow-start reps.
+- **Hard bursts:** 386 in games (370 plays, 15 of the segments with a position jump), 910 in the combine. 190 of the game ones land in types that combine bursts made. 63.7% of the 386 fit the shared types.
+- **Checks:** 349 tests, 12 new. The 121 give the saved types for games and combine, and the combine check's numbers. Reruns give the same tables. No tracked earlier file changed. No test players. Drawings looked at.
+- **Stopped here.** The user judges.
