@@ -1,0 +1,15 @@
+data,types,frames,different combinations,hold half of the frames,hold 90%,"largest, % of frames",seen in one frame only
+games,path types alone,916516,181,4,11,18.488056946087138,0
+games,speed types alone,916516,155,21,78,4.669640246324123,0
+games,angle types alone,916516,49,2,10,38.6256213748587,0
+games,layer 4 types alone,916516,19,6,14,11.799466675977287,0
+games,"path, speed and angle",916516,31154,812,9303,0.8415565031052377,4640
+games,all four,916516,90281,3707,40531,0.3541673031349153,22078
+games,"all four, with direction",916516,147288,12900,84705,0.14980644091319736,35153
+combine,path types alone,349252,150,3,12,29.881575481314353,0
+combine,speed types alone,349252,146,13,74,10.06264817381146,0
+combine,angle types alone,349252,44,1,10,52.6530986221983,0
+combine,layer 4 types alone,349252,19,6,15,10.181759875390835,0
+combine,"path, speed and angle",349252,14251,214,4253,6.824871439533632,2481
+combine,all four,349252,35524,854,15337,2.5299783537388474,9546
+combine,"all four, with direction",349252,48242,1782,24697,2.448948037520186,13253

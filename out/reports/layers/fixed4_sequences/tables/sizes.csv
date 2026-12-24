@@ -1,0 +1,111 @@
+check,group,plays,players,labels,"partners, middle","shared pieces, middle",plays not scored
+start 0,games,3187,70,10,1455.0,6.0,30
+start 0,WR,1483,90,16,706.0,13.0,22
+start 0,TE,465,36,12,251.0,14.0,7
+start 0,OL,1008,103,10,397.0,11.0,15
+start 0,DL,765,75,11,274.0,13.0,7
+start 0,EDGE,323,26,14,115.0,16.0,8
+start 0,DB,1159,100,11,599.0,17.0,15
+start 1,games,3187,70,10,1455.0,6.0,30
+start 1,WR,1483,90,16,706.0,13.0,22
+start 1,TE,465,36,12,251.0,13.0,7
+start 1,OL,1008,103,10,397.0,11.0,15
+start 1,DL,765,75,11,274.0,13.0,7
+start 1,EDGE,323,26,14,115.0,16.0,8
+start 1,DB,1159,100,11,599.0,17.0,15
+start 2,games,3187,70,10,1455.0,5.0,30
+start 2,WR,1483,90,16,706.0,13.0,22
+start 2,TE,465,36,12,251.0,13.0,7
+start 2,OL,1008,103,10,397.0,11.0,15
+start 2,DL,765,75,11,274.0,13.0,7
+start 2,EDGE,323,26,14,115.0,15.0,8
+start 2,DB,1159,100,11,599.0,16.0,15
+start 3,games,3187,70,10,1455.0,5.0,30
+start 3,WR,1483,90,16,706.0,13.0,22
+start 3,TE,465,36,12,251.0,13.0,7
+start 3,OL,1008,103,10,397.0,10.0,15
+start 3,DL,765,75,11,274.0,13.0,7
+start 3,EDGE,323,26,14,115.0,15.0,8
+start 3,DB,1159,100,11,599.0,16.0,15
+start 0 against start 2,games,3187,70,10,1455.0,6.0,30
+start 0 against start 2,WR,1483,90,16,706.0,13.0,22
+start 0 against start 2,TE,465,36,12,251.0,13.0,7
+start 0 against start 2,OL,1008,103,10,397.0,11.0,15
+start 0 against start 2,DL,765,75,11,274.0,13.0,7
+start 0 against start 2,EDGE,323,26,14,115.0,15.0,8
+start 0 against start 2,DB,1159,100,11,599.0,17.0,15
+0.5x noise,games,3187,70,10,1455.0,6.0,30
+0.5x noise,WR,1483,90,16,706.0,13.0,22
+0.5x noise,TE,465,36,12,251.0,14.0,7
+0.5x noise,OL,1008,103,10,397.0,11.0,15
+0.5x noise,DL,765,75,11,274.0,13.0,7
+0.5x noise,EDGE,323,26,14,115.0,16.0,8
+0.5x noise,DB,1159,100,11,599.0,17.0,15
+ended at the throw,games,3187,70,10,1455.0,6.0,30
+length within 90%,games,3146,70,10,769.5,6.0,71
+length within 90%,WR,1460,90,16,396.0,14.0,45
+length within 90%,TE,434,36,12,129.0,14.0,38
+length within 90%,OL,955,103,10,234.0,12.0,68
+length within 90%,DL,738,75,11,155.0,13.0,34
+length within 90%,EDGE,277,26,14,63.0,17.0,54
+length within 90%,DB,1142,100,11,279.0,18.0,32
+still: largest gap,games,3187,70,10,1455.0,6.0,30
+still: largest gap,WR,1483,90,16,706.0,13.0,22
+still: largest gap,TE,465,36,12,251.0,14.0,7
+still: largest gap,OL,1008,103,10,397.0,11.0,15
+still: largest gap,DL,765,75,11,274.0,13.0,7
+still: largest gap,EDGE,323,26,14,115.0,16.0,8
+still: largest gap,DB,1159,100,11,599.0,17.0,15
+labels shuffled,games,3183,70,10,1457.0,6.0,34
+labels shuffled,WR,1464,90,16,707.0,13.0,41
+labels shuffled,TE,441,36,12,252.0,14.0,31
+labels shuffled,OL,995,103,10,399.0,11.0,28
+labels shuffled,DL,760,75,11,274.0,13.0,12
+labels shuffled,EDGE,256,26,10,116.5,16.0,75
+labels shuffled,DB,1166,100,11,599.0,17.0,8
+when: whole shared time,games,2137,69,10,1238.0,7.0,30
+when: whole shared time,WR,1482,90,16,706.0,13.0,20
+when: whole shared time,TE,465,36,12,251.0,14.0,6
+when: whole shared time,OL,1008,103,10,397.0,11.0,12
+when: whole shared time,DL,765,75,11,274.0,13.0,7
+when: whole shared time,EDGE,323,26,14,115.0,16.0,8
+when: whole shared time,DB,1159,100,11,599.0,17.0,15
+when: pieces 1 to 3,games,2137,69,10,1238.0,3.0,30
+when: pieces 1 to 3,WR,1482,90,16,706.0,3.0,20
+when: pieces 1 to 3,TE,465,36,12,251.0,3.0,6
+when: pieces 1 to 3,OL,1008,103,10,397.0,3.0,12
+when: pieces 1 to 3,DL,765,75,11,274.0,3.0,7
+when: pieces 1 to 3,EDGE,323,26,14,115.0,3.0,8
+when: pieces 1 to 3,DB,1159,100,11,599.0,3.0,15
+when: pieces 4 to 6,games,2137,69,10,1238.0,3.0,30
+when: pieces 4 to 6,WR,1482,90,16,706.0,3.0,20
+when: pieces 4 to 6,TE,465,36,12,251.0,3.0,6
+when: pieces 4 to 6,OL,1008,103,10,397.0,3.0,12
+when: pieces 4 to 6,DL,765,75,11,274.0,3.0,7
+when: pieces 4 to 6,EDGE,323,26,14,115.0,3.0,8
+when: pieces 4 to 6,DB,1159,100,11,599.0,3.0,15
+when: piece 4 on,games,2137,69,10,1238.0,4.0,30
+when: piece 4 on,WR,1482,90,16,706.0,10.0,20
+when: piece 4 on,TE,465,36,12,251.0,11.0,6
+when: piece 4 on,OL,1008,103,10,397.0,8.0,12
+when: piece 4 on,DL,765,75,11,274.0,10.0,7
+when: piece 4 on,EDGE,323,26,14,115.0,13.0,8
+when: piece 4 on,DB,1159,100,11,599.0,14.0,15
+years: both 2023-24,WR,963,58,15,467.0,13.0,542
+years: both 2023-24,TE,258,22,12,143.0,14.0,214
+years: both 2023-24,OL,689,72,10,274.0,12.0,334
+years: both 2023-24,DL,527,49,11,179.0,13.0,245
+years: both 2023-24,EDGE,166,15,9,62.0,15.0,165
+years: both 2023-24,DB,801,71,11,418.0,17.0,373
+years: both 2025,WR,519,32,16,255.0,14.0,986
+years: both 2025,TE,189,14,12,108.0,13.0,283
+years: both 2025,OL,285,31,10,133.0,10.0,738
+years: both 2025,DL,234,26,9,102.0,13.0,538
+years: both 2025,EDGE,128,11,11,48.0,17.0,203
+years: both 2025,DB,357,29,11,174.0,18.0,817
+years: one of each,WR,1248,90,14,275.0,14.0,257
+years: one of each,TE,421,36,12,128.0,13.0,51
+years: one of each,OL,899,103,10,156.0,11.0,124
+years: one of each,DL,637,75,10,112.0,13.0,135
+years: one of each,EDGE,236,26,10,59.0,14.0,95
+years: one of each,DB,1072,100,11,201.0,17.0,102

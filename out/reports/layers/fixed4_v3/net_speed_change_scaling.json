@@ -1,0 +1,8 @@
+{
+ "floor": 0.05862606282617744,
+ "low": -3.914304823619244,
+ "high": 3.867162721005762,
+ "sd": 2.293753396773103,
+ "rule": "sign x log(1 + size / floor), capped at low and high, divided by sd; 0 stays 0",
+ "turning back, 99% of steady runs stay under": 0.1003289603033537
+}

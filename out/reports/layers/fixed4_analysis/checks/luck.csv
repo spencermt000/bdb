@@ -1,0 +1,55 @@
+part,scope,how,tested,solid,solid by luck,most by luck
+drills,0.8 to 1.6,as it is,275,197,,
+drills,0.8 to 1.6,same speed,139,79,,
+drills,1.6 to 2.4,as it is,344,242,,
+drills,1.6 to 2.4,same speed,171,94,,
+drills,2.4 to 3.2,as it is,360,255,,
+drills,2.4 to 3.2,same speed,183,112,,
+drills,3.2 or later,as it is,667,511,,
+drills,3.2 or later,same speed,553,363,,
+drills,all,as it is,843,628,16.0,24.0
+drills,all,same speed,802,544,20.0,25.0
+drills,all,same speed and time,681,423,6.4,10.0
+drills,under 0.8,as it is,175,89,,
+drills,under 0.8,same speed,102,48,,
+positions,combine,as it is,114,89,1.4,3.0
+positions,combine,same speed,114,74,1.0,2.0
+positions,combine,same speed and time,114,73,1.2,3.0
+positions,"combine, the 3 drills everyone runs",as it is,100,12,1.6,3.0
+positions,"combine, the 3 drills everyone runs",same speed,100,11,1.0,3.0
+positions,"games, after the throw",as it is,114,70,0.8,2.0
+positions,"games, after the throw",same speed,114,69,0.6,2.0
+positions,"games, after the throw",same speed and time,114,73,1.4,2.0
+positions,"games, by the throw",as it is,114,73,0.8,3.0
+positions,"games, by the throw",same speed,114,73,1.2,2.0
+positions,"games, by the throw",same speed and time,114,73,1.2,3.0
+routes,0.8 to 1.6,as it is,86,37,,
+routes,0.8 to 1.6,same speed,71,31,,
+routes,1.6 to 2.4,as it is,92,46,,
+routes,1.6 to 2.4,same speed,81,33,,
+routes,2.4 to 3.2,as it is,71,36,,
+routes,2.4 to 3.2,same speed,53,28,,
+routes,3.2 or later,as it is,82,20,,
+routes,3.2 or later,same speed,64,10,,
+routes,all,as it is,175,102,1.8,3.0
+routes,all,same speed,158,79,2.4,4.0
+routes,all,same speed and time,126,58,1.4,3.0
+routes,under 0.8,as it is,50,22,,
+routes,under 0.8,same speed,42,12,,
+when,before and after the throw,as it is,38,30,,
+when,before and after the throw,same speed,38,33,,
+when,before and after the throw,same speed and time,19,14,,
+when,time since the snap,as it is,95,76,,
+when,time since the snap,same speed,95,75,,
+follows,combine,as it is,351,322,0.0,0.0
+follows,combine,"as it is, one skipped",351,271,0.4,2.0
+follows,combine,same speed,326,293,0.0,0.0
+follows,combine,"same speed, one skipped",329,256,0.2,1.0
+follows,"games, after the throw",as it is,332,304,0.0,0.0
+follows,"games, after the throw","as it is, one skipped",322,246,0.2,1.0
+follows,"games, after the throw",same speed,322,285,0.0,0.0
+follows,"games, after the throw","same speed, one skipped",312,221,0.2,1.0
+follows,"games, by the throw",as it is,326,283,0.0,0.0
+follows,"games, by the throw","as it is, one skipped",318,232,0.0,0.0
+follows,"games, by the throw",same speed,314,265,0.0,0.0
+follows,"games, by the throw","same speed, one skipped",313,220,0.0,0.0

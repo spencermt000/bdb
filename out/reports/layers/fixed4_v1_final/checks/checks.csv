@@ -1,0 +1,10 @@
+check,result
+types equal round 3's,True
+gaps equal round 3's,True
+second types equal round 3's,True
+the 6 features equal round 1's,True
+directions equal part 2's,True
+games and combine directions never in one column,True
+plays and reps run again with the saved types,22600
+columns compared,35
+columns that differ anywhere,0

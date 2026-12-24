@@ -1,0 +1,13 @@
+data,what,report,second calculation,difference
+games,"path types: uncertainty about layer 4 gone, % (here also on the players it learned from, so a bit higher)",3.9283331377962027,4.70269784417151,0.7743647063753074
+games,"speed types: uncertainty about layer 4 gone, % (here also on the players it learned from, so a bit higher)",23.84056095659727,24.87597542123353,1.0354144646362613
+games,"angle types: uncertainty about layer 4 gone, % (here also on the players it learned from, so a bit higher)",20.799434184612466,21.116601958812332,0.3171677741998664
+games,"speed cuts: type changes more often, points",22.730989776235084,22.730989776235088,3.552713678800501e-15
+games,"angle cuts: type changes more often, points",19.062998677230457,19.062998677230446,-1.0658141036401503e-14
+games,"fast turns with all three beats, %",87.82622569815315,87.82622569815315,0.0
+combine,"path types: uncertainty about layer 4 gone, % (here also on the players it learned from, so a bit higher)",7.8284154772830234,9.67153766354164,1.8431221862586167
+combine,"speed types: uncertainty about layer 4 gone, % (here also on the players it learned from, so a bit higher)",28.26334355756066,30.629078491056404,2.3657349334957445
+combine,"angle types: uncertainty about layer 4 gone, % (here also on the players it learned from, so a bit higher)",21.27091515333628,22.021495813765636,0.7505806604293568
+combine,"speed cuts: type changes more often, points",26.85823761498974,26.858237614989743,3.552713678800501e-15
+combine,"angle cuts: type changes more often, points",23.729544300111893,23.729544300111904,1.0658141036401503e-14
+combine,"fast turns with all three beats, %",88.50555379775732,88.50555379775734,2.842170943040401e-14

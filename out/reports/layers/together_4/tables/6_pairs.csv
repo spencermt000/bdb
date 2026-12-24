@@ -1,0 +1,17 @@
+data,kind,pair,id_a,player_a,position_a,piece_a,first_frame_a,path_a,speed_a,angle_a,layer 4_a,name_a,id_b,player_b,position_b,piece_b,first_frame_b,path_b,speed_b,angle_b,layer 4_b,name_b,gap in the other three (1 = average),gap in layer 4
+games,"same layer 4, others different",0,161210,58206,OL,3,8,3,2,5,5,5.5,143128,57298,DL,5,16,4,86,42,5,5.1,2.1095486524234346,0.0
+games,"same layer 4, others different",1,78912,57184,OL,11,40,7,44,1,2,2.2,73471,57342,EDGE,1,0,84,36,2,2,2.1,2.120638159634254,0.0
+games,"same layer 4, others different",2,53975,57194,OL,3,8,3,19,5,13,13.5,147616,58248,DL,7,24,6,3,26,13,13.3,1.6564653563260086,0.0
+games,"same layer 4, others different",3,116123,58298,DB,8,28,7,60,14,10,10.3,157360,58329,DL,10,36,66,134,31,10,10.4,1.9164194443000422,0.0
+games,"others the same, layer 4 different",0,93494,58987,OL,5,16,5,96,1,8,8.3,108868,58230,DL,10,36,5,96,1,12,12.1,0.0,1.976521890451227
+games,"others the same, layer 4 different",1,128618,58273,DB,9,32,2,45,3,7,7.4,154371,58963,DL,2,4,2,45,3,3,3.1,0.0,1.9674113720540005
+games,"others the same, layer 4 different",2,109362,58284,WR,3,8,2,3,1,3,3.1,14306,55915,WR,8,28,2,3,1,7,7.1,0.0,1.9674113720540005
+games,"others the same, layer 4 different",3,117244,58249,DL,2,4,1,60,1,3,3.4,139071,57374,OL,4,12,1,60,1,7,7.4,0.0,1.9674113720540005
+combine,"same layer 4, others different",0,1984,57176,OL,2,4,3,35,15,1,1.1,1754,57796,OL,17,64,106,102,25,1,1.4,2.252758408536029,0.0
+combine,"same layer 4, others different",1,4540,55919,EDGE,5,16,5,91,1,3,3.1,4534,56456,DL,6,20,67,79,3,3,3.1,3.3523615565144436,0.0
+combine,"same layer 4, others different",2,5244,55924,OL,5,16,52,5,1,8,8.1,1971,57189,OL,4,12,6,8,10,8,8.1,1.7441495898349217,0.0
+combine,"same layer 4, others different",3,3440,58717,WR,7,24,2,1,4,11,11.1,1965,57183,OL,1,0,42,5,2,11,11.1,1.7039837198638743,0.0
+combine,"others the same, layer 4 different",0,1331,57302,WR,6,20,1,4,10,7,7.2,3767,59004,WR,3,8,1,4,10,3,3.1,0.0,1.9674113720540005
+combine,"others the same, layer 4 different",1,5819,56075,WR,6,20,5,15,3,7,7.2,5824,56220,WR,2,4,5,15,3,3,3.1,0.0,1.9674113720540005
+combine,"others the same, layer 4 different",2,597,57278,DB,7,24,4,12,1,8,8.4,954,57254,DB,5,16,4,12,1,12,12.1,0.0,1.976521890451227
+combine,"others the same, layer 4 different",3,5936,56559,WR,14,52,5,83,1,8,8.1,5917,56056,WR,18,68,5,83,1,12,12.1,0.0,1.976521890451227

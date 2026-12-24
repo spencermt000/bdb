@@ -1,0 +1,7 @@
+what,first,second,difference
+"exact angle of pieces from raw x and y, largest difference",0.0,5.6457442887403175e-12,5.6457442887403175e-12
+"type gap of 1,500 pairs, largest difference",0.0,5.374902642962809e-07,5.374902642962809e-07
+"type gap / average + direction gap / average, largest difference",0.0,8.010391283619356e-07,8.010391283619356e-07
+average type gap over all pairs,0.7615957150829539,0.7615957170156927,1.9327388578460614e-09
+"same route closer, layer 4 types",57.078020296696884,57.078020282464756,1.4232128364710661e-08
+"same route closer, layer 4 types + direction",61.4456944476517,61.44569444621112,1.4405756587621e-09
