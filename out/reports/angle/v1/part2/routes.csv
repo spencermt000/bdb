@@ -1,0 +1,13 @@
+limits,WR pieces,number,"run past the throw, %","same type, same route, %","by chance, %",points above chance (95%),with shuffled routes,"pieces with another play of the type, %"
+15° and 20 deg/s,"finished, ending by the throw",1284,0.0000,22.2475,15.1550,+7.1 (+5.9 to +8.3),0.0077,85.7477
+15° and 20 deg/s,"finished, all",3089,58.4331,23.7990,13.2932,+10.5 (+9.7 to +11.3),0.0058,82.3891
+15° and 20 deg/s,"last, whole",2151,100.0000,25.8226,12.9135,+12.9 (+11.3 to +14.6),-0.0715,66.5272
+15° and 20 deg/s,"no cuts, whole",1536,100.0000,38.1079,12.9444,+25.2 (+23.3 to +27.1),0.0247,75.0000
+20° and 30 deg/s,"finished, ending by the throw",1284,0.0000,21.1318,14.9042,+6.2 (+5.3 to +7.2),0.1519,91.7445
+20° and 30 deg/s,"finished, all",3089,58.4331,22.2893,13.1768,+9.1 (+8.4 to +9.9),-0.0459,87.9249
+20° and 30 deg/s,"last, whole",2151,100.0000,23.8988,12.9463,+11.0 (+9.7 to +12.2),-0.0173,76.9410
+20° and 30 deg/s,"no cuts, whole",1536,100.0000,36.0797,12.8311,+23.2 (+21.8 to +24.7),0.0907,84.8958
+30° and 45 deg/s,"finished, ending by the throw",1284,0.0000,18.7087,14.8890,+3.8 (+3.0 to +4.7),0.0342,94.5483
+30° and 45 deg/s,"finished, all",3089,58.4331,20.3074,13.1364,+7.2 (+6.6 to +7.7),-0.0158,92.5866
+30° and 45 deg/s,"last, whole",2151,100.0000,21.6934,13.0113,+8.7 (+7.7 to +9.7),-0.0986,86.8433
+30° and 45 deg/s,"no cuts, whole",1536,100.0000,29.6939,12.6995,+17.0 (+15.7 to +18.4),0.1406,92.5781

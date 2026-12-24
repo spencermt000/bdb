@@ -1,0 +1,33 @@
+stretches,guess,from,number,players,different labels,"right, %",95% range,"fell back to a simpler one, %"
+B's pieces,route,always the most common,1216,67,1,25.6579,22.4 to 29.0,0.0000
+B's pieces,route,path type,1216,67,49,25.6579,23.0 to 28.5,5.3372
+B's pieces,route,path type + direction,1216,67,89,27.0312,24.3 to 29.9,10.0905
+B's pieces,route,path type + B type,1216,67,157,25.9868,23.1 to 28.8,16.0773
+B's pieces,route,B type,1216,67,50,28.0345,24.7 to 31.1,5.8964
+B's pieces,route,path type + direction + highest rate,1216,67,158,26.0691,23.6 to 28.7,18.5280
+B's pieces,route,path type + direction against the bend,1216,67,119,26.1020,23.5 to 29.0,13.7993
+B's pieces,route,direction only,1216,67,6,26.7928,23.6 to 30.0,0.3289
+B's pieces,position,always the most common,31883,334,1,14.0686,12.7 to 15.4,0.0000
+B's pieces,position,path type,31883,334,164,20.1089,19.6 to 20.6,0.2873
+B's pieces,position,path type + direction,31883,334,808,35.6995,35.0 to 36.4,2.9238
+B's pieces,position,path type + B type,31883,334,5037,33.0382,32.3 to 33.7,25.0494
+B's pieces,position,B type,31883,334,357,40.3313,39.5 to 41.2,0.9328
+B's pieces,position,path type + direction + highest rate,31883,334,2183,36.7518,36.0 to 37.4,11.3606
+B's pieces,position,path type + direction against the bend,31883,334,1446,37.2268,36.4 to 38.0,6.9425
+B's pieces,position,direction only,31883,334,6,33.1630,32.4 to 33.8,0.0000
+path's segments,route,always the most common,1221,67,1,16.9533,14.7 to 19.5,0.0000
+path's segments,route,path type,1221,67,42,18.7224,16.9 to 20.5,4.2588
+path's segments,route,path type + direction,1221,67,99,27.7068,25.4 to 29.9,10.5324
+path's segments,route,path type + B type,1221,67,192,27.6740,25.4 to 30.2,22.7846
+path's segments,route,B type,1221,67,57,26.4128,24.0 to 28.8,8.1409
+path's segments,route,path type + direction + highest rate,1221,67,192,29.9017,27.3 to 32.5,24.4144
+path's segments,route,path type + direction against the bend,1221,67,135,30.8845,28.2 to 33.8,16.5766
+path's segments,route,direction only,1221,67,6,23.1204,20.6 to 25.9,0.0000
+path's segments,position,always the most common,24042,334,1,13.9680,12.7 to 15.4,0.0000
+path's segments,position,path type,24042,334,181,24.0068,23.4 to 24.6,1.1717
+path's segments,position,path type + direction,24042,334,671,36.9209,36.2 to 37.7,3.8695
+path's segments,position,path type + B type,24042,334,2281,40.8491,40.1 to 41.7,12.8734
+path's segments,position,B type,24042,334,233,40.3085,39.6 to 41.1,1.0918
+path's segments,position,path type + direction + highest rate,24042,334,1241,39.8048,39.1 to 40.6,6.6769
+path's segments,position,path type + direction against the bend,24042,334,1037,38.5427,37.8 to 39.3,5.9228
+path's segments,position,direction only,24042,334,6,31.5196,30.8 to 32.3,0.0000

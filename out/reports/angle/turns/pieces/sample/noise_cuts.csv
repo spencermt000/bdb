@@ -1,0 +1,65 @@
+data,cuts,position,noise,number of cuts,"back within 0.2 s, %","same number at random places, %"
+games,all,six positions equally,0.5x,7919,92.9642,29.6929
+games,all,six positions equally,1x,7919,87.0794,31.2459
+games,all,WR,0.5x,1428,93.9076,26.5966
+games,all,WR,1x,1428,90.0560,28.0672
+games,all,TE,0.5x,467,93.3619,25.9101
+games,all,TE,1x,467,88.0086,27.5803
+games,all,DB,0.5x,1782,93.5466,30.0112
+games,all,DB,1x,1782,88.7767,30.8642
+games,all,EDGE,0.5x,614,94.6254,32.7687
+games,all,EDGE,1x,614,87.4593,33.5831
+games,all,DL,0.5x,1647,91.9854,31.0686
+games,all,DL,1x,1647,86.0959,32.4287
+games,all,OL,0.5x,1981,90.3584,31.8021
+games,all,OL,1x,1981,82.0798,34.9520
+games,all,LB,0.5x,48,95.8333,38.3333
+games,all,LB,1x,48,95.8333,39.7917
+games,without start,six positions equally,0.5x,7025,93.7212,29.4435
+games,without start,six positions equally,1x,7025,88.2901,31.1087
+games,without start,WR,0.5x,1287,94.7164,26.5890
+games,without start,WR,1x,1287,91.3753,28.2440
+games,without start,TE,0.5x,412,94.1748,25.6068
+games,without start,TE,1x,412,89.0777,27.4272
+games,without start,DB,0.5x,1510,93.9073,29.9868
+games,without start,DB,1x,1510,89.8675,30.6556
+games,without start,EDGE,0.5x,551,95.6443,32.2323
+games,without start,EDGE,1x,551,88.9292,33.6842
+games,without start,DL,0.5x,1505,92.6910,30.8771
+games,without start,DL,1x,1505,87.3090,32.1528
+games,without start,OL,0.5x,1760,91.1932,31.3693
+games,without start,OL,1x,1760,83.1818,34.4886
+games,without start,LB,0.5x,37,94.5946,35.4054
+games,without start,LB,1x,37,94.5946,41.0811
+combine,all,six positions equally,0.5x,5380,93.5128,30.7957
+combine,all,six positions equally,1x,5380,87.8552,32.1411
+combine,all,WR,0.5x,950,93.3684,25.8842
+combine,all,WR,1x,950,89.1579,25.8316
+combine,all,TE,0.5x,343,92.4198,26.2974
+combine,all,TE,1x,343,82.5073,29.8834
+combine,all,DB,0.5x,1135,93.0396,29.3744
+combine,all,DB,1x,1135,87.7533,31.0308
+combine,all,EDGE,0.5x,433,93.9954,31.8245
+combine,all,EDGE,1x,433,88.6836,33.1409
+combine,all,DL,0.5x,1101,94.4596,34.7502
+combine,all,DL,1x,1101,90.7357,35.3860
+combine,all,OL,0.5x,1418,93.7941,36.6432
+combine,all,OL,1x,1418,88.2934,37.5740
+combine,all,LB,0.5x,25,96.0000,28.4000
+combine,all,LB,1x,25,96.0000,29.2000
+combine,without start,six positions equally,0.5x,4606,95.3573,31.7844
+combine,without start,six positions equally,1x,4606,91.0004,33.1991
+combine,without start,WR,0.5x,800,97.1250,27.4000
+combine,without start,WR,1x,800,93.5000,26.8125
+combine,without start,TE,0.5x,265,94.3396,26.8679
+combine,without start,TE,1x,265,87.9245,31.3585
+combine,without start,DB,0.5x,982,96.1303,30.3870
+combine,without start,DB,1x,982,91.8534,32.2811
+combine,without start,EDGE,0.5x,379,94.4591,32.9288
+combine,without start,EDGE,1x,379,89.9736,34.0106
+combine,without start,DL,0.5x,962,95.4262,35.4054
+combine,without start,DL,1x,962,92.9314,36.3825
+combine,without start,OL,0.5x,1218,94.6634,37.7176
+combine,without start,OL,1x,1218,89.8194,38.3498
+combine,without start,LB,0.5x,22,95.4545,29.5455
+combine,without start,LB,1x,22,100.0000,30.0000

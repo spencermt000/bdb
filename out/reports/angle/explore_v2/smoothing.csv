@@ -1,0 +1,15 @@
+frames used,position,direction: middle difference,rate: middle difference,direction: 95% of frames under,rate: 95% of frames under
+all,WR,0.237,1.803,2.545,23.833
+all,TE,0.263,2.043,2.563,23.005
+all,DB,0.311,2.480,3.662,32.569
+all,EDGE,0.358,2.822,2.744,24.446
+all,DL,0.436,3.648,3.013,27.223
+all,OL,0.557,4.719,3.759,33.343
+all,LB,0.330,2.640,4.237,37.455
+over 1 yd/s,WR,0.215,1.619,1.160,10.121
+over 1 yd/s,TE,0.239,1.830,1.232,10.393
+over 1 yd/s,DB,0.270,2.097,1.434,12.208
+over 1 yd/s,EDGE,0.319,2.467,1.495,12.652
+over 1 yd/s,DL,0.386,3.172,1.799,15.348
+over 1 yd/s,OL,0.466,3.864,1.931,16.528
+over 1 yd/s,LB,0.280,2.146,1.461,11.622

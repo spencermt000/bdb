@@ -1,0 +1,17 @@
+question,set,borders,"score, %",95% range,change,"change, range",clear
+WR route,types only,as it is,51.2860,49.5 to 53.1,0.0000,+0.00 to +0.00,False
+WR route,types only,amount moved half a square,51.1621,49.2 to 53.0,-0.1240,-0.80 to +0.60,False
+WR route,types only,slope moved half a square,51.5236,49.6 to 53.4,0.2376,-0.65 to +1.10,False
+WR route,types only,both moved half a square,50.8419,48.9 to 52.6,-0.4442,-1.37 to +0.46,False
+WR route,types with direction,as it is,53.3623,51.5 to 55.0,0.0000,+0.00 to +0.00,False
+WR route,types with direction,amount moved half a square,53.2176,51.3 to 54.9,-0.1446,-0.78 to +0.48,False
+WR route,types with direction,slope moved half a square,53.5172,51.8 to 55.2,0.1549,-0.61 to +0.96,False
+WR route,types with direction,both moved half a square,52.9284,51.0 to 54.6,-0.4338,-1.23 to +0.37,False
+position,types only,as it is,66.5130,65.3 to 67.7,0.0000,+0.00 to +0.00,False
+position,types only,amount moved half a square,66.4183,65.2 to 67.5,-0.0946,-0.47 to +0.28,False
+position,types only,slope moved half a square,66.4140,65.2 to 67.5,-0.0990,-0.45 to +0.22,False
+position,types only,both moved half a square,66.2537,65.1 to 67.4,-0.2592,-0.71 to +0.18,False
+position,types with direction,as it is,67.3331,66.1 to 68.5,0.0000,+0.00 to +0.00,False
+position,types with direction,amount moved half a square,67.2911,66.2 to 68.4,-0.0420,-0.39 to +0.34,False
+position,types with direction,slope moved half a square,67.4434,66.2 to 68.6,0.1103,-0.23 to +0.46,False
+position,types with direction,both moved half a square,67.1249,66.0 to 68.2,-0.2082,-0.56 to +0.18,False

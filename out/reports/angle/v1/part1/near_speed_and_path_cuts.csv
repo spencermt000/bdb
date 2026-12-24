@@ -1,0 +1,103 @@
+data,way,level,group,cuts,"near a speed cut, %","random, speed, %","near a path cut, %","random, path, %"
+games,1. one turn per piece,1,six positions equally,17177,25.1103,22.8391,12.0719,11.6082
+games,1. one turn per piece,1,WR,2606,20.7598,19.7116,10.5526,11.7379
+games,1. one turn per piece,1,TE,1092,22.1612,21.7189,9.7985,11.6168
+games,1. one turn per piece,1,DB,3462,29.2317,23.2408,12.7961,12.7315
+games,1. one turn per piece,1,EDGE,1226,25.6933,25.0657,13.8662,12.0628
+games,1. one turn per piece,1,DL,3919,27.3029,24.4880,11.6867,10.9259
+games,1. one turn per piece,1,OL,4872,25.5131,22.8096,13.7315,10.5741
+games,1. one turn per piece,1,LB,122,31.1475,26.0533,11.4754,13.0369
+games,1. one turn per piece,2,six positions equally,34440,21.7895,21.7134,10.3300,10.7826
+games,1. one turn per piece,2,WR,5850,18.1026,18.0185,9.1795,10.4323
+games,1. one turn per piece,2,TE,2281,19.7282,20.1486,8.5050,10.5491
+games,1. one turn per piece,2,DB,6960,24.6121,21.5133,11.0057,11.5837
+games,1. one turn per piece,2,EDGE,2341,23.0671,24.4107,11.6617,11.5792
+games,1. one turn per piece,2,DL,7667,23.8164,23.9136,9.8735,10.4631
+games,1. one turn per piece,2,OL,9341,21.4110,22.2757,11.7546,10.0882
+games,1. one turn per piece,2,LB,209,26.7943,24.6842,10.5263,11.5718
+games,2. straight and turning apart,1,six positions equally,17339,68.1862,25.9954,31.0017,11.8724
+games,2. straight and turning apart,1,WR,2068,70.1161,24.4461,32.3017,12.0355
+games,2. straight and turning apart,1,TE,814,71.4988,26.7021,31.9410,12.1554
+games,2. straight and turning apart,1,DB,3822,66.1172,27.5979,36.1591,13.3068
+games,2. straight and turning apart,1,EDGE,1378,65.9652,26.4147,32.7286,12.0620
+games,2. straight and turning apart,1,DL,4138,68.4147,26.1985,30.9812,10.9366
+games,2. straight and turning apart,1,OL,5119,67.0053,24.6131,21.8988,10.7383
+games,2. straight and turning apart,1,LB,160,64.3750,28.7687,31.8750,12.9062
+games,2. straight and turning apart,2,six positions equally,34629,21.8477,23.7786,23.4982,12.1138
+games,2. straight and turning apart,2,WR,4628,21.2835,21.8771,25.6482,12.1393
+games,2. straight and turning apart,2,TE,2010,23.2338,23.3624,24.9751,12.2821
+games,2. straight and turning apart,2,DB,7970,20.9410,24.0494,24.0151,13.1106
+games,2. straight and turning apart,2,EDGE,2518,22.5973,25.2448,23.5902,12.4684
+games,2. straight and turning apart,2,DL,7685,21.8347,24.8470,22.8887,11.4707
+games,2. straight and turning apart,2,OL,9818,21.1958,23.2908,19.8717,11.2121
+games,2. straight and turning apart,2,LB,284,24.2958,25.6496,25.0000,13.2377
+games,3. turning one way,1,six positions equally,16850,23.3692,21.9407,11.2720,10.4147
+games,3. turning one way,1,WR,3089,21.7870,18.2266,10.6507,10.0047
+games,3. turning one way,1,TE,1288,20.5745,20.6464,10.3261,10.2562
+games,3. turning one way,1,DB,3669,25.4838,21.6751,12.1559,11.1209
+games,3. turning one way,1,EDGE,1209,23.8213,24.6270,12.4069,11.2916
+games,3. turning one way,1,DL,3622,25.5936,24.0329,9.6080,10.1771
+games,3. turning one way,1,OL,3973,22.9549,22.4362,12.4843,9.6379
+games,3. turning one way,1,LB,118,22.8814,24.5000,11.8644,11.3475
+games,3. turning one way,2,six positions equally,34282,20.3265,21.3164,7.8354,10.0246
+games,3. turning one way,2,WR,7052,17.1015,17.2408,6.3528,9.2677
+games,3. turning one way,2,TE,2509,18.4536,19.7814,7.3735,9.7358
+games,3. turning one way,2,DB,7423,21.5681,20.6507,8.1908,10.5327
+games,3. turning one way,2,EDGE,2238,23.2350,24.3242,8.4004,11.1682
+games,3. turning one way,2,DL,7170,22.6778,23.7716,7.3919,10.0078
+games,3. turning one way,2,OL,7890,18.9227,22.1298,9.3029,9.4356
+games,3. turning one way,2,LB,219,22.3744,22.7009,7.7626,10.7968
+combine,1. one turn per piece,1,six positions equally,7585,35.3103,29.3964,15.2869,16.1835
+combine,1. one turn per piece,1,WR,1288,20.8851,24.1351,11.1801,14.3517
+combine,1. one turn per piece,1,TE,462,35.2814,25.9058,11.4719,14.4697
+combine,1. one turn per piece,1,DB,1365,37.8755,28.1982,10.0366,15.8381
+combine,1. one turn per piece,1,EDGE,670,39.4030,30.5761,15.3731,16.3694
+combine,1. one turn per piece,1,DL,1695,38.7021,31.7953,16.1062,17.0829
+combine,1. one turn per piece,1,OL,2105,39.7150,35.7679,27.5534,18.9893
+combine,1. one turn per piece,1,2023-24,5202,36.5436,30.7364,16.9166,16.8058
+combine,1. one turn per piece,1,2025,2383,33.7390,29.9308,17.2052,16.4752
+combine,1. one turn per piece,2,six positions equally,11148,29.0764,26.9642,13.2412,14.8077
+combine,1. one turn per piece,2,WR,2138,17.3994,20.9081,9.0739,12.1515
+combine,1. one turn per piece,2,TE,785,27.3885,22.3287,9.6815,12.3401
+combine,1. one turn per piece,2,DB,2319,26.8219,24.1703,6.9858,14.1080
+combine,1. one turn per piece,2,EDGE,880,33.9773,29.6506,14.3182,15.6943
+combine,1. one turn per piece,2,DL,2180,33.9450,31.3025,14.8624,16.4489
+combine,1. one turn per piece,2,OL,2846,34.9262,33.4252,24.5257,18.1033
+combine,1. one turn per piece,2,2023-24,7813,29.5021,27.6693,14.0663,15.2154
+combine,1. one turn per piece,2,2025,3335,28.0960,27.4543,14.4228,15.2015
+combine,2. straight and turning apart,1,six positions equally,7991,71.9296,33.5074,39.3985,17.0835
+combine,2. straight and turning apart,1,WR,835,77.1257,30.3790,43.7126,16.3281
+combine,2. straight and turning apart,1,TE,448,64.2857,31.6161,35.0446,15.9219
+combine,2. straight and turning apart,1,DB,1822,69.9232,34.6089,45.2799,16.7722
+combine,2. straight and turning apart,1,EDGE,723,71.0927,32.8693,41.2172,16.5844
+combine,2. straight and turning apart,1,DL,1765,72.2946,34.1929,40.7365,16.9907
+combine,2. straight and turning apart,1,OL,2398,76.8557,37.3782,30.4003,19.9037
+combine,2. straight and turning apart,1,2023-24,5399,73.6247,34.8823,39.0257,17.8147
+combine,2. straight and turning apart,1,2025,2592,71.9136,33.9531,38.0401,17.3042
+combine,2. straight and turning apart,2,six positions equally,14526,28.5461,29.4389,27.0265,16.2143
+combine,2. straight and turning apart,2,WR,1897,29.6784,26.7290,26.5683,14.0142
+combine,2. straight and turning apart,2,TE,806,26.7990,27.8883,22.3325,15.5633
+combine,2. straight and turning apart,2,DB,2780,26.4029,28.7986,30.5036,15.8147
+combine,2. straight and turning apart,2,EDGE,1341,25.8762,29.1529,26.0254,16.4344
+combine,2. straight and turning apart,2,DL,3432,24.4172,30.3227,28.3217,16.8913
+combine,2. straight and turning apart,2,OL,4270,38.1030,33.7418,28.4075,18.5678
+combine,2. straight and turning apart,2,2023-24,9761,30.1813,30.7456,28.3680,16.8574
+combine,2. straight and turning apart,2,2025,4765,28.9402,29.4595,27.2193,16.3364
+combine,3. turning one way,1,six positions equally,5714,31.3400,26.7474,14.4737,14.3340
+combine,3. turning one way,1,WR,1249,19.2154,20.8487,12.2498,12.2422
+combine,3. turning one way,1,TE,395,16.4557,18.8886,10.6329,10.7481
+combine,3. turning one way,1,DB,897,40.0223,27.0401,11.5942,14.5831
+combine,3. turning one way,1,EDGE,516,41.2791,29.9050,12.0155,15.4845
+combine,3. turning one way,1,DL,1283,37.8800,31.7210,14.7311,16.0612
+combine,3. turning one way,1,OL,1374,33.1878,32.0808,25.6186,16.8850
+combine,3. turning one way,1,2023-24,3855,32.3476,27.8202,16.0571,14.8866
+combine,3. turning one way,1,2025,1859,30.7692,27.2819,15.2232,14.5377
+combine,3. turning one way,2,six positions equally,13646,20.6021,21.1834,8.5356,11.0362
+combine,3. turning one way,2,WR,3610,12.0499,16.1299,5.0693,8.1334
+combine,3. turning one way,2,TE,1038,13.3911,15.2558,5.3950,7.7524
+combine,3. turning one way,2,DB,3462,14.9624,15.3782,3.6973,8.7198
+combine,3. turning one way,2,EDGE,928,28.6638,26.0167,8.4052,13.4143
+combine,3. turning one way,2,DL,2174,27.5529,26.9805,10.4876,13.7525
+combine,3. turning one way,2,OL,2434,26.9926,27.3394,18.1594,14.4449
+combine,3. turning one way,2,2023-24,9482,19.3525,20.2759,8.0996,10.5899
+combine,3. turning one way,2,2025,4164,18.7080,20.2667,8.3333,10.7321

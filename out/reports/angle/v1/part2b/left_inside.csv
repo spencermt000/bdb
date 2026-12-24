@@ -1,0 +1,121 @@
+set,limits,made from,pieces,number,what,unit,typical spread in all,inside the types,"left inside, % of the variation","with shuffled types, %"
+A1,"A: 20°, 20°, 1.35x",finished pieces only,finished,15379,path shape,% of length,8.2314,5.2714,41.0110,94.7002
+A1,"A: 20°, 20°, 1.35x",finished pieces only,finished,15379,length,yd,6.2283,4.6737,56.3087,94.9176
+A1,"A: 20°, 20°, 1.35x",finished pieces only,finished,15379,length lost to bending,%,16.5662,8.7879,28.1400,94.7719
+A1,"A: 20°, 20°, 1.35x",finished pieces only,finished,16850,speed,% of his max,27.7128,23.5186,72.0211,94.9717
+A1,"A: 20°, 20°, 1.35x",finished pieces only,finished,16850,acceleration,yd/s²,2.1779,1.9064,76.6259,94.6585
+A2,"A: 30°, 30°, 1.5x",finished pieces only,finished,15379,path shape,% of length,8.2314,5.5142,44.8758,97.7367
+A2,"A: 30°, 30°, 1.5x",finished pieces only,finished,15379,length,yd,6.2283,5.0981,67.0012,97.7652
+A2,"A: 30°, 30°, 1.5x",finished pieces only,finished,15379,length lost to bending,%,16.5662,9.1399,30.4396,97.7269
+A2,"A: 30°, 30°, 1.5x",finished pieces only,finished,16850,speed,% of his max,27.7128,24.4064,77.5617,97.7490
+A2,"A: 30°, 30°, 1.5x",finished pieces only,finished,16850,acceleration,yd/s²,2.1779,1.9593,80.9311,97.5987
+A3,"A: 40°, 40°, 1.75x",finished pieces only,finished,15379,path shape,% of length,8.2314,5.6400,46.9467,98.8635
+A3,"A: 40°, 40°, 1.75x",finished pieces only,finished,15379,length,yd,6.2283,5.4174,75.6558,98.9264
+A3,"A: 40°, 40°, 1.75x",finished pieces only,finished,15379,length lost to bending,%,16.5662,9.3474,31.8376,98.8376
+A3,"A: 40°, 40°, 1.75x",finished pieces only,finished,16850,speed,% of his max,27.7128,24.9369,80.9700,98.8850
+A3,"A: 40°, 40°, 1.75x",finished pieces only,finished,16850,acceleration,yd/s²,2.1779,1.9809,82.7250,98.7968
+B1,B: 20°,finished pieces only,finished,15379,path shape,% of length,8.2314,3.8235,21.5759,95.1372
+B1,B: 20°,finished pieces only,finished,15379,length,yd,6.2283,5.6314,81.7499,95.4121
+B1,B: 20°,finished pieces only,finished,15379,length lost to bending,%,16.5662,5.8086,12.2943,95.2243
+B1,B: 20°,finished pieces only,finished,16850,speed,% of his max,27.7128,25.2068,82.7324,95.3992
+B1,B: 20°,finished pieces only,finished,16850,acceleration,yd/s²,2.1779,1.8338,70.8953,95.3385
+B2,B: 30°,finished pieces only,finished,15379,path shape,% of length,8.2314,4.5708,30.8340,98.1569
+B2,B: 30°,finished pieces only,finished,15379,length,yd,6.2283,5.8076,86.9469,98.3263
+B2,B: 30°,finished pieces only,finished,15379,length lost to bending,%,16.5662,7.0928,18.3313,98.1367
+B2,B: 30°,finished pieces only,finished,16850,speed,% of his max,27.7128,25.7617,86.4149,98.3385
+B2,B: 30°,finished pieces only,finished,16850,acceleration,yd/s²,2.1779,1.9018,76.2523,98.2999
+B3,B: 40°,finished pieces only,finished,15379,path shape,% of length,8.2314,5.0731,37.9838,99.4028
+B3,B: 40°,finished pieces only,finished,15379,length,yd,6.2283,5.9191,90.3159,99.3676
+B3,B: 40°,finished pieces only,finished,15379,length lost to bending,%,16.5662,8.3345,25.3113,99.3499
+B3,B: 40°,finished pieces only,finished,16850,speed,% of his max,27.7128,26.2248,89.5497,99.3831
+B3,B: 40°,finished pieces only,finished,16850,acceleration,yd/s²,2.1779,1.9622,81.1746,99.3665
+A1,"A: 20°, 20°, 1.35x",all pieces,finished,15379,path shape,% of length,8.2314,5.1872,39.7107,93.8228
+A1,"A: 20°, 20°, 1.35x",all pieces,finished,15379,length,yd,6.2283,4.5644,53.7074,93.9250
+A1,"A: 20°, 20°, 1.35x",all pieces,finished,15379,length lost to bending,%,16.5662,8.6930,27.5353,93.8547
+A1,"A: 20°, 20°, 1.35x",all pieces,finished,16850,speed,% of his max,27.7128,23.3779,71.1621,93.9295
+A1,"A: 20°, 20°, 1.35x",all pieces,finished,16850,acceleration,yd/s²,2.1779,1.8977,75.9227,93.6249
+A1,"A: 20°, 20°, 1.35x",all pieces,last,10403,path shape,% of length,11.5018,7.4965,42.4800,90.2728
+A1,"A: 20°, 20°, 1.35x",all pieces,last,10403,length,yd,7.8912,6.1728,61.1890,90.3578
+A1,"A: 20°, 20°, 1.35x",all pieces,last,10403,length lost to bending,%,21.7165,12.4221,32.7197,90.2755
+A1,"A: 20°, 20°, 1.35x",all pieces,last,11087,speed,% of his max,28.2809,22.9256,65.7135,90.5820
+A1,"A: 20°, 20°, 1.35x",all pieces,last,11087,acceleration,yd/s²,2.0415,1.7813,76.1351,90.7808
+A1,"A: 20°, 20°, 1.35x",all pieces,no cuts,6101,path shape,% of length,12.7696,9.2882,52.9072,84.5307
+A1,"A: 20°, 20°, 1.35x",all pieces,no cuts,6101,length,yd,9.1222,7.2534,63.2244,84.9308
+A1,"A: 20°, 20°, 1.35x",all pieces,no cuts,6101,length lost to bending,%,24.1021,14.3051,35.2270,84.4707
+A1,"A: 20°, 20°, 1.35x",all pieces,no cuts,6109,speed,% of his max,23.5499,19.3089,67.2255,84.4533
+A1,"A: 20°, 20°, 1.35x",all pieces,no cuts,6109,acceleration,yd/s²,1.8745,1.5552,68.8294,83.9657
+A2,"A: 30°, 30°, 1.5x",all pieces,finished,15379,path shape,% of length,8.2314,5.4877,44.4456,97.4353
+A2,"A: 30°, 30°, 1.5x",all pieces,finished,15379,length,yd,6.2283,5.0383,65.4389,97.5439
+A2,"A: 30°, 30°, 1.5x",all pieces,finished,15379,length lost to bending,%,16.5662,9.1490,30.5005,97.4552
+A2,"A: 30°, 30°, 1.5x",all pieces,finished,16850,speed,% of his max,27.7128,24.2922,76.8371,97.5894
+A2,"A: 30°, 30°, 1.5x",all pieces,finished,16850,acceleration,yd/s²,2.1779,1.9516,80.3028,97.4512
+A2,"A: 30°, 30°, 1.5x",all pieces,last,10403,path shape,% of length,11.5018,7.8684,46.7996,96.0800
+A2,"A: 30°, 30°, 1.5x",all pieces,last,10403,length,yd,7.8912,6.6852,71.7681,96.2423
+A2,"A: 30°, 30°, 1.5x",all pieces,last,10403,length lost to bending,%,21.7165,13.0334,36.0193,96.2547
+A2,"A: 30°, 30°, 1.5x",all pieces,last,11087,speed,% of his max,28.2809,23.8517,71.1302,96.3504
+A2,"A: 30°, 30°, 1.5x",all pieces,last,11087,acceleration,yd/s²,2.0415,1.8520,82.2909,96.2911
+A2,"A: 30°, 30°, 1.5x",all pieces,no cuts,6101,path shape,% of length,12.7696,9.7823,58.6857,93.2108
+A2,"A: 30°, 30°, 1.5x",all pieces,no cuts,6101,length,yd,9.1222,7.7523,72.2207,93.8916
+A2,"A: 30°, 30°, 1.5x",all pieces,no cuts,6101,length lost to bending,%,24.1021,14.9994,38.7292,92.9878
+A2,"A: 30°, 30°, 1.5x",all pieces,no cuts,6109,speed,% of his max,23.5499,20.3695,74.8136,93.3156
+A2,"A: 30°, 30°, 1.5x",all pieces,no cuts,6109,acceleration,yd/s²,1.8745,1.6400,76.5441,93.1179
+A3,"A: 40°, 40°, 1.75x",all pieces,finished,15379,path shape,% of length,8.2314,5.6733,47.5034,98.7891
+A3,"A: 40°, 40°, 1.75x",all pieces,finished,15379,length,yd,6.2283,5.3585,74.0191,98.8126
+A3,"A: 40°, 40°, 1.75x",all pieces,finished,15379,length lost to bending,%,16.5662,9.3936,32.1532,98.7793
+A3,"A: 40°, 40°, 1.75x",all pieces,finished,16850,speed,% of his max,27.7128,24.9148,80.8267,98.8234
+A3,"A: 40°, 40°, 1.75x",all pieces,finished,16850,acceleration,yd/s²,2.1779,1.9796,82.6164,98.8100
+A3,"A: 40°, 40°, 1.75x",all pieces,last,10403,path shape,% of length,11.5018,8.0711,49.2420,98.2614
+A3,"A: 40°, 40°, 1.75x",all pieces,last,10403,length,yd,7.8912,6.9730,78.0811,98.0512
+A3,"A: 40°, 40°, 1.75x",all pieces,last,10403,length lost to bending,%,21.7165,13.3676,37.8904,98.2847
+A3,"A: 40°, 40°, 1.75x",all pieces,last,11087,speed,% of his max,28.2809,24.4545,74.7704,98.2199
+A3,"A: 40°, 40°, 1.75x",all pieces,last,11087,acceleration,yd/s²,2.0415,1.8790,84.7114,98.2065
+A3,"A: 40°, 40°, 1.75x",all pieces,no cuts,6101,path shape,% of length,12.7696,10.0092,61.4398,96.5784
+A3,"A: 40°, 40°, 1.75x",all pieces,no cuts,6101,length,yd,9.1222,8.0385,77.6519,97.1168
+A3,"A: 40°, 40°, 1.75x",all pieces,no cuts,6101,length lost to bending,%,24.1021,15.4120,40.8890,96.4083
+A3,"A: 40°, 40°, 1.75x",all pieces,no cuts,6109,speed,% of his max,23.5499,20.8405,78.3139,96.7371
+A3,"A: 40°, 40°, 1.75x",all pieces,no cuts,6109,acceleration,yd/s²,1.8745,1.6759,79.9265,96.6260
+B1,B: 20°,all pieces,finished,15379,path shape,% of length,8.2314,3.5769,18.8827,93.4286
+B1,B: 20°,all pieces,finished,15379,length,yd,6.2283,5.4764,77.3138,93.4974
+B1,B: 20°,all pieces,finished,15379,length lost to bending,%,16.5662,5.4655,10.8848,93.2509
+B1,B: 20°,all pieces,finished,16850,speed,% of his max,27.7128,25.0054,81.4152,93.6808
+B1,B: 20°,all pieces,finished,16850,acceleration,yd/s²,2.1779,1.8212,69.9269,93.5598
+B1,B: 20°,all pieces,last,10403,path shape,% of length,11.5018,4.4110,14.7074,89.9393
+B1,B: 20°,all pieces,last,10403,length,yd,7.8912,7.1250,81.5230,90.4606
+B1,B: 20°,all pieces,last,10403,length lost to bending,%,21.7165,6.2905,8.3905,90.1435
+B1,B: 20°,all pieces,last,11087,speed,% of his max,28.2809,23.1121,66.7870,90.2715
+B1,B: 20°,all pieces,last,11087,acceleration,yd/s²,2.0415,1.6003,61.4480,90.0383
+B1,B: 20°,all pieces,no cuts,6101,path shape,% of length,12.7696,5.5245,18.7168,82.4944
+B1,B: 20°,all pieces,no cuts,6101,length,yd,9.1222,7.3877,65.5870,83.5624
+B1,B: 20°,all pieces,no cuts,6101,length lost to bending,%,24.1021,7.4540,9.5646,82.4113
+B1,B: 20°,all pieces,no cuts,6109,speed,% of his max,23.5499,16.3483,48.1910,82.7075
+B1,B: 20°,all pieces,no cuts,6109,acceleration,yd/s²,1.8745,1.2702,45.9183,82.5639
+B2,B: 30°,all pieces,finished,15379,path shape,% of length,8.2314,4.3536,27.9732,97.5495
+B2,B: 30°,all pieces,finished,15379,length,yd,6.2283,5.7803,86.1307,97.6673
+B2,B: 30°,all pieces,finished,15379,length lost to bending,%,16.5662,6.7460,16.5826,97.5374
+B2,B: 30°,all pieces,finished,16850,speed,% of his max,27.7128,25.7545,86.3667,97.6648
+B2,B: 30°,all pieces,finished,16850,acceleration,yd/s²,2.1779,1.8975,75.9063,97.5639
+B2,B: 30°,all pieces,last,10403,path shape,% of length,11.5018,5.5748,23.4921,96.4063
+B2,B: 30°,all pieces,last,10403,length,yd,7.8912,7.4508,89.1494,96.7157
+B2,B: 30°,all pieces,last,10403,length lost to bending,%,21.7165,8.0896,13.8763,96.4808
+B2,B: 30°,all pieces,last,11087,speed,% of his max,28.2809,24.2569,73.5671,96.4473
+B2,B: 30°,all pieces,last,11087,acceleration,yd/s²,2.0415,1.7021,69.5101,96.3400
+B2,B: 30°,all pieces,no cuts,6101,path shape,% of length,12.7696,6.7436,27.8893,93.1366
+B2,B: 30°,all pieces,no cuts,6101,length,yd,9.1222,8.0300,77.4873,94.3427
+B2,B: 30°,all pieces,no cuts,6101,length lost to bending,%,24.1021,9.5515,15.7047,93.1706
+B2,B: 30°,all pieces,no cuts,6109,speed,% of his max,23.5499,18.0414,58.6897,93.6232
+B2,B: 30°,all pieces,no cuts,6109,acceleration,yd/s²,1.8745,1.4268,57.9381,93.3759
+B3,B: 40°,all pieces,finished,15379,path shape,% of length,8.2314,5.1548,39.2167,99.2314
+B3,B: 40°,all pieces,finished,15379,length,yd,6.2283,5.9185,90.3002,99.2925
+B3,B: 40°,all pieces,finished,15379,length lost to bending,%,16.5662,8.2881,25.0304,99.2465
+B3,B: 40°,all pieces,finished,16850,speed,% of his max,27.7128,26.2531,89.7431,99.2720
+B3,B: 40°,all pieces,finished,16850,acceleration,yd/s²,2.1779,1.9666,81.5425,99.2248
+B3,B: 40°,all pieces,last,10403,path shape,% of length,11.5018,6.5477,32.4071,98.7481
+B3,B: 40°,all pieces,last,10403,length,yd,7.8912,7.6185,93.2060,98.9540
+B3,B: 40°,all pieces,last,10403,length lost to bending,%,21.7165,10.1240,21.7331,98.8363
+B3,B: 40°,all pieces,last,11087,speed,% of his max,28.2809,25.1429,79.0396,98.9150
+B3,B: 40°,all pieces,last,11087,acceleration,yd/s²,2.0415,1.7884,76.7383,98.8531
+B3,B: 40°,all pieces,no cuts,6101,path shape,% of length,12.7696,8.0121,39.3675,97.7068
+B3,B: 40°,all pieces,no cuts,6101,length,yd,9.1222,8.3528,83.8436,97.8802
+B3,B: 40°,all pieces,no cuts,6101,length lost to bending,%,24.1021,11.7070,23.5929,97.8017
+B3,B: 40°,all pieces,no cuts,6109,speed,% of his max,23.5499,19.5065,68.6091,97.9004
+B3,B: 40°,all pieces,no cuts,6109,acceleration,yd/s²,1.8745,1.5469,68.0942,97.8314

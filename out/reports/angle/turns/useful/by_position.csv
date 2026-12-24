@@ -1,0 +1,25 @@
+question,position,players,"guessing, %",set 2,set 3,set 5,3 minus 2,its range,3 minus 4,range,"verdict, your rule","3 minus 4, fair","range, fair","verdict, fair"
+2. position,OL,76,16.6667,74.5902,89.1040,67.5329,14.5138,+12.9 to +16.2,-0.5690,-1.2 to +0.1,doesn't help,14.6638,+13.1 to +16.3,helps
+2. position,EDGE,23,16.6667,42.3903,46.4052,34.2670,4.0149,+1.9 to +6.4,-3.7141,-6.3 to -1.3,doesn't help (worse),4.1809,+2.1 to +6.5,helps
+2. position,WR,70,16.6667,68.5704,72.5229,56.9758,3.9525,+2.9 to +5.1,0.5500,-0.5 to +1.6,can't tell,4.5689,+3.4 to +5.7,helps
+2. position,DB,76,16.6667,65.9482,79.4115,53.4001,13.4633,+11.1 to +15.7,-1.9531,-3.4 to -0.5,doesn't help (worse),14.0507,+11.7 to +16.2,helps
+2. position,TE,28,16.6667,28.2231,47.3930,41.0117,19.1699,+15.8 to +22.6,-1.6602,-4.4 to +1.0,doesn't help,19.2737,+15.9 to +22.5,helps
+2. position,DL,61,16.6667,43.0966,68.4243,49.2634,25.3276,+22.7 to +28.0,0.4402,-0.7 to +1.6,can't tell,25.1549,+22.5 to +27.9,helps
+3. drill,WR,90,11.0963,93.7099,93.9535,77.5858,0.2436,-0.7 to +1.2,-1.3880,-2.3 to -0.6,doesn't help (worse),1.1443,+0.4 to +2.1,can't tell
+3. drill,TE,36,15.4709,88.3408,89.9103,76.5321,1.5695,-0.2 to +3.2,-0.7723,-2.5 to +0.7,doesn't help,3.5874,+2.1 to +4.9,can't tell
+3. drill,DB,100,16.7802,97.7570,97.8421,86.3714,0.0852,-0.3 to +0.4,-0.5205,-1.0 to -0.1,doesn't help (worse),0.2745,-0.1 to +0.6,doesn't help
+3. drill,EDGE,26,17.1141,94.8546,92.9530,74.4966,-1.9016,-3.8 to +0.0,-2.4981,-4.5 to -0.7,doesn't help (worse),-0.1864,-2.0 to +1.6,doesn't help
+3. drill,DL,75,18.2642,95.9413,96.3299,83.7651,0.3886,-0.5 to +1.3,-0.6765,-1.7 to +0.2,doesn't help,0.8060,-0.1 to +1.7,can't tell
+3. drill,OL,103,19.9413,96.1225,96.0573,86.3148,-0.0652,-0.6 to +0.5,-1.4663,-2.3 to -0.7,doesn't help (worse),0.4888,-0.1 to +1.1,doesn't help
+4. own other half,WR,56,1.7857,7.9464,9.9107,6.4286,1.9643,+0.8 to +3.2,1.6964,+0.6 to +2.9,helps,,same,helps
+4. own other half,TE,19,5.2632,20.7895,17.3684,9.2105,-3.4211,-8.2 to +1.3,-0.8772,-5.1 to +3.5,doesn't help,,same,doesn't help
+4. own other half,DB,57,1.7544,4.2982,5.2632,5.2632,0.9649,-0.2 to +2.3,0.9649,-0.1 to +2.3,doesn't help,,same,doesn't help
+4. own other half,EDGE,15,6.6667,16.0000,17.6667,12.0000,1.6667,-3.0 to +6.0,2.4444,-1.6 to +6.4,can't tell,,same,can't tell
+4. own other half,DL,52,1.9231,9.2308,10.0000,3.3654,0.7692,-0.8 to +2.4,1.2500,-0.1 to +2.8,doesn't help,,same,doesn't help
+4. own other half,OL,57,1.7544,11.9298,12.9825,7.8070,1.0526,-1.1 to +3.1,1.7836,-0.2 to +3.7,can't tell,,same,can't tell
+5. combine to field,WR,64,50.0000,48.8591,48.1895,49.2560,-0.6696,-2.2 to +0.8,-0.7118,-1.9 to +0.6,doesn't help,,same,doesn't help
+5. combine to field,TE,23,50.0000,53.8153,55.0201,46.5863,1.2048,-3.1 to +5.8,1.4056,-3.8 to +7.4,can't tell,,same,can't tell
+5. combine to field,DB,70,50.0000,51.1387,51.3043,51.5735,0.1656,-1.8 to +1.8,-0.4451,-2.5 to +1.3,doesn't help,,same,doesn't help
+5. combine to field,EDGE,19,50.0000,56.2874,54.1916,43.4132,-2.0958,-6.3 to +1.3,-1.7066,-6.5 to +2.3,doesn't help,,same,doesn't help
+5. combine to field,DL,56,50.0000,55.0974,56.1039,51.1364,1.0065,-1.0 to +3.2,0.9221,-1.2 to +2.8,doesn't help,,same,doesn't help
+5. combine to field,OL,69,50.0000,50.8951,49.5098,43.9898,-1.3853,-3.1 to +0.3,-1.2553,-2.9 to +0.3,doesn't help,,same,doesn't help

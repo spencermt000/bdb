@@ -1,0 +1,85 @@
+stretches,group,number,"stretches, %",predicted from,"gap, °: middle","within 30°, %"
+B's pieces,all,31883,100.0000,path type + direction,18.6825,70.1531
+B's pieces,all,31883,100.0000,path type + direction against the bend,13.0306,82.9752
+B's pieces,all,31883,100.0000,path type + direction against the bend + speed type,13.0001,83.0521
+B's pieces,all,31883,100.0000,B type,12.6735,98.1473
+B's pieces,all,31883,100.0000,path type + exact direction,8.9136,88.5071
+B's pieces,all,31883,100.0000,path type + exact direction + real timing,6.3013,93.9221
+B's pieces,no stop inside,19859,63.6672,path type + direction,16.6250,77.8759
+B's pieces,no stop inside,19859,63.6672,path type + direction against the bend,11.4788,92.3382
+B's pieces,no stop inside,19859,63.6672,path type + direction against the bend + speed type,11.4420,92.1976
+B's pieces,no stop inside,19859,63.6672,B type,12.0112,99.6179
+B's pieces,no stop inside,19859,63.6672,path type + exact direction,7.1818,96.4749
+B's pieces,no stop inside,19859,63.6672,path type + exact direction + real timing,5.3363,98.3738
+B's pieces,a stop inside,12024,36.3328,path type + direction,25.3873,56.4176
+B's pieces,a stop inside,12024,36.3328,path type + direction against the bend,18.2859,66.3412
+B's pieces,a stop inside,12024,36.3328,path type + direction against the bend + speed type,18.1787,66.8311
+B's pieces,a stop inside,12024,36.3328,B type,14.1434,95.4959
+B's pieces,a stop inside,12024,36.3328,path type + exact direction,14.7878,74.3584
+B's pieces,a stop inside,12024,36.3328,path type + exact direction + real timing,9.5048,85.9833
+B's pieces,turned under 45°,10811,34.5764,path type + direction,12.0736,99.3221
+B's pieces,turned under 45°,10811,34.5764,path type + direction against the bend,8.9955,99.7996
+B's pieces,turned under 45°,10811,34.5764,path type + direction against the bend + speed type,8.8462,99.5507
+B's pieces,turned under 45°,10811,34.5764,B type,10.5083,99.9487
+B's pieces,turned under 45°,10811,34.5764,path type + exact direction,4.8522,99.8745
+B's pieces,turned under 45°,10811,34.5764,path type + exact direction + real timing,3.6148,99.9857
+B's pieces,turned 45 to 90°,6655,21.1408,path type + direction,19.0898,84.1730
+B's pieces,turned 45 to 90°,6655,21.1408,path type + direction against the bend,11.0486,98.5089
+B's pieces,turned 45 to 90°,6655,21.1408,path type + direction against the bend + speed type,10.9200,98.3305
+B's pieces,turned 45 to 90°,6655,21.1408,B type,11.6500,99.8828
+B's pieces,turned 45 to 90°,6655,21.1408,path type + exact direction,8.0580,99.5973
+B's pieces,turned 45 to 90°,6655,21.1408,path type + exact direction + real timing,5.7184,99.8939
+B's pieces,turned 90 to 180°,8466,26.2347,path type + direction,29.0410,51.6153
+B's pieces,turned 90 to 180°,8466,26.2347,path type + direction against the bend,16.9669,80.5870
+B's pieces,turned 90 to 180°,8466,26.2347,path type + direction against the bend + speed type,16.7536,80.9225
+B's pieces,turned 90 to 180°,8466,26.2347,B type,13.5309,99.6366
+B's pieces,turned 90 to 180°,8466,26.2347,path type + exact direction,13.5564,89.5477
+B's pieces,turned 90 to 180°,8466,26.2347,path type + exact direction + real timing,9.5288,97.0252
+B's pieces,turned over 180°,5951,18.0480,path type + direction,47.9114,24.0015
+B's pieces,turned over 180°,5951,18.0480,path type + direction against the bend,41.6148,33.6072
+B's pieces,turned over 180°,5951,18.0480,path type + direction against the bend + speed type,40.8107,34.0776
+B's pieces,turned over 180°,5951,18.0480,B type,17.9639,89.3633
+B's pieces,turned over 180°,5951,18.0480,path type + exact direction,30.4916,49.2049
+B's pieces,turned over 180°,5951,18.0480,path type + exact direction + real timing,22.1325,69.4143
+path's segments,all,24042,100.0000,path type + direction,22.9867,68.0639
+path's segments,all,24042,100.0000,path type + direction against the bend,14.4673,83.1909
+path's segments,all,24042,100.0000,path type + direction against the bend + speed type,13.6348,84.2921
+path's segments,all,24042,100.0000,B type,13.3729,96.5549
+path's segments,all,24042,100.0000,path type + exact direction,11.2161,88.8067
+path's segments,all,24042,100.0000,path type + exact direction + real timing,8.4548,96.2675
+path's segments,no stop inside,13942,59.1510,path type + direction,21.0069,76.6997
+path's segments,no stop inside,13942,59.1510,path type + direction against the bend,12.4081,94.7334
+path's segments,no stop inside,13942,59.1510,path type + direction against the bend + speed type,11.6815,94.7566
+path's segments,no stop inside,13942,59.1510,B type,12.3318,98.8482
+path's segments,no stop inside,13942,59.1510,path type + exact direction,9.0815,98.3351
+path's segments,no stop inside,13942,59.1510,path type + exact direction + real timing,7.2036,99.8571
+path's segments,a stop inside,10100,40.8490,path type + direction,27.7060,54.8514
+path's segments,a stop inside,10100,40.8490,path type + direction against the bend,20.1486,66.0770
+path's segments,a stop inside,10100,40.8490,path type + direction against the bend + speed type,18.7235,68.8834
+path's segments,a stop inside,10100,40.8490,B type,15.4251,93.2369
+path's segments,a stop inside,10100,40.8490,path type + exact direction,16.4152,74.7530
+path's segments,a stop inside,10100,40.8490,path type + exact direction + real timing,11.6939,91.1799
+path's segments,turned under 45°,3895,16.6044,path type + direction,20.2081,80.3902
+path's segments,turned under 45°,3895,16.6044,path type + direction against the bend,16.8052,87.4623
+path's segments,turned under 45°,3895,16.6044,path type + direction against the bend + speed type,15.4992,87.7651
+path's segments,turned under 45°,3895,16.6044,B type,15.9251,94.4230
+path's segments,turned under 45°,3895,16.6044,path type + exact direction,13.7402,95.1001
+path's segments,turned under 45°,3895,16.6044,path type + exact direction + real timing,10.7135,99.2331
+path's segments,turned 45 to 90°,10702,45.3716,path type + direction,19.4760,84.7030
+path's segments,turned 45 to 90°,10702,45.3716,path type + direction against the bend,11.2240,96.5400
+path's segments,turned 45 to 90°,10702,45.3716,path type + direction against the bend + speed type,10.7621,96.3952
+path's segments,turned 45 to 90°,10702,45.3716,B type,11.4619,98.1802
+path's segments,turned 45 to 90°,10702,45.3716,path type + exact direction,8.2513,98.1167
+path's segments,turned 45 to 90°,10702,45.3716,path type + exact direction + real timing,5.9915,99.3792
+path's segments,turned 90 to 180°,8096,32.5851,path type + direction,31.2131,47.4355
+path's segments,turned 90 to 180°,8096,32.5851,path type + direction against the bend,18.0983,73.4541
+path's segments,turned 90 to 180°,8096,32.5851,path type + direction against the bend + speed type,17.4024,75.0447
+path's segments,turned 90 to 180°,8096,32.5851,B type,14.9570,97.0397
+path's segments,turned 90 to 180°,8096,32.5851,path type + exact direction,14.2263,84.5071
+path's segments,turned 90 to 180°,8096,32.5851,path type + exact direction + real timing,10.8442,95.1849
+path's segments,turned over 180°,1349,5.4389,path type + direction,53.6768,7.8719
+path's segments,turned over 180°,1349,5.4389,path type + direction against the bend,50.2729,9.2974
+path's segments,turned over 180°,1349,5.4389,path type + direction against the bend + speed type,46.7274,16.2476
+path's segments,turned over 180°,1349,5.4389,B type,21.7752,79.5410
+path's segments,turned over 180°,1349,5.4389,path type + exact direction,45.9007,17.5926
+path's segments,turned over 180°,1349,5.4389,path type + exact direction + real timing,25.5429,69.7372

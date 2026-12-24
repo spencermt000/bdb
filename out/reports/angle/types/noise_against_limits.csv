@@ -1,0 +1,61 @@
+data,noise,limit,"moved farther than the limit, %","no start or slow, %"
+games,0.5x,amount 10°,21.4185,17.2541
+games,0.5x,amount 15°,13.3376,9.8887
+games,0.5x,amount 20°,9.2604,6.4369
+games,0.5x,slope x1.25,18.8754,14.8743
+games,0.5x,slope x1.5,12.9217,9.6715
+games,0.5x,slope x2,8.3424,6.2336
+games,0.5x,"both: 10°, x1.25",29.3993,24.6847
+games,0.5x,"both: 10°, x1.5",26.6573,21.8206
+games,0.5x,"both: 10°, x2",24.4836,19.8110
+games,0.5x,"both: 15°, x1.25",24.1328,19.6782
+games,0.5x,"both: 15°, x1.5",20.6375,16.2081
+games,0.5x,"both: 15°, x2",17.8330,13.7118
+games,0.5x,"both: 20°, x1.25",21.7747,17.5219
+games,0.5x,"both: 20°, x1.5",17.8395,13.6580
+games,0.5x,"both: 20°, x2",14.7056,10.9620
+games,1x,amount 10°,35.1891,30.3811
+games,1x,amount 15°,23.4630,19.3016
+games,1x,amount 20°,16.7279,12.9584
+games,1x,slope x1.25,30.0880,24.8252
+games,1x,slope x1.5,22.0055,16.6038
+games,1x,slope x2,14.6605,10.4050
+games,1x,"both: 10°, x1.25",45.7307,40.3860
+games,1x,"both: 10°, x1.5",42.4592,36.6753
+games,1x,"both: 10°, x2",39.6098,33.9455
+games,1x,"both: 15°, x1.25",38.4914,33.2254
+games,1x,"both: 15°, x1.5",34.1717,28.4596
+games,1x,"both: 15°, x2",30.3563,24.8885
+games,1x,"both: 20°, x1.25",35.0172,29.7402
+games,1x,"both: 20°, x1.5",29.9243,24.1328
+games,1x,"both: 20°, x2",25.3489,19.8807
+combine,0.5x,amount 10°,24.8837,15.1947
+combine,0.5x,amount 15°,15.1546,8.0751
+combine,0.5x,amount 20°,10.0294,4.8407
+combine,0.5x,slope x1.25,23.7150,15.3637
+combine,0.5x,slope x1.5,16.7778,11.0338
+combine,0.5x,slope x2,11.0807,8.1753
+combine,0.5x,"both: 10°, x1.25",34.9305,23.3827
+combine,0.5x,"both: 10°, x1.5",31.8682,20.9647
+combine,0.5x,"both: 10°, x2",29.2080,19.0188
+combine,0.5x,"both: 15°, x1.25",29.1810,18.9103
+combine,0.5x,"both: 15°, x1.5",25.1450,15.9924
+combine,0.5x,"both: 15°, x2",21.6849,13.7742
+combine,0.5x,"both: 20°, x1.25",26.5512,17.1546
+combine,0.5x,"both: 20°, x1.5",21.9193,13.8663
+combine,0.5x,"both: 20°, x2",17.9550,11.5722
+combine,1x,amount 10°,38.3325,27.7954
+combine,1x,amount 15°,25.5753,16.0765
+combine,1x,amount 20°,17.8870,9.6536
+combine,1x,slope x1.25,34.8335,24.8101
+combine,1x,slope x1.5,26.5860,18.1626
+combine,1x,slope x2,18.2605,13.0867
+combine,1x,"both: 10°, x1.25",50.1792,38.8072
+combine,1x,"both: 10°, x1.5",47.3932,35.8971
+combine,1x,"both: 10°, x2",44.0595,32.9838
+combine,1x,"both: 15°, x1.25",42.8565,31.7599
+combine,1x,"both: 15°, x1.5",38.9479,27.8806
+combine,1x,"both: 15°, x2",34.4920,24.2961
+combine,1x,"both: 20°, x1.25",39.1957,28.2456
+combine,1x,"both: 20°, x1.5",34.4957,23.6179
+combine,1x,"both: 20°, x2",29.2269,19.6740

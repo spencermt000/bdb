@@ -1,0 +1,13 @@
+set,limits,made from,types,types holding 90% of pieces,"largest type, % of pieces","20 most common, % of pieces",under 10 players,"pieces in those, %",one piece,over 5% outside the limits,types from half the players: average of 10
+A1,"A: 20°, 20°, 1.35x",finished pieces only,703,363,1.9541,23.8101,322,9.2393,39,16,571.9000
+A2,"A: 30°, 30°, 1.5x",finished pieces only,306,147,4.8370,42.9114,80,2.1799,10,11,255.7000
+A3,"A: 40°, 40°, 1.75x",finished pieces only,148,69,7.6665,59.3778,27,0.6938,6,2,127.6000
+B1,B: 20°,finished pieces only,654,163,10.8128,64.1913,487,9.9611,118,79,437.0000
+B2,B: 30°,finished pieces only,234,56,21.4250,77.7274,114,3.1087,15,53,172.0000
+B3,B: 40°,finished pieces only,79,24,22.8966,87.8317,10,0.3483,0,20,67.8000
+A1,"A: 20°, 20°, 1.35x",all pieces,927,506,1.2764,14.8900,270,3.8044,35,26,819.3000
+A2,"A: 30°, 30°, 1.5x",all pieces,354,174,2.6773,29.5596,70,1.0299,8,11,328.5000
+A3,"A: 40°, 40°, 1.75x",all pieces,169,78,5.8026,48.1115,29,0.3764,7,8,160.7000
+B1,B: 20°,all pieces,1229,393,6.1942,46.9789,823,9.8888,124,191,883.9000
+B2,B: 30°,all pieces,357,113,9.8888,62.3012,114,1.7252,7,109,288.1000
+B3,B: 40°,all pieces,101,38,17.9425,77.5040,1,0.0178,0,23,92.0000

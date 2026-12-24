@@ -1,0 +1,9 @@
+stretches,pairs,"shape gap, % of length: middle",90% under,"within 4%, %","within 8%, %",with the best turn: middle,"within 4%, % ",their path types are apart by: middle,with the best turn: middle 
+B's pieces,"same B type, different path type",4.3615,9.8643,44.6395,82.9583,3.1745,63.7214,4.8101,2.6638
+B's pieces,"same B type, same path type",1.5539,3.0294,98.3398,99.9350,1.1981,99.4449,0.0000,0.0000
+B's pieces,"same path type, different B type",1.7617,3.4061,95.7746,99.5950,1.3751,97.6398,0.0000,0.0000
+B's pieces,any two,11.7409,36.0253,18.8569,37.1837,9.2016,25.5426,10.9952,8.8993
+path's segments,"same B type, different path type",4.7638,8.9181,37.6938,85.1885,3.6827,56.5107,4.8101,3.2942
+path's segments,"same B type, same path type",1.8455,3.1536,97.7248,100.0000,1.5539,99.0699,0.0000,0.0000
+path's segments,"same path type, different B type",2.1752,3.5588,95.1595,100.0000,1.8403,97.6298,0.0000,0.0000
+path's segments,any two,5.9969,14.0466,28.6379,66.8917,4.5365,42.3492,5.9502,4.1562

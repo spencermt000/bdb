@@ -1,0 +1,79 @@
+stretches,by,group,number,"gap, °: middle",90% under,"over 15°, %","over 30°, %"
+B's pieces,all,all,31883,7.2816,39.5529,30.7409,15.5857
+B's pieces,slow frames,10 to 25%,9046,10.9233,46.7345,40.6409,22.4743
+B's pieces,slow frames,25 to 50%,4652,12.8375,57.1750,46.8333,29.2343
+B's pieces,slow frames,none,11816,2.4384,17.2813,12.3907,2.5849
+B's pieces,slow frames,over 50%,1123,25.2023,77.7486,65.4061,46.0713
+B's pieces,slow frames,up to 10%,5246,9.9116,38.2950,36.2435,17.0086
+B's pieces,a stop inside,no,19859,4.4550,22.6261,18.2406,5.5199
+B's pieces,a stop inside,yes,12024,16.4562,56.0609,52.6710,33.4482
+B's pieces,"length, yards",1 to 2,2803,5.1286,39.5304,24.0041,13.9376
+B's pieces,"length, yards",10 to 20,8121,10.8998,43.6138,40.9600,20.7897
+B's pieces,"length, yards",2 to 5,8105,5.4715,31.9039,21.9080,11.0267
+B's pieces,"length, yards",5 to 10,8951,6.5908,39.2251,29.7692,15.4644
+B's pieces,"length, yards",over 20,3903,14.5011,49.1724,48.6009,25.8498
+B's pieces,"length, frames",10 to 20,9704,3.4296,18.0776,12.2023,5.4389
+B's pieces,"length, frames",20 to 40,12955,8.6688,40.5453,33.5034,16.6636
+B's pieces,"length, frames",over 40,7771,18.3254,52.0834,57.1740,30.6022
+B's pieces,"length, frames",under 10,1453,1.1423,6.1807,3.2564,1.8526
+B's pieces,amount turned,15 to 45°,8551,2.4225,7.3890,0.6016,0.0698
+B's pieces,amount turned,45 to 90°,6655,6.1454,15.2804,10.4559,0.6998
+B's pieces,amount turned,90 to 180°,8466,14.9806,39.1723,49.9261,19.0500
+B's pieces,amount turned,over 180°,5951,35.1532,66.9434,84.5146,58.3316
+B's pieces,amount turned,under 15°,2260,1.3710,4.1259,0.1370,0.1370
+B's pieces,highest rate,180 to 360,4045,24.6009,52.4195,73.3240,38.3924
+B's pieces,highest rate,45 to 90,8592,5.9429,16.5635,12.6868,1.0653
+B's pieces,highest rate,90 to 180,6135,12.3795,32.9930,40.7547,12.4872
+B's pieces,highest rate,over 360,3649,42.0490,70.0409,90.8881,72.2580
+B's pieces,highest rate,under 45 deg/s,9462,1.9726,6.7135,0.4579,0.0000
+B's pieces,stop and amount turned,"no stop, 45 to 90°",4495,4.7194,10.6384,2.6710,0.0172
+B's pieces,stop and amount turned,"no stop, over 90°",7466,14.0000,34.4884,46.9931,14.6770
+B's pieces,stop and amount turned,"no stop, under 45°",7898,1.5063,4.6414,0.0000,0.0000
+B's pieces,stop and amount turned,"stop, 45 to 90°",2160,10.6037,21.4485,27.8081,2.1973
+B's pieces,stop and amount turned,"stop, over 90°",6951,33.9673,64.3694,81.4238,56.4167
+B's pieces,stop and amount turned,"stop, under 45°",2913,4.9474,9.9753,1.7095,0.3730
+B's pieces,slow frames and amount turned,"25% or more slow, 45 to 90°",890,13.0677,24.8698,40.5195,4.0476
+B's pieces,slow frames and amount turned,"25% or more slow, over 90°",2986,39.6095,74.1114,90.4308,66.7013
+B's pieces,slow frames and amount turned,"25% or more slow, under 45°",1899,5.2834,10.7217,2.1639,0.4919
+B's pieces,slow frames and amount turned,"under 25% slow, 45 to 90°",5765,5.4469,12.7113,6.0226,0.1550
+B's pieces,slow frames and amount turned,"under 25% slow, over 90°",11431,17.8421,47.4764,57.4135,27.5412
+B's pieces,slow frames and amount turned,"under 25% slow, under 45°",8912,1.6973,5.4421,0.0899,0.0191
+path's segments,all,all,24042,8.1327,37.7693,28.3643,13.7731
+path's segments,slow frames,10 to 25%,8115,10.3611,38.8726,32.0990,14.8262
+path's segments,slow frames,25 to 50%,4009,26.1879,59.4993,76.4744,43.1444
+path's segments,slow frames,none,7321,3.7315,10.9609,4.1399,0.0072
+path's segments,slow frames,over 50%,1087,34.5610,72.0838,88.0877,58.3783
+path's segments,slow frames,up to 10%,3510,6.2123,14.6409,9.5202,2.1430
+path's segments,a stop inside,no,13942,5.5369,15.3427,10.5822,0.5434
+path's segments,a stop inside,yes,10100,17.3221,54.5709,54.4405,33.5978
+path's segments,"length, yards",1 to 2,1467,25.5213,61.7089,73.7469,41.7051
+path's segments,"length, yards",10 to 20,5960,6.0858,22.0855,16.9627,6.8285
+path's segments,"length, yards",2 to 5,5897,11.1192,47.0665,39.0739,19.8128
+path's segments,"length, yards",5 to 10,9513,8.4933,37.0473,27.5087,12.9350
+path's segments,"length, yards",over 20,1205,4.2264,12.2826,5.7435,1.2980
+path's segments,"length, frames",10 to 20,6280,6.1443,35.2928,26.8576,12.7038
+path's segments,"length, frames",20 to 40,15289,8.4769,37.2132,27.6704,13.2828
+path's segments,"length, frames",over 40,2168,11.1349,46.8477,38.9717,21.7460
+path's segments,"length, frames",under 10,305,10.7446,30.9411,38.2184,12.2998
+path's segments,amount turned,15 to 45°,3159,6.3975,16.0067,11.7228,2.0973
+path's segments,amount turned,45 to 90°,10702,5.6118,15.4968,10.6746,1.7365
+path's segments,amount turned,90 to 180°,8096,15.6510,45.6771,51.7814,24.7029
+path's segments,amount turned,over 180°,1349,51.8248,70.7019,98.3888,88.8424
+path's segments,amount turned,under 15°,736,8.7764,19.7550,19.8737,2.2468
+path's segments,highest rate,180 to 360,3993,14.9031,32.3394,49.5690,12.4419
+path's segments,highest rate,45 to 90,7607,5.1033,13.4808,7.1057,0.0804
+path's segments,highest rate,90 to 180,6718,6.8898,17.2914,13.9636,1.7902
+path's segments,highest rate,over 360,3546,41.9203,65.9852,95.2328,75.6711
+path's segments,highest rate,under 45 deg/s,2178,4.4730,10.1060,0.7790,0.0000
+path's segments,stop and amount turned,"no stop, 45 to 90°",7235,4.2725,11.2153,3.9185,0.0239
+path's segments,stop and amount turned,"no stop, over 90°",4228,9.8954,22.4410,28.5733,2.5599
+path's segments,stop and amount turned,"no stop, under 45°",2479,5.4432,12.6693,5.9140,0.0434
+path's segments,stop and amount turned,"stop, 45 to 90°",3467,9.7514,24.1338,25.9861,5.8680
+path's segments,stop and amount turned,"stop, over 90°",5217,35.7305,62.6151,83.4144,60.4166
+path's segments,stop and amount turned,"stop, under 45°",1416,10.6146,25.2212,30.5306,6.9318
+path's segments,slow frames and amount turned,"25% or more slow, 45 to 90°",1082,18.3781,37.5209,64.2016,17.8821
+path's segments,slow frames and amount turned,"25% or more slow, over 90°",3741,33.3203,65.8384,83.4788,56.0614
+path's segments,slow frames and amount turned,"25% or more slow, under 45°",273,21.8075,40.5120,72.8548,25.6351
+path's segments,slow frames and amount turned,"under 25% slow, 45 to 90°",9620,5.1164,12.5498,5.4899,0.2924
+path's segments,slow frames and amount turned,"under 25% slow, over 90°",5704,12.8337,45.0680,43.9986,21.8986
+path's segments,slow frames and amount turned,"under 25% slow, under 45°",3622,6.4195,14.1514,8.3377,0.3454

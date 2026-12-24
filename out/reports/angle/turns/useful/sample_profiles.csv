@@ -1,0 +1,5 @@
+set,weighted,"top match, %","own half closer, %"
+1. types,False,16.548,63.438
+1. types,True,16.640,64.331
+2. types and plain numbers,False,18.204,66.212
+2. types and plain numbers,True,20.496,69.147

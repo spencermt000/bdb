@@ -1,0 +1,7 @@
+inside,number,what,unit,typical spread in all,inside the types,"left inside, % of the variation","with shuffled types, %"
+181 path types,24042,"start angle, 0 to 180",°,56.4723,54.8316,94.2738,99.2097
+181 path types,24042,"amount turned, no side",°,49.3512,43.2549,76.8202,99.1227
+181 path types,24042,highest rate,log,0.7468,0.6225,69.4901,99.0934
+156 speed types,35502,"start angle, 0 to 180",°,58.2345,53.7305,85.1297,99.5100
+156 speed types,35502,"amount turned, no side",°,42.9040,37.4293,76.1073,99.4345
+156 speed types,35502,highest rate,log,0.9826,0.7222,54.0238,99.4516

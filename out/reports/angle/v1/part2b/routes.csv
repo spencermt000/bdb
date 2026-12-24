@@ -1,0 +1,49 @@
+set,limits,made from,WR pieces,typed afterward,number,"run past the throw, %","same type, same route, %","by chance, %",points above chance (95%),with shuffled routes,"pieces with another play of the type, %"
+A1,"A: 20°, 20°, 1.35x",finished pieces only,"finished, ending by the throw",,1284,0.0000,20.8630,14.9999,+5.9 (+4.9 to +6.8),-0.1805,94.3146
+A1,"A: 20°, 20°, 1.35x",finished pieces only,"finished, all",,3089,58.4331,22.1918,13.1644,+9.0 (+8.3 to +9.8),-0.0132,95.6944
+A1,"A: 20°, 20°, 1.35x",finished pieces only,"last, whole",yes,2151,100.0000,21.8774,13.0470,+8.8 (+7.9 to +9.9),0.2216,94.1423
+A1,"A: 20°, 20°, 1.35x",finished pieces only,"no cuts, whole",yes,1536,100.0000,28.3884,12.6069,+15.8 (+14.4 to +17.2),0.0784,93.8802
+A2,"A: 30°, 30°, 1.5x",finished pieces only,"finished, ending by the throw",,1284,0.0000,18.8687,14.8715,+4.0 (+3.3 to +4.8),0.1332,96.9626
+A2,"A: 30°, 30°, 1.5x",finished pieces only,"finished, all",,3089,58.4331,19.7500,13.0973,+6.7 (+6.1 to +7.2),-0.0654,98.2195
+A2,"A: 30°, 30°, 1.5x",finished pieces only,"last, whole",yes,2151,100.0000,20.3422,13.0189,+7.3 (+6.5 to +8.1),-0.1366,97.7220
+A2,"A: 30°, 30°, 1.5x",finished pieces only,"no cuts, whole",yes,1536,100.0000,25.4038,12.5330,+12.9 (+11.7 to +14.1),-0.0538,97.0052
+A3,"A: 40°, 40°, 1.75x",finished pieces only,"finished, ending by the throw",,1284,0.0000,17.8365,14.8284,+3.0 (+2.4 to +3.7),0.0342,98.1308
+A3,"A: 40°, 40°, 1.75x",finished pieces only,"finished, all",,3089,58.4331,18.2667,13.0695,+5.2 (+4.7 to +5.7),0.0115,99.2554
+A3,"A: 40°, 40°, 1.75x",finished pieces only,"last, whole",yes,2151,100.0000,19.3629,13.0206,+6.3 (+5.7 to +7.1),-0.0895,99.4886
+A3,"A: 40°, 40°, 1.75x",finished pieces only,"no cuts, whole",yes,1536,100.0000,22.5062,12.5613,+9.9 (+9.1 to +10.9),0.0298,98.3724
+B1,B: 20°,finished pieces only,"finished, ending by the throw",,1284,0.0000,18.6972,14.8825,+3.8 (+3.2 to +4.5),0.0733,96.4174
+B1,B: 20°,finished pieces only,"finished, all",,3089,58.4331,19.7524,13.1222,+6.6 (+6.0 to +7.2),0.0422,95.9210
+B1,B: 20°,finished pieces only,"last, whole",yes,2151,100.0000,21.5799,13.0145,+8.6 (+7.6 to +9.6),0.0221,94.8861
+B1,B: 20°,finished pieces only,"no cuts, whole",yes,1536,100.0000,31.5395,12.5991,+18.9 (+17.6 to +20.3),0.0681,94.2057
+B2,B: 30°,finished pieces only,"finished, ending by the throw",,1284,0.0000,18.4942,14.8255,+3.7 (+3.1 to +4.3),-0.0323,97.7414
+B2,B: 30°,finished pieces only,"finished, all",,3089,58.4331,19.1396,13.0916,+6.0 (+5.4 to +6.6),0.0913,98.1224
+B2,B: 30°,finished pieces only,"last, whole",yes,2151,100.0000,19.8175,13.0105,+6.8 (+6.2 to +7.5),0.0437,98.3728
+B2,B: 30°,finished pieces only,"no cuts, whole",yes,1536,100.0000,28.2637,12.5712,+15.7 (+14.8 to +16.6),0.2204,97.8516
+B3,B: 40°,finished pieces only,"finished, ending by the throw",,1284,0.0000,18.1103,14.8295,+3.3 (+2.8 to +3.8),0.0104,98.9875
+B3,B: 40°,finished pieces only,"finished, all",,3089,58.4331,17.9143,13.0772,+4.8 (+4.4 to +5.3),0.0501,99.4497
+B3,B: 40°,finished pieces only,"last, whole",yes,2151,100.0000,18.7580,13.0222,+5.7 (+5.2 to +6.4),0.0670,99.7675
+B3,B: 40°,finished pieces only,"no cuts, whole",yes,1536,100.0000,25.5306,12.5430,+13.0 (+11.9 to +14.0),0.0952,99.0234
+A1,"A: 20°, 20°, 1.35x",all pieces,"finished, ending by the throw",,1284,0.0000,20.1684,15.0001,+5.2 (+4.3 to +6.0),0.2485,93.8474
+A1,"A: 20°, 20°, 1.35x",all pieces,"finished, all",,3089,58.4331,21.8462,13.1959,+8.7 (+8.0 to +9.2),-0.1414,94.9174
+A1,"A: 20°, 20°, 1.35x",all pieces,"last, whole",,2151,100.0000,22.2936,13.0619,+9.2 (+8.3 to +10.1),0.2520,92.7476
+A1,"A: 20°, 20°, 1.35x",all pieces,"no cuts, whole",,1536,100.0000,27.9803,12.6623,+15.3 (+14.1 to +16.6),0.2984,92.7734
+A2,"A: 30°, 30°, 1.5x",all pieces,"finished, ending by the throw",,1284,0.0000,19.1839,14.8514,+4.3 (+3.7 to +5.0),0.1088,97.3520
+A2,"A: 30°, 30°, 1.5x",all pieces,"finished, all",,3089,58.4331,20.4498,13.1082,+7.3 (+6.7 to +8.0),0.0252,97.9281
+A2,"A: 30°, 30°, 1.5x",all pieces,"last, whole",,2151,100.0000,20.5838,13.0317,+7.6 (+6.8 to +8.4),-0.0308,97.4430
+A2,"A: 30°, 30°, 1.5x",all pieces,"no cuts, whole",,1536,100.0000,26.0997,12.5733,+13.5 (+12.5 to +14.6),0.0034,96.9401
+A3,"A: 40°, 40°, 1.75x",all pieces,"finished, ending by the throw",,1284,0.0000,18.4112,14.8374,+3.6 (+3.0 to +4.2),0.0268,98.2087
+A3,"A: 40°, 40°, 1.75x",all pieces,"finished, all",,3089,58.4331,18.6116,13.0824,+5.5 (+5.0 to +6.0),-0.0789,98.8993
+A3,"A: 40°, 40°, 1.75x",all pieces,"last, whole",,2151,100.0000,19.2968,13.0173,+6.3 (+5.6 to +6.9),0.0191,98.8377
+A3,"A: 40°, 40°, 1.75x",all pieces,"no cuts, whole",,1536,100.0000,24.1885,12.5427,+11.6 (+10.6 to +12.7),0.0423,98.6328
+B1,B: 20°,all pieces,"finished, ending by the throw",,1284,0.0000,20.1189,14.8736,+5.2 (+4.3 to +6.2),-0.0816,96.4174
+B1,B: 20°,all pieces,"finished, all",,3089,58.4331,19.8142,13.1235,+6.7 (+6.1 to +7.2),0.0531,94.9498
+B1,B: 20°,all pieces,"last, whole",,2151,100.0000,21.1232,12.9997,+8.1 (+7.2 to +9.0),0.0789,92.1897
+B1,B: 20°,all pieces,"no cuts, whole",,1536,100.0000,32.7034,12.6856,+20.0 (+18.7 to +21.4),0.1084,91.8620
+B2,B: 30°,all pieces,"finished, ending by the throw",,1284,0.0000,18.6344,14.8565,+3.8 (+3.2 to +4.4),0.0103,97.3520
+B2,B: 30°,all pieces,"finished, all",,3089,58.4331,19.1347,13.1124,+6.0 (+5.5 to +6.5),0.0000,97.5720
+B2,B: 30°,all pieces,"last, whole",,2151,100.0000,20.8216,13.0523,+7.8 (+6.9 to +8.7),-0.0577,96.6992
+B2,B: 30°,all pieces,"no cuts, whole",,1536,100.0000,27.6312,12.5526,+15.1 (+13.9 to +16.2),-0.0197,97.6562
+B3,B: 40°,all pieces,"finished, ending by the throw",,1284,0.0000,18.2760,14.8274,+3.4 (+2.9 to +4.1),0.0325,98.5202
+B3,B: 40°,all pieces,"finished, all",,3089,58.4331,17.8308,13.0530,+4.8 (+4.4 to +5.2),0.0523,99.3849
+B3,B: 40°,all pieces,"last, whole",,2151,100.0000,19.0767,13.0243,+6.1 (+5.4 to +6.8),-0.0620,99.3026
+B3,B: 40°,all pieces,"no cuts, whole",,1536,100.0000,24.7123,12.5583,+12.2 (+11.2 to +13.1),-0.0526,98.6979

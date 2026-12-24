@@ -43,3 +43,35 @@ stats_game.npz
 
 # Working files of the shared speed types (made again by p1.speedshared)
 /out/reports/speed/types_shared/work/
+
+# Working files of the angle layer, the frame maps and layer 4 (made again by their code)
+/out/reports/angle/**/work/
+/out/reports/layers/**/work/
+/out/reports/layers/**/work_sample/
+
+# Large files of the angle layer, the frame maps and layer 4 (over 1 MB)
+/out/reports/angle/turning/by_frame.csv
+/out/reports/angle/v1/against_path/work_b.npz
+/out/reports/angle/v1/against_path/work_path.npz
+/out/reports/angle/v1/part2/types_15_20.csv
+/out/reports/angle/v1/part2/types_15_20.npz
+/out/reports/angle/v1/part2/types_20_30.npz
+/out/reports/angle/v1/part2/work_curves.npz
+/out/reports/layers/fixed4_analysis/tables/combine_by_year.csv
+/out/reports/layers/fixed4_analysis/tables/comparisons_each_start.csv
+/out/reports/layers/fixed4_analysis/tables/comparisons.csv
+/out/reports/layers/fixed4_analysis/tables/follows_each_start.csv
+/out/reports/layers/fixed4_analysis/tables/follows.csv
+/out/reports/layers/fixed4_analysis/tables/shares_by_piece_number.csv
+/out/reports/layers/fixed4_sequences/tables/differences.csv
+/out/reports/layers/fixed4_sequences/tables/results.csv
+/out/reports/layers/fixed4/types/A_0.5/gaps.npz
+/out/reports/layers/fixed4/types/B_0.5/gaps.npz
+/out/reports/layers/frame_map_2/lengths.npz
+/out/reports/layers/frame_map_2/model.npz
+/out/reports/layers/frame_map_2/viewer.html
+/out/reports/layers/frame_map/model.npz
+/out/reports/layers/frame_map/viewer.html
+
+# Report templates the code reads
+!/p1/*_words.md

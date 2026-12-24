@@ -1,0 +1,17 @@
+question,added,gain,range,against shuffled,its range,verdict
+1. WR route,only the turning numbers,2.4481,+1.4 to +3.6,3.5534,+2.6 to +4.5,helps
+1. WR route,direction of the path segments,7.8504,+6.5 to +9.2,,-,-
+1. WR route,"all angle numbers, after direction",3.6050,+2.5 to +4.6,5.1475,+4.2 to +6.0,helps
+1. WR route,"only the turning numbers, after direction",2.1382,+1.1 to +3.1,3.2917,+2.4 to +4.2,helps
+2. position,only the turning numbers,0.6888,+0.3 to +1.1,0.9079,+0.5 to +1.3,helps
+2. position,direction of the path segments,12.8021,+11.9 to +13.6,,-,-
+2. position,"all angle numbers, after direction",1.0771,+0.6 to +1.6,1.5695,+1.1 to +2.0,helps
+2. position,"only the turning numbers, after direction",-0.0735,-0.4 to +0.3,0.3034,-0.1 to +0.7,doesn't help
+4. own other half,only the turning numbers,-0.4488,-1.4 to +0.5,0.1159,-0.7 to +0.9,doesn't help
+4. own other half,direction of the path segments,0.4509,-0.2 to +1.0,,-,-
+4. own other half,"all angle numbers, after direction",0.2557,-0.9 to +1.3,0.7061,-0.4 to +1.7,doesn't help
+4. own other half,"only the turning numbers, after direction",0.1066,-0.8 to +0.9,0.3981,-0.4 to +1.1,doesn't help
+"4. own other half, own half closer than another's",only the turning numbers,0.5610,+0.1 to +1.1,0.8766,+0.4 to +1.3,helps
+"4. own other half, own half closer than another's",direction of the path segments,1.6516,+1.4 to +2.0,,-,-
+"4. own other half, own half closer than another's","all angle numbers, after direction",1.6071,+1.1 to +2.1,2.0894,+1.5 to +2.7,helps
+"4. own other half, own half closer than another's","only the turning numbers, after direction",0.4960,+0.1 to +0.9,0.7706,+0.3 to +1.2,helps

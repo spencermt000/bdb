@@ -1,0 +1,129 @@
+data,position,pieces per play,"plays, %"
+games,six positions equally,1,2.6638
+games,six positions equally,2,10.9610
+games,six positions equally,3,24.3111
+games,six positions equally,4,25.1384
+games,six positions equally,5,17.9873
+games,six positions equally,6,10.6753
+games,six positions equally,7,4.2614
+games,six positions equally,8,3.9655
+games,WR,1,3.4991
+games,WR,2,20.6262
+games,WR,3,32.2284
+games,WR,4,18.0479
+games,WR,5,14.3646
+games,WR,6,6.9982
+games,WR,7,1.6575
+games,WR,8,2.5783
+games,TE,1,6.1111
+games,TE,2,16.1111
+games,TE,3,30.5556
+games,TE,4,20.0000
+games,TE,5,18.3333
+games,TE,6,5.0000
+games,TE,7,3.3333
+games,TE,8,0.5556
+games,DB,1,3.4722
+games,DB,2,11.4583
+games,DB,3,27.0833
+games,DB,4,23.4375
+games,DB,5,15.4514
+games,DB,6,10.2431
+games,DB,7,4.8611
+games,DB,8,3.9931
+games,EDGE,1,1.1696
+games,EDGE,2,5.2632
+games,EDGE,3,21.0526
+games,EDGE,4,31.5789
+games,EDGE,5,14.0351
+games,EDGE,6,14.6199
+games,EDGE,7,4.6784
+games,EDGE,8,7.6023
+games,DL,1,0.6536
+games,DL,2,5.6645
+games,DL,3,16.9935
+games,DL,4,28.3224
+games,DL,5,25.2723
+games,DL,6,13.7255
+games,DL,7,4.5752
+games,DL,8,4.5752
+games,OL,1,1.0772
+games,OL,2,6.6427
+games,OL,3,17.9533
+games,OL,4,29.4434
+games,OL,5,20.4668
+games,OL,6,13.4650
+games,OL,7,6.4632
+games,OL,8,4.4883
+games,LB,1,0.0000
+games,LB,2,21.4286
+games,LB,3,14.2857
+games,LB,4,14.2857
+games,LB,5,14.2857
+games,LB,6,21.4286
+games,LB,7,14.2857
+games,LB,8,0.0000
+combine,six positions equally,1,5.5420
+combine,six positions equally,2,15.4466
+combine,six positions equally,3,21.1189
+combine,six positions equally,4,12.4498
+combine,six positions equally,5,9.2410
+combine,six positions equally,6,7.5372
+combine,six positions equally,7,7.5703
+combine,six positions equally,8,21.0944
+combine,WR,1,8.1579
+combine,WR,2,18.6842
+combine,WR,3,31.5789
+combine,WR,4,20.7895
+combine,WR,5,10.5263
+combine,WR,6,5.7895
+combine,WR,7,1.0526
+combine,WR,8,3.4211
+combine,TE,1,4.2373
+combine,TE,2,21.1864
+combine,TE,3,31.3559
+combine,TE,4,16.9492
+combine,TE,5,5.9322
+combine,TE,6,7.6271
+combine,TE,7,3.3898
+combine,TE,8,9.3220
+combine,DB,1,11.2628
+combine,DB,2,15.6997
+combine,DB,3,11.2628
+combine,DB,4,9.8976
+combine,DB,5,12.6280
+combine,DB,6,9.5563
+combine,DB,7,11.6041
+combine,DB,8,18.0887
+combine,EDGE,1,3.7500
+combine,EDGE,2,8.7500
+combine,EDGE,3,17.5000
+combine,EDGE,4,7.5000
+combine,EDGE,5,8.7500
+combine,EDGE,6,7.5000
+combine,EDGE,7,13.7500
+combine,EDGE,8,32.5000
+combine,DL,1,3.5000
+combine,DL,2,10.0000
+combine,DL,3,19.0000
+combine,DL,4,5.5000
+combine,DL,5,5.5000
+combine,DL,6,8.5000
+combine,DL,7,12.5000
+combine,DL,8,35.5000
+combine,OL,1,2.3438
+combine,OL,2,18.3594
+combine,OL,3,16.0156
+combine,OL,4,14.0625
+combine,OL,5,12.1094
+combine,OL,6,6.2500
+combine,OL,7,3.1250
+combine,OL,8,27.7344
+combine,LB,1,11.1111
+combine,LB,2,22.2222
+combine,LB,3,22.2222
+combine,LB,4,22.2222
+combine,LB,5,0.0000
+combine,LB,6,0.0000
+combine,LB,7,11.1111
+combine,LB,8,11.1111

@@ -1,0 +1,6 @@
+"highest rate in the piece, deg/s","rate gap after moving the curve by 1 of 20 points: middle, deg/s","over 20 deg/s, %","over 30 deg/s, %","over 45 deg/s, %"
+up to 45,3.9214,0.0000,0.0000,0.0000
+45 to 90,8.5614,0.5896,0.0000,0.0000
+90 to 180,17.8028,38.4215,7.4794,0.2447
+180 to 360,40.2978,95.7277,78.6840,37.2401
+over 360,74.6591,99.7424,98.1971,92.5310

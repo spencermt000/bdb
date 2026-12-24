@@ -1,0 +1,283 @@
+slow frames,measure,position,"speed, yd/s",frames,middle,95%
+every frame,"rate of turn, frame by frame",six positions equally,under 0.5,21840,205.7093,786.9049
+every frame,"rate of turn, frame by frame",six positions equally,0.5 to 1,47982,80.7725,355.8479
+every frame,"rate of turn, frame by frame",six positions equally,1 to 2,154770,39.0891,172.4600
+every frame,"rate of turn, frame by frame",six positions equally,2 to 4,317126,23.2919,89.5454
+every frame,"rate of turn, frame by frame",six positions equally,4 to 6,196902,15.8145,56.6855
+every frame,"rate of turn, frame by frame",six positions equally,6 to 8,112831,11.1407,39.4972
+every frame,"rate of turn, frame by frame",six positions equally,over 8,25254,7.5998,25.4577
+every frame,"rate of turn, frame by frame",WR,under 0.5,2269,205.0324,797.6509
+every frame,"rate of turn, frame by frame",WR,0.5 to 1,4454,76.3527,398.8021
+every frame,"rate of turn, frame by frame",WR,1 to 2,15973,32.7808,178.1478
+every frame,"rate of turn, frame by frame",WR,2 to 4,41189,21.4033,94.7859
+every frame,"rate of turn, frame by frame",WR,4 to 6,50434,17.0390,62.3816
+every frame,"rate of turn, frame by frame",WR,6 to 8,56536,15.1573,47.7757
+every frame,"rate of turn, frame by frame",WR,over 8,17955,10.2094,31.0218
+every frame,"rate of turn, frame by frame",TE,under 0.5,801,213.2774,810.9940
+every frame,"rate of turn, frame by frame",TE,0.5 to 1,1762,76.5767,373.1801
+every frame,"rate of turn, frame by frame",TE,1 to 2,6655,37.3986,174.6047
+every frame,"rate of turn, frame by frame",TE,2 to 4,18111,24.4548,95.7456
+every frame,"rate of turn, frame by frame",TE,4 to 6,22212,18.0546,59.7560
+every frame,"rate of turn, frame by frame",TE,6 to 8,15553,14.7061,41.9860
+every frame,"rate of turn, frame by frame",TE,over 8,1237,10.8387,28.5065
+every frame,"rate of turn, frame by frame",DB,under 0.5,5324,115.4233,757.9180
+every frame,"rate of turn, frame by frame",DB,0.5 to 1,9614,56.8542,382.1835
+every frame,"rate of turn, frame by frame",DB,1 to 2,25017,38.4978,200.5347
+every frame,"rate of turn, frame by frame",DB,2 to 4,62374,27.1330,106.8911
+every frame,"rate of turn, frame by frame",DB,4 to 6,60403,19.1010,62.4572
+every frame,"rate of turn, frame by frame",DB,6 to 8,29102,13.3504,42.1864
+every frame,"rate of turn, frame by frame",DB,over 8,5512,8.5275,27.8181
+every frame,"rate of turn, frame by frame",EDGE,under 0.5,1182,259.9453,794.7283
+every frame,"rate of turn, frame by frame",EDGE,0.5 to 1,2460,108.4766,373.6566
+every frame,"rate of turn, frame by frame",EDGE,1 to 2,8086,52.2147,188.6625
+every frame,"rate of turn, frame by frame",EDGE,2 to 4,23893,25.8258,91.5434
+every frame,"rate of turn, frame by frame",EDGE,4 to 6,15831,17.1237,57.3407
+every frame,"rate of turn, frame by frame",EDGE,6 to 8,3342,10.9698,36.5847
+every frame,"rate of turn, frame by frame",EDGE,over 8,244,9.9351,23.2452
+every frame,"rate of turn, frame by frame",DL,under 0.5,3903,253.5472,813.9432
+every frame,"rate of turn, frame by frame",DL,0.5 to 1,9448,99.9173,326.8831
+every frame,"rate of turn, frame by frame",DL,1 to 2,33789,44.5924,156.9607
+every frame,"rate of turn, frame by frame",DL,2 to 4,81633,21.7933,76.6562
+every frame,"rate of turn, frame by frame",DL,4 to 6,34357,13.5789,48.9861
+every frame,"rate of turn, frame by frame",DL,6 to 8,7196,9.2768,32.1473
+every frame,"rate of turn, frame by frame",DL,over 8,297,9.5005,21.8755
+every frame,"rate of turn, frame by frame",OL,under 0.5,8361,196.0977,741.3327
+every frame,"rate of turn, frame by frame",OL,0.5 to 1,20244,72.3032,240.7269
+every frame,"rate of turn, frame by frame",OL,1 to 2,65250,32.6196,116.4040
+every frame,"rate of turn, frame by frame",OL,2 to 4,89926,20.6411,63.8419
+every frame,"rate of turn, frame by frame",OL,4 to 6,13665,11.7134,41.3775
+every frame,"rate of turn, frame by frame",OL,6 to 8,1102,6.7591,23.9407
+every frame,"rate of turn, frame by frame",LB,under 0.5,174,160.6344,844.6413
+every frame,"rate of turn, frame by frame",LB,0.5 to 1,400,94.9939,408.2816
+every frame,"rate of turn, frame by frame",LB,1 to 2,950,45.4382,192.5094
+every frame,"rate of turn, frame by frame",LB,2 to 4,1952,24.1477,97.3705
+every frame,"rate of turn, frame by frame",LB,4 to 6,1512,18.5341,60.4921
+every frame,"rate of turn, frame by frame",LB,6 to 8,717,12.0757,35.0770
+every frame,"rate of turn, frame by frame",LB,over 8,170,8.9917,21.2035
+every frame,net over 0.5 s,six positions equally,under 0.5,21840,119.3445,340.9758
+every frame,net over 0.5 s,six positions equally,0.5 to 1,47982,77.2388,309.6578
+every frame,net over 0.5 s,six positions equally,1 to 2,154770,40.5948,226.3754
+every frame,net over 0.5 s,six positions equally,2 to 4,317126,23.5516,103.5054
+every frame,net over 0.5 s,six positions equally,4 to 6,196902,16.0201,58.6138
+every frame,net over 0.5 s,six positions equally,6 to 8,112831,11.5541,40.5339
+every frame,net over 0.5 s,six positions equally,over 8,25254,7.8480,26.0273
+every frame,net over 0.5 s,WR,under 0.5,2269,127.6866,343.6499
+every frame,net over 0.5 s,WR,0.5 to 1,4454,79.2211,314.8047
+every frame,net over 0.5 s,WR,1 to 2,15973,38.4621,225.7688
+every frame,net over 0.5 s,WR,2 to 4,41189,21.6557,105.0104
+every frame,net over 0.5 s,WR,4 to 6,50434,16.1709,62.5198
+every frame,net over 0.5 s,WR,6 to 8,56536,14.4059,46.6896
+every frame,net over 0.5 s,WR,over 8,17955,10.6189,31.8351
+every frame,net over 0.5 s,TE,under 0.5,801,103.0942,342.4003
+every frame,net over 0.5 s,TE,0.5 to 1,1762,71.3232,307.5827
+every frame,net over 0.5 s,TE,1 to 2,6655,38.0394,224.5267
+every frame,net over 0.5 s,TE,2 to 4,18111,24.0037,107.1230
+every frame,net over 0.5 s,TE,4 to 6,22212,18.1870,60.0175
+every frame,net over 0.5 s,TE,6 to 8,15553,14.7746,41.8687
+every frame,net over 0.5 s,TE,over 8,1237,11.7320,29.0870
+every frame,net over 0.5 s,DB,under 0.5,5324,109.1106,341.9879
+every frame,net over 0.5 s,DB,0.5 to 1,9614,66.3919,305.2455
+every frame,net over 0.5 s,DB,1 to 2,25017,42.5126,252.7358
+every frame,net over 0.5 s,DB,2 to 4,62374,27.5274,132.7957
+every frame,net over 0.5 s,DB,4 to 6,60403,19.3334,67.6033
+every frame,net over 0.5 s,DB,6 to 8,29102,14.1163,44.5325
+every frame,net over 0.5 s,DB,over 8,5512,9.1389,28.1610
+every frame,net over 0.5 s,EDGE,under 0.5,1182,134.4802,339.4670
+every frame,net over 0.5 s,EDGE,0.5 to 1,2460,91.0148,320.5965
+every frame,net over 0.5 s,EDGE,1 to 2,8086,52.1672,260.4444
+every frame,net over 0.5 s,EDGE,2 to 4,23893,25.7009,109.3164
+every frame,net over 0.5 s,EDGE,4 to 6,15831,16.8533,60.0856
+every frame,net over 0.5 s,EDGE,6 to 8,3342,12.1062,39.9863
+every frame,net over 0.5 s,EDGE,over 8,244,9.9363,22.2604
+every frame,net over 0.5 s,DL,under 0.5,3903,124.6133,339.0345
+every frame,net over 0.5 s,DL,0.5 to 1,9448,84.4862,308.2166
+every frame,net over 0.5 s,DL,1 to 2,33789,43.7093,220.3798
+every frame,net over 0.5 s,DL,2 to 4,81633,22.3062,90.0958
+every frame,net over 0.5 s,DL,4 to 6,34357,14.3921,52.4457
+every frame,net over 0.5 s,DL,6 to 8,7196,9.9067,34.4190
+every frame,net over 0.5 s,DL,over 8,297,10.4015,22.4551
+every frame,net over 0.5 s,OL,under 0.5,8361,121.2946,338.2441
+every frame,net over 0.5 s,OL,0.5 to 1,20244,72.8461,292.2153
+every frame,net over 0.5 s,OL,1 to 2,65250,33.3924,148.1703
+every frame,net over 0.5 s,OL,2 to 4,89926,21.3407,68.2619
+every frame,net over 0.5 s,OL,4 to 6,13665,12.6114,42.9456
+every frame,net over 0.5 s,OL,6 to 8,1102,6.8263,24.2466
+every frame,net over 0.5 s,LB,under 0.5,174,114.2342,322.9966
+every frame,net over 0.5 s,LB,0.5 to 1,400,78.5563,304.1741
+every frame,net over 0.5 s,LB,1 to 2,950,47.0740,259.4984
+every frame,net over 0.5 s,LB,2 to 4,1952,25.9048,128.6701
+every frame,net over 0.5 s,LB,4 to 6,1512,18.4180,65.8874
+every frame,net over 0.5 s,LB,6 to 8,717,12.0502,34.5626
+every frame,net over 0.5 s,LB,over 8,170,9.6729,20.8166
+0.5 yd/s or faster,"rate of turn, frame by frame",six positions equally,0.5 to 1,40403,99.6152,378.8111
+0.5 yd/s or faster,"rate of turn, frame by frame",six positions equally,1 to 2,137115,46.7426,182.4515
+0.5 yd/s or faster,"rate of turn, frame by frame",six positions equally,2 to 4,310107,24.0776,90.4897
+0.5 yd/s or faster,"rate of turn, frame by frame",six positions equally,4 to 6,196902,15.8145,56.6855
+0.5 yd/s or faster,"rate of turn, frame by frame",six positions equally,6 to 8,112831,11.1407,39.4972
+0.5 yd/s or faster,"rate of turn, frame by frame",six positions equally,over 8,25254,7.5998,25.4577
+0.5 yd/s or faster,"rate of turn, frame by frame",WR,0.5 to 1,3823,93.4717,412.2939
+0.5 yd/s or faster,"rate of turn, frame by frame",WR,1 to 2,12111,45.2517,194.4244
+0.5 yd/s or faster,"rate of turn, frame by frame",WR,2 to 4,37395,24.2612,97.4948
+0.5 yd/s or faster,"rate of turn, frame by frame",WR,4 to 6,50434,17.0390,62.3816
+0.5 yd/s or faster,"rate of turn, frame by frame",WR,6 to 8,56536,15.1573,47.7757
+0.5 yd/s or faster,"rate of turn, frame by frame",WR,over 8,17955,10.2094,31.0218
+0.5 yd/s or faster,"rate of turn, frame by frame",TE,0.5 to 1,1320,108.8051,392.2172
+0.5 yd/s or faster,"rate of turn, frame by frame",TE,1 to 2,5027,51.4693,189.3031
+0.5 yd/s or faster,"rate of turn, frame by frame",TE,2 to 4,17335,25.6346,96.8155
+0.5 yd/s or faster,"rate of turn, frame by frame",TE,4 to 6,22212,18.0546,59.7560
+0.5 yd/s or faster,"rate of turn, frame by frame",TE,6 to 8,15553,14.7061,41.9860
+0.5 yd/s or faster,"rate of turn, frame by frame",TE,over 8,1237,10.8387,28.5065
+0.5 yd/s or faster,"rate of turn, frame by frame",DB,0.5 to 1,5634,109.6135,439.3914
+0.5 yd/s or faster,"rate of turn, frame by frame",DB,1 to 2,20282,48.9685,213.9622
+0.5 yd/s or faster,"rate of turn, frame by frame",DB,2 to 4,61546,27.4941,107.2557
+0.5 yd/s or faster,"rate of turn, frame by frame",DB,4 to 6,60403,19.1010,62.4572
+0.5 yd/s or faster,"rate of turn, frame by frame",DB,6 to 8,29102,13.3504,42.1864
+0.5 yd/s or faster,"rate of turn, frame by frame",DB,over 8,5512,8.5275,27.8181
+0.5 yd/s or faster,"rate of turn, frame by frame",EDGE,0.5 to 1,2255,116.9650,378.5048
+0.5 yd/s or faster,"rate of turn, frame by frame",EDGE,1 to 2,7309,58.2425,194.3151
+0.5 yd/s or faster,"rate of turn, frame by frame",EDGE,2 to 4,23385,26.3704,91.9780
+0.5 yd/s or faster,"rate of turn, frame by frame",EDGE,4 to 6,15831,17.1237,57.3407
+0.5 yd/s or faster,"rate of turn, frame by frame",EDGE,6 to 8,3342,10.9698,36.5847
+0.5 yd/s or faster,"rate of turn, frame by frame",EDGE,over 8,244,9.9351,23.2452
+0.5 yd/s or faster,"rate of turn, frame by frame",DL,0.5 to 1,9013,104.4333,331.8772
+0.5 yd/s or faster,"rate of turn, frame by frame",DL,1 to 2,31368,47.7344,160.1650
+0.5 yd/s or faster,"rate of turn, frame by frame",DL,2 to 4,80816,21.9304,76.8650
+0.5 yd/s or faster,"rate of turn, frame by frame",DL,4 to 6,34357,13.5789,48.9861
+0.5 yd/s or faster,"rate of turn, frame by frame",DL,6 to 8,7196,9.2768,32.1473
+0.5 yd/s or faster,"rate of turn, frame by frame",DL,over 8,297,9.5005,21.8755
+0.5 yd/s or faster,"rate of turn, frame by frame",OL,0.5 to 1,18358,76.8197,247.2339
+0.5 yd/s or faster,"rate of turn, frame by frame",OL,1 to 2,61018,33.9786,118.4906
+0.5 yd/s or faster,"rate of turn, frame by frame",OL,2 to 4,89630,20.6790,63.8736
+0.5 yd/s or faster,"rate of turn, frame by frame",OL,4 to 6,13665,11.7134,41.3775
+0.5 yd/s or faster,"rate of turn, frame by frame",OL,6 to 8,1102,6.7591,23.9407
+0.5 yd/s or faster,"rate of turn, frame by frame",LB,0.5 to 1,263,155.9416,419.6589
+0.5 yd/s or faster,"rate of turn, frame by frame",LB,1 to 2,781,54.5510,204.5822
+0.5 yd/s or faster,"rate of turn, frame by frame",LB,2 to 4,1921,24.5930,97.4747
+0.5 yd/s or faster,"rate of turn, frame by frame",LB,4 to 6,1512,18.5341,60.4921
+0.5 yd/s or faster,"rate of turn, frame by frame",LB,6 to 8,717,12.0757,35.0770
+0.5 yd/s or faster,"rate of turn, frame by frame",LB,over 8,170,8.9917,21.2035
+0.5 yd/s or faster,net over 0.5 s,six positions equally,0.5 to 1,40403,90.3545,324.8148
+0.5 yd/s or faster,net over 0.5 s,six positions equally,1 to 2,137115,46.1836,273.7205
+0.5 yd/s or faster,net over 0.5 s,six positions equally,2 to 4,310107,24.1421,106.8268
+0.5 yd/s or faster,net over 0.5 s,six positions equally,4 to 6,196902,16.0201,58.6138
+0.5 yd/s or faster,net over 0.5 s,six positions equally,6 to 8,112831,11.5541,40.5339
+0.5 yd/s or faster,net over 0.5 s,six positions equally,over 8,25254,7.8480,26.0273
+0.5 yd/s or faster,net over 0.5 s,WR,0.5 to 1,3823,90.5921,328.7869
+0.5 yd/s or faster,net over 0.5 s,WR,1 to 2,12111,46.0835,275.3293
+0.5 yd/s or faster,net over 0.5 s,WR,2 to 4,37395,23.4548,111.1146
+0.5 yd/s or faster,net over 0.5 s,WR,4 to 6,50434,16.1692,62.5212
+0.5 yd/s or faster,net over 0.5 s,WR,6 to 8,56536,14.4059,46.6896
+0.5 yd/s or faster,net over 0.5 s,WR,over 8,17955,10.6189,31.8351
+0.5 yd/s or faster,net over 0.5 s,TE,0.5 to 1,1320,87.2965,314.2144
+0.5 yd/s or faster,net over 0.5 s,TE,1 to 2,5027,47.4033,272.7794
+0.5 yd/s or faster,net over 0.5 s,TE,2 to 4,17335,25.0020,110.5813
+0.5 yd/s or faster,net over 0.5 s,TE,4 to 6,22212,18.1870,60.0175
+0.5 yd/s or faster,net over 0.5 s,TE,6 to 8,15553,14.7746,41.8687
+0.5 yd/s or faster,net over 0.5 s,TE,over 8,1237,11.7320,29.0870
+0.5 yd/s or faster,net over 0.5 s,DB,0.5 to 1,5634,89.2865,324.0450
+0.5 yd/s or faster,net over 0.5 s,DB,1 to 2,20282,48.4257,286.3391
+0.5 yd/s or faster,net over 0.5 s,DB,2 to 4,61546,27.8612,137.4243
+0.5 yd/s or faster,net over 0.5 s,DB,4 to 6,60403,19.3334,67.6083
+0.5 yd/s or faster,net over 0.5 s,DB,6 to 8,29102,14.1163,44.5325
+0.5 yd/s or faster,net over 0.5 s,DB,over 8,5512,9.1389,28.1610
+0.5 yd/s or faster,net over 0.5 s,EDGE,0.5 to 1,2255,104.0518,331.0996
+0.5 yd/s or faster,net over 0.5 s,EDGE,1 to 2,7309,57.7826,293.2588
+0.5 yd/s or faster,net over 0.5 s,EDGE,2 to 4,23385,26.1842,112.5796
+0.5 yd/s or faster,net over 0.5 s,EDGE,4 to 6,15831,16.8533,60.0856
+0.5 yd/s or faster,net over 0.5 s,EDGE,6 to 8,3342,12.1062,39.9863
+0.5 yd/s or faster,net over 0.5 s,EDGE,over 8,244,9.9363,22.2604
+0.5 yd/s or faster,net over 0.5 s,DL,0.5 to 1,9013,91.5754,323.4086
+0.5 yd/s or faster,net over 0.5 s,DL,1 to 2,31368,46.7705,263.4357
+0.5 yd/s or faster,net over 0.5 s,DL,2 to 4,80816,22.4704,91.9811
+0.5 yd/s or faster,net over 0.5 s,DL,4 to 6,34357,14.3921,52.4457
+0.5 yd/s or faster,net over 0.5 s,DL,6 to 8,7196,9.9067,34.4190
+0.5 yd/s or faster,net over 0.5 s,DL,over 8,297,10.4015,22.4551
+0.5 yd/s or faster,net over 0.5 s,OL,0.5 to 1,18358,84.2694,325.2573
+0.5 yd/s or faster,net over 0.5 s,OL,1 to 2,61018,35.2851,199.3944
+0.5 yd/s or faster,net over 0.5 s,OL,2 to 4,89630,21.4074,68.6851
+0.5 yd/s or faster,net over 0.5 s,OL,4 to 6,13665,12.6114,42.9456
+0.5 yd/s or faster,net over 0.5 s,OL,6 to 8,1102,6.8263,24.2466
+0.5 yd/s or faster,net over 0.5 s,LB,0.5 to 1,263,105.0318,324.1953
+0.5 yd/s or faster,net over 0.5 s,LB,1 to 2,781,57.0781,278.1660
+0.5 yd/s or faster,net over 0.5 s,LB,2 to 4,1921,26.1237,131.4225
+0.5 yd/s or faster,net over 0.5 s,LB,4 to 6,1512,18.4180,65.8874
+0.5 yd/s or faster,net over 0.5 s,LB,6 to 8,717,12.0502,34.5626
+0.5 yd/s or faster,net over 0.5 s,LB,over 8,170,9.6729,20.8166
+1 yd/s or faster,"rate of turn, frame by frame",six positions equally,1 to 2,121898,49.8788,188.8782
+1 yd/s or faster,"rate of turn, frame by frame",six positions equally,2 to 4,292955,25.3978,92.6243
+1 yd/s or faster,"rate of turn, frame by frame",six positions equally,4 to 6,196787,15.8235,56.6927
+1 yd/s or faster,"rate of turn, frame by frame",six positions equally,6 to 8,112831,11.1407,39.4972
+1 yd/s or faster,"rate of turn, frame by frame",six positions equally,over 8,25254,7.5998,25.4577
+1 yd/s or faster,"rate of turn, frame by frame",WR,1 to 2,11800,45.2709,195.8290
+1 yd/s or faster,"rate of turn, frame by frame",WR,2 to 4,32695,27.9184,101.1227
+1 yd/s or faster,"rate of turn, frame by frame",WR,4 to 6,50339,17.0793,62.3887
+1 yd/s or faster,"rate of turn, frame by frame",WR,6 to 8,56536,15.1573,47.7757
+1 yd/s or faster,"rate of turn, frame by frame",WR,over 8,17955,10.2094,31.0218
+1 yd/s or faster,"rate of turn, frame by frame",TE,1 to 2,4504,54.2765,192.3918
+1 yd/s or faster,"rate of turn, frame by frame",TE,2 to 4,15663,27.3351,98.8175
+1 yd/s or faster,"rate of turn, frame by frame",TE,4 to 6,22211,18.0546,59.7560
+1 yd/s or faster,"rate of turn, frame by frame",TE,6 to 8,15553,14.7061,41.9860
+1 yd/s or faster,"rate of turn, frame by frame",TE,over 8,1237,10.8387,28.5065
+1 yd/s or faster,"rate of turn, frame by frame",DB,1 to 2,15386,62.6417,228.7213
+1 yd/s or faster,"rate of turn, frame by frame",DB,2 to 4,57973,28.9604,109.1015
+1 yd/s or faster,"rate of turn, frame by frame",DB,4 to 6,60389,19.1054,62.4612
+1 yd/s or faster,"rate of turn, frame by frame",DB,6 to 8,29102,13.3504,42.1864
+1 yd/s or faster,"rate of turn, frame by frame",DB,over 8,5512,8.5275,27.8181
+1 yd/s or faster,"rate of turn, frame by frame",EDGE,1 to 2,6949,59.6520,197.7859
+1 yd/s or faster,"rate of turn, frame by frame",EDGE,2 to 4,22016,27.5190,93.7845
+1 yd/s or faster,"rate of turn, frame by frame",EDGE,4 to 6,15828,17.1237,57.3407
+1 yd/s or faster,"rate of turn, frame by frame",EDGE,6 to 8,3342,10.9698,36.5847
+1 yd/s or faster,"rate of turn, frame by frame",EDGE,over 8,244,9.9351,23.2452
+1 yd/s or faster,"rate of turn, frame by frame",DL,1 to 2,28902,50.4022,163.2331
+1 yd/s or faster,"rate of turn, frame by frame",DL,2 to 4,77239,22.3355,77.7440
+1 yd/s or faster,"rate of turn, frame by frame",DL,4 to 6,34356,13.5789,48.9861
+1 yd/s or faster,"rate of turn, frame by frame",DL,6 to 8,7196,9.2768,32.1473
+1 yd/s or faster,"rate of turn, frame by frame",DL,over 8,297,9.5005,21.8755
+1 yd/s or faster,"rate of turn, frame by frame",OL,1 to 2,54357,34.8582,121.4652
+1 yd/s or faster,"rate of turn, frame by frame",OL,2 to 4,87369,20.8591,64.2016
+1 yd/s or faster,"rate of turn, frame by frame",OL,4 to 6,13664,11.7137,41.3775
+1 yd/s or faster,"rate of turn, frame by frame",OL,6 to 8,1102,6.7591,23.9407
+1 yd/s or faster,"rate of turn, frame by frame",LB,1 to 2,622,58.7318,214.0698
+1 yd/s or faster,"rate of turn, frame by frame",LB,2 to 4,1804,25.7250,98.4369
+1 yd/s or faster,"rate of turn, frame by frame",LB,4 to 6,1512,18.5341,60.4921
+1 yd/s or faster,"rate of turn, frame by frame",LB,6 to 8,717,12.0757,35.0770
+1 yd/s or faster,"rate of turn, frame by frame",LB,over 8,170,8.9917,21.2035
+1 yd/s or faster,net over 0.5 s,six positions equally,1 to 2,121898,53.0868,306.9464
+1 yd/s or faster,net over 0.5 s,six positions equally,2 to 4,292955,25.5860,122.2238
+1 yd/s or faster,net over 0.5 s,six positions equally,4 to 6,196787,16.0292,58.6420
+1 yd/s or faster,net over 0.5 s,six positions equally,6 to 8,112831,11.5541,40.5339
+1 yd/s or faster,net over 0.5 s,six positions equally,over 8,25254,7.8480,26.0273
+1 yd/s or faster,net over 0.5 s,WR,1 to 2,11800,50.9751,304.6845
+1 yd/s or faster,net over 0.5 s,WR,2 to 4,32695,26.7915,131.3646
+1 yd/s or faster,net over 0.5 s,WR,4 to 6,50339,16.2115,62.5944
+1 yd/s or faster,net over 0.5 s,WR,6 to 8,56536,14.4059,46.6896
+1 yd/s or faster,net over 0.5 s,WR,over 8,17955,10.6189,31.8351
+1 yd/s or faster,net over 0.5 s,TE,1 to 2,4504,53.4354,291.2620
+1 yd/s or faster,net over 0.5 s,TE,2 to 4,15663,27.0607,124.9306
+1 yd/s or faster,net over 0.5 s,TE,4 to 6,22211,18.1893,60.0706
+1 yd/s or faster,net over 0.5 s,TE,6 to 8,15553,14.7746,41.8687
+1 yd/s or faster,net over 0.5 s,TE,over 8,1237,11.7320,29.0870
+1 yd/s or faster,net over 0.5 s,DB,1 to 2,15386,59.8937,308.1099
+1 yd/s or faster,net over 0.5 s,DB,2 to 4,57973,28.9693,161.2595
+1 yd/s or faster,net over 0.5 s,DB,4 to 6,60389,19.3478,67.7890
+1 yd/s or faster,net over 0.5 s,DB,6 to 8,29102,14.1163,44.5325
+1 yd/s or faster,net over 0.5 s,DB,over 8,5512,9.1389,28.1610
+1 yd/s or faster,net over 0.5 s,EDGE,1 to 2,6949,63.5314,318.8390
+1 yd/s or faster,net over 0.5 s,EDGE,2 to 4,22016,27.6965,132.2308
+1 yd/s or faster,net over 0.5 s,EDGE,4 to 6,15828,16.8533,60.0856
+1 yd/s or faster,net over 0.5 s,EDGE,6 to 8,3342,12.1062,39.9863
+1 yd/s or faster,net over 0.5 s,EDGE,over 8,244,9.9363,22.2604
+1 yd/s or faster,net over 0.5 s,DL,1 to 2,28902,53.6483,307.7450
+1 yd/s or faster,net over 0.5 s,DL,2 to 4,77239,23.1596,104.9701
+1 yd/s or faster,net over 0.5 s,DL,4 to 6,34356,14.3967,52.4457
+1 yd/s or faster,net over 0.5 s,DL,6 to 8,7196,9.9067,34.4190
+1 yd/s or faster,net over 0.5 s,DL,over 8,297,10.4015,22.4551
+1 yd/s or faster,net over 0.5 s,OL,1 to 2,54357,40.8919,307.2786
+1 yd/s or faster,net over 0.5 s,OL,2 to 4,87369,21.8638,72.4414
+1 yd/s or faster,net over 0.5 s,OL,4 to 6,13664,12.6123,42.9456
+1 yd/s or faster,net over 0.5 s,OL,6 to 8,1102,6.8263,24.2466
+1 yd/s or faster,net over 0.5 s,LB,1 to 2,622,63.6040,325.2165
+1 yd/s or faster,net over 0.5 s,LB,2 to 4,1804,27.2765,185.7890
+1 yd/s or faster,net over 0.5 s,LB,4 to 6,1512,18.4180,66.0714
+1 yd/s or faster,net over 0.5 s,LB,6 to 8,717,12.0502,34.5626
+1 yd/s or faster,net over 0.5 s,LB,over 8,170,9.6729,20.8166

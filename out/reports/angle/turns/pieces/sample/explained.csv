@@ -1,0 +1,129 @@
+data,pieces,scale,value,known,"left, %",95% range,"left with shuffled types, %","left when guessed from its own 0.5x noise copy, %","from its 1x copy, %","too few, simpler label used, %",labels
+games,all pieces,ratio,slope,path type,93.7126,93 to 95,100.5956,17.1078,29.1665,2.4862,113
+games,all pieces,ratio,slope,speed type,84.5167,83 to 86,101.9097,17.1078,29.1665,0.5276,148
+games,all pieces,ratio,slope,"both, as pairs",85.9199,84 to 88,107.2670,17.1078,29.1665,36.4214,1969
+games,all pieces,ratio,slope,"both, added up",79.8442,78 to 82,101.7448,17.1078,29.1665,,1969
+games,all pieces,ratio,amount turned,path type,91.7839,91 to 93,100.6909,16.5249,28.1526,2.4862,113
+games,all pieces,ratio,amount turned,speed type,92.5292,91 to 94,101.6501,16.5249,28.1526,0.5276,148
+games,all pieces,ratio,amount turned,"both, as pairs",86.2663,85 to 88,106.6252,16.5249,28.1526,36.4214,1969
+games,all pieces,ratio,amount turned,"both, added up",83.8626,83 to 85,101.5537,16.5249,28.1526,,1969
+games,all pieces,ratio,length,path type,92.3041,91 to 94,100.6040,18.3916,26.9128,2.4862,113
+games,all pieces,ratio,length,speed type,81.8566,80 to 84,101.6283,18.3916,26.9128,0.5276,148
+games,all pieces,ratio,length,"both, as pairs",87.6561,85 to 90,105.9692,18.3916,26.9128,36.4214,1969
+games,all pieces,ratio,length,"both, added up",78.1982,76 to 80,101.4914,18.3916,26.9128,,1969
+games,all pieces,ratio,variance,path type,94.6567,93 to 96,100.4524,52.3861,72.8077,2.4862,113
+games,all pieces,ratio,variance,speed type,85.5113,83 to 88,101.5493,52.3861,72.8077,0.5276,148
+games,all pieces,ratio,variance,"both, as pairs",89.1724,87 to 92,106.3597,52.3861,72.8077,36.4214,1969
+games,all pieces,ratio,variance,"both, added up",82.5940,81 to 85,101.6135,52.3861,72.8077,,1969
+games,all pieces,plain,slope,path type,96.9119,96 to 98,100.7097,26.8230,44.0405,2.4862,113
+games,all pieces,plain,slope,speed type,89.3105,87 to 92,102.4907,26.8230,44.0405,0.5276,148
+games,all pieces,plain,slope,"both, as pairs",93.4666,92 to 95,107.0777,26.8230,44.0405,36.4214,1969
+games,all pieces,plain,slope,"both, added up",86.8323,84 to 89,102.5015,26.8230,44.0405,,1969
+games,all pieces,plain,amount turned,path type,91.8536,91 to 93,101.0429,18.1513,30.6332,2.4862,113
+games,all pieces,plain,amount turned,speed type,92.5490,91 to 94,101.7988,18.1513,30.6332,0.5276,148
+games,all pieces,plain,amount turned,"both, as pairs",87.0762,86 to 89,107.0490,18.1513,30.6332,36.4214,1969
+games,all pieces,plain,amount turned,"both, added up",83.8619,82 to 85,102.2179,18.1513,30.6332,,1969
+games,all pieces,plain,length,path type,92.3471,91 to 93,100.5178,17.9935,26.6960,2.4862,113
+games,all pieces,plain,length,speed type,86.5167,85 to 88,102.3341,17.9935,26.6960,0.5276,148
+games,all pieces,plain,length,"both, as pairs",90.5341,89 to 93,105.7988,17.9935,26.6960,36.4214,1969
+games,all pieces,plain,length,"both, added up",82.5868,81 to 84,102.0571,17.9935,26.6960,,1969
+games,all pieces,plain,variance,path type,96.2570,94 to 98,100.6992,58.3239,72.9773,2.4862,113
+games,all pieces,plain,variance,speed type,88.7241,86 to 91,101.6559,58.3239,72.9773,0.5276,148
+games,all pieces,plain,variance,"both, as pairs",92.4844,90 to 96,105.2943,58.3239,72.9773,36.4214,1969
+games,all pieces,plain,variance,"both, added up",86.1792,84 to 88,101.5890,58.3239,72.9773,,1969
+games,without start pieces,ratio,slope,path type,92.6888,91 to 94,100.6108,18.9547,31.2479,3.0021,105
+games,without start pieces,ratio,slope,speed type,85.1279,83 to 87,103.3061,18.9547,31.2479,1.0848,146
+games,without start pieces,ratio,slope,"both, as pairs",86.3690,84 to 88,106.6569,18.9547,31.2479,43.4594,1592
+games,without start pieces,ratio,slope,"both, added up",78.7610,77 to 81,102.6367,18.9547,31.2479,,1592
+games,without start pieces,ratio,amount turned,path type,86.7274,85 to 89,100.7494,16.4385,28.4154,3.0021,105
+games,without start pieces,ratio,amount turned,speed type,96.0172,95 to 98,102.4888,16.4385,28.4154,1.0848,146
+games,without start pieces,ratio,amount turned,"both, as pairs",85.4161,83 to 88,106.5085,16.4385,28.4154,43.4594,1592
+games,without start pieces,ratio,amount turned,"both, added up",82.7150,81 to 85,102.3483,16.4385,28.4154,,1592
+games,without start pieces,ratio,length,path type,93.6353,92 to 96,101.2812,18.5319,27.0606,3.0021,105
+games,without start pieces,ratio,length,speed type,77.8661,76 to 80,102.7663,18.5319,27.0606,1.0848,146
+games,without start pieces,ratio,length,"both, as pairs",86.6427,84 to 89,107.3608,18.5319,27.0606,43.4594,1592
+games,without start pieces,ratio,length,"both, added up",74.8087,73 to 77,102.9562,18.5319,27.0606,,1592
+games,without start pieces,ratio,variance,path type,95.3343,94 to 97,100.8588,49.2125,68.5328,3.0021,105
+games,without start pieces,ratio,variance,speed type,84.2159,81 to 87,102.4104,49.2125,68.5328,1.0848,146
+games,without start pieces,ratio,variance,"both, as pairs",87.9615,85 to 91,107.0884,49.2125,68.5328,43.4594,1592
+games,without start pieces,ratio,variance,"both, added up",80.9861,79 to 83,101.9808,49.2125,68.5328,,1592
+games,without start pieces,plain,slope,path type,96.9917,95 to 98,100.9417,28.4257,44.6119,3.0021,105
+games,without start pieces,plain,slope,speed type,87.7068,85 to 91,103.2310,28.4257,44.6119,1.0848,146
+games,without start pieces,plain,slope,"both, as pairs",93.8027,91 to 96,107.8322,28.4257,44.6119,43.4594,1592
+games,without start pieces,plain,slope,"both, added up",85.4157,83 to 88,102.6022,28.4257,44.6119,,1592
+games,without start pieces,plain,amount turned,path type,88.9322,87 to 91,100.8021,19.6259,33.3551,3.0021,105
+games,without start pieces,plain,amount turned,speed type,95.5224,94 to 97,102.8974,19.6259,33.3551,1.0848,146
+games,without start pieces,plain,amount turned,"both, as pairs",87.7563,86 to 90,107.5643,19.6259,33.3551,43.4594,1592
+games,without start pieces,plain,amount turned,"both, added up",84.2314,82 to 86,102.5724,19.6259,33.3551,,1592
+games,without start pieces,plain,length,path type,94.3144,93 to 95,100.7139,18.1870,26.7893,3.0021,105
+games,without start pieces,plain,length,speed type,82.4143,81 to 84,103.5273,18.1870,26.7893,1.0848,146
+games,without start pieces,plain,length,"both, as pairs",89.4330,87 to 92,107.0988,18.1870,26.7893,43.4594,1592
+games,without start pieces,plain,length,"both, added up",79.7776,78 to 82,102.8758,18.1870,26.7893,,1592
+games,without start pieces,plain,variance,path type,97.1049,96 to 99,101.0486,57.2779,73.0498,3.0021,105
+games,without start pieces,plain,variance,speed type,88.0024,85 to 91,102.7458,57.2779,73.0498,1.0848,146
+games,without start pieces,plain,variance,"both, as pairs",93.6816,91 to 96,106.8947,57.2779,73.0498,43.4594,1592
+games,without start pieces,plain,variance,"both, added up",85.6581,83 to 88,102.7110,57.2779,73.0498,,1592
+combine,all pieces,ratio,slope,path type,88.5699,87 to 90,100.7245,17.9540,32.3529,3.1332,96
+combine,all pieces,ratio,slope,speed type,79.5625,78 to 81,101.7978,17.9540,32.3529,1.5995,134
+combine,all pieces,ratio,slope,"both, as pairs",78.5760,76 to 81,104.8720,17.9540,32.3529,38.8621,1325
+combine,all pieces,ratio,slope,"both, added up",75.3729,74 to 77,101.6444,17.9540,32.3529,,1325
+combine,all pieces,ratio,amount turned,path type,87.6328,86 to 89,101.0755,13.2201,23.0825,3.1332,96
+combine,all pieces,ratio,amount turned,speed type,89.8260,88 to 91,102.6333,13.2201,23.0825,1.5995,134
+combine,all pieces,ratio,amount turned,"both, as pairs",80.7594,79 to 83,106.2219,13.2201,23.0825,38.8621,1325
+combine,all pieces,ratio,amount turned,"both, added up",80.0242,78 to 82,102.4433,13.2201,23.0825,,1325
+combine,all pieces,ratio,length,path type,85.9057,84 to 88,100.7284,14.3126,22.5388,3.1332,96
+combine,all pieces,ratio,length,speed type,72.9224,71 to 75,101.6339,14.3126,22.5388,1.5995,134
+combine,all pieces,ratio,length,"both, as pairs",74.1293,71 to 77,106.1860,14.3126,22.5388,38.8621,1325
+combine,all pieces,ratio,length,"both, added up",69.8745,68 to 72,101.2636,14.3126,22.5388,,1325
+combine,all pieces,ratio,variance,path type,90.6563,88 to 93,101.0775,52.6195,69.8532,3.1332,96
+combine,all pieces,ratio,variance,speed type,82.4797,80 to 85,102.2617,52.6195,69.8532,1.5995,134
+combine,all pieces,ratio,variance,"both, as pairs",84.5053,81 to 88,106.7025,52.6195,69.8532,38.8621,1325
+combine,all pieces,ratio,variance,"both, added up",78.3326,76 to 81,102.3221,52.6195,69.8532,,1325
+combine,all pieces,plain,slope,path type,86.6669,85 to 89,100.7563,22.8294,38.6824,3.1332,96
+combine,all pieces,plain,slope,speed type,78.3138,76 to 80,102.2629,22.8294,38.6824,1.5995,134
+combine,all pieces,plain,slope,"both, as pairs",79.5944,77 to 82,105.7836,22.8294,38.6824,38.8621,1325
+combine,all pieces,plain,slope,"both, added up",73.4148,72 to 75,102.0310,22.8294,38.6824,,1325
+combine,all pieces,plain,amount turned,path type,86.9163,85 to 89,100.5401,13.8292,25.1501,3.1332,96
+combine,all pieces,plain,amount turned,speed type,86.6659,85 to 88,101.8480,13.8292,25.1501,1.5995,134
+combine,all pieces,plain,amount turned,"both, as pairs",78.8764,76 to 82,105.7917,13.8292,25.1501,38.8621,1325
+combine,all pieces,plain,amount turned,"both, added up",76.8728,75 to 79,101.7691,13.8292,25.1501,,1325
+combine,all pieces,plain,length,path type,85.7099,84 to 88,100.1606,11.6811,19.3978,3.1332,96
+combine,all pieces,plain,length,speed type,74.9990,73 to 77,101.3479,11.6811,19.3978,1.5995,134
+combine,all pieces,plain,length,"both, as pairs",70.1185,67 to 73,104.6053,11.6811,19.3978,38.8621,1325
+combine,all pieces,plain,length,"both, added up",70.8605,69 to 73,100.9868,11.6811,19.3978,,1325
+combine,all pieces,plain,variance,path type,93.5856,90 to 97,101.2209,63.6725,76.3414,3.1332,96
+combine,all pieces,plain,variance,speed type,85.5690,83 to 88,101.0838,63.6725,76.3414,1.5995,134
+combine,all pieces,plain,variance,"both, as pairs",89.8341,86 to 94,105.3766,63.6725,76.3414,38.8621,1325
+combine,all pieces,plain,variance,"both, added up",82.5136,80 to 85,101.5094,63.6725,76.3414,,1325
+combine,without start pieces,ratio,slope,path type,85.7315,83 to 88,100.9326,18.2486,31.3142,2.7762,85
+combine,without start pieces,ratio,slope,speed type,74.4120,72 to 76,103.0265,18.2486,31.3142,3.2323,130
+combine,without start pieces,ratio,slope,"both, as pairs",72.0799,69 to 75,107.0251,18.2486,31.3142,44.3723,1108
+combine,without start pieces,ratio,slope,"both, added up",69.2164,67 to 71,102.8540,18.2486,31.3142,,1108
+combine,without start pieces,ratio,amount turned,path type,87.4506,86 to 89,101.2212,10.9220,19.4776,2.7762,85
+combine,without start pieces,ratio,amount turned,speed type,91.7274,90 to 93,103.4498,10.9220,19.4776,3.2323,130
+combine,without start pieces,ratio,amount turned,"both, as pairs",79.9537,78 to 82,107.2724,10.9220,19.4776,44.3723,1108
+combine,without start pieces,ratio,amount turned,"both, added up",80.3796,78 to 82,103.3564,10.9220,19.4776,,1108
+combine,without start pieces,ratio,length,path type,80.5106,77 to 84,100.8186,13.1313,20.2676,2.7762,85
+combine,without start pieces,ratio,length,speed type,61.7426,60 to 64,101.8614,13.1313,20.2676,3.2323,130
+combine,without start pieces,ratio,length,"both, as pairs",64.3455,61 to 68,105.5388,13.1313,20.2676,44.3723,1108
+combine,without start pieces,ratio,length,"both, added up",57.7817,56 to 60,101.8881,13.1313,20.2676,,1108
+combine,without start pieces,ratio,variance,path type,88.7125,85 to 92,100.8593,47.6398,64.9857,2.7762,85
+combine,without start pieces,ratio,variance,speed type,75.5621,72 to 79,102.6911,47.6398,64.9857,3.2323,130
+combine,without start pieces,ratio,variance,"both, as pairs",79.9826,76 to 84,106.4957,47.6398,64.9857,44.3723,1108
+combine,without start pieces,ratio,variance,"both, added up",71.0785,68 to 74,102.1176,47.6398,64.9857,,1108
+combine,without start pieces,plain,slope,path type,83.4783,81 to 86,100.9745,22.4199,36.2714,2.7762,85
+combine,without start pieces,plain,slope,speed type,76.3766,74 to 79,102.8964,22.4199,36.2714,3.2323,130
+combine,without start pieces,plain,slope,"both, as pairs",73.6005,70 to 77,106.4387,22.4199,36.2714,44.3723,1108
+combine,without start pieces,plain,slope,"both, added up",69.6125,68 to 72,102.2074,22.4199,36.2714,,1108
+combine,without start pieces,plain,amount turned,path type,86.3829,83 to 89,101.5210,12.9665,23.1516,2.7762,85
+combine,without start pieces,plain,amount turned,speed type,88.7738,87 to 90,104.1577,12.9665,23.1516,3.2323,130
+combine,without start pieces,plain,amount turned,"both, as pairs",78.0789,75 to 81,107.7818,12.9665,23.1516,44.3723,1108
+combine,without start pieces,plain,amount turned,"both, added up",77.6248,75 to 80,104.0952,12.9665,23.1516,,1108
+combine,without start pieces,plain,length,path type,86.0359,84 to 88,101.2031,13.7403,21.4368,2.7762,85
+combine,without start pieces,plain,length,speed type,68.4149,66 to 71,103.0844,13.7403,21.4368,3.2323,130
+combine,without start pieces,plain,length,"both, as pairs",70.1362,66 to 74,106.3934,13.7403,21.4368,44.3723,1108
+combine,without start pieces,plain,length,"both, added up",65.1305,63 to 67,103.1954,13.7403,21.4368,,1108
+combine,without start pieces,plain,variance,path type,94.1004,90 to 98,100.8925,62.8833,74.6882,2.7762,85
+combine,without start pieces,plain,variance,speed type,81.8460,79 to 85,102.6758,62.8833,74.6882,3.2323,130
+combine,without start pieces,plain,variance,"both, as pairs",89.8773,84 to 95,106.6789,62.8833,74.6882,44.3723,1108
+combine,without start pieces,plain,variance,"both, added up",80.3662,77 to 84,102.4279,62.8833,74.6882,,1108

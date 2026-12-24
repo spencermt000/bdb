@@ -1,0 +1,25 @@
+data,position,turns of,looked for in,turns,"also there, %",nothing there,part of a longer turn,cut into shorter turns,the other way around,"there, but placed differently"
+games,six positions equally,1. slope changes,2. rate peaks,29765,70.0945,26.3328,0.5200,0.0000,0.0523,3.0004
+games,OL,1. slope changes,2. rate peaks,7431,78.8857,18.0326,0.4979,0.0000,0.0135,2.5703
+games,six positions equally,1. slope changes,3. variance spikes,29765,79.7789,16.9454,1.4915,0.0000,0.4799,1.3044
+games,OL,1. slope changes,3. variance spikes,7431,84.6992,11.7885,1.7225,0.0000,0.4037,1.3861
+games,six positions equally,2. rate peaks,1. slope changes,22745,90.8978,3.0085,6.0524,0.0000,0.0000,0.0413
+games,OL,2. rate peaks,1. slope changes,6286,89.4050,1.8295,8.6701,0.0000,0.0000,0.0955
+games,six positions equally,2. rate peaks,3. variance spikes,22745,91.6134,4.9482,2.6844,0.0000,0.5512,0.2027
+games,OL,2. rate peaks,3. variance spikes,6286,92.9685,3.4839,2.9430,0.0000,0.4454,0.1591
+games,six positions equally,3. variance spikes,1. slope changes,26482,74.1821,0.2872,25.3015,0.0000,0.2292,0.0000
+games,OL,3. variance spikes,1. slope changes,7206,68.7899,0.2359,30.7383,0.0000,0.2359,0.0000
+games,six positions equally,3. variance spikes,2. rate peaks,26482,71.5446,16.2886,12.1019,0.0000,0.0649,0.0000
+games,OL,3. variance spikes,2. rate peaks,7206,73.7580,11.1296,15.0430,0.0000,0.0694,0.0000
+combine,six positions equally,1. slope changes,2. rate peaks,10675,81.5841,16.5961,0.8590,0.0000,0.0000,0.9607
+combine,OL,1. slope changes,2. rate peaks,2472,92.0307,5.8657,0.2427,0.0000,0.0000,1.8608
+combine,six positions equally,1. slope changes,3. variance spikes,10675,87.3843,10.2133,1.6290,0.0000,0.3218,0.4515
+combine,OL,1. slope changes,3. variance spikes,2472,90.8981,3.9239,3.2767,0.0000,1.0113,0.8900
+combine,six positions equally,2. rate peaks,1. slope changes,9864,86.8460,4.8291,8.2201,0.0000,0.0000,0.1049
+combine,OL,2. rate peaks,1. slope changes,2617,83.3397,3.0951,13.3359,0.0000,0.0000,0.2293
+combine,six positions equally,2. rate peaks,3. variance spikes,9864,88.7420,7.9288,2.9026,0.0000,0.2608,0.1658
+combine,OL,2. rate peaks,3. variance spikes,2617,88.9186,4.9293,5.0439,0.0000,0.8407,0.2675
+combine,six positions equally,3. variance spikes,1. slope changes,10257,82.2247,0.3415,17.3162,0.0000,0.1176,0.0000
+combine,OL,3. variance spikes,1. slope changes,2677,73.1416,0.2241,26.3355,0.0000,0.2988,0.0000
+combine,six positions equally,3. variance spikes,2. rate peaks,10257,82.0539,10.6956,7.2111,0.0000,0.0393,0.0000
+combine,OL,3. variance spikes,2. rate peaks,2677,84.0867,5.0803,10.6462,0.0000,0.1868,0.0000

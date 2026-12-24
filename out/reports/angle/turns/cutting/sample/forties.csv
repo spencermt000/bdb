@@ -1,0 +1,5 @@
+method,reps,turns per rep,"none, %","turns starting in the first second, %",turns per rep after the first second,"turn size, °: middle","turn length, s: middle"
+1. slope changes,138,0.7319,28.9855,100.0000,0.0000,34.2186,0.4000
+2. rate peaks,138,0.7609,26.8116,100.0000,0.0000,33.9395,0.4000
+3. variance spikes,138,0.5797,42.7536,100.0000,0.0000,35.1141,0.3000
+4. no turns,138,0.0000,100.0000,,,,

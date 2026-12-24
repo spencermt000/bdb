@@ -1,0 +1,25 @@
+stretches,guess,from,against,"difference, points",95% range
+B's pieces,route,path type + B type,path type + direction,-1.0444,-2.5 to +0.2
+B's pieces,route,B type,path type,2.3766,+0.8 to +3.9
+B's pieces,route,path type + B type,path type,0.3289,-0.7 to +1.4
+B's pieces,route,path type + direction,path type,1.3734,+0.2 to +2.7
+B's pieces,route,B type,path type + direction,1.0033,-1.0 to +2.9
+B's pieces,route,path type + direction + highest rate,path type + direction,-0.9622,-2.1 to +0.1
+B's pieces,position,path type + B type,path type + direction,-2.6613,-3.2 to -2.1
+B's pieces,position,B type,path type,20.2224,+19.3 to +21.1
+B's pieces,position,path type + B type,path type,12.9294,+12.2 to +13.7
+B's pieces,position,path type + direction,path type,15.5907,+14.9 to +16.2
+B's pieces,position,B type,path type + direction,4.6318,+4.0 to +5.4
+B's pieces,position,path type + direction + highest rate,path type + direction,1.0523,+0.6 to +1.4
+path's segments,route,path type + B type,path type + direction,-0.0328,-2.0 to +2.0
+path's segments,route,B type,path type,7.6904,+5.1 to +10.2
+path's segments,route,path type + B type,path type,8.9517,+7.0 to +10.9
+path's segments,route,path type + direction,path type,8.9844,+7.0 to +11.0
+path's segments,route,B type,path type + direction,-1.2940,-3.6 to +1.1
+path's segments,route,path type + direction + highest rate,path type + direction,2.1949,+0.4 to +3.8
+path's segments,position,path type + B type,path type + direction,3.9282,+3.3 to +4.5
+path's segments,position,B type,path type,16.3017,+15.5 to +17.2
+path's segments,position,path type + B type,path type,16.8423,+16.1 to +17.6
+path's segments,position,path type + direction,path type,12.9141,+12.2 to +13.6
+path's segments,position,B type,path type + direction,3.3876,+2.7 to +4.1
+path's segments,position,path type + direction + highest rate,path type + direction,2.8838,+2.5 to +3.3

@@ -1,0 +1,57 @@
+filling,D,position,group,plays,of,top quarter of A from,middle of A,top quarter of D from,middle of D
+as is,"D, own position",WR,"high in A, not in D",263,3687,295.1815,133.6824,98.5206,95.3204
+as is,"D, own position",WR,"high in D, not in A",333,3687,295.1815,133.6824,98.5206,95.3204
+as is,"D, own position",TE,"high in A, not in D",94,1295,297.0936,137.5524,98.5525,95.7367
+as is,"D, own position",TE,"high in D, not in A",112,1295,297.0936,137.5524,98.5525,95.7367
+as is,"D, own position",DB,"high in A, not in D",284,3907,464.9441,233.8736,98.6936,96.1983
+as is,"D, own position",DB,"high in D, not in A",365,3907,464.9441,233.8736,98.6936,96.1983
+as is,"D, own position",EDGE,"high in A, not in D",113,1081,429.3427,244.8384,98.5159,95.9439
+as is,"D, own position",EDGE,"high in D, not in A",129,1081,429.3427,244.8384,98.5159,95.9439
+as is,"D, own position",DL,"high in A, not in D",376,3291,406.9820,222.3978,98.5202,95.8276
+as is,"D, own position",DL,"high in D, not in A",384,3291,406.9820,222.3978,98.5202,95.8276
+as is,"D, own position",OL,"high in A, not in D",410,3935,456.1272,232.0519,98.6435,96.1733
+as is,"D, own position",OL,"high in D, not in A",462,3935,456.1272,232.0519,98.6435,96.1733
+as is,"D, own position",LB,"high in A, not in D",6,120,486.3081,294.6640,98.9883,97.0279
+as is,"D, own position",LB,"high in D, not in A",12,120,486.3081,294.6640,98.9883,97.0279
+as is,"D, all positions",WR,"high in A, not in D",325,3687,295.1815,133.6824,99.1844,96.7206
+as is,"D, all positions",WR,"high in D, not in A",328,3687,295.1815,133.6824,99.1844,96.7206
+as is,"D, all positions",TE,"high in A, not in D",101,1295,297.0936,137.5524,98.6306,95.9690
+as is,"D, all positions",TE,"high in D, not in A",107,1295,297.0936,137.5524,98.6306,95.9690
+as is,"D, all positions",DB,"high in A, not in D",355,3907,464.9441,233.8736,99.3879,97.8650
+as is,"D, all positions",DB,"high in D, not in A",343,3907,464.9441,233.8736,99.3879,97.8650
+as is,"D, all positions",EDGE,"high in A, not in D",100,1081,429.3427,244.8384,98.6193,97.0068
+as is,"D, all positions",EDGE,"high in D, not in A",113,1081,429.3427,244.8384,98.6193,97.0068
+as is,"D, all positions",DL,"high in A, not in D",271,3291,406.9820,222.3978,97.5656,94.9338
+as is,"D, all positions",DL,"high in D, not in A",284,3291,406.9820,222.3978,97.5656,94.9338
+as is,"D, all positions",OL,"high in A, not in D",225,3935,456.1272,232.0519,94.8879,91.3926
+as is,"D, all positions",OL,"high in D, not in A",289,3935,456.1272,232.0519,94.8879,91.3926
+as is,"D, all positions",LB,"high in A, not in D",9,120,486.3081,294.6640,98.8930,97.6851
+as is,"D, all positions",LB,"high in D, not in A",10,120,486.3081,294.6640,98.8930,97.6851
+filled,"D, own position",WR,"high in A, not in D",156,3687,158.4981,80.1898,98.5572,95.2898
+filled,"D, own position",WR,"high in D, not in A",225,3687,158.4981,80.1898,98.5572,95.2898
+filled,"D, own position",TE,"high in A, not in D",57,1295,164.6310,94.5250,98.5856,95.5110
+filled,"D, own position",TE,"high in D, not in A",90,1295,164.6310,94.5250,98.5856,95.5110
+filled,"D, own position",DB,"high in A, not in D",141,3907,213.5186,128.3109,98.6712,96.0127
+filled,"D, own position",DB,"high in D, not in A",272,3907,213.5186,128.3109,98.6712,96.0127
+filled,"D, own position",EDGE,"high in A, not in D",50,1081,224.5747,162.6265,98.6744,95.8178
+filled,"D, own position",EDGE,"high in D, not in A",97,1081,224.5747,162.6265,98.6744,95.8178
+filled,"D, own position",DL,"high in A, not in D",122,3291,210.2415,160.3764,98.6435,95.7064
+filled,"D, own position",DL,"high in D, not in A",272,3291,210.2415,160.3764,98.6435,95.7064
+filled,"D, own position",OL,"high in A, not in D",108,3935,186.0131,146.9592,98.6257,95.5726
+filled,"D, own position",OL,"high in D, not in A",259,3935,186.0131,146.9592,98.6257,95.5726
+filled,"D, own position",LB,"high in A, not in D",2,120,251.0506,166.4160,98.7391,96.8661
+filled,"D, own position",LB,"high in D, not in A",9,120,251.0506,166.4160,98.7391,96.8661
+filled,"D, all positions",WR,"high in A, not in D",184,3687,158.4981,80.1898,99.2434,96.6879
+filled,"D, all positions",WR,"high in D, not in A",226,3687,158.4981,80.1898,99.2434,96.6879
+filled,"D, all positions",TE,"high in A, not in D",58,1295,164.6310,94.5250,98.7069,95.5326
+filled,"D, all positions",TE,"high in D, not in A",70,1295,164.6310,94.5250,98.7069,95.5326
+filled,"D, all positions",DB,"high in A, not in D",114,3907,213.5186,128.3109,99.3901,97.6109
+filled,"D, all positions",DB,"high in D, not in A",186,3907,213.5186,128.3109,99.3901,97.6109
+filled,"D, all positions",EDGE,"high in A, not in D",28,1081,224.5747,162.6265,98.7053,96.9003
+filled,"D, all positions",EDGE,"high in D, not in A",74,1081,224.5747,162.6265,98.7053,96.9003
+filled,"D, all positions",DL,"high in A, not in D",84,3291,210.2415,160.3764,97.5115,94.4928
+filled,"D, all positions",DL,"high in D, not in A",168,3291,210.2415,160.3764,97.5115,94.4928
+filled,"D, all positions",OL,"high in A, not in D",121,3935,186.0131,146.9592,94.6913,90.4641
+filled,"D, all positions",OL,"high in D, not in A",113,3935,186.0131,146.9592,94.6913,90.4641
+filled,"D, all positions",LB,"high in A, not in D",2,120,251.0506,166.4160,98.9651,97.2173
+filled,"D, all positions",LB,"high in D, not in A",2,120,251.0506,166.4160,98.9651,97.2173

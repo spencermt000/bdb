@@ -1,0 +1,41 @@
+stretches,kind,predicted from,number,"gap, °: middle",90% under,"within 30°, %",different labels,labels holding 90%,"fell back to a simpler one, %","fell back more than once, %"
+B's pieces,all,nothing (the average of all),31883,63.9635,97.4657,11.5521,1,1,0.0000,0.0000
+B's pieces,finished,nothing (the average of all),15379,62.3457,98.1459,11.4459,1,1,0.0000,0.0000
+B's pieces,last,nothing (the average of all),10403,62.2262,93.1432,15.4892,1,1,0.0000,0.0000
+B's pieces,no cuts,nothing (the average of all),6101,71.2430,101.1938,4.9130,1,1,0.0000,0.0000
+B's pieces,all,direction only,31883,27.7971,76.4798,53.9877,6,6,0.0000,0.0000
+B's pieces,finished,direction only,15379,23.1248,62.8388,66.3482,6,6,0.0000,0.0000
+B's pieces,last,direction only,10403,31.9501,78.8729,47.3279,6,6,0.0000,0.0000
+B's pieces,no cuts,direction only,6101,47.4386,87.1166,31.4786,6,6,0.0000,0.0000
+B's pieces,all,path type,31883,57.7373,94.6496,13.3731,164,50,0.3193,0.0000
+B's pieces,finished,path type,15379,57.5045,96.9809,13.0007,164,50,0.2448,0.0000
+B's pieces,last,path type,10403,55.2314,91.1794,18.0737,164,50,0.3322,0.0000
+B's pieces,no cuts,path type,6101,62.2640,94.3400,6.1355,164,50,0.4768,0.0000
+B's pieces,all,path type + direction,31883,18.6825,58.0784,70.1531,808,269,3.0274,0.3193
+B's pieces,finished,path type + direction,15379,15.6901,48.6329,79.0585,808,269,2.1033,0.2448
+B's pieces,last,path type + direction,10403,20.9616,60.3845,65.2293,808,269,3.2422,0.3322
+B's pieces,no cuts,path type + direction,6101,27.4807,69.5230,54.3230,808,269,5.1144,0.4768
+B's pieces,all,path type + direction + speed type,31883,18.6929,58.0945,70.1320,10088,5934,52.5717,3.0274
+B's pieces,finished,path type + direction + speed type,15379,15.5997,48.5106,78.8638,10088,5934,45.1705,2.1033
+B's pieces,last,path type + direction + speed type,10403,21.2811,60.4320,64.8956,10088,5934,61.0833,3.2422
+B's pieces,no cuts,path type + direction + speed type,6101,26.8664,69.3572,55.4113,10088,5934,58.5832,5.1144
+B's pieces,all,path type + direction against the bend,31883,13.0306,46.9310,82.9752,1446,502,6.9261,0.3193
+B's pieces,finished,path type + direction against the bend,15379,11.2872,35.6515,87.8607,1446,502,4.3899,0.2448
+B's pieces,last,path type + direction against the bend,10403,13.8663,51.3705,81.3352,1446,502,8.2311,0.3322
+B's pieces,no cuts,path type + direction against the bend,6101,18.2352,62.0228,72.5409,1446,502,11.5484,0.4768
+B's pieces,all,path type + direction against the bend + speed type,31883,13.0001,46.3327,83.0521,13225,8941,64.0647,6.9261
+B's pieces,finished,path type + direction against the bend + speed type,15379,11.2198,35.1079,87.8422,13225,8941,57.1994,4.3899
+B's pieces,last,path type + direction against the bend + speed type,10403,13.8726,51.0212,81.3575,13225,8941,72.3589,8.2311
+B's pieces,no cuts,path type + direction against the bend + speed type,6101,18.0441,61.0607,72.9496,13225,8941,69.0274,11.5484
+B's pieces,all,B type,31883,12.6735,19.7468,98.1473,357,115,0.9312,0.0000
+B's pieces,finished,B type,15379,11.8517,18.3971,98.7924,357,115,0.5826,0.0000
+B's pieces,last,B type,10403,12.8998,19.9057,98.0818,357,115,1.0450,0.0000
+B's pieces,no cuts,B type,6101,14.4484,22.1710,96.5870,357,115,1.6503,0.0000
+path's segments,all,nothing (the average of all),24042,62.2520,96.3719,11.0737,1,1,0.0000,0.0000
+path's segments,all,direction only,24042,25.0322,51.3686,63.8955,6,5,0.0000,0.0000
+path's segments,all,path type,24042,56.3754,93.6210,13.3104,181,18,1.2096,0.0000
+path's segments,all,path type + direction,24042,22.9867,49.5723,68.0639,671,98,3.8440,1.2096
+path's segments,all,path type + direction + speed type,24042,22.0712,48.8413,69.4310,5724,2904,38.7540,3.8440
+path's segments,all,path type + direction against the bend,24042,14.4673,43.2682,83.1909,1037,190,5.9511,1.2096
+path's segments,all,path type + direction against the bend + speed type,24042,13.6348,41.4280,84.2921,7854,4655,52.2433,5.9511
+path's segments,all,B type,24042,13.3729,23.6839,96.5549,233,39,1.0668,0.0000

@@ -1,0 +1,33 @@
+question,set,"score, %"
+1. WR route,2. types and plain numbers,41.8862
+1. WR route,2 + only the turning numbers,44.3343
+1. WR route,"2 + only the turning numbers, shuffled",40.7809
+1. WR route,2 + direction of the path segments,49.7366
+1. WR route,2 + direction + all angle numbers,53.3416
+1. WR route,"2 + direction + all angle numbers, shuffled",48.1941
+1. WR route,2 + direction + only the turning numbers,51.8748
+1. WR route,"2 + direction + only the turning numbers, shuffled",48.5831
+2. position,2. types and plain numbers,53.8031
+2. position,2 + only the turning numbers,54.4920
+2. position,"2 + only the turning numbers, shuffled",53.5840
+2. position,2 + direction of the path segments,66.6052
+2. position,2 + direction + all angle numbers,67.6823
+2. position,"2 + direction + all angle numbers, shuffled",66.1128
+2. position,2 + direction + only the turning numbers,66.5318
+2. position,"2 + direction + only the turning numbers, shuffled",66.2284
+4. own other half,2. types and plain numbers,11.6991
+4. own other half,2 + only the turning numbers,11.2504
+4. own other half,"2 + only the turning numbers, shuffled",11.1344
+4. own other half,2 + direction of the path segments,12.1500
+4. own other half,2 + direction + all angle numbers,12.4057
+4. own other half,"2 + direction + all angle numbers, shuffled",11.6996
+4. own other half,2 + direction + only the turning numbers,12.2566
+4. own other half,"2 + direction + only the turning numbers, shuffled",11.8585
+"4. own other half, own half closer than another's",2. types and plain numbers,69.1096
+"4. own other half, own half closer than another's",2 + only the turning numbers,69.6707
+"4. own other half, own half closer than another's","2 + only the turning numbers, shuffled",68.7940
+"4. own other half, own half closer than another's",2 + direction of the path segments,70.7612
+"4. own other half, own half closer than another's",2 + direction + all angle numbers,72.3683
+"4. own other half, own half closer than another's","2 + direction + all angle numbers, shuffled",70.2789
+"4. own other half, own half closer than another's",2 + direction + only the turning numbers,71.2571
+"4. own other half, own half closer than another's","2 + direction + only the turning numbers, shuffled",70.4866

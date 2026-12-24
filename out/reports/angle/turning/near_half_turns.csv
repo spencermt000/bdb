@@ -1,0 +1,7 @@
+data,slow frames,plays or reps,"biggest step over 90°, %","biggest step over 120°, %","biggest step over 150°, %","biggest step over 170°, %"
+games,every frame,17316,9.015,5.174,2.431,0.982
+games,0.5 yd/s or faster,17316,19.427,14.957,8.281,3.067
+games,1 yd/s or faster,17316,27.298,20.114,11.238,3.875
+combine,every frame,5307,22.781,15.602,8.950,5.220
+combine,0.5 yd/s or faster,5307,20.388,18.598,14.113,6.614
+combine,1 yd/s or faster,5307,21.613,19.503,16.375,9.252

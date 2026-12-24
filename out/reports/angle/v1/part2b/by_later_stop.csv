@@ -1,0 +1,25 @@
+set,limits,made from,later standing-still stretch,pieces,types they are in,"fit, other players' types, %","same type after 0.5x noise, %"
+A1,"A: 20°, 20°, 1.35x",finished pieces only,yes,3096,556,95.5556,59.2700
+A1,"A: 20°, 20°, 1.35x",finished pieces only,no,13754,642,97.7374,51.7668
+A2,"A: 30°, 30°, 1.5x",finished pieces only,yes,3096,270,97.8424,64.6964
+A2,"A: 30°, 30°, 1.5x",finished pieces only,no,13754,284,98.6884,59.3864
+A3,"A: 40°, 40°, 1.75x",finished pieces only,yes,3096,143,98.5465,71.0271
+A3,"A: 40°, 40°, 1.75x",finished pieces only,no,13754,135,99.1508,66.4098
+B1,B: 20°,finished pieces only,yes,3096,617,82.5000,84.0439
+B1,B: 20°,finished pieces only,no,13754,409,98.8222,94.4525
+B2,B: 30°,finished pieces only,yes,3096,233,91.3049,86.7571
+B2,B: 30°,finished pieces only,no,13754,172,99.7194,96.2774
+B3,B: 40°,finished pieces only,yes,3096,78,94.8966,89.0181
+B3,B: 40°,finished pieces only,no,13754,74,99.8866,97.0990
+A1,"A: 20°, 20°, 1.35x",all pieces,yes,6999,745,98.1940,57.7368
+A1,"A: 20°, 20°, 1.35x",all pieces,no,27047,877,98.6498,56.0046
+A2,"A: 30°, 30°, 1.5x",all pieces,yes,6999,327,99.0227,66.1666
+A2,"A: 30°, 30°, 1.5x",all pieces,no,27047,332,98.9278,64.1019
+A3,"A: 40°, 40°, 1.75x",all pieces,yes,6999,158,99.1627,71.9674
+A3,"A: 40°, 40°, 1.75x",all pieces,no,27047,154,99.1511,72.3286
+B1,B: 20°,all pieces,yes,6999,1172,85.4865,82.4403
+B1,B: 20°,all pieces,no,27047,883,98.8598,94.4650
+B2,B: 30°,all pieces,yes,6999,355,92.6932,85.5408
+B2,B: 30°,all pieces,no,27047,314,99.7456,95.8700
+B3,B: 40°,all pieces,yes,6999,101,95.1822,89.5557
+B3,B: 40°,all pieces,no,27047,100,99.8403,97.0680

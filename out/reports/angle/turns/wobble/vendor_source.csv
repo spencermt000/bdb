@@ -1,0 +1,201 @@
+data,"speed, yd/s",compared with,frames,"no direction, %",gap to the vendor's: middle,95%,"within 0.05°, %","within 1°, %"
+games,under 0.5,raw step into the frame,24291,2.6059,9.4593,50.7660,0.3325,5.9088
+games,under 0.5,raw step out of the frame,24291,3.8409,13.8500,91.0749,0.2172,4.3460
+games,under 0.5,"raw, frame before to frame after",24291,2.7582,6.7395,47.1500,0.4971,9.1233
+games,under 0.5,"smoothed, 5 frames (ours)",24291,0.0000,6.8770,46.8339,0.4649,9.0510
+games,under 0.5,"ours, one frame earlier",24291,0.0371,9.1445,80.9101,0.3825,7.2575
+games,under 0.5,"ours, one frame later",24291,2.4618,18.3158,125.2018,0.2198,3.7987
+games,under 0.5,"smoothed, 7 frames",24291,0.0041,8.0965,50.8590,0.3028,7.2872
+games,under 0.5,"smoothed, 9 frames",24291,0.0000,9.8568,58.5810,0.4145,6.0438
+games,under 0.5,"smoothed, 11 frames",24291,0.0000,11.6053,69.9245,0.2984,5.2208
+games,under 0.5,(what rounding to 0.01 yd alone would give),24291,2.7582,2.6706,11.1966,1.0505,20.4759
+games,0.5 to 1,raw step into the frame,58760,0.0221,3.9850,16.1917,0.7390,13.7159
+games,0.5 to 1,raw step out of the frame,58760,1.8601,6.1766,29.0958,0.5201,9.3665
+games,0.5 to 1,"raw, frame before to frame after",58760,1.8380,2.8172,15.2044,1.0762,20.4007
+games,0.5 to 1,"smoothed, 5 frames (ours)",58760,0.0000,2.9283,15.1802,1.0412,20.0935
+games,0.5 to 1,"ours, one frame earlier",58760,0.0017,4.0089,29.6308,0.8106,16.8697
+games,0.5 to 1,"ours, one frame later",58760,1.8397,8.4415,44.8568,0.3869,7.6853
+games,0.5 to 1,"smoothed, 7 frames",58760,0.0000,3.5961,16.2658,0.8593,16.3169
+games,0.5 to 1,"smoothed, 9 frames",58760,0.0000,4.4425,18.6395,0.5882,12.8848
+games,0.5 to 1,"smoothed, 11 frames",58760,0.0000,5.4181,22.0577,0.5127,10.5368
+games,0.5 to 1,(what rounding to 0.01 yd alone would give),58760,1.8380,1.0853,3.1802,2.4427,46.6397
+games,1 to 2,raw step into the frame,173218,0.0081,1.9932,7.9785,1.4067,27.1382
+games,1 to 2,raw step out of the frame,173218,1.8399,3.3827,14.7548,0.8829,16.9985
+games,1 to 2,"raw, frame before to frame after",173218,1.8330,1.4602,7.8500,2.0706,37.3075
+games,1 to 2,"smoothed, 5 frames (ours)",173218,0.0000,1.5246,7.8918,1.9929,36.2970
+games,1 to 2,"ours, one frame earlier",173218,0.0000,2.2307,14.3457,1.5840,28.3567
+games,1 to 2,"ours, one frame later",173218,1.8330,4.9728,22.0702,0.6444,12.3580
+games,1 to 2,"smoothed, 7 frames",173218,0.0000,1.8811,8.5291,1.6100,30.0746
+games,1 to 2,"smoothed, 9 frames",173218,0.0000,2.3680,9.7419,1.2408,24.3020
+games,1 to 2,"smoothed, 11 frames",173218,0.0000,2.9376,11.5380,1.0167,19.8196
+games,1 to 2,(what rounding to 0.01 yd alone would give),173218,1.8330,0.5525,1.5885,5.0144,77.7985
+games,2 to 4,raw step into the frame,321578,0.0000,1.0906,4.2305,2.5896,46.6361
+games,2 to 4,raw step out of the frame,321578,1.9084,2.0123,7.9160,1.4433,27.6741
+games,2 to 4,"raw, frame before to frame after",321578,1.9075,0.7686,4.1967,3.9011,59.0795
+games,2 to 4,"smoothed, 5 frames (ours)",321578,0.0000,0.8206,4.2375,3.7434,56.8692
+games,2 to 4,"ours, one frame earlier",321578,0.0000,1.5209,7.7426,2.2308,37.2287
+games,2 to 4,"ours, one frame later",321578,1.9075,3.1967,11.8591,1.0052,18.7407
+games,2 to 4,"smoothed, 7 frames",321578,0.0000,1.0212,4.5852,2.9882,49.2861
+games,2 to 4,"smoothed, 9 frames",321578,0.0000,1.2959,5.2473,2.3848,41.1207
+games,2 to 4,"smoothed, 11 frames",321578,0.0000,1.6177,6.2494,1.9209,34.2681
+games,2 to 4,(what rounding to 0.01 yd alone would give),321578,1.9075,0.2797,0.8126,9.8007,98.4674
+games,over 4,raw step into the frame,336607,0.0006,0.6208,2.2851,4.5829,70.0306
+games,over 4,raw step out of the frame,336607,1.8470,1.1774,4.4776,2.4612,43.9221
+games,over 4,"raw, frame before to frame after",336607,1.8470,0.4048,2.2976,7.3317,79.1801
+games,over 4,"smoothed, 5 frames (ours)",336607,0.0000,0.4284,2.3039,7.1107,77.9471
+games,over 4,"ours, one frame earlier",336607,0.0000,1.0191,4.3839,3.1749,49.3469
+games,over 4,"ours, one frame later",336607,1.8470,1.8657,6.7751,1.5747,29.6987
+games,over 4,"smoothed, 7 frames",336607,0.0000,0.5273,2.4712,5.6047,73.1093
+games,over 4,"smoothed, 9 frames",336607,0.0000,0.6616,2.8011,4.4624,65.6699
+games,over 4,"smoothed, 11 frames",336607,0.0000,0.8177,3.3185,3.6594,57.5293
+games,over 4,(what rounding to 0.01 yd alone would give),336607,1.8470,0.1507,0.4429,18.0496,99.9999
+combine,under 0.5,raw step into the frame,6509,31.3105,16.8493,85.9144,0.6589,3.8633
+combine,under 0.5,raw step out of the frame,6509,10.8772,23.0436,135.5747,0.4592,3.0037
+combine,under 0.5,"raw, frame before to frame after",6509,23.6749,13.6834,82.5497,0.8536,4.8008
+combine,under 0.5,"smoothed, 5 frames (ours)",6509,0.0000,12.1935,81.8699,0.5420,4.8816
+combine,under 0.5,"ours, one frame earlier",6509,21.2782,20.4487,132.7094,0.2865,4.0969
+combine,under 0.5,"ours, one frame later",6509,0.5224,26.9407,157.5034,0.4846,3.4949
+combine,under 0.5,"smoothed, 7 frames",6509,0.0000,12.6348,80.4879,0.4170,5.2469
+combine,under 0.5,"smoothed, 9 frames",6509,0.0000,14.2501,88.6071,0.2799,4.7253
+combine,under 0.5,"smoothed, 11 frames",6509,0.0154,17.1072,102.4079,0.2051,3.8450
+combine,under 0.5,(what rounding to 0.01 yd alone would give),6509,23.6749,2.6161,10.3130,0.8513,21.1533
+combine,0.5 to 1,raw step into the frame,14734,14.1170,7.6074,31.9856,0.5006,8.5944
+combine,0.5 to 1,raw step out of the frame,14734,0.3394,8.8646,42.2623,0.5192,7.0344
+combine,0.5 to 1,"raw, frame before to frame after",14734,13.8252,4.6776,20.7285,0.6292,13.2616
+combine,0.5 to 1,"smoothed, 5 frames (ours)",14734,0.0000,4.2204,22.9702,0.8341,15.1325
+combine,0.5 to 1,"ours, one frame earlier",14734,13.7980,9.3203,58.7621,0.3405,7.5840
+combine,0.5 to 1,"ours, one frame later",14734,0.1629,8.4889,73.4212,0.4105,7.9998
+combine,0.5 to 1,"smoothed, 7 frames",14734,0.0000,4.2921,23.5181,0.9216,14.7060
+combine,0.5 to 1,"smoothed, 9 frames",14734,0.0000,5.0302,27.6419,0.6908,13.0685
+combine,0.5 to 1,"smoothed, 11 frames",14734,0.0000,6.1876,32.7050,0.5474,10.7953
+combine,0.5 to 1,(what rounding to 0.01 yd alone would give),14734,13.8252,1.0520,3.1200,2.6123,47.5232
+combine,1 to 2,raw step into the frame,38145,0.7157,3.7104,13.8932,0.9370,17.3029
+combine,1 to 2,raw step out of the frame,38145,0.1101,4.5737,18.7681,0.6605,13.6864
+combine,1 to 2,"raw, frame before to frame after",38145,0.8206,2.2171,8.8129,1.3149,26.0709
+combine,1 to 2,"smoothed, 5 frames (ours)",38145,0.0000,1.7049,7.7397,1.9367,32.9346
+combine,1 to 2,"ours, one frame earlier",38145,0.7104,3.4710,20.3442,1.0041,18.1238
+combine,1 to 2,"ours, one frame later",38145,0.1101,4.7040,27.7315,0.7299,14.0644
+combine,1 to 2,"smoothed, 7 frames",38145,0.0000,1.7296,7.6525,1.7834,33.2214
+combine,1 to 2,"smoothed, 9 frames",38145,0.0000,1.9537,8.4950,1.5155,29.7422
+combine,1 to 2,"smoothed, 11 frames",38145,0.0000,2.3428,10.1154,1.4778,26.1229
+combine,1 to 2,(what rounding to 0.01 yd alone would give),38145,0.8206,0.5475,1.5782,5.0182,77.9261
+combine,2 to 4,raw step into the frame,77635,0.0489,2.0346,6.8767,1.6214,28.6063
+combine,2 to 4,raw step out of the frame,77635,0.1997,2.5747,9.4241,1.2655,22.9787
+combine,2 to 4,"raw, frame before to frame after",77635,0.2486,1.0310,4.0564,3.0720,48.8643
+combine,2 to 4,"smoothed, 5 frames (ours)",77635,0.0000,0.7889,3.3091,3.8454,59.0873
+combine,2 to 4,"ours, one frame earlier",77635,0.0489,2.4026,10.4639,1.4474,27.2106
+combine,2 to 4,"ours, one frame later",77635,0.1997,3.2490,14.1931,1.0844,21.3032
+combine,2 to 4,"smoothed, 7 frames",77635,0.0000,0.8387,3.2896,3.7356,56.5171
+combine,2 to 4,"smoothed, 9 frames",77635,0.0000,1.0294,3.8992,3.0344,49.0108
+combine,2 to 4,"smoothed, 11 frames",77635,0.0000,1.3123,5.0470,2.5652,41.2936
+combine,2 to 4,(what rounding to 0.01 yd alone would give),77635,0.2486,0.2773,0.8069,10.0822,98.5231
+combine,over 4,raw step into the frame,212943,0.0047,0.7807,3.0533,5.6447,58.4272
+combine,over 4,raw step out of the frame,212943,2.3903,0.9062,3.9072,4.3004,53.1771
+combine,over 4,"raw, frame before to frame after",212943,2.3950,0.3421,1.4412,10.3317,87.1884
+combine,over 4,"smoothed, 5 frames (ours)",212943,0.0000,0.2214,1.0574,14.4500,94.2254
+combine,over 4,"ours, one frame earlier",212943,0.0047,0.7730,4.9579,6.6542,55.8774
+combine,over 4,"ours, one frame later",212943,2.3903,0.9012,6.1308,5.1009,52.4909
+combine,over 4,"smoothed, 7 frames",212943,0.0000,0.2041,1.1085,15.4390,93.6715
+combine,over 4,"smoothed, 9 frames",212943,0.0000,0.2456,1.4485,13.7670,89.5228
+combine,over 4,"smoothed, 11 frames",212943,0.0000,0.3267,1.9977,11.5719,82.6448
+combine,over 4,(what rounding to 0.01 yd alone would give),212943,2.3950,0.1243,0.3733,21.9966,100.0000
+"combine, 2023-24",under 0.5,raw step into the frame,4523,35.5074,19.6168,90.0000,0.9651,3.1274
+"combine, 2023-24",under 0.5,raw step out of the frame,4523,15.5428,23.1265,133.6028,0.6849,2.4085
+"combine, 2023-24",under 0.5,"raw, frame before to frame after",4523,24.4086,13.5266,82.1373,1.2083,4.9860
+"combine, 2023-24",under 0.5,"smoothed, 5 frames (ours)",4523,0.0000,11.9024,78.8907,0.7443,4.9174
+"combine, 2023-24",under 0.5,"ours, one frame earlier",4523,21.0701,19.9757,133.0251,0.3567,4.1338
+"combine, 2023-24",under 0.5,"ours, one frame later",4523,0.6412,25.1873,156.8014,0.4662,3.4490
+"combine, 2023-24",under 0.5,"smoothed, 7 frames",4523,0.0000,11.9200,75.9638,0.5035,5.5125
+"combine, 2023-24",under 0.5,"smoothed, 9 frames",4523,0.0000,13.4753,85.7210,0.3035,4.8120
+"combine, 2023-24",under 0.5,"smoothed, 11 frames",4523,0.0221,16.2434,99.1751,0.3154,3.9557
+"combine, 2023-24",under 0.5,(what rounding to 0.01 yd alone would give),4523,24.4086,2.5058,9.6505,1.0760,22.9905
+"combine, 2023-24",0.5 to 1,raw step into the frame,9929,13.2642,9.0903,33.3885,0.3549,6.5851
+"combine, 2023-24",0.5 to 1,raw step out of the frame,9929,0.4532,9.8880,41.7223,0.4709,5.8323
+"combine, 2023-24",0.5 to 1,"raw, frame before to frame after",9929,12.7807,5.0154,19.1481,0.5684,11.8687
+"combine, 2023-24",0.5 to 1,"smoothed, 5 frames (ours)",9929,0.0000,4.0982,20.7051,0.8214,15.0410
+"combine, 2023-24",0.5 to 1,"ours, one frame earlier",9929,12.7908,9.1488,58.8641,0.3506,7.6252
+"combine, 2023-24",0.5 to 1,"ours, one frame later",9929,0.1914,8.1204,71.3531,0.4546,8.0324
+"combine, 2023-24",0.5 to 1,"smoothed, 7 frames",9929,0.0000,4.0856,20.9475,0.8799,14.8376
+"combine, 2023-24",0.5 to 1,"smoothed, 9 frames",9929,0.0000,4.7379,25.3246,0.7410,13.7686
+"combine, 2023-24",0.5 to 1,"smoothed, 11 frames",9929,0.0000,5.7764,31.0032,0.5235,11.3339
+"combine, 2023-24",0.5 to 1,(what rounding to 0.01 yd alone would give),9929,12.7807,1.0628,3.1606,2.6764,47.0006
+"combine, 2023-24",1 to 2,raw step into the frame,25297,0.6839,4.6839,14.9040,0.6424,11.9531
+"combine, 2023-24",1 to 2,raw step out of the frame,25297,0.1146,5.2141,18.8082,0.5702,10.8481
+"combine, 2023-24",1 to 2,"raw, frame before to frame after",25297,0.7906,2.4894,8.5477,1.0918,21.9974
+"combine, 2023-24",1 to 2,"smoothed, 5 frames (ours)",25297,0.0000,1.7002,7.1689,1.8990,31.9548
+"combine, 2023-24",1 to 2,"ours, one frame earlier",25297,0.6760,3.4893,20.5931,0.9654,16.8976
+"combine, 2023-24",1 to 2,"ours, one frame later",25297,0.1146,4.5466,26.9661,0.7922,14.3321
+"combine, 2023-24",1 to 2,"smoothed, 7 frames",25297,0.0000,1.6841,7.0344,1.7408,33.2209
+"combine, 2023-24",1 to 2,"smoothed, 9 frames",25297,0.0000,1.9020,7.9110,1.4487,29.9346
+"combine, 2023-24",1 to 2,"smoothed, 11 frames",25297,0.0000,2.2928,9.5991,1.5193,26.2891
+"combine, 2023-24",1 to 2,(what rounding to 0.01 yd alone would give),25297,0.7906,0.5512,1.5871,5.0719,77.7593
+"combine, 2023-24",2 to 4,raw step into the frame,52550,0.0438,2.4585,7.4706,1.1131,21.9257
+"combine, 2023-24",2 to 4,raw step out of the frame,52550,0.1903,2.9124,9.8479,0.9354,18.6669
+"combine, 2023-24",2 to 4,"raw, frame before to frame after",52550,0.2341,1.2254,4.1455,2.3242,42.0138
+"combine, 2023-24",2 to 4,"smoothed, 5 frames (ours)",52550,0.0000,0.8240,3.2203,3.3387,57.9101
+"combine, 2023-24",2 to 4,"ours, one frame earlier",52550,0.0438,2.4450,10.7028,1.3373,25.9982
+"combine, 2023-24",2 to 4,"ours, one frame later",52550,0.1903,3.2709,14.2319,1.0466,21.0061
+"combine, 2023-24",2 to 4,"smoothed, 7 frames",52550,0.0000,0.8467,3.2057,3.4166,56.5571
+"combine, 2023-24",2 to 4,"smoothed, 9 frames",52550,0.0000,1.0293,3.8581,2.9343,48.9942
+"combine, 2023-24",2 to 4,"smoothed, 11 frames",52550,0.0000,1.3170,5.0317,2.4090,41.0195
+"combine, 2023-24",2 to 4,(what rounding to 0.01 yd alone would give),52550,0.2341,0.2766,0.8039,10.1322,98.6084
+"combine, 2023-24",over 4,raw step into the frame,140562,0.0043,1.0009,3.3605,2.8970,49.9622
+"combine, 2023-24",over 4,raw step out of the frame,140562,2.3940,1.1002,4.0949,2.6689,46.3943
+"combine, 2023-24",over 4,"raw, frame before to frame after",140562,2.3982,0.4657,1.5689,6.0017,83.1002
+"combine, 2023-24",over 4,"smoothed, 5 frames (ours)",140562,0.0000,0.2613,1.1054,10.7936,93.5216
+"combine, 2023-24",over 4,"ours, one frame earlier",140562,0.0043,0.7893,4.9488,5.2708,55.5083
+"combine, 2023-24",over 4,"ours, one frame later",140562,2.3940,0.9159,6.0357,4.5185,52.1559
+"combine, 2023-24",over 4,"smoothed, 7 frames",140562,0.0000,0.2235,1.1204,13.1520,93.4937
+"combine, 2023-24",over 4,"smoothed, 9 frames",140562,0.0000,0.2568,1.4563,12.2846,89.3105
+"combine, 2023-24",over 4,"smoothed, 11 frames",140562,0.0000,0.3353,2.0067,10.4741,82.1562
+"combine, 2023-24",over 4,(what rounding to 0.01 yd alone would give),140562,2.3982,0.1238,0.3731,22.0673,100.0000
+"combine, 2025",under 0.5,raw step into the frame,1986,21.7523,12.7337,79.9121,0.1901,5.1587
+"combine, 2025",under 0.5,raw step out of the frame,1986,0.2518,22.2639,139.4071,0.0807,4.2266
+"combine, 2025",under 0.5,"raw, frame before to frame after",1986,22.0040,13.6828,83.2979,0.2034,4.4931
+"combine, 2025",under 0.5,"smoothed, 5 frames (ours)",1986,0.0000,12.7092,90.1739,0.1218,4.7823
+"combine, 2025",under 0.5,"ours, one frame earlier",1986,21.7523,21.0523,130.0271,0.1364,3.9873
+"combine, 2025",under 0.5,"ours, one frame later",1986,0.2518,34.1780,161.4573,0.4896,3.5966
+"combine, 2025",under 0.5,"smoothed, 7 frames",1986,0.0000,14.0543,88.3335,0.3029,4.7322
+"combine, 2025",under 0.5,"smoothed, 9 frames",1986,0.0000,16.4642,97.2582,0.2265,4.4181
+"combine, 2025",under 0.5,"smoothed, 11 frames",1986,0.0000,18.8351,110.1615,0.0000,3.5066
+"combine, 2025",under 0.5,(what rounding to 0.01 yd alone would give),1986,22.0040,2.7580,11.9905,0.3941,17.7622
+"combine, 2025",0.5 to 1,raw step into the frame,4805,15.8793,4.9885,27.6935,0.8104,12.9273
+"combine, 2025",0.5 to 1,raw step out of the frame,4805,0.1041,6.7659,43.4012,0.5713,9.4335
+"combine, 2025",0.5 to 1,"raw, frame before to frame after",4805,15.9834,3.9172,25.2551,0.7995,16.6484
+"combine, 2025",0.5 to 1,"smoothed, 5 frames (ours)",4805,0.0000,4.3937,27.2988,0.8868,15.5726
+"combine, 2025",0.5 to 1,"ours, one frame earlier",4805,15.8793,9.6612,59.8523,0.3151,7.5506
+"combine, 2025",0.5 to 1,"ours, one frame later",4805,0.1041,9.2752,75.5562,0.3370,7.8414
+"combine, 2025",0.5 to 1,"smoothed, 7 frames",4805,0.0000,4.8454,27.6117,0.9597,14.6308
+"combine, 2025",0.5 to 1,"smoothed, 9 frames",4805,0.0000,5.7630,32.6227,0.6015,11.8607
+"combine, 2025",0.5 to 1,"smoothed, 11 frames",4805,0.0000,6.9509,37.4765,0.6452,9.8186
+"combine, 2025",0.5 to 1,(what rounding to 0.01 yd alone would give),4805,15.9834,1.0366,3.0979,2.5327,48.3411
+"combine, 2025",1 to 2,raw step into the frame,12848,0.7783,2.2754,10.7297,1.4906,26.9920
+"combine, 2025",1 to 2,raw step out of the frame,12848,0.1012,3.4004,18.5431,0.8447,18.8356
+"combine, 2025",1 to 2,"raw, frame before to frame after",12848,0.8795,1.7582,9.2049,1.7466,33.4193
+"combine, 2025",1 to 2,"smoothed, 5 frames (ours)",12848,0.0000,1.7004,8.7998,2.0551,34.8186
+"combine, 2025",1 to 2,"ours, one frame earlier",12848,0.7783,3.3991,20.0463,1.0576,20.3881
+"combine, 2025",1 to 2,"ours, one frame later",12848,0.1012,4.9335,29.0190,0.6167,13.7378
+"combine, 2025",1 to 2,"smoothed, 7 frames",12848,0.0000,1.8172,8.8532,1.8758,33.4948
+"combine, 2025",1 to 2,"smoothed, 9 frames",12848,0.0000,2.0381,9.6485,1.6270,29.6992
+"combine, 2025",1 to 2,"smoothed, 11 frames",12848,0.0000,2.4459,11.0828,1.4784,25.9728
+"combine, 2025",1 to 2,(what rounding to 0.01 yd alone would give),12848,0.8795,0.5420,1.5647,4.9607,78.0969
+"combine, 2025",2 to 4,raw step into the frame,25085,0.0598,1.3499,5.1150,2.6337,41.2099
+"combine, 2025",2 to 4,raw step out of the frame,25085,0.2193,1.9578,8.5879,1.8924,31.0426
+"combine, 2025",2 to 4,"raw, frame before to frame after",25085,0.2791,0.7036,3.8543,4.6020,61.8688
+"combine, 2025",2 to 4,"smoothed, 5 frames (ours)",25085,0.0000,0.7149,3.5743,4.8405,61.2030
+"combine, 2025",2 to 4,"ours, one frame earlier",25085,0.0598,2.3304,10.0840,1.6826,29.6845
+"combine, 2025",2 to 4,"ours, one frame later",25085,0.2193,3.2565,14.2145,1.1635,21.8042
+"combine, 2025",2 to 4,"smoothed, 7 frames",25085,0.0000,0.8298,3.5047,4.3456,56.1153
+"combine, 2025",2 to 4,"smoothed, 9 frames",25085,0.0000,1.0416,4.0184,3.2013,48.6754
+"combine, 2025",2 to 4,"smoothed, 11 frames",25085,0.0000,1.3181,5.1088,2.8136,41.4527
+"combine, 2025",2 to 4,(what rounding to 0.01 yd alone would give),25085,0.2791,0.2781,0.8138,10.0139,98.3557
+"combine, 2025",over 4,raw step into the frame,72381,0.0055,0.3950,2.3381,10.9098,74.1310
+"combine, 2025",over 4,raw step out of the frame,72381,2.3832,0.5350,3.5716,7.4965,65.8388
+"combine, 2025",over 4,"raw, frame before to frame after",72381,2.3887,0.1697,1.0207,18.5198,94.8057
+"combine, 2025",over 4,"smoothed, 5 frames (ours)",72381,0.0000,0.1495,0.9552,21.4533,95.5226
+"combine, 2025",over 4,"ours, one frame earlier",72381,0.0055,0.7350,4.9673,9.4396,56.6702
+"combine, 2025",over 4,"ours, one frame later",72381,2.3832,0.8595,6.2935,6.2663,53.3706
+"combine, 2025",over 4,"smoothed, 7 frames",72381,0.0000,0.1660,1.0893,19.8539,93.9736
+"combine, 2025",over 4,"smoothed, 9 frames",72381,0.0000,0.2226,1.4386,16.6516,89.9118
+"combine, 2025",over 4,"smoothed, 11 frames",72381,0.0000,0.3092,1.9760,13.7075,83.5360
+"combine, 2025",over 4,(what rounding to 0.01 yd alone would give),72381,2.3887,0.1250,0.3735,21.8301,100.0000

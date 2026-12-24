@@ -1,0 +1,73 @@
+version,typed afterward,data,pieces,"fit, %"
+"A, 10°, x1.25",cut off by the end,games,17133,99.4280
+"A, 10°, x1.25",cut off by the end,combine,5307,99.7362
+"A, 10°, x1.25",LB,games,447,98.8814
+"A, 10°, x1.25",LB,combine,156,100.0000
+"A, 10°, x1.5",cut off by the end,games,17133,99.2646
+"A, 10°, x1.5",cut off by the end,combine,5307,99.6608
+"A, 10°, x1.5",LB,games,447,99.1051
+"A, 10°, x1.5",LB,combine,156,99.3590
+"A, 10°, x2",cut off by the end,games,17133,97.7529
+"A, 10°, x2",cut off by the end,combine,5307,98.6621
+"A, 10°, x2",LB,games,447,98.6577
+"A, 10°, x2",LB,combine,156,100.0000
+"A, 15°, x1.25",cut off by the end,games,17133,99.2587
+"A, 15°, x1.25",cut off by the end,combine,5307,99.6231
+"A, 15°, x1.25",LB,games,447,99.3289
+"A, 15°, x1.25",LB,combine,156,100.0000
+"A, 15°, x1.5",cut off by the end,games,17133,99.2879
+"A, 15°, x1.5",cut off by the end,combine,5307,99.6420
+"A, 15°, x1.5",LB,games,447,99.1051
+"A, 15°, x1.5",LB,combine,156,99.3590
+"A, 15°, x2",cut off by the end,games,17133,96.9708
+"A, 15°, x2",cut off by the end,combine,5307,98.0592
+"A, 15°, x2",LB,games,447,97.7629
+"A, 15°, x2",LB,combine,156,100.0000
+"A, 20°, x1.25",cut off by the end,games,17133,98.8794
+"A, 20°, x1.25",cut off by the end,combine,5307,99.0202
+"A, 20°, x1.25",LB,games,447,99.1051
+"A, 20°, x1.25",LB,combine,156,100.0000
+"A, 20°, x1.5",cut off by the end,games,17133,98.0681
+"A, 20°, x1.5",cut off by the end,combine,5307,98.5302
+"A, 20°, x1.5",LB,games,447,98.6577
+"A, 20°, x1.5",LB,combine,156,100.0000
+"A, 20°, x2",cut off by the end,games,17133,97.6011
+"A, 20°, x2",cut off by the end,combine,5307,98.2288
+"A, 20°, x2",LB,games,447,98.2103
+"A, 20°, x2",LB,combine,156,99.3590
+"B, 10°, x1.25",cut off by the end,games,17133,100.0000
+"B, 10°, x1.25",cut off by the end,combine,5307,100.0000
+"B, 10°, x1.25",LB,games,447,100.0000
+"B, 10°, x1.25",LB,combine,156,100.0000
+"B, 10°, x1.5",cut off by the end,games,17133,100.0000
+"B, 10°, x1.5",cut off by the end,combine,5307,99.9812
+"B, 10°, x1.5",LB,games,447,100.0000
+"B, 10°, x1.5",LB,combine,156,100.0000
+"B, 10°, x2",cut off by the end,games,17133,100.0000
+"B, 10°, x2",cut off by the end,combine,5307,100.0000
+"B, 10°, x2",LB,games,447,100.0000
+"B, 10°, x2",LB,combine,156,100.0000
+"B, 15°, x1.25",cut off by the end,games,17133,100.0000
+"B, 15°, x1.25",cut off by the end,combine,5307,100.0000
+"B, 15°, x1.25",LB,games,447,100.0000
+"B, 15°, x1.25",LB,combine,156,100.0000
+"B, 15°, x1.5",cut off by the end,games,17133,100.0000
+"B, 15°, x1.5",cut off by the end,combine,5307,99.9812
+"B, 15°, x1.5",LB,games,447,100.0000
+"B, 15°, x1.5",LB,combine,156,100.0000
+"B, 15°, x2",cut off by the end,games,17133,100.0000
+"B, 15°, x2",cut off by the end,combine,5307,100.0000
+"B, 15°, x2",LB,games,447,100.0000
+"B, 15°, x2",LB,combine,156,100.0000
+"B, 20°, x1.25",cut off by the end,games,17133,100.0000
+"B, 20°, x1.25",cut off by the end,combine,5307,100.0000
+"B, 20°, x1.25",LB,games,447,100.0000
+"B, 20°, x1.25",LB,combine,156,100.0000
+"B, 20°, x1.5",cut off by the end,games,17133,100.0000
+"B, 20°, x1.5",cut off by the end,combine,5307,100.0000
+"B, 20°, x1.5",LB,games,447,100.0000
+"B, 20°, x1.5",LB,combine,156,100.0000
+"B, 20°, x2",cut off by the end,games,17133,100.0000
+"B, 20°, x2",cut off by the end,combine,5307,100.0000
+"B, 20°, x2",LB,games,447,100.0000
+"B, 20°, x2",LB,combine,156,100.0000

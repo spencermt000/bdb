@@ -1,0 +1,85 @@
+data,angle cuts,position,near a,number of cuts,"within 0.2 s, %","random places in the play, %","another play's cuts, %"
+games,all,six positions equally,path cut,7919,14.9829,11.3572,10.0234
+games,all,WR,path cut,1428,13.4454,11.1933,8.8936
+games,all,TE,path cut,467,13.4904,10.8855,8.1370
+games,all,DB,path cut,1782,17.1717,12.8308,11.3917
+games,all,EDGE,path cut,614,14.6580,12.0151,10.0977
+games,all,DL,path cut,1647,15.7863,10.8229,10.8682
+games,all,OL,path cut,1981,15.3458,10.3957,10.7521
+games,without start,six positions equally,path cut,7025,16.6713,11.2910,11.1719
+games,without start,WR,path cut,1287,14.9184,11.1524,9.7125
+games,without start,TE,path cut,412,14.8058,10.7485,9.2233
+games,without start,DB,path cut,1510,19.6026,12.7161,12.9139
+games,without start,EDGE,path cut,551,16.1525,11.9286,11.2523
+games,without start,DL,path cut,1505,17.2757,10.7649,11.8272
+games,without start,OL,path cut,1760,17.2727,10.4358,12.1023
+games,all,six positions equally,speed cut,7919,32.1568,21.8992,20.3000
+games,all,WR,speed cut,1428,28.0812,18.5574,15.0560
+games,all,TE,speed cut,467,30.6210,19.3065,19.0578
+games,all,DB,speed cut,1782,30.5836,22.6114,17.1156
+games,all,EDGE,speed cut,614,35.9935,25.5335,24.4300
+games,all,DL,speed cut,1647,34.2441,23.1338,22.7687
+games,all,OL,speed cut,1981,33.4175,22.2525,23.3720
+games,without start,six positions equally,speed cut,7025,33.1512,21.9866,20.9933
+games,without start,WR,speed cut,1287,29.9145,18.5147,16.3170
+games,without start,TE,speed cut,412,31.3107,19.3990,19.9029
+games,without start,DB,speed cut,1510,31.3907,22.8018,17.9470
+games,without start,EDGE,speed cut,551,37.2051,25.6391,24.8639
+games,without start,DL,speed cut,1505,34.0864,23.1871,22.7243
+games,without start,OL,speed cut,1760,35.0000,22.3780,24.2045
+games,all,six positions equally,path or speed cut,7919,42.7449,30.2743,28.2860
+games,all,WR,path or speed cut,1428,37.0448,26.9050,22.6190
+games,all,TE,path or speed cut,467,39.8287,27.0322,28.2655
+games,all,DB,path or speed cut,1782,42.4242,31.7043,25.0281
+games,all,EDGE,path or speed cut,614,45.9283,34.0632,30.4560
+games,all,DL,path or speed cut,1647,46.2659,31.5191,32.9083
+games,all,OL,path or speed cut,1981,44.9773,30.4218,30.4392
+games,without start,six positions equally,path or speed cut,7025,44.9475,30.2722,29.7146
+games,without start,WR,path or speed cut,1287,39.8601,26.8405,23.8539
+games,without start,TE,path or speed cut,412,41.2621,26.9000,30.0971
+games,without start,DB,path or speed cut,1510,45.0331,31.7252,26.6225
+games,without start,EDGE,path or speed cut,551,48.2759,34.0708,32.1234
+games,without start,DL,path or speed cut,1505,47.2425,31.4917,33.4884
+games,without start,OL,path or speed cut,1760,48.0114,30.6053,32.1023
+combine,all,six positions equally,path cut,5380,15.7847,14.5293,8.4783
+combine,all,WR,path cut,950,14.0000,11.9627,7.5789
+combine,all,TE,path cut,343,11.9534,11.9620,5.5394
+combine,all,DB,path cut,1135,21.5859,13.6080,6.8722
+combine,all,EDGE,path cut,433,15.2425,15.6280,11.5473
+combine,all,DL,path cut,1101,17.8928,15.6716,11.0808
+combine,all,OL,path cut,1418,14.0339,18.3436,8.2511
+combine,without start,six positions equally,path cut,4606,18.4567,15.2415,9.7082
+combine,without start,WR,path cut,800,16.6250,12.7713,9.0000
+combine,without start,TE,path cut,265,15.4717,13.1623,6.7925
+combine,without start,DB,path cut,982,24.9491,14.2956,7.8411
+combine,without start,EDGE,path cut,379,17.4142,16.0490,13.1926
+combine,without start,DL,path cut,962,20.2703,16.1104,12.4740
+combine,without start,OL,path cut,1218,16.0099,19.0603,8.9491
+combine,all,six positions equally,speed cut,5380,37.5655,26.1634,18.9727
+combine,all,WR,speed cut,950,31.6842,20.9951,14.7368
+combine,all,TE,speed cut,343,30.0292,21.9648,17.2012
+combine,all,DB,speed cut,1135,25.4626,23.3103,16.0352
+combine,all,EDGE,speed cut,433,40.6467,27.9597,25.1732
+combine,all,DL,speed cut,1101,40.2361,29.8041,22.7066
+combine,all,OL,speed cut,1418,57.3343,32.9464,17.9831
+combine,without start,six positions equally,speed cut,4606,41.8813,27.6986,20.7482
+combine,without start,WR,speed cut,800,36.6250,22.3778,17.2500
+combine,without start,TE,speed cut,265,36.2264,23.6919,20.7547
+combine,without start,DB,speed cut,982,28.0041,24.5709,17.2098
+combine,without start,EDGE,speed cut,379,44.3272,29.1867,27.4406
+combine,without start,DL,speed cut,962,44.2827,31.2577,24.4283
+combine,without start,OL,speed cut,1218,61.8227,35.1065,17.4056
+combine,all,six positions equally,path or speed cut,5380,47.0350,35.7568,23.4175
+combine,all,WR,path or speed cut,950,39.2632,28.4093,19.1579
+combine,all,TE,path or speed cut,343,35.5685,29.5558,16.6181
+combine,all,DB,path or speed cut,1135,40.5286,31.9062,20.7930
+combine,all,EDGE,path or speed cut,433,49.4226,37.9474,24.9423
+combine,all,DL,path or speed cut,1101,51.7711,40.5920,33.6058
+combine,all,OL,path or speed cut,1418,65.6559,46.1302,25.3879
+combine,without start,six positions equally,path or speed cut,4606,52.8889,37.6367,25.3969
+combine,without start,WR,path or speed cut,800,45.6250,30.2202,21.7500
+combine,without start,TE,path or speed cut,265,43.3962,31.9271,19.6226
+combine,without start,DB,path or speed cut,982,45.4175,33.5392,23.0143
+combine,without start,EDGE,path or speed cut,379,54.3536,39.2562,27.4406
+combine,without start,DL,path or speed cut,962,57.2765,42.2179,35.7588
+combine,without start,OL,path or speed cut,1218,71.2644,48.6593,24.7947

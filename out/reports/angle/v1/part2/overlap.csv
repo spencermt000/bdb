@@ -1,0 +1,64 @@
+inside,pieces,number,what,unit,typical spread in all,inside the types,"left inside, % of the variation","with shuffled types, %"
+181 path types,finished,24042,angle,°,56.1629,54.1853,93.0816,99.1853
+181 path types,finished,24042,rate,deg/s,53.2039,42.9026,65.0251,99.1071
+181 path types,finished,24042,total turning,°,56.0749,45.9555,67.1641,99.0465
+181 path types,last,15451,angle,°,49.5285,49.3424,99.2500,99.4381
+181 path types,last,15451,rate,deg/s,39.3551,34.7580,78.0024,99.4338
+181 path types,last,15451,total turning,°,44.3704,35.8295,65.2070,99.4638
+181 path types,no cuts,1590,angle,°,57.2320,55.6557,94.5674,98.3032
+181 path types,no cuts,1590,rate,deg/s,41.0306,39.3055,91.7680,98.1414
+181 path types,no cuts,1590,total turning,°,71.0920,66.6848,87.9858,97.5510
+156 speed types,finished,35502,angle,°,57.1249,52.1262,83.2646,99.4944
+156 speed types,finished,35502,rate,deg/s,57.9128,38.8454,44.9915,99.4646
+156 speed types,finished,35502,total turning,°,47.2460,37.8030,64.0210,99.4521
+156 speed types,last,16373,angle,°,50.8795,49.5267,94.7528,98.7194
+156 speed types,last,16373,rate,deg/s,57.8177,34.2967,35.1871,98.8143
+156 speed types,last,16373,total turning,°,57.8166,41.3707,51.2014,98.7564
+156 speed types,no cuts,823,angle,°,55.1435,47.4415,74.0163,92.9807
+156 speed types,no cuts,823,rate,deg/s,28.3782,24.8218,76.5063,93.0093
+156 speed types,no cuts,823,total turning,°,62.5616,48.8983,61.0903,91.3530
+8695 angle types (15° and 20 deg/s),finished,15379,path shape,% of length,8.2314,1.8355,4.9722,74.7342
+8695 angle types (15° and 20 deg/s),finished,15379,length,yd,6.2283,3.9738,40.7080,74.7639
+8695 angle types (15° and 20 deg/s),finished,15379,length lost to bending,%,16.5662,2.7763,2.8086,74.5525
+8695 angle types (15° and 20 deg/s),finished,16850,speed,% of his max,27.7128,19.9350,51.7455,73.7405
+8695 angle types (15° and 20 deg/s),finished,16850,acceleration,yd/s²,2.1779,1.4447,44.0013,73.3126
+8695 angle types (15° and 20 deg/s),last,10403,path shape,% of length,11.5018,2.2705,3.8967,59.0560
+8695 angle types (15° and 20 deg/s),last,10403,length,yd,7.8912,4.5513,33.2651,59.3340
+8695 angle types (15° and 20 deg/s),last,10403,length lost to bending,%,21.7165,3.2504,2.2403,59.2843
+8695 angle types (15° and 20 deg/s),last,11087,speed,% of his max,28.2809,15.6517,30.6292,57.8280
+8695 angle types (15° and 20 deg/s),last,11087,acceleration,yd/s²,2.0415,1.1067,29.3860,57.5174
+8695 angle types (15° and 20 deg/s),no cuts,6101,path shape,% of length,12.7696,3.0799,5.8171,48.7619
+8695 angle types (15° and 20 deg/s),no cuts,6101,length,yd,9.1222,5.3032,33.7969,50.1291
+8695 angle types (15° and 20 deg/s),no cuts,6101,length lost to bending,%,24.1021,4.2474,3.1055,49.0960
+8695 angle types (15° and 20 deg/s),no cuts,6109,speed,% of his max,23.5499,11.1220,22.3043,48.7951
+8695 angle types (15° and 20 deg/s),no cuts,6109,acceleration,yd/s²,1.8745,0.8704,21.5610,48.3420
+4983 angle types (20° and 30 deg/s),finished,15379,path shape,% of length,8.2314,2.4464,8.8329,83.0344
+4983 angle types (20° and 30 deg/s),finished,15379,length,yd,6.2283,4.5198,52.6631,83.7358
+4983 angle types (20° and 30 deg/s),finished,15379,length lost to bending,%,16.5662,3.6525,4.8611,82.5364
+4983 angle types (20° and 30 deg/s),finished,16850,speed,% of his max,27.7128,21.5740,60.6039,82.5483
+4983 angle types (20° and 30 deg/s),finished,16850,acceleration,yd/s²,2.1779,1.5542,50.9290,82.1845
+4983 angle types (20° and 30 deg/s),last,10403,path shape,% of length,11.5018,3.1785,7.6369,72.6258
+4983 angle types (20° and 30 deg/s),last,10403,length,yd,7.8912,5.3416,45.8194,73.0477
+4983 angle types (20° and 30 deg/s),last,10403,length lost to bending,%,21.7165,4.5955,4.4780,73.0244
+4983 angle types (20° and 30 deg/s),last,11087,speed,% of his max,28.2809,17.6904,39.1281,71.3623
+4983 angle types (20° and 30 deg/s),last,11087,acceleration,yd/s²,2.0415,1.2509,37.5420,70.9161
+4983 angle types (20° and 30 deg/s),no cuts,6101,path shape,% of length,12.7696,4.3017,11.3480,66.0237
+4983 angle types (20° and 30 deg/s),no cuts,6101,length,yd,9.1222,6.2646,47.1613,67.9625
+4983 angle types (20° and 30 deg/s),no cuts,6101,length lost to bending,%,24.1021,5.9216,6.0363,66.8878
+4983 angle types (20° and 30 deg/s),no cuts,6109,speed,% of his max,23.5499,13.6258,33.4770,66.8584
+4983 angle types (20° and 30 deg/s),no cuts,6109,acceleration,yd/s²,1.8745,1.0545,31.6419,66.4108
+2079 angle types (30° and 45 deg/s),finished,15379,path shape,% of length,8.2314,3.2710,15.7906,90.8555
+2079 angle types (30° and 45 deg/s),finished,15379,length,yd,6.2283,5.0909,66.8111,91.1743
+2079 angle types (30° and 45 deg/s),finished,15379,length lost to bending,%,16.5662,5.1502,9.6651,90.7231
+2079 angle types (30° and 45 deg/s),finished,16850,speed,% of his max,27.7128,23.2497,70.3840,90.5792
+2079 angle types (30° and 45 deg/s),finished,16850,acceleration,yd/s²,2.1779,1.6803,59.5227,90.3738
+2079 angle types (30° and 45 deg/s),last,10403,path shape,% of length,11.5018,4.2857,13.8836,85.4156
+2079 angle types (30° and 45 deg/s),last,10403,length,yd,7.8912,6.1746,61.2243,85.8038
+2079 angle types (30° and 45 deg/s),last,10403,length lost to bending,%,21.7165,6.3747,8.6166,85.6333
+2079 angle types (30° and 45 deg/s),last,11087,speed,% of his max,28.2809,19.7993,49.0132,84.7897
+2079 angle types (30° and 45 deg/s),last,11087,acceleration,yd/s²,2.0415,1.4049,47.3587,84.5389
+2079 angle types (30° and 45 deg/s),no cuts,6101,path shape,% of length,12.7696,5.8167,20.7490,83.0234
+2079 angle types (30° and 45 deg/s),no cuts,6101,length,yd,9.1222,7.2696,63.5070,84.5707
+2079 angle types (30° and 45 deg/s),no cuts,6101,length lost to bending,%,24.1021,8.4722,12.3562,83.2158
+2079 angle types (30° and 45 deg/s),no cuts,6109,speed,% of his max,23.5499,15.9803,46.0457,83.4824
+2079 angle types (30° and 45 deg/s),no cuts,6109,acceleration,yd/s²,1.8745,1.2386,43.6615,83.2913

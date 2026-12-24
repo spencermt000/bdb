@@ -1,0 +1,46 @@
+data,slow frames,position,plays or reps,no used frame,one used frame,no usable value,"frames used, %"
+games,every frame,all,17316,0,0,0,99.9708
+games,every frame,WR,3687,0,0,0,99.9624
+games,every frame,TE,1295,0,0,0,99.9382
+games,every frame,DB,3907,0,0,0,99.9405
+games,every frame,EDGE,1081,0,0,0,99.9983
+games,every frame,DL,3291,0,0,0,99.9973
+games,every frame,OL,3935,0,0,0,99.9904
+games,every frame,LB,120,0,0,0,99.9383
+combine,every frame,all,5307,0,0,0,99.9429
+combine,every frame,WR,1505,0,0,0,99.9613
+combine,every frame,TE,485,0,0,0,99.9455
+combine,every frame,DB,1174,0,0,0,99.8981
+combine,every frame,EDGE,334,0,0,0,99.9800
+combine,every frame,DL,786,0,0,0,99.9930
+combine,every frame,OL,1023,0,0,0,99.9194
+games,0.5 yd/s or faster,all,17316,1,0,1,94.2911
+games,0.5 yd/s or faster,WR,3687,0,0,0,94.8610
+games,0.5 yd/s or faster,TE,1295,0,0,0,94.9169
+games,0.5 yd/s or faster,DB,3907,0,0,0,92.9375
+games,0.5 yd/s or faster,EDGE,1081,0,0,0,95.5696
+games,0.5 yd/s or faster,DL,3291,0,0,0,95.9356
+games,0.5 yd/s or faster,OL,3935,1,0,1,93.1921
+games,0.5 yd/s or faster,LB,120,0,0,0,91.9586
+combine,0.5 yd/s or faster,all,5307,0,0,0,95.9224
+combine,0.5 yd/s or faster,WR,1505,0,0,0,96.6453
+combine,0.5 yd/s or faster,TE,485,0,0,0,94.4459
+combine,0.5 yd/s or faster,DB,1174,0,0,0,96.5117
+combine,0.5 yd/s or faster,EDGE,334,0,0,0,97.1089
+combine,0.5 yd/s or faster,DL,786,0,0,0,97.0035
+combine,0.5 yd/s or faster,OL,1023,0,0,0,93.4561
+games,1 yd/s or faster,all,17316,13,3,16,86.7119
+games,1 yd/s or faster,WR,3687,1,0,1,90.5488
+games,1 yd/s or faster,TE,1295,0,0,0,90.0836
+games,1 yd/s or faster,DB,3907,1,1,2,86.4667
+games,1 yd/s or faster,EDGE,1081,1,0,1,88.9439
+games,1 yd/s or faster,DL,3291,4,1,5,87.8555
+games,1 yd/s or faster,OL,3935,5,1,6,80.6804
+games,1 yd/s or faster,LB,120,1,0,1,83.5777
+combine,1 yd/s or faster,all,5307,2,0,2,90.9285
+combine,1 yd/s or faster,WR,1505,0,0,0,93.4722
+combine,1 yd/s or faster,TE,485,1,0,1,89.6165
+combine,1 yd/s or faster,DB,1174,0,0,0,93.1802
+combine,1 yd/s or faster,EDGE,334,0,0,0,92.6683
+combine,1 yd/s or faster,DL,786,0,0,0,92.1561
+combine,1 yd/s or faster,OL,1023,1,0,1,83.3072

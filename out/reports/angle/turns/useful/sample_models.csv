@@ -1,0 +1,37 @@
+question,set,strength,score
+1. WR route,1. types,0.003,32.319
+1. WR route,1. types,0.010,34.832
+1. WR route,1. types,0.030,35.097
+1. WR route,1. types,0.100,34.921
+1. WR route,1. types,0.300,33.995
+1. WR route,1. types,1.000,33.554
+1. WR route,2. types and plain numbers,0.003,34.877
+1. WR route,2. types and plain numbers,0.010,37.434
+1. WR route,2. types and plain numbers,0.030,38.360
+1. WR route,2. types and plain numbers,0.100,38.360
+1. WR route,2. types and plain numbers,0.300,38.933
+1. WR route,2. types and plain numbers,1.000,38.360
+2. position,1. types,0.003,39.426
+2. position,1. types,0.010,44.086
+2. position,1. types,0.030,45.778
+2. position,1. types,0.100,46.560
+2. position,1. types,0.300,46.149
+2. position,1. types,1.000,45.433
+2. position,2. types and plain numbers,0.003,48.664
+2. position,2. types and plain numbers,0.010,50.488
+2. position,2. types and plain numbers,0.030,51.505
+2. position,2. types and plain numbers,0.100,51.936
+2. position,2. types and plain numbers,0.300,51.482
+2. position,2. types and plain numbers,1.000,50.713
+3. drill,1. types,0.003,41.430
+3. drill,1. types,0.010,62.192
+3. drill,1. types,0.030,72.987
+3. drill,1. types,0.100,79.489
+3. drill,1. types,0.300,82.063
+3. drill,1. types,1.000,82.661
+3. drill,2. types and plain numbers,0.003,62.596
+3. drill,2. types and plain numbers,0.010,79.702
+3. drill,2. types and plain numbers,0.030,88.198
+3. drill,2. types and plain numbers,0.100,90.393
+3. drill,2. types and plain numbers,0.300,91.395
+3. drill,2. types and plain numbers,1.000,91.896

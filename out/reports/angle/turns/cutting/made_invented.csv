@@ -1,0 +1,19 @@
+method,noise,lowest speed in the invented turn,invented turns,"share of invented, %",minutes of hold at that speed,invented per minute of hold,"size, °: middle",size: 95%,"length, s: middle"
+1. slope changes,0.5x,under 0.5 yd/s,282,69.2875,6.4967,43.4069,26.3230,159.1256,0.3000
+1. slope changes,0.5x,0.5 to 1 yd/s,58,14.2506,14.6150,3.9685,24.5624,299.3032,0.5500
+1. slope changes,0.5x,1 yd/s or faster,67,16.4619,222.7333,0.3008,70.1687,252.7537,1.3000
+1. slope changes,1x,under 0.5 yd/s,845,60.6169,6.5633,128.7456,29.7528,135.3611,0.3000
+1. slope changes,1x,0.5 to 1 yd/s,359,25.7532,14.5867,24.6115,21.4819,106.7654,0.4000
+1. slope changes,1x,1 yd/s or faster,190,13.6298,222.7083,0.8531,18.8528,187.3257,0.5000
+2. rate peaks,0.5x,under 0.5 yd/s,802,80.8468,6.4967,123.4479,16.1849,58.3274,0.2000
+2. rate peaks,0.5x,0.5 to 1 yd/s,167,16.8347,14.6150,11.4266,13.1965,25.9060,0.3000
+2. rate peaks,0.5x,1 yd/s or faster,23,2.3185,222.7333,0.1033,15.6054,282.1628,0.3000
+2. rate peaks,1x,under 0.5 yd/s,1575,48.0183,6.5633,239.9695,21.4444,72.9726,0.3000
+2. rate peaks,1x,0.5 to 1 yd/s,1111,33.8720,14.5867,76.1654,15.8908,32.6167,0.3000
+2. rate peaks,1x,1 yd/s or faster,594,18.1098,222.7083,2.6672,14.5633,25.5116,0.3000
+3. variance spikes,0.5x,under 0.5 yd/s,162,70.7424,6.4967,24.9359,22.8242,155.8050,0.3000
+3. variance spikes,0.5x,0.5 to 1 yd/s,38,16.5939,14.6150,2.6001,8.9246,34.4568,0.2000
+3. variance spikes,0.5x,1 yd/s or faster,29,12.6638,222.7333,0.1302,182.4150,320.7686,1.4000
+3. variance spikes,1x,under 0.5 yd/s,524,58.0288,6.5633,79.8375,25.1509,125.4961,0.4000
+3. variance spikes,1x,0.5 to 1 yd/s,235,26.0244,14.5867,16.1106,14.8265,35.5485,0.2000
+3. variance spikes,1x,1 yd/s or faster,144,15.9468,222.7083,0.6466,12.5917,222.9423,0.2000

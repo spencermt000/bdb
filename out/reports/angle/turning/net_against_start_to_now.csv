@@ -1,0 +1,22 @@
+slow frames,position,"whole plays, %",plays,"used frames, %"
+every frame,WR,13.3713,493,5.0097
+every frame,TE,13.6680,177,5.5491
+every frame,DB,23.9058,934,11.6585
+every frame,EDGE,33.1175,358,13.2798
+every frame,DL,30.7201,1011,12.1619
+every frame,OL,37.1537,1462,14.4713
+every frame,LB,28.3333,34,15.7220
+0.5 yd/s or faster,WR,11.5270,425,4.2148
+0.5 yd/s or faster,TE,11.4286,148,4.3401
+0.5 yd/s or faster,DB,18.8892,738,8.1889
+0.5 yd/s or faster,EDGE,31.5449,341,12.4740
+0.5 yd/s or faster,DL,29.0793,957,11.6038
+0.5 yd/s or faster,OL,34.9517,1375,13.6577
+0.5 yd/s or faster,LB,20.8333,25,12.9070
+1 yd/s or faster,WR,9.9837,368,3.7507
+1 yd/s or faster,TE,9.5753,124,3.4575
+1 yd/s or faster,DB,16.3124,637,7.0976
+1 yd/s or faster,EDGE,28.3333,306,11.3647
+1 yd/s or faster,DL,26.8411,882,11.2863
+1 yd/s or faster,OL,29.9058,1175,12.5814
+1 yd/s or faster,LB,19.3277,23,10.7479

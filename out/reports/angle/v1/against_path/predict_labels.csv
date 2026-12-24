@@ -1,0 +1,36 @@
+stretches,kind,from,to,different labels,"uncertainty taken away, %","by shuffled labels, %","corrected, %","guessed right for other players, %","always the most common, %"
+B's pieces,all,path type,B type,164,30.8218,7.5112,25.2038,14.7636,9.8418
+B's pieces,all,direction (6 steps),B type,6,25.8242,0.8029,25.2238,21.8082,9.8418
+B's pieces,all,path type + direction,B type,808,60.0880,18.5652,50.9890,33.3351,9.8418
+B's pieces,all,path type + direction against the bend,B type,1446,70.0373,24.7534,60.1807,45.4276,9.8418
+B's pieces,all,speed type,B type,153,18.7204,9.4533,10.2345,12.0045,9.8418
+B's pieces,all,path type + direction + speed type,B type,10088,81.7141,63.3246,50.1412,22.8145,9.8418
+B's pieces,all,B type,path type,357,38.2968,9.1248,32.1012,28.4902,22.5242
+B's pieces,finished,path type,B type,150,30.1402,8.3609,23.7664,18.7924,15.1660
+B's pieces,finished,direction (6 steps),B type,6,30.7522,1.5431,29.6668,29.5792,15.1660
+B's pieces,finished,path type + direction,B type,660,62.9285,18.8600,54.3117,38.5450,15.1660
+B's pieces,finished,path type + direction against the bend,B type,1065,73.0643,24.6389,64.2578,50.3276,15.1660
+B's pieces,finished,speed type,B type,148,21.9558,12.9585,10.3369,16.9206,15.1660
+B's pieces,finished,path type + direction + speed type,B type,5517,83.0982,63.1197,54.1713,26.8931,15.1660
+B's pieces,finished,B type,path type,327,37.9958,10.3060,30.8714,34.8245,29.7582
+B's pieces,last,path type,B type,149,35.2218,13.9244,24.7426,11.3644,8.0214
+B's pieces,last,direction (6 steps),B type,6,26.1973,2.0297,24.6683,21.7782,8.0214
+B's pieces,last,path type + direction,B type,667,65.2845,31.4817,49.3340,31.8329,8.0214
+B's pieces,last,path type + direction against the bend,B type,1119,75.5908,40.2317,59.1603,42.4920,8.0214
+B's pieces,last,speed type,B type,138,23.4156,14.9541,9.9494,8.3593,8.0214
+B's pieces,last,path type + direction + speed type,B type,4888,87.0724,75.1381,48.0023,16.4183,8.0214
+B's pieces,last,B type,path type,316,43.4955,17.0978,31.8420,25.5727,21.0872
+B's pieces,no cuts,path type,B type,143,41.2378,23.8357,22.8482,13.4443,5.4203
+B's pieces,no cuts,direction (6 steps),B type,6,21.6661,3.2901,19.0012,11.4724,5.4203
+B's pieces,no cuts,path type + direction,B type,652,66.8534,46.1231,38.4772,22.3588,5.4203
+B's pieces,no cuts,path type + direction against the bend,B type,1055,75.1074,54.3716,45.4450,24.7326,5.4203
+B's pieces,no cuts,speed type,B type,75,23.3694,13.4006,11.5114,7.1725,5.4203
+B's pieces,no cuts,path type + direction + speed type,B type,2859,86.0882,77.5283,38.0920,11.8918,5.4203
+B's pieces,no cuts,B type,path type,321,47.5016,26.7076,28.3713,14.3430,5.6342
+path's segments,all,path type,B type,181,18.3295,4.3545,14.6113,14.8095,12.6876
+path's segments,all,direction (6 steps),B type,6,32.6014,0.7195,32.1129,23.2203,12.6876
+path's segments,all,path type + direction,B type,671,51.9223,11.2868,45.8055,31.7349,12.6876
+path's segments,all,path type + direction against the bend,B type,1037,63.2006,15.6590,56.3683,45.4870,12.6876
+path's segments,all,speed type,B type,133,19.8907,6.5741,14.2536,15.6321,12.6876
+path's segments,all,path type + direction + speed type,B type,5724,73.2765,49.5934,46.9841,25.8443,12.6876
+path's segments,all,B type,path type,233,23.5031,5.5202,19.0336,25.5172,20.6554

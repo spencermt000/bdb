@@ -1,0 +1,33 @@
+stretches,what,inside,different labels,"typical spread in all, °","left inside, %","shuffled, %","left for players not used, %","too few examples, %"
+B's pieces,whole angle curve,path type,164,67.8387,85.9611,99.3304,88.2938,0.3193
+B's pieces,whole angle curve,speed type,153,67.8387,87.9164,99.3487,90.0153,0.1754
+B's pieces,whole angle curve,both together,3857,67.8387,63.4554,85.1667,85.0500,20.1888
+B's pieces,whole angle curve,B type,357,67.8387,4.2041,98.4999,5.9817,0.9312
+B's pieces,overall direction,path type,164,55.6806,95.9843,99.4190,97.1368,0.3193
+B's pieces,overall direction,speed type,153,55.6806,87.8460,99.4491,88.8908,0.1754
+B's pieces,overall direction,both together,3857,55.6806,74.8082,87.1441,91.6464,20.1888
+B's pieces,overall direction,B type,357,55.6806,8.0447,98.7029,9.2588,0.9312
+B's pieces,"turning left, by time",path type,164,36.4224,29.2038,99.3427,31.4531,0.3193
+B's pieces,"turning left, by time",speed type,153,36.4224,65.7371,99.3989,66.7351,0.1754
+B's pieces,"turning left, by time",both together,3857,36.4224,14.2129,86.3374,27.3978,20.1888
+B's pieces,"turning left, by time",B type,357,36.4224,28.9719,98.6105,34.5119,0.9312
+B's pieces,"turning left, by yards",path type,164,31.4894,18.6568,99.3440,21.0104,0.3193
+B's pieces,"turning left, by yards",speed type,153,31.4894,70.4985,99.3883,71.4846,0.1754
+B's pieces,"turning left, by yards",both together,3857,31.4894,11.6073,86.4615,19.9656,20.1888
+B's pieces,"turning left, by yards",B type,357,31.4894,39.2517,98.6266,45.0435,0.9312
+path's segments,whole angle curve,path type,181,66.1487,89.5853,99.0468,92.5474,1.2096
+path's segments,whole angle curve,speed type,133,66.1487,84.0750,99.2505,85.9025,0.2134
+path's segments,whole angle curve,both together,2151,66.1487,68.3419,89.1535,84.8331,13.2815
+path's segments,whole angle curve,B type,233,66.1487,5.5804,98.7453,7.3973,1.0668
+path's segments,overall direction,path type,181,57.9872,91.9661,99.1911,93.2510,1.2096
+path's segments,overall direction,speed type,133,57.9872,85.2527,99.3827,86.2341,0.2134
+path's segments,overall direction,both together,2151,57.9872,72.4820,90.3825,84.2592,13.2815
+path's segments,overall direction,B type,233,57.9872,3.6225,98.9203,4.5078,1.0668
+path's segments,"turning left, by time",path type,181,25.9395,52.9883,99.0926,63.8854,1.2096
+path's segments,"turning left, by time",speed type,133,25.9395,59.3948,99.3132,60.6364,0.2134
+path's segments,"turning left, by time",both together,2151,25.9395,26.0638,89.7085,47.7186,13.2815
+path's segments,"turning left, by time",B type,233,25.9395,37.6827,98.8425,45.9625,1.0668
+path's segments,"turning left, by yards",path type,181,21.4371,34.5522,99.1012,50.3879,1.2096
+path's segments,"turning left, by yards",speed type,133,21.4371,65.1383,99.3134,66.3208,0.2134
+path's segments,"turning left, by yards",both together,2151,21.4371,20.8305,89.8412,42.5327,13.2815
+path's segments,"turning left, by yards",B type,233,21.4371,52.3922,98.8058,60.3455,1.0668

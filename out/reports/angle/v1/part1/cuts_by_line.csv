@@ -1,0 +1,78 @@
+way,line,cuts per play
+1. one turn per piece,5.0000,2.9912
+1. one turn per piece,10.0000,2.2849
+1. one turn per piece,15.0000,1.8583
+1. one turn per piece,20.0000,1.5468
+1. one turn per piece,25.0000,1.2980
+1. one turn per piece,30.0000,1.0901
+1. one turn per piece,35.0000,0.9307
+1. one turn per piece,40.0000,0.7925
+1. one turn per piece,45.0000,0.6810
+1. one turn per piece,50.0000,0.5877
+1. one turn per piece,55.0000,0.5085
+1. one turn per piece,60.0000,0.4377
+1. one turn per piece,65.0000,0.3816
+1. one turn per piece,70.0000,0.3371
+1. one turn per piece,75.0000,0.2996
+1. one turn per piece,80.0000,0.2692
+1. one turn per piece,85.0000,0.2417
+1. one turn per piece,90.0000,0.2180
+1. one turn per piece,95.0000,0.1969
+2. straight and turning apart,1.0000,0.6323
+2. straight and turning apart,2.0000,0.9889
+2. straight and turning apart,3.0000,1.3558
+2. straight and turning apart,5.0000,1.9738
+2. straight and turning apart,8.0000,2.6197
+2. straight and turning apart,10.0000,2.9071
+2. straight and turning apart,15.0000,3.2556
+2. straight and turning apart,20.0000,3.2993
+2. straight and turning apart,25.0000,3.2162
+2. straight and turning apart,30.0000,3.0622
+2. straight and turning apart,35.0000,2.8897
+2. straight and turning apart,40.0000,2.7215
+2. straight and turning apart,45.0000,2.5536
+2. straight and turning apart,50.0000,2.3749
+2. straight and turning apart,55.0000,2.2154
+2. straight and turning apart,60.0000,2.0686
+2. straight and turning apart,65.0000,1.9456
+2. straight and turning apart,70.0000,1.8229
+2. straight and turning apart,75.0000,1.7271
+2. straight and turning apart,80.0000,1.6362
+2. straight and turning apart,85.0000,1.5557
+2. straight and turning apart,90.0000,1.4793
+2. straight and turning apart,95.0000,1.4143
+2. straight and turning apart,100.0000,1.3528
+2. straight and turning apart,110.0000,1.2354
+2. straight and turning apart,120.0000,1.1316
+2. straight and turning apart,130.0000,1.0357
+2. straight and turning apart,140.0000,0.9531
+2. straight and turning apart,150.0000,0.8649
+2. straight and turning apart,160.0000,0.7957
+2. straight and turning apart,170.0000,0.7296
+2. straight and turning apart,180.0000,0.6618
+2. straight and turning apart,190.0000,0.5921
+2. straight and turning apart,200.0000,0.5286
+2. straight and turning apart,210.0000,0.4642
+2. straight and turning apart,220.0000,0.3952
+2. straight and turning apart,230.0000,0.3350
+2. straight and turning apart,240.0000,0.2870
+2. straight and turning apart,250.0000,0.2449
+3. turning one way,0.1000,2.1222
+3. turning one way,0.2000,2.1050
+3. turning one way,0.3000,2.0838
+3. turning one way,0.5000,2.0368
+3. turning one way,0.7000,1.9871
+3. turning one way,1.0000,1.9149
+3. turning one way,1.5000,1.8093
+3. turning one way,2.0000,1.7228
+3. turning one way,3.0000,1.5854
+3. turning one way,5.0000,1.3845
+3. turning one way,7.0000,1.2317
+3. turning one way,10.0000,1.0611
+3. turning one way,12.0000,0.9668
+3. turning one way,15.0000,0.8541
+3. turning one way,20.0000,0.6992
+3. turning one way,30.0000,0.4977
+3. turning one way,40.0000,0.3670
+3. turning one way,60.0000,0.2036
+3. turning one way,90.0000,0.0873

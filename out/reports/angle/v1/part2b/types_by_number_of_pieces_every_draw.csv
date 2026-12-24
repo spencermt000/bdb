@@ -1,0 +1,157 @@
+set,made from,pieces,draw,types,of 10 or more players,holding 90%
+B1,all pieces,16000,0,869,219,319
+B2,all pieces,16000,0,286,175,102
+B3,all pieces,16000,0,81,78,36
+B1,all pieces,16000,1,872,222,329
+B2,all pieces,16000,1,270,163,96
+B3,all pieces,16000,1,88,80,37
+B1,all pieces,16000,2,881,229,313
+B2,all pieces,16000,2,297,167,104
+B3,all pieces,16000,2,93,86,34
+B1,finished pieces only,16000,0,615,151,150
+B2,finished pieces only,16000,0,238,127,60
+B3,finished pieces only,16000,0,77,69,25
+B1,finished pieces only,16000,1,629,153,161
+B2,finished pieces only,16000,1,243,113,56
+B3,finished pieces only,16000,1,79,68,25
+B1,finished pieces only,16000,2,626,153,159
+B2,finished pieces only,16000,2,223,110,52
+B3,finished pieces only,16000,2,80,66,24
+A1,all pieces,16000,0,807,452,456
+A1,all pieces,16000,1,794,480,470
+A1,all pieces,16000,2,805,470,465
+A1,finished pieces only,16000,0,707,373,363
+A1,finished pieces only,16000,1,685,378,361
+A1,finished pieces only,16000,2,683,374,354
+A2,all pieces,16000,0,319,242,169
+A2,all pieces,16000,1,331,247,174
+A2,all pieces,16000,2,316,236,168
+A2,finished pieces only,16000,0,293,215,144
+A2,finished pieces only,16000,1,301,217,145
+A2,finished pieces only,16000,2,293,215,141
+A3,all pieces,16000,0,161,137,85
+A3,all pieces,16000,1,169,131,81
+A3,all pieces,16000,2,151,122,77
+A3,finished pieces only,16000,0,143,117,68
+A3,finished pieces only,16000,1,146,121,69
+A3,finished pieces only,16000,2,138,112,66
+B1,all pieces,8000,0,582,127,236
+B2,all pieces,8000,0,204,110,78
+B3,all pieces,8000,0,79,68,36
+B1,all pieces,8000,1,605,118,255
+B2,all pieces,8000,1,206,117,85
+B3,all pieces,8000,1,76,64,30
+B1,all pieces,8000,2,596,122,239
+B2,all pieces,8000,2,229,117,90
+B3,all pieces,8000,2,88,70,37
+B1,finished pieces only,8000,0,420,78,120
+B2,finished pieces only,8000,0,179,78,49
+B3,finished pieces only,8000,0,66,48,19
+B1,finished pieces only,8000,1,429,89,129
+B2,finished pieces only,8000,1,169,79,46
+B3,finished pieces only,8000,1,67,53,24
+B1,finished pieces only,8000,2,428,85,125
+B2,finished pieces only,8000,2,173,76,48
+B3,finished pieces only,8000,2,73,55,26
+A1,all pieces,8000,0,648,276,389
+A1,all pieces,8000,1,657,281,406
+A1,all pieces,8000,2,643,293,403
+A1,finished pieces only,8000,0,566,244,318
+A1,finished pieces only,8000,1,557,240,317
+A1,finished pieces only,8000,2,572,230,322
+A2,all pieces,8000,0,263,187,149
+A2,all pieces,8000,1,301,199,170
+A2,all pieces,8000,2,287,195,164
+A2,finished pieces only,8000,0,267,160,131
+A2,finished pieces only,8000,1,252,169,132
+A2,finished pieces only,8000,2,264,167,138
+A3,all pieces,8000,0,146,115,81
+A3,all pieces,8000,1,157,114,82
+A3,all pieces,8000,2,148,114,79
+A3,finished pieces only,8000,0,140,101,67
+A3,finished pieces only,8000,1,137,107,72
+A3,finished pieces only,8000,2,129,102,63
+B1,all pieces,4000,0,398,71,178
+B2,all pieces,4000,0,160,72,68
+B3,all pieces,4000,0,66,50,30
+B1,all pieces,4000,1,410,67,186
+B2,all pieces,4000,1,164,75,73
+B3,all pieces,4000,1,70,54,33
+B1,all pieces,4000,2,384,70,168
+B2,all pieces,4000,2,155,70,65
+B3,all pieces,4000,2,72,51,33
+B1,finished pieces only,4000,0,292,48,97
+B2,finished pieces only,4000,0,132,48,40
+B3,finished pieces only,4000,0,65,35,20
+B1,finished pieces only,4000,1,288,47,97
+B2,finished pieces only,4000,1,132,53,43
+B3,finished pieces only,4000,1,62,41,22
+B1,finished pieces only,4000,2,286,55,93
+B2,finished pieces only,4000,2,137,55,45
+B3,finished pieces only,4000,2,67,44,25
+A1,all pieces,4000,0,524,127,338
+A1,all pieces,4000,1,526,124,344
+A1,all pieces,4000,2,520,129,339
+A1,finished pieces only,4000,0,461,131,278
+A1,finished pieces only,4000,1,455,114,275
+A1,finished pieces only,4000,2,432,129,257
+A2,all pieces,4000,0,224,148,143
+A2,all pieces,4000,1,252,130,153
+A2,all pieces,4000,2,250,135,155
+A2,finished pieces only,4000,0,227,112,125
+A2,finished pieces only,4000,1,213,109,121
+A2,finished pieces only,4000,2,209,109,114
+A3,all pieces,4000,0,118,86,67
+A3,all pieces,4000,1,128,92,74
+A3,all pieces,4000,2,128,95,76
+A3,finished pieces only,4000,0,126,81,67
+A3,finished pieces only,4000,1,115,85,63
+A3,finished pieces only,4000,2,113,78,59
+B1,all pieces,2000,0,260,38,126
+B2,all pieces,2000,0,118,46,52
+B3,all pieces,2000,0,53,38,25
+B1,all pieces,2000,1,270,37,136
+B2,all pieces,2000,1,136,43,66
+B3,all pieces,2000,1,61,33,27
+B1,all pieces,2000,2,247,39,121
+B2,all pieces,2000,2,111,39,52
+B3,all pieces,2000,2,58,36,27
+B1,finished pieces only,2000,0,194,33,75
+B2,finished pieces only,2000,0,93,28,34
+B3,finished pieces only,2000,0,43,27,17
+B1,finished pieces only,2000,1,188,33,76
+B2,finished pieces only,2000,1,96,27,36
+B3,finished pieces only,2000,1,46,28,19
+B1,finished pieces only,2000,2,194,33,76
+B2,finished pieces only,2000,2,91,32,34
+B3,finished pieces only,2000,2,57,33,24
+A1,all pieces,2000,0,383,48,255
+A1,all pieces,2000,1,371,43,253
+A1,all pieces,2000,2,370,48,245
+A1,finished pieces only,2000,0,351,44,222
+A1,finished pieces only,2000,1,319,60,198
+A1,finished pieces only,2000,2,310,53,198
+A2,all pieces,2000,0,201,74,127
+A2,all pieces,2000,1,197,80,125
+A2,all pieces,2000,2,218,68,141
+A2,finished pieces only,2000,0,177,59,106
+A2,finished pieces only,2000,1,179,56,108
+A2,finished pieces only,2000,2,165,49,101
+A3,all pieces,2000,0,107,63,63
+A3,all pieces,2000,1,119,77,75
+A3,all pieces,2000,2,121,69,75
+A3,finished pieces only,2000,0,99,52,55
+A3,finished pieces only,2000,1,99,58,58
+A3,finished pieces only,2000,2,94,54,52
+A1,finished pieces only,16850,0,703,381,363
+A1,all pieces,34046,0,927,657,506
+A2,finished pieces only,16850,0,306,226,147
+A2,all pieces,34046,0,354,284,174
+A3,finished pieces only,16850,0,148,121,69
+A3,all pieces,34046,0,169,140,78
+B1,finished pieces only,16850,0,654,167,163
+B2,finished pieces only,16850,0,234,120,56
+B3,finished pieces only,16850,0,79,69,24
+B1,all pieces,34046,0,1229,406,393
+B2,all pieces,34046,0,357,243,113
+B3,all pieces,34046,0,101,100,38

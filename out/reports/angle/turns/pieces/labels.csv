@@ -1,0 +1,3 @@
+data,pieces,"path: share of the piece covered, average %","path: over half covered, % of pieces",path: types used,"speed: share of the piece covered, average %","speed: over half covered, % of pieces",speed: types used,pairs of types,"pairs with under 5 pieces, % of pairs","pieces in them, %"
+games,78238,92.7748,99.8281,181,86.0461,93.5361,155,4741,58.7429,6.8701
+combine,29323,92.1733,99.8270,150,85.9166,92.4215,145,2576,60.5978,10.1593

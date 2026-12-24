@@ -1,0 +1,129 @@
+question,pieces,model,set,"score, %",95% range,"guessing, %"
+1. WR route,all pieces,main,1. types,37.5684,35.6 to 39.4,21.5060
+1. WR route,all pieces,main,2. types and plain numbers,41.8862,39.8 to 43.8,21.5060
+1. WR route,all pieces,main,3. with angle,53.2693,51.6 to 55.0,21.5060
+1. WR route,all pieces,main,4. with shuffled angle,40.3471,38.4 to 42.1,21.5060
+1. WR route,all pieces,main,5. angle alone,43.7868,42.1 to 45.3,21.5060
+1. WR route,without start pieces,main,1. types,37.5684,35.6 to 39.4,21.5060
+1. WR route,without start pieces,main,2. types and plain numbers,41.8862,39.8 to 43.8,21.5060
+1. WR route,without start pieces,main,3. with angle,47.8670,45.9 to 49.7,21.5060
+1. WR route,without start pieces,main,4. with shuffled angle,40.8222,38.9 to 42.6,21.5060
+1. WR route,without start pieces,main,5. angle alone,35.5852,33.7 to 37.5,21.5060
+1. WR route,without pieces under 0.5 yd/s,main,1. types,37.5684,35.6 to 39.4,21.5060
+1. WR route,without pieces under 0.5 yd/s,main,2. types and plain numbers,41.8862,39.8 to 43.8,21.5060
+1. WR route,without pieces under 0.5 yd/s,main,3. with angle,52.2054,50.1 to 54.1,21.5060
+1. WR route,without pieces under 0.5 yd/s,main,4. with shuffled angle,40.1439,38.2 to 41.8,21.5060
+1. WR route,without pieces under 0.5 yd/s,main,5. angle alone,39.4794,37.7 to 41.0,21.5060
+1. WR route,all pieces,forest,1. types,38.2708,36.2 to 40.1,21.5060
+1. WR route,all pieces,forest,2. types and plain numbers,44.3756,42.5 to 46.3,21.5060
+1. WR route,all pieces,forest,3. with angle,53.3003,51.4 to 55.2,21.5060
+1. WR route,all pieces,forest,4. with shuffled angle,43.3839,41.3 to 45.1,21.5060
+1. WR route,all pieces,forest,5. angle alone,43.5699,41.5 to 45.3,21.5060
+2. position,all pieces,main,1. types,48.4048,47.5 to 49.3,16.6667
+2. position,all pieces,main,2. types and plain numbers,53.8031,52.7 to 54.8,16.6667
+2. position,all pieces,main,3. with angle,67.2102,66.0 to 68.3,16.6667
+2. position,all pieces,main,4. with shuffled angle,68.3612,67.4 to 69.3,16.6667
+2. position,all pieces,main,"4, fair. shuffled more widely",53.5613,52.5 to 54.5,16.6667
+2. position,all pieces,main,5. angle alone,50.4085,49.2 to 51.8,16.6667
+2. position,without start pieces,main,1. types,48.4048,47.5 to 49.3,16.6667
+2. position,without start pieces,main,2. types and plain numbers,53.8031,52.7 to 54.8,16.6667
+2. position,without start pieces,main,3. with angle,64.7622,63.5 to 65.9,16.6667
+2. position,without start pieces,main,4. with shuffled angle,66.3883,65.4 to 67.4,16.6667
+2. position,without start pieces,main,"4, fair. shuffled more widely",53.5589,52.5 to 54.5,16.6667
+2. position,without start pieces,main,5. angle alone,47.6115,46.6 to 48.6,16.6667
+2. position,without pieces under 0.5 yd/s,main,1. types,48.4048,47.5 to 49.3,16.6667
+2. position,without pieces under 0.5 yd/s,main,2. types and plain numbers,53.8031,52.7 to 54.8,16.6667
+2. position,without pieces under 0.5 yd/s,main,3. with angle,65.7183,64.5 to 66.8,16.6667
+2. position,without pieces under 0.5 yd/s,main,4. with shuffled angle,66.8704,65.9 to 67.8,16.6667
+2. position,without pieces under 0.5 yd/s,main,"4, fair. shuffled more widely",53.4635,52.4 to 54.4,16.6667
+2. position,without pieces under 0.5 yd/s,main,5. angle alone,48.0619,47.0 to 49.2,16.6667
+2. position,all pieces,forest,1. types,45.5643,44.8 to 46.5,16.6667
+2. position,all pieces,forest,2. types and plain numbers,53.6298,52.7 to 54.6,16.6667
+2. position,all pieces,forest,3. with angle,65.9431,64.8 to 67.1,16.6667
+2. position,all pieces,forest,4. with shuffled angle,64.9953,64.2 to 65.9,16.6667
+2. position,all pieces,forest,"4, fair. shuffled more widely",51.7927,50.9 to 52.7,16.6667
+2. position,all pieces,forest,5. angle alone,53.6150,52.6 to 54.6,16.6667
+3. drill,all pieces,main,1. types,89.6052,88.7 to 90.5,16.4445
+3. drill,all pieces,main,2. types and plain numbers,94.4543,93.8 to 95.1,16.4445
+3. drill,all pieces,main,3. with angle,94.5077,93.8 to 95.3,16.4445
+3. drill,all pieces,main,4. with shuffled angle,95.7280,95.2 to 96.3,16.4445
+3. drill,all pieces,main,"4, fair. shuffled more widely",93.4886,92.8 to 94.2,16.4445
+3. drill,all pieces,main,5. angle alone,80.8443,79.7 to 82.1,16.4445
+3. drill,without start pieces,main,1. types,89.6052,88.7 to 90.5,16.4445
+3. drill,without start pieces,main,2. types and plain numbers,94.4543,93.8 to 95.1,16.4445
+3. drill,without start pieces,main,3. with angle,94.9592,94.2 to 95.6,16.4445
+3. drill,without start pieces,main,4. with shuffled angle,96.0185,95.5 to 96.5,16.4445
+3. drill,without start pieces,main,"4, fair. shuffled more widely",93.7156,93.1 to 94.4,16.4445
+3. drill,without start pieces,main,5. angle alone,78.1824,76.9 to 79.5,16.4445
+3. drill,without pieces under 0.5 yd/s,main,1. types,89.6052,88.7 to 90.5,16.4445
+3. drill,without pieces under 0.5 yd/s,main,2. types and plain numbers,94.4543,93.8 to 95.1,16.4445
+3. drill,without pieces under 0.5 yd/s,main,3. with angle,94.8418,94.2 to 95.5,16.4445
+3. drill,without pieces under 0.5 yd/s,main,4. with shuffled angle,95.7516,95.2 to 96.3,16.4445
+3. drill,without pieces under 0.5 yd/s,main,"4, fair. shuffled more widely",93.5331,92.9 to 94.2,16.4445
+3. drill,without pieces under 0.5 yd/s,main,5. angle alone,74.3923,72.9 to 75.8,16.4445
+3. drill,all pieces,forest,1. types,88.0616,86.9 to 89.2,16.4445
+3. drill,all pieces,forest,2. types and plain numbers,95.5660,95.0 to 96.2,16.4445
+3. drill,all pieces,forest,3. with angle,95.8727,95.2 to 96.5,16.4445
+3. drill,all pieces,forest,4. with shuffled angle,96.3289,95.8 to 96.8,16.4445
+3. drill,all pieces,forest,"4, fair. shuffled more widely",95.3244,94.7 to 95.9,16.4445
+3. drill,all pieces,forest,5. angle alone,84.6897,83.4 to 86.0,16.4445
+4. own other half,all pieces,main,1. types,8.9977,7.2 to 11.1,3.1912
+4. own other half,all pieces,main,2. types and plain numbers,11.6991,9.4 to 14.2,3.1912
+4. own other half,all pieces,main,3. with angle,12.1986,10.1 to 14.3,3.1912
+4. own other half,all pieces,main,4. with shuffled angle,10.9882,9.0 to 13.2,3.1912
+4. own other half,all pieces,main,5. angle alone,7.3458,5.8 to 8.8,3.1912
+4. own other half,without start pieces,main,1. types,8.9977,7.2 to 11.1,3.1912
+4. own other half,without start pieces,main,2. types and plain numbers,11.6991,9.4 to 14.2,3.1912
+4. own other half,without start pieces,main,3. with angle,10.9481,9.0 to 13.2,3.1912
+4. own other half,without start pieces,main,4. with shuffled angle,10.9716,9.1 to 12.9,3.1912
+4. own other half,without start pieces,main,5. angle alone,4.8528,3.8 to 5.8,3.1912
+4. own other half,without pieces under 0.5 yd/s,main,1. types,8.9977,7.2 to 11.1,3.1912
+4. own other half,without pieces under 0.5 yd/s,main,2. types and plain numbers,11.6991,9.4 to 14.2,3.1912
+4. own other half,without pieces under 0.5 yd/s,main,3. with angle,11.7661,9.7 to 13.9,3.1912
+4. own other half,without pieces under 0.5 yd/s,main,4. with shuffled angle,11.1160,9.3 to 13.2,3.1912
+4. own other half,without pieces under 0.5 yd/s,main,5. angle alone,5.7228,4.4 to 7.2,3.1912
+"4. own other half, own half closer than another's",all pieces,main,1. types,64.5138,62.6 to 66.4,50.0000
+"4. own other half, own half closer than another's",all pieces,main,2. types and plain numbers,69.1096,67.2 to 70.8,50.0000
+"4. own other half, own half closer than another's",all pieces,main,3. with angle,71.6103,69.8 to 73.3,50.0000
+"4. own other half, own half closer than another's",all pieces,main,4. with shuffled angle,68.5730,66.7 to 70.3,50.0000
+"4. own other half, own half closer than another's",all pieces,main,5. angle alone,65.2372,63.5 to 67.0,50.0000
+"4. own other half, own half closer than another's",without start pieces,main,1. types,64.5138,62.6 to 66.4,50.0000
+"4. own other half, own half closer than another's",without start pieces,main,2. types and plain numbers,69.1096,67.2 to 70.8,50.0000
+"4. own other half, own half closer than another's",without start pieces,main,3. with angle,69.6578,67.9 to 71.3,50.0000
+"4. own other half, own half closer than another's",without start pieces,main,4. with shuffled angle,68.6356,66.8 to 70.3,50.0000
+"4. own other half, own half closer than another's",without start pieces,main,5. angle alone,59.6399,58.1 to 61.2,50.0000
+"4. own other half, own half closer than another's",without pieces under 0.5 yd/s,main,1. types,64.5138,62.6 to 66.4,50.0000
+"4. own other half, own half closer than another's",without pieces under 0.5 yd/s,main,2. types and plain numbers,69.1096,67.2 to 70.8,50.0000
+"4. own other half, own half closer than another's",without pieces under 0.5 yd/s,main,3. with angle,71.0282,69.1 to 72.8,50.0000
+"4. own other half, own half closer than another's",without pieces under 0.5 yd/s,main,4. with shuffled angle,68.6475,66.9 to 70.3,50.0000
+"4. own other half, own half closer than another's",without pieces under 0.5 yd/s,main,5. angle alone,63.3358,61.2 to 65.3,50.0000
+5. combine to field,all pieces,main,1. types,52.8003,50.3 to 55.4,50.0000
+5. combine to field,all pieces,main,2. types and plain numbers,52.6822,50.2 to 55.7,50.0000
+5. combine to field,all pieces,main,3. with angle,52.3865,49.7 to 55.4,50.0000
+5. combine to field,all pieces,main,4. with shuffled angle,52.6851,50.5 to 55.4,50.0000
+5. combine to field,all pieces,main,5. angle alone,47.6592,44.5 to 50.7,50.0000
+5. combine to field,without start pieces,main,1. types,52.8003,50.3 to 55.4,50.0000
+5. combine to field,without start pieces,main,2. types and plain numbers,52.6822,50.2 to 55.7,50.0000
+5. combine to field,without start pieces,main,3. with angle,53.1120,50.5 to 55.9,50.0000
+5. combine to field,without start pieces,main,4. with shuffled angle,52.6497,50.5 to 55.4,50.0000
+5. combine to field,without start pieces,main,5. angle alone,51.9927,48.6 to 55.3,50.0000
+5. combine to field,without pieces under 0.5 yd/s,main,1. types,52.8003,50.3 to 55.4,50.0000
+5. combine to field,without pieces under 0.5 yd/s,main,2. types and plain numbers,52.6822,50.2 to 55.7,50.0000
+5. combine to field,without pieces under 0.5 yd/s,main,3. with angle,52.5067,49.8 to 55.5,50.0000
+5. combine to field,without pieces under 0.5 yd/s,main,4. with shuffled angle,52.4186,50.2 to 55.1,50.0000
+5. combine to field,without pieces under 0.5 yd/s,main,5. angle alone,49.5445,46.7 to 52.3,50.0000
+"5. combine to field, right pairing beats swapped",all pieces,main,1. types,56.6739,51.8 to 61.5,50.0000
+"5. combine to field, right pairing beats swapped",all pieces,main,2. types and plain numbers,55.9104,51.0 to 61.1,50.0000
+"5. combine to field, right pairing beats swapped",all pieces,main,3. with angle,54.5909,49.9 to 60.0,50.0000
+"5. combine to field, right pairing beats swapped",all pieces,main,4. with shuffled angle,55.7605,51.4 to 60.5,50.0000
+"5. combine to field, right pairing beats swapped",all pieces,main,5. angle alone,45.5857,40.8 to 50.6,50.0000
+"5. combine to field, right pairing beats swapped",without start pieces,main,1. types,56.6739,51.8 to 61.5,50.0000
+"5. combine to field, right pairing beats swapped",without start pieces,main,2. types and plain numbers,55.9104,51.0 to 61.1,50.0000
+"5. combine to field, right pairing beats swapped",without start pieces,main,3. with angle,56.9108,51.8 to 62.0,50.0000
+"5. combine to field, right pairing beats swapped",without start pieces,main,4. with shuffled angle,55.6478,51.0 to 60.6,50.0000
+"5. combine to field, right pairing beats swapped",without start pieces,main,5. angle alone,53.3889,47.9 to 58.2,50.0000
+"5. combine to field, right pairing beats swapped",without pieces under 0.5 yd/s,main,1. types,56.6739,51.8 to 61.5,50.0000
+"5. combine to field, right pairing beats swapped",without pieces under 0.5 yd/s,main,2. types and plain numbers,55.9104,51.0 to 61.1,50.0000
+"5. combine to field, right pairing beats swapped",without pieces under 0.5 yd/s,main,3. with angle,56.0982,51.1 to 61.7,50.0000
+"5. combine to field, right pairing beats swapped",without pieces under 0.5 yd/s,main,4. with shuffled angle,55.3710,50.8 to 60.4,50.0000
+"5. combine to field, right pairing beats swapped",without pieces under 0.5 yd/s,main,5. angle alone,50.3497,45.3 to 55.4,50.0000

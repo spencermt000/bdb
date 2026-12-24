@@ -1,0 +1,64 @@
+slow frames,position,group,plays,total limit,net limit
+every frame,WR,low total,922,97.2508,
+every frame,WR,"high total, high net",530,234.9134,129.7005
+every frame,WR,"high total, low net",105,234.9134,41.5248
+every frame,TE,low total,324,108.8988,
+every frame,TE,"high total, high net",162,245.9971,141.7358
+every frame,TE,"high total, low net",48,245.9971,43.2293
+every frame,DB,low total,977,157.1179,
+every frame,DB,"high total, high net",453,311.2677,179.4290
+every frame,DB,"high total, low net",194,311.2677,59.9246
+every frame,EDGE,low total,271,179.4816,
+every frame,EDGE,"high total, high net",124,293.9063,198.3643
+every frame,EDGE,"high total, low net",39,293.9063,108.5165
+every frame,DL,low total,823,184.7167,
+every frame,DL,"high total, high net",381,278.0059,192.4555
+every frame,DL,"high total, low net",164,278.0059,113.8130
+every frame,OL,low total,984,194.4849,
+every frame,OL,"high total, high net",417,297.9991,208.5244
+every frame,OL,"high total, low net",195,297.9991,97.0435
+every frame,LB,low total,30,180.6178,
+every frame,LB,"high total, high net",14,343.4767,193.9651
+every frame,LB,"high total, low net",3,343.4767,58.8780
+0.5 yd/s or faster,WR,low total,922,83.3655,
+0.5 yd/s or faster,WR,"high total, high net",542,209.8451,120.8558
+0.5 yd/s or faster,WR,"high total, low net",87,209.8451,39.4084
+0.5 yd/s or faster,TE,low total,324,95.3759,
+0.5 yd/s or faster,TE,"high total, high net",153,222.8908,134.7297
+0.5 yd/s or faster,TE,"high total, low net",45,222.8908,41.9940
+0.5 yd/s or faster,DB,low total,977,123.4311,
+0.5 yd/s or faster,DB,"high total, high net",499,261.2314,163.5390
+0.5 yd/s or faster,DB,"high total, low net",178,261.2314,54.0738
+0.5 yd/s or faster,EDGE,low total,271,168.7253,
+0.5 yd/s or faster,EDGE,"high total, high net",127,272.7518,194.0261
+0.5 yd/s or faster,EDGE,"high total, low net",38,272.7518,106.3012
+0.5 yd/s or faster,DL,low total,823,175.5724,
+0.5 yd/s or faster,DL,"high total, high net",395,264.7569,189.6191
+0.5 yd/s or faster,DL,"high total, low net",140,264.7569,111.1537
+0.5 yd/s or faster,OL,low total,984,179.1544,
+0.5 yd/s or faster,OL,"high total, high net",433,275.8597,203.3235
+0.5 yd/s or faster,OL,"high total, low net",167,275.8597,92.5914
+0.5 yd/s or faster,LB,low total,30,143.3995,
+0.5 yd/s or faster,LB,"high total, high net",16,274.3614,170.5064
+0.5 yd/s or faster,LB,"high total, low net",4,274.3614,50.8311
+1 yd/s or faster,WR,low total,922,77.3776,
+1 yd/s or faster,WR,"high total, high net",542,195.2271,116.6859
+1 yd/s or faster,WR,"high total, low net",83,195.2271,37.3703
+1 yd/s or faster,TE,low total,324,89.8803,
+1 yd/s or faster,TE,"high total, high net",162,210.8312,129.6904
+1 yd/s or faster,TE,"high total, low net",36,210.8312,40.5377
+1 yd/s or faster,DB,low total,977,109.3598,
+1 yd/s or faster,DB,"high total, high net",523,235.9909,155.3612
+1 yd/s or faster,DB,"high total, low net",149,235.9909,53.0807
+1 yd/s or faster,EDGE,low total,270,156.5836,
+1 yd/s or faster,EDGE,"high total, high net",129,257.7210,188.2146
+1 yd/s or faster,EDGE,"high total, low net",27,257.7210,100.7560
+1 yd/s or faster,DL,low total,822,163.1965,
+1 yd/s or faster,DL,"high total, high net",397,251.2014,185.5917
+1 yd/s or faster,DL,"high total, low net",117,251.2014,106.5086
+1 yd/s or faster,OL,low total,983,145.1014,
+1 yd/s or faster,OL,"high total, high net",469,252.2559,193.1158
+1 yd/s or faster,OL,"high total, low net",102,252.2559,81.3530
+1 yd/s or faster,LB,low total,30,106.8834,
+1 yd/s or faster,LB,"high total, high net",15,251.3472,171.3994
+1 yd/s or faster,LB,"high total, low net",2,251.3472,34.6479

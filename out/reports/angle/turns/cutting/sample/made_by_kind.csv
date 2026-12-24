@@ -1,0 +1,94 @@
+by,group,method,turns,"found, %","split, %","joined, %","other way around, %"
+all,all,1. slope changes,800,74.8750,0.7500,3.0000,0.0000
+all,all,2. rate peaks,800,73.5000,3.7500,0.7500,0.2500
+all,all,3. variance spikes,800,73.0000,2.7500,2.7500,0.0000
+size,15.0,1. slope changes,156,10.2564,0.0000,1.9231,0.0000
+size,15.0,2. rate peaks,156,10.2564,0.6410,0.0000,1.2821
+size,15.0,3. variance spikes,156,4.4872,0.0000,0.0000,0.0000
+size,30.0,1. slope changes,116,71.5517,0.0000,4.3103,0.0000
+size,30.0,2. rate peaks,116,69.8276,0.0000,0.8621,0.0000
+size,30.0,3. variance spikes,116,73.2759,0.0000,1.7241,0.0000
+size,45.0,1. slope changes,142,88.0282,2.1127,2.8169,0.0000
+size,45.0,2. rate peaks,142,79.5775,4.9296,0.0000,0.0000
+size,45.0,3. variance spikes,142,83.0986,2.8169,4.2254,0.0000
+size,90.0,1. slope changes,134,99.2537,0.0000,0.7463,0.0000
+size,90.0,2. rate peaks,134,95.5224,3.7313,0.0000,0.0000
+size,90.0,3. variance spikes,134,95.5224,2.2388,2.2388,0.0000
+size,135.0,1. slope changes,100,96.0000,1.0000,3.0000,0.0000
+size,135.0,2. rate peaks,100,98.0000,5.0000,2.0000,0.0000
+size,135.0,3. variance spikes,100,98.0000,2.0000,1.0000,0.0000
+size,180.0,1. slope changes,152,96.0526,1.3158,5.2632,0.0000
+size,180.0,2. rate peaks,152,100.0000,7.8947,1.9737,0.0000
+size,180.0,3. variance spikes,152,97.3684,8.5526,6.5789,0.0000
+length,0.2,1. slope changes,144,79.8611,0.0000,4.8611,0.0000
+length,0.2,2. rate peaks,144,81.9444,0.0000,1.3889,0.6944
+length,0.2,3. variance spikes,144,74.3056,0.0000,4.8611,0.0000
+length,0.3,1. slope changes,150,74.6667,0.0000,3.3333,0.0000
+length,0.3,2. rate peaks,150,82.6667,0.0000,0.6667,0.0000
+length,0.3,3. variance spikes,150,79.3333,0.0000,4.0000,0.0000
+length,0.5,1. slope changes,120,72.5000,0.0000,6.6667,0.0000
+length,0.5,2. rate peaks,120,75.8333,0.0000,0.8333,0.8333
+length,0.5,3. variance spikes,120,75.0000,0.0000,5.0000,0.0000
+length,1.0,1. slope changes,126,84.1270,0.0000,0.7937,0.0000
+length,1.0,2. rate peaks,126,75.3968,2.3810,0.0000,0.0000
+length,1.0,3. variance spikes,126,80.9524,0.7937,1.5873,0.0000
+length,2.0,1. slope changes,136,73.5294,2.2059,2.2059,0.0000
+length,2.0,2. rate peaks,136,60.2941,10.2941,1.4706,0.0000
+length,2.0,3. variance spikes,136,69.1176,8.8235,0.7353,0.0000
+length,3.0,1. slope changes,124,63.7097,2.4194,0.0000,0.0000
+length,3.0,2. rate peaks,124,62.9032,10.4839,0.0000,0.0000
+length,3.0,3. variance spikes,124,58.0645,7.2581,0.0000,0.0000
+how fast,10 deg/s or less,1. slope changes,60,1.6667,0.0000,0.0000,0.0000
+how fast,10 deg/s or less,2. rate peaks,60,5.0000,1.6667,0.0000,0.0000
+how fast,10 deg/s or less,3. variance spikes,60,1.6667,0.0000,0.0000,0.0000
+how fast,10 to 30,1. slope changes,162,60.4938,1.8519,0.0000,0.0000
+how fast,10 to 30,2. rate peaks,162,45.0617,4.9383,0.0000,0.6173
+how fast,10 to 30,3. variance spikes,162,48.1481,2.4691,0.0000,0.0000
+how fast,30 to 90,1. slope changes,244,77.0492,1.2295,4.0984,0.0000
+how fast,30 to 90,2. rate peaks,244,74.1803,8.6066,0.8197,0.4098
+how fast,30 to 90,3. variance spikes,244,77.4590,7.3770,0.8197,0.0000
+how fast,90 to 300,1. slope changes,204,93.1373,0.0000,3.4314,0.0000
+how fast,90 to 300,2. rate peaks,204,99.5098,0.0000,0.4902,0.0000
+how fast,90 to 300,3. variance spikes,204,94.1176,0.0000,5.8824,0.0000
+how fast,over 300,1. slope changes,130,93.8462,0.0000,5.3846,0.0000
+how fast,over 300,2. rate peaks,130,98.4615,0.0000,2.3077,0.0000
+how fast,over 300,3. variance spikes,130,95.3846,0.0000,6.1538,0.0000
+kind of speed,0.5 to 1 yd/s,1. slope changes,60,61.6667,0.0000,0.0000,0.0000
+kind of speed,0.5 to 1 yd/s,2. rate peaks,60,66.6667,11.6667,0.0000,0.0000
+kind of speed,0.5 to 1 yd/s,3. variance spikes,60,60.0000,10.0000,0.0000,0.0000
+kind of speed,1 yd/s or faster,1. slope changes,682,74.7801,0.0000,3.5191,0.0000
+kind of speed,1 yd/s or faster,2. rate peaks,682,72.2874,0.8798,0.8798,0.0000
+kind of speed,1 yd/s or faster,3. variance spikes,682,73.4604,1.3196,3.2258,0.0000
+kind of speed,under 0.5 yd/s,1. slope changes,58,89.6552,10.3448,0.0000,0.0000
+kind of speed,under 0.5 yd/s,2. rate peaks,58,94.8276,29.3103,0.0000,3.4483
+kind of speed,under 0.5 yd/s,3. variance spikes,58,81.0345,12.0690,0.0000,0.0000
+shape,bend then snap,1. slope changes,132,73.4848,1.5152,1.5152,0.0000
+shape,bend then snap,2. rate peaks,132,76.5152,9.8485,1.5152,0.0000
+shape,bend then snap,3. variance spikes,132,76.5152,9.8485,0.7576,0.0000
+shape,even,1. slope changes,298,72.1477,0.3356,3.6913,0.0000
+shape,even,2. rate peaks,298,69.1275,3.0201,1.0067,0.3356
+shape,even,3. variance spikes,298,69.4631,2.0134,2.6846,0.0000
+shape,humped,1. slope changes,370,77.5676,0.8108,2.9730,0.0000
+shape,humped,2. rate peaks,370,75.9459,2.1622,0.2703,0.2703
+shape,humped,3. variance spikes,370,74.5946,0.8108,3.5135,0.0000
+close to another,not close to another,1. slope changes,658,77.3556,0.6079,1.2158,0.0000
+close to another,not close to another,2. rate peaks,658,74.3161,3.4954,0.0000,0.3040
+close to another,not close to another,3. variance spikes,658,75.2280,2.4316,0.3040,0.0000
+close to another,within 0.5 s of another turn,1. slope changes,142,63.3803,1.4085,11.2676,0.0000
+close to another,within 0.5 s of another turn,2. rate peaks,142,69.7183,4.9296,4.2254,0.0000
+close to another,within 0.5 s of another turn,3. variance spikes,142,62.6761,4.2254,14.0845,0.0000
+drift,0,1. slope changes,280,75.0000,0.3571,3.5714,0.0000
+drift,0,2. rate peaks,280,71.0714,1.4286,1.0714,0.3571
+drift,0,3. variance spikes,280,69.2857,1.7857,4.2857,0.0000
+drift,5,1. slope changes,260,73.0769,0.3846,2.6923,0.0000
+drift,5,2. rate peaks,260,72.3077,3.8462,0.3846,0.3846
+drift,5,3. variance spikes,260,71.9231,1.5385,1.1538,0.0000
+drift,10,1. slope changes,260,76.5385,1.5385,2.6923,0.0000
+drift,10,2. rate peaks,260,77.3077,6.1538,0.7692,0.0000
+drift,10,3. variance spikes,260,78.0769,5.0000,2.6923,0.0000
+noise level,0.5x,1. slope changes,400,74.0000,0.0000,4.0000,0.0000
+noise level,0.5x,2. rate peaks,400,72.7500,2.0000,0.5000,0.2500
+noise level,0.5x,3. variance spikes,400,72.7500,1.5000,2.5000,0.0000
+noise level,1x,1. slope changes,400,75.7500,1.5000,2.0000,0.0000
+noise level,1x,2. rate peaks,400,74.2500,5.5000,1.0000,0.2500
+noise level,1x,3. variance spikes,400,73.2500,4.0000,3.0000,0.0000

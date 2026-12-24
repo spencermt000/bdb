@@ -1,0 +1,15 @@
+stretches,"same path type, different B type. The B types match after giving","pairs, %","direction differs by, ° (middle)",turning by time differs by,turning by yards differs by
+B's pieces,his direction alone,64.4314,75.4945,5.8657,4.4943
+B's pieces,his timing alone,1.1851,8.1544,21.1866,14.6234
+B's pieces,either one,1.1051,12.7811,7.5272,5.1458
+B's pieces,only both together,10.1160,73.4486,11.9045,7.4204
+B's pieces,neither,23.1623,60.5239,27.1344,19.0719
+B's pieces,all,100.0000,70.1044,7.5126,5.6791
+B's pieces,(beside: same path type and same B type),,10.8346,5.9346,4.5941
+path's segments,his direction alone,45.9246,61.4479,9.9085,7.7251
+path's segments,his timing alone,2.2702,7.2921,20.5504,15.0984
+path's segments,either one,1.2651,12.9921,11.3370,8.1551
+path's segments,only both together,13.3213,63.1917,14.8321,10.1423
+path's segments,neither,37.2187,51.9053,26.9868,20.0795
+path's segments,all,100.0000,56.2403,13.8848,10.9197
+path's segments,(beside: same path type and same B type),,8.8502,9.8226,7.9770

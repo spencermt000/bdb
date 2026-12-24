@@ -1,0 +1,289 @@
+data,"line, yd/s",slow stretches with,position,"frames, %","plays or reps, %",number of plays or reps
+games,0.5000,any slow stretch,six positions equally,2.5557,46.5636,7887
+games,0.5000,any slow stretch,WR,1.9648,41.2802,1522
+games,0.5000,any slow stretch,TE,1.7419,41.2355,534
+games,0.5000,any slow stretch,DB,1.2842,23.5987,922
+games,0.5000,any slow stretch,EDGE,2.7618,53.7465,581
+games,0.5000,any slow stretch,DL,3.0010,58.2498,1917
+games,0.5000,any slow stretch,OL,4.5806,61.2706,2411
+games,0.5000,any slow stretch,LB,1.4969,32.5000,39
+games,0.5000,qualifying,six positions equally,0.3080,7.8818,1296
+games,0.5000,qualifying,WR,0.1533,4.3667,161
+games,0.5000,qualifying,TE,0.2054,4.9421,64
+games,0.5000,qualifying,DB,0.2196,6.7827,265
+games,0.5000,qualifying,EDGE,0.4705,12.0259,130
+games,0.5000,qualifying,DL,0.4707,12.1847,401
+games,0.5000,qualifying,OL,0.3287,6.9886,275
+games,0.5000,qualifying,LB,0.2041,8.3333,10
+games,0.5000,extra 30 to 90°,six positions equally,0.0329,0.5176,89
+games,0.5000,extra 30 to 90°,WR,0.0158,0.3255,12
+games,0.5000,extra 30 to 90°,TE,0.0262,0.3861,5
+games,0.5000,extra 30 to 90°,DB,0.0176,0.3327,13
+games,0.5000,extra 30 to 90°,EDGE,0.0290,0.5550,6
+games,0.5000,extra 30 to 90°,DL,0.0655,0.9723,32
+games,0.5000,extra 30 to 90°,OL,0.0430,0.5337,21
+games,0.5000,extra 30 to 90°,LB,0.0000,0.0000,0
+games,0.5000,extra over 90°,six positions equally,0.0257,0.1909,29
+games,0.5000,extra over 90°,WR,0.0235,0.2441,9
+games,0.5000,extra over 90°,TE,0.0204,0.1544,2
+games,0.5000,extra over 90°,DB,0.0131,0.1280,5
+games,0.5000,extra over 90°,EDGE,0.0460,0.3700,4
+games,0.5000,extra over 90°,DL,0.0240,0.1215,4
+games,0.5000,extra over 90°,OL,0.0272,0.1271,5
+games,0.5000,extra over 90°,LB,0.0000,0.0000,0
+games,0.5000,"extra over 90°, lasting under 30°",six positions equally,0.0035,0.0290,4
+games,0.5000,"extra over 90°, lasting under 30°",WR,0.0000,0.0000,0
+games,0.5000,"extra over 90°, lasting under 30°",TE,0.0000,0.0000,0
+games,0.5000,"extra over 90°, lasting under 30°",DB,0.0030,0.0256,1
+games,0.5000,"extra over 90°, lasting under 30°",EDGE,0.0085,0.0925,1
+games,0.5000,"extra over 90°, lasting under 30°",DL,0.0049,0.0304,1
+games,0.5000,"extra over 90°, lasting under 30°",OL,0.0048,0.0254,1
+games,0.5000,"extra over 90°, lasting under 30°",LB,0.0000,0.0000,0
+games,0.5000,extra over 90° in ours and the vendor's,six positions equally,0.0246,0.1722,25
+games,0.5000,extra over 90° in ours and the vendor's,WR,0.0194,0.1627,6
+games,0.5000,extra over 90° in ours and the vendor's,TE,0.0204,0.1544,2
+games,0.5000,extra over 90° in ours and the vendor's,DB,0.0131,0.1280,5
+games,0.5000,extra over 90° in ours and the vendor's,EDGE,0.0460,0.3700,4
+games,0.5000,extra over 90° in ours and the vendor's,DL,0.0213,0.0912,3
+games,0.5000,extra over 90° in ours and the vendor's,OL,0.0272,0.1271,5
+games,0.5000,extra over 90° in ours and the vendor's,LB,0.0000,0.0000,0
+games,1.0000,any slow stretch,six positions equally,8.5436,72.4255,12491
+games,1.0000,any slow stretch,WR,4.9451,53.9734,1990
+games,1.0000,any slow stretch,TE,5.0757,58.9961,764
+games,1.0000,any slow stretch,DB,6.0539,59.6621,2331
+games,1.0000,any slow stretch,EDGE,8.6725,81.5911,882
+games,1.0000,any slow stretch,DL,10.4412,88.8180,2923
+games,1.0000,any slow stretch,OL,16.0735,91.5121,3601
+games,1.0000,any slow stretch,LB,8.2667,67.5000,81
+games,1.0000,qualifying,six positions equally,1.5411,17.9895,2984
+games,1.0000,qualifying,WR,0.6856,9.4114,347
+games,1.0000,qualifying,TE,0.8811,11.1197,144
+games,1.0000,qualifying,DB,0.9806,14.1797,554
+games,1.0000,qualifying,EDGE,2.0236,26.5495,287
+games,1.0000,qualifying,DL,2.6286,28.6843,944
+games,1.0000,qualifying,OL,2.0473,17.9924,708
+games,1.0000,qualifying,LB,1.3778,21.6667,26
+games,1.0000,extra 30 to 90°,six positions equally,0.1923,1.3796,229
+games,1.0000,extra 30 to 90°,WR,0.0833,0.7323,27
+games,1.0000,extra 30 to 90°,TE,0.1456,1.0811,14
+games,1.0000,extra 30 to 90°,DB,0.1071,0.9470,37
+games,1.0000,extra 30 to 90°,EDGE,0.2250,1.8501,20
+games,1.0000,extra 30 to 90°,DL,0.3129,2.0662,68
+games,1.0000,extra 30 to 90°,OL,0.2800,1.6010,63
+games,1.0000,extra 30 to 90°,LB,0.1531,1.6667,2
+games,1.0000,extra over 90°,six positions equally,0.1813,0.7664,127
+games,1.0000,extra over 90°,WR,0.0909,0.4882,18
+games,1.0000,extra over 90°,TE,0.1165,0.6178,8
+games,1.0000,extra over 90°,DB,0.1151,0.5119,20
+games,1.0000,extra over 90°,EDGE,0.2302,1.0176,11
+games,1.0000,extra over 90°,DL,0.2921,1.1243,37
+games,1.0000,extra over 90°,OL,0.2432,0.8386,33
+games,1.0000,extra over 90°,LB,0.0000,0.0000,0
+games,1.0000,"extra over 90°, lasting under 30°",six positions equally,0.0285,0.1203,24
+games,1.0000,"extra over 90°, lasting under 30°",WR,0.0245,0.1356,5
+games,1.0000,"extra over 90°, lasting under 30°",TE,0.0000,0.0000,0
+games,1.0000,"extra over 90°, lasting under 30°",DB,0.0498,0.1792,7
+games,1.0000,"extra over 90°, lasting under 30°",EDGE,0.0153,0.0925,1
+games,1.0000,"extra over 90°, lasting under 30°",DL,0.0562,0.2127,7
+games,1.0000,"extra over 90°, lasting under 30°",OL,0.0248,0.1017,4
+games,1.0000,"extra over 90°, lasting under 30°",LB,0.0000,0.0000,0
+games,1.0000,extra over 90° in ours and the vendor's,six positions equally,0.1788,0.7529,124
+games,1.0000,extra over 90° in ours and the vendor's,WR,0.0909,0.4882,18
+games,1.0000,extra over 90° in ours and the vendor's,TE,0.1165,0.6178,8
+games,1.0000,extra over 90° in ours and the vendor's,DB,0.1151,0.5119,20
+games,1.0000,extra over 90° in ours and the vendor's,EDGE,0.2302,1.0176,11
+games,1.0000,extra over 90° in ours and the vendor's,DL,0.2883,1.0939,36
+games,1.0000,extra over 90° in ours and the vendor's,OL,0.2317,0.7878,31
+games,1.0000,extra over 90° in ours and the vendor's,LB,0.0000,0.0000,0
+games,1.5000,any slow stretch,six positions equally,16.8495,89.0261,15322
+games,1.5000,any slow stretch,WR,9.0397,72.4708,2672
+games,1.5000,any slow stretch,TE,10.1688,81.8533,1060
+games,1.5000,any slow stretch,DB,12.8687,87.6888,3426
+games,1.5000,any slow stretch,EDGE,16.3425,94.5421,1022
+games,1.5000,any slow stretch,DL,20.3687,98.3895,3238
+games,1.5000,any slow stretch,OL,32.3089,99.2122,3904
+games,1.5000,any slow stretch,LB,16.6355,90.0000,108
+games,1.5000,qualifying,six positions equally,4.0205,28.3941,4722
+games,1.5000,qualifying,WR,1.5975,14.1579,522
+games,1.5000,qualifying,TE,2.0390,17.2201,223
+games,1.5000,qualifying,DB,2.2909,21.5255,841
+games,1.5000,qualifying,EDGE,5.5219,41.6281,450
+games,1.5000,qualifying,DL,6.8342,46.2777,1523
+games,1.5000,qualifying,OL,5.8396,29.5553,1163
+games,1.5000,qualifying,LB,3.6061,28.3333,34
+games,1.5000,extra 30 to 90°,six positions equally,0.5307,2.4683,405
+games,1.5000,extra 30 to 90°,WR,0.2202,1.2205,45
+games,1.5000,extra 30 to 90°,TE,0.2592,1.2355,16
+games,1.5000,extra 30 to 90°,DB,0.2593,1.4589,57
+games,1.5000,extra 30 to 90°,EDGE,0.7859,4.1628,45
+games,1.5000,extra 30 to 90°,DL,0.8212,3.5552,117
+games,1.5000,extra 30 to 90°,OL,0.8381,3.1766,125
+games,1.5000,extra 30 to 90°,LB,0.2551,1.6667,2
+games,1.5000,extra over 90°,six positions equally,0.5745,1.7505,285
+games,1.5000,extra over 90°,WR,0.2151,0.7323,27
+games,1.5000,extra over 90°,TE,0.2811,1.1583,15
+games,1.5000,extra over 90°,DB,0.2588,0.9470,37
+games,1.5000,extra over 90°,EDGE,0.9053,2.7752,30
+games,1.5000,extra over 90°,DL,0.8278,2.5524,84
+games,1.5000,extra over 90°,OL,0.9589,2.3380,92
+games,1.5000,extra over 90°,LB,0.0000,0.0000,0
+games,1.5000,"extra over 90°, lasting under 30°",six positions equally,0.0642,0.2241,43
+games,1.5000,"extra over 90°, lasting under 30°",WR,0.0307,0.1356,5
+games,1.5000,"extra over 90°, lasting under 30°",TE,0.0131,0.0772,1
+games,1.5000,"extra over 90°, lasting under 30°",DB,0.1116,0.3583,14
+games,1.5000,"extra over 90°, lasting under 30°",EDGE,0.0426,0.1850,2
+games,1.5000,"extra over 90°, lasting under 30°",DL,0.0988,0.3342,11
+games,1.5000,"extra over 90°, lasting under 30°",OL,0.0884,0.2541,10
+games,1.5000,"extra over 90°, lasting under 30°",LB,0.0000,0.0000,0
+games,1.5000,extra over 90° in ours and the vendor's,six positions equally,0.5719,1.7334,283
+games,1.5000,extra over 90° in ours and the vendor's,WR,0.2151,0.7323,27
+games,1.5000,extra over 90° in ours and the vendor's,TE,0.2694,1.0811,14
+games,1.5000,extra over 90° in ours and the vendor's,DB,0.2548,0.9214,36
+games,1.5000,extra over 90° in ours and the vendor's,EDGE,0.9053,2.7752,30
+games,1.5000,extra over 90° in ours and the vendor's,DL,0.8278,2.5524,84
+games,1.5000,extra over 90° in ours and the vendor's,OL,0.9589,2.3380,92
+games,1.5000,extra over 90° in ours and the vendor's,LB,0.0000,0.0000,0
+combine,0.5000,any slow stretch,six positions equally,1.9315,42.6020,2249
+combine,0.5000,any slow stretch,WR,1.1173,39.4684,594
+combine,0.5000,any slow stretch,TE,1.8582,37.3196,181
+combine,0.5000,any slow stretch,DB,1.2976,36.7973,432
+combine,0.5000,any slow stretch,EDGE,1.5206,43.7126,146
+combine,0.5000,any slow stretch,DL,1.7998,46.3104,364
+combine,0.5000,any slow stretch,OL,3.9955,52.0039,532
+combine,0.5000,any slow stretch,LB,1.0200,43.2432,16
+combine,0.5000,qualifying,six positions equally,0.5715,14.2796,696
+combine,0.5000,qualifying,WR,0.1617,4.9169,74
+combine,0.5000,qualifying,TE,0.2601,7.8351,38
+combine,0.5000,qualifying,DB,0.2070,9.2845,109
+combine,0.5000,qualifying,EDGE,0.6394,19.1617,64
+combine,0.5000,qualifying,DL,0.7232,18.5751,146
+combine,0.5000,qualifying,OL,1.4378,25.9042,265
+combine,0.5000,qualifying,LB,0.3400,13.5135,5
+combine,0.5000,extra 30 to 90°,six positions equally,0.0116,0.2885,13
+combine,0.5000,extra 30 to 90°,WR,0.0067,0.0664,1
+combine,0.5000,extra 30 to 90°,TE,0.0000,0.0000,0
+combine,0.5000,extra 30 to 90°,DB,0.0000,0.0000,0
+combine,0.5000,extra 30 to 90°,EDGE,0.0164,0.5988,2
+combine,0.5000,extra 30 to 90°,DL,0.0233,0.3817,3
+combine,0.5000,extra 30 to 90°,OL,0.0234,0.6843,7
+combine,0.5000,extra 30 to 90°,LB,0.0000,0.0000,0
+combine,0.5000,extra over 90°,six positions equally,0.0219,0.1741,9
+combine,0.5000,extra over 90°,WR,0.0390,0.2658,4
+combine,0.5000,extra over 90°,TE,0.0000,0.0000,0
+combine,0.5000,extra over 90°,DB,0.0000,0.0000,0
+combine,0.5000,extra over 90°,EDGE,0.0410,0.2994,1
+combine,0.5000,extra over 90°,DL,0.0484,0.3817,3
+combine,0.5000,extra over 90°,OL,0.0031,0.0978,1
+combine,0.5000,extra over 90°,LB,0.0000,0.0000,0
+combine,0.5000,"extra over 90°, lasting under 30°",six positions equally,0.0043,0.0434,3
+combine,0.5000,"extra over 90°, lasting under 30°",WR,0.0134,0.1329,2
+combine,0.5000,"extra over 90°, lasting under 30°",TE,0.0000,0.0000,0
+combine,0.5000,"extra over 90°, lasting under 30°",DB,0.0000,0.0000,0
+combine,0.5000,"extra over 90°, lasting under 30°",EDGE,0.0000,0.0000,0
+combine,0.5000,"extra over 90°, lasting under 30°",DL,0.0126,0.1272,1
+combine,0.5000,"extra over 90°, lasting under 30°",OL,0.0000,0.0000,0
+combine,0.5000,"extra over 90°, lasting under 30°",LB,0.0000,0.0000,0
+combine,0.5000,extra over 90° in ours and the vendor's,six positions equally,0.0201,0.1467,7
+combine,0.5000,extra over 90° in ours and the vendor's,WR,0.0312,0.1993,3
+combine,0.5000,extra over 90° in ours and the vendor's,TE,0.0000,0.0000,0
+combine,0.5000,extra over 90° in ours and the vendor's,DB,0.0000,0.0000,0
+combine,0.5000,extra over 90° in ours and the vendor's,EDGE,0.0410,0.2994,1
+combine,0.5000,extra over 90° in ours and the vendor's,DL,0.0484,0.3817,3
+combine,0.5000,extra over 90° in ours and the vendor's,OL,0.0000,0.0000,0
+combine,0.5000,extra over 90° in ours and the vendor's,LB,0.0000,0.0000,0
+combine,1.0000,any slow stretch,six positions equally,6.2797,79.6192,4225
+combine,1.0000,any slow stretch,WR,3.4623,73.5548,1107
+combine,1.0000,any slow stretch,TE,5.8955,77.7320,377
+combine,1.0000,any slow stretch,DB,3.9669,80.8348,949
+combine,1.0000,any slow stretch,EDGE,5.1887,76.9461,257
+combine,1.0000,any slow stretch,DL,5.9324,80.2799,631
+combine,1.0000,any slow stretch,OL,13.2327,88.3675,904
+combine,1.0000,any slow stretch,LB,4.0801,81.0811,30
+combine,1.0000,qualifying,six positions equally,1.6938,19.4228,976
+combine,1.0000,qualifying,WR,0.6010,10.2990,155
+combine,1.0000,qualifying,TE,0.7602,10.3093,50
+combine,1.0000,qualifying,DB,0.7379,16.5247,194
+combine,1.0000,qualifying,EDGE,1.9017,25.7485,86
+combine,1.0000,qualifying,DL,2.1928,24.4275,192
+combine,1.0000,qualifying,OL,3.9690,29.2278,299
+combine,1.0000,qualifying,LB,1.1334,21.6216,8
+combine,1.0000,extra 30 to 90°,six positions equally,0.0540,0.7618,38
+combine,1.0000,extra 30 to 90°,WR,0.0435,0.3322,5
+combine,1.0000,extra 30 to 90°,TE,0.0000,0.0000,0
+combine,1.0000,extra 30 to 90°,DB,0.0000,0.0000,0
+combine,1.0000,extra 30 to 90°,EDGE,0.0656,1.1976,4
+combine,1.0000,extra 30 to 90°,DL,0.0610,0.8906,7
+combine,1.0000,extra 30 to 90°,OL,0.1542,2.1505,22
+combine,1.0000,extra 30 to 90°,LB,0.0000,0.0000,0
+combine,1.0000,extra over 90°,six positions equally,0.0998,0.4928,26
+combine,1.0000,extra over 90°,WR,0.0859,0.3322,5
+combine,1.0000,extra over 90°,TE,0.0000,0.0000,0
+combine,1.0000,extra over 90°,DB,0.0798,0.2555,3
+combine,1.0000,extra over 90°,EDGE,0.1475,0.5988,2
+combine,1.0000,extra over 90°,DL,0.1453,0.8906,7
+combine,1.0000,extra over 90°,OL,0.1402,0.8798,9
+combine,1.0000,extra over 90°,LB,0.0000,0.0000,0
+combine,1.0000,"extra over 90°, lasting under 30°",six positions equally,0.0385,0.1907,12
+combine,1.0000,"extra over 90°, lasting under 30°",WR,0.0256,0.1329,2
+combine,1.0000,"extra over 90°, lasting under 30°",TE,0.0000,0.0000,0
+combine,1.0000,"extra over 90°, lasting under 30°",DB,0.0694,0.1704,2
+combine,1.0000,"extra over 90°, lasting under 30°",EDGE,0.0000,0.0000,0
+combine,1.0000,"extra over 90°, lasting under 30°",DL,0.0395,0.2545,2
+combine,1.0000,"extra over 90°, lasting under 30°",OL,0.0966,0.5865,6
+combine,1.0000,"extra over 90°, lasting under 30°",LB,0.0000,0.0000,0
+combine,1.0000,extra over 90° in ours and the vendor's,six positions equally,0.0882,0.4251,22
+combine,1.0000,extra over 90° in ours and the vendor's,WR,0.0725,0.2658,4
+combine,1.0000,extra over 90° in ours and the vendor's,TE,0.0000,0.0000,0
+combine,1.0000,extra over 90° in ours and the vendor's,DB,0.0613,0.1704,2
+combine,1.0000,extra over 90° in ours and the vendor's,EDGE,0.1475,0.5988,2
+combine,1.0000,extra over 90° in ours and the vendor's,DL,0.1077,0.6361,5
+combine,1.0000,extra over 90° in ours and the vendor's,OL,0.1402,0.8798,9
+combine,1.0000,extra over 90° in ours and the vendor's,LB,0.0000,0.0000,0
+combine,1.5000,any slow stretch,six positions equally,11.6439,93.1153,4937
+combine,1.5000,any slow stretch,WR,6.1719,87.7076,1320
+combine,1.5000,any slow stretch,TE,10.6389,92.3711,448
+combine,1.5000,any slow stretch,DB,7.8181,95.1448,1117
+combine,1.5000,any slow stretch,EDGE,9.9799,90.7186,303
+combine,1.5000,any slow stretch,DL,11.8235,94.0204,739
+combine,1.5000,any slow stretch,OL,23.4310,98.7292,1010
+combine,1.5000,any slow stretch,LB,8.1980,94.5946,35
+combine,1.5000,qualifying,six positions equally,3.4266,27.5375,1377
+combine,1.5000,qualifying,WR,1.2645,13.8206,208
+combine,1.5000,qualifying,TE,1.4257,13.1959,64
+combine,1.5000,qualifying,DB,2.0679,28.0239,329
+combine,1.5000,qualifying,EDGE,3.7624,38.3234,128
+combine,1.5000,qualifying,DL,4.2941,36.7684,289
+combine,1.5000,qualifying,OL,7.7449,35.0929,359
+combine,1.5000,qualifying,LB,2.6823,35.1351,13
+combine,1.5000,extra 30 to 90°,six positions equally,0.1989,1.5622,80
+combine,1.5000,extra 30 to 90°,WR,0.1115,0.5316,8
+combine,1.5000,extra 30 to 90°,TE,0.0000,0.0000,0
+combine,1.5000,extra 30 to 90°,DB,0.0289,0.3407,4
+combine,1.5000,extra 30 to 90°,EDGE,0.2582,2.0958,7
+combine,1.5000,extra 30 to 90°,DL,0.2512,1.9084,15
+combine,1.5000,extra 30 to 90°,OL,0.5436,4.4966,46
+combine,1.5000,extra 30 to 90°,LB,0.1511,2.7027,1
+combine,1.5000,extra over 90°,six positions equally,0.3269,1.3670,78
+combine,1.5000,extra over 90°,WR,0.1873,0.6645,10
+combine,1.5000,extra over 90°,TE,0.0574,0.2062,1
+combine,1.5000,extra over 90°,DB,0.2267,0.5963,7
+combine,1.5000,extra over 90°,EDGE,0.2131,0.8982,3
+combine,1.5000,extra over 90°,DL,0.2207,1.1450,9
+combine,1.5000,extra over 90°,OL,1.0561,4.6921,48
+combine,1.5000,extra over 90°,LB,0.0000,0.0000,0
+combine,1.5000,"extra over 90°, lasting under 30°",six positions equally,0.1931,0.8343,50
+combine,1.5000,"extra over 90°, lasting under 30°",WR,0.1015,0.3987,6
+combine,1.5000,"extra over 90°, lasting under 30°",TE,0.0574,0.2062,1
+combine,1.5000,"extra over 90°, lasting under 30°",DB,0.1399,0.4259,5
+combine,1.5000,"extra over 90°, lasting under 30°",EDGE,0.0492,0.2994,1
+combine,1.5000,"extra over 90°, lasting under 30°",DL,0.0520,0.2545,2
+combine,1.5000,"extra over 90°, lasting under 30°",OL,0.7586,3.4213,35
+combine,1.5000,"extra over 90°, lasting under 30°",LB,0.0000,0.0000,0
+combine,1.5000,extra over 90° in ours and the vendor's,six positions equally,0.3163,1.3206,75
+combine,1.5000,extra over 90° in ours and the vendor's,WR,0.1695,0.5980,9
+combine,1.5000,extra over 90° in ours and the vendor's,TE,0.0574,0.2062,1
+combine,1.5000,extra over 90° in ours and the vendor's,DB,0.2024,0.5111,6
+combine,1.5000,extra over 90° in ours and the vendor's,EDGE,0.2131,0.8982,3
+combine,1.5000,extra over 90° in ours and the vendor's,DL,0.1992,1.0178,8
+combine,1.5000,extra over 90° in ours and the vendor's,OL,1.0561,4.6921,48
+combine,1.5000,extra over 90° in ours and the vendor's,LB,0.0000,0.0000,0

@@ -1,0 +1,31 @@
+data,filling,position,"frames over 100%, %","over 200%, %","plays or reps with one, %","largest, %",no value: plays or reps
+games,as is,six positions equally,5.0908,2.4669,65.5820,9743.8425,12
+games,as is,WR,3.6948,1.8368,64.1172,7614.6170,1
+games,as is,TE,3.4304,1.5868,59.6139,7643.4842,0
+games,as is,DB,5.2591,2.6266,67.3407,9743.8425,1
+games,as is,EDGE,4.6091,2.2946,62.8122,4004.6929,1
+games,as is,DL,5.2937,2.5811,63.5977,8070.4352,4
+games,as is,OL,8.2576,3.8752,76.0102,7563.9270,5
+games,as is,LB,6.8220,3.4728,77.5000,4398.5192,1
+games,filled,six positions equally,2.2168,0.3197,35.6450,3541.0825,12
+games,filled,WR,1.2531,0.2257,29.4820,3541.0825,1
+games,filled,TE,1.1146,0.1359,27.4903,2513.5339,0
+games,filled,DB,1.2942,0.1903,27.8219,2468.7136,1
+games,filled,EDGE,1.8794,0.1836,35.0601,584.8835,1
+games,filled,DL,2.8666,0.4762,41.3856,2543.4127,4
+games,filled,OL,4.8928,0.7065,52.6302,1931.8013,5
+games,filled,LB,1.9293,0.2933,40.8333,584.7337,1
+combine,as is,six positions equally,5.2818,3.0577,78.8349,27348.5083,2
+combine,as is,WR,3.7170,2.2519,74.0199,22669.3543,0
+combine,as is,TE,6.1442,3.6685,80.8247,5525.2959,1
+combine,as is,DB,3.6059,2.1310,72.1465,27348.5083,0
+combine,as is,EDGE,4.2249,2.3161,79.6407,4930.3248,0
+combine,as is,DL,4.5158,2.4860,78.4987,13162.3176,0
+combine,as is,OL,9.4828,5.4926,87.8788,3929.5637,1
+combine,filled,six positions equally,1.5852,0.4943,49.4536,17264.5338,2
+combine,filled,WR,1.3898,0.6503,46.1794,6865.7700,0
+combine,filled,TE,2.0203,0.7857,53.8144,3816.8763,1
+combine,filled,DB,1.1758,0.4423,45.0596,17264.5338,0
+combine,filled,EDGE,1.2219,0.2955,44.6108,2231.3163,0
+combine,filled,DL,1.3947,0.3965,49.8728,13162.3176,0
+combine,filled,OL,2.3087,0.3957,57.1848,3225.1692,1

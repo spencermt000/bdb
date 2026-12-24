@@ -1,0 +1,13 @@
+among,position,play,player,frame,rate,raw_rate,speed,near_jump
+all frames,DL,21247,55991,32,1779.915,,0.250,False
+all frames,OL,115599,57238,29,1663.579,1800.000,0.176,False
+all frames,DB,137331,58379,61,-1663.140,135.729,0.053,False
+all frames,DL,35817,56038,36,1614.920,184.360,0.158,False
+all frames,WR,135336,55939,44,-1581.348,,0.218,False
+all frames,WR,4040,55938,39,-1537.061,-81.359,0.112,False
+over 1 yd/s,DB,42322,57164,64,1010.934,0.000,1.177,False
+over 1 yd/s,WR,56853,55990,69,-712.273,-905.753,1.600,False
+over 1 yd/s,WR,32874,57256,31,-612.590,-393.511,1.059,False
+over 1 yd/s,TE,102797,58272,81,-558.457,-750.092,1.074,True
+over 1 yd/s,OL,71281,56572,29,500.289,481.562,1.018,False
+over 1 yd/s,EDGE,114168,58256,63,437.126,91.620,1.196,False

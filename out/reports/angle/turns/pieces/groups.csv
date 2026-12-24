@@ -1,0 +1,36 @@
+data,pieces,looked at,tries,tries with a real gap,tries with a gap around few pieces,chance of this with one group: lowest,size of the dip: largest
+games,all pieces,slope,6,0,0,1.0000,0.0009
+games,all pieces,"slope, ratio scale",6,0,0,1.0000,0.0012
+games,all pieces,slope and length,6,0,0,0.8272,0.0036
+games,all pieces,slope and amount turned,6,0,0,1.0000,0.0010
+games,all pieces,"slope, ratio scale, 50% of the middle fifth taken out",6,6,0,0.0000,0.0143
+games,all pieces,"slope, ratio scale, 80% of the middle fifth taken out",6,6,0,0.0000,0.0333
+games,all pieces,"slope, ratio scale, 100% of the middle fifth taken out",6,6,0,0.0000,0.0496
+games,without start pieces,slope,6,0,0,1.0000,0.0014
+games,without start pieces,"slope, ratio scale",6,0,0,1.0000,0.0018
+games,without start pieces,slope and length,6,0,0,0.1337,0.0054
+games,without start pieces,slope and amount turned,6,0,0,1.0000,0.0011
+games,without start pieces,"slope, ratio scale, 50% of the middle fifth taken out",6,6,0,0.0000,0.0120
+games,without start pieces,"slope, ratio scale, 80% of the middle fifth taken out",6,6,0,0.0000,0.0309
+games,without start pieces,"slope, ratio scale, 100% of the middle fifth taken out",6,6,0,0.0000,0.0482
+combine,all pieces,slope,6,0,0,1.0000,0.0014
+combine,all pieces,"slope, ratio scale",6,0,0,0.9737,0.0035
+combine,all pieces,slope and length,6,0,0,0.0886,0.0074
+combine,all pieces,slope and amount turned,6,0,0,0.0595,0.0061
+combine,all pieces,"slope, ratio scale, 50% of the middle fifth taken out",6,6,0,0.0000,0.0153
+combine,all pieces,"slope, ratio scale, 80% of the middle fifth taken out",6,6,0,0.0000,0.0345
+combine,all pieces,"slope, ratio scale, 100% of the middle fifth taken out",6,6,0,0.0000,0.0521
+combine,without start pieces,slope,6,0,0,1.0000,0.0020
+combine,without start pieces,"slope, ratio scale",6,0,0,0.1973,0.0060
+combine,without start pieces,slope and length,6,6,4,0.0002,0.0152
+combine,without start pieces,slope and amount turned,6,6,0,0.0000,0.0101
+combine,without start pieces,"slope, ratio scale, 50% of the middle fifth taken out",6,2,0,0.0020,0.0102
+combine,without start pieces,"slope, ratio scale, 80% of the middle fifth taken out",6,6,0,0.0000,0.0299
+combine,without start pieces,"slope, ratio scale, 100% of the middle fifth taken out",6,6,0,0.0000,0.0474
+combine,without start pieces and forties,slope,6,0,0,1.0000,0.0018
+combine,without start pieces and forties,"slope, ratio scale",6,0,0,0.3422,0.0057
+combine,without start pieces and forties,slope and length,6,6,3,0.0000,0.0153
+combine,without start pieces and forties,slope and amount turned,6,6,0,0.0000,0.0101
+combine,without start pieces and forties,"slope, ratio scale, 50% of the middle fifth taken out",6,1,0,0.0037,0.0104
+combine,without start pieces and forties,"slope, ratio scale, 80% of the middle fifth taken out",6,6,0,0.0000,0.0289
+combine,without start pieces and forties,"slope, ratio scale, 100% of the middle fifth taken out",6,6,0,0.0000,0.0472

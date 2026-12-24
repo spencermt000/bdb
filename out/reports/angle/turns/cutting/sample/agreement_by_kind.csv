@@ -1,0 +1,145 @@
+data,turns of,looked for in,by,group,turns,"also there, %"
+games,1. slope changes,2. rate peaks,size,under 15°,39,23.5450
+games,1. slope changes,2. rate peaks,size,15 to 30°,278,28.7048
+games,1. slope changes,2. rate peaks,size,30 to 60°,655,43.1035
+games,1. slope changes,2. rate peaks,size,60 to 120°,768,84.7725
+games,1. slope changes,2. rate peaks,size,over 120°,846,98.5715
+games,1. slope changes,2. rate peaks,length,up to 0.3 s,117,100.0000
+games,1. slope changes,2. rate peaks,length,0.4 to 0.6,263,87.6282
+games,1. slope changes,2. rate peaks,length,0.7 to 1,499,69.2086
+games,1. slope changes,2. rate peaks,length,1.1 to 2,1069,59.3916
+games,1. slope changes,2. rate peaks,length,over 2,638,75.4625
+games,1. slope changes,2. rate peaks,speed,a frame under 1 yd/s,1118,85.5272
+games,1. slope changes,2. rate peaks,speed,never under 1 yd/s,1468,60.9206
+games,1. slope changes,3. variance spikes,size,under 15°,39,0.0000
+games,1. slope changes,3. variance spikes,size,15 to 30°,278,26.2274
+games,1. slope changes,3. variance spikes,size,30 to 60°,655,67.4717
+games,1. slope changes,3. variance spikes,size,60 to 120°,768,91.2281
+games,1. slope changes,3. variance spikes,size,over 120°,846,98.1949
+games,1. slope changes,3. variance spikes,length,up to 0.3 s,117,74.6611
+games,1. slope changes,3. variance spikes,length,0.4 to 0.6,263,75.8066
+games,1. slope changes,3. variance spikes,length,0.7 to 1,499,72.7619
+games,1. slope changes,3. variance spikes,length,1.1 to 2,1069,75.9006
+games,1. slope changes,3. variance spikes,length,over 2,638,86.7577
+games,1. slope changes,3. variance spikes,speed,a frame under 1 yd/s,1118,81.8981
+games,1. slope changes,3. variance spikes,speed,never under 1 yd/s,1468,76.2854
+games,2. rate peaks,1. slope changes,size,under 15°,74,19.4444
+games,2. rate peaks,1. slope changes,size,15 to 30°,123,64.7627
+games,2. rate peaks,1. slope changes,size,30 to 60°,295,88.8285
+games,2. rate peaks,1. slope changes,size,60 to 120°,649,90.5367
+games,2. rate peaks,1. slope changes,size,over 120°,881,91.5212
+games,2. rate peaks,1. slope changes,length,up to 0.3 s,158,54.1422
+games,2. rate peaks,1. slope changes,length,0.4 to 0.6,232,77.3846
+games,2. rate peaks,1. slope changes,length,0.7 to 1,468,86.2224
+games,2. rate peaks,1. slope changes,length,1.1 to 2,783,90.0745
+games,2. rate peaks,1. slope changes,length,over 2,381,99.6633
+games,2. rate peaks,1. slope changes,speed,a frame under 1 yd/s,1012,81.0738
+games,2. rate peaks,1. slope changes,speed,never under 1 yd/s,1010,91.2183
+games,2. rate peaks,3. variance spikes,size,under 15°,74,0.0000
+games,2. rate peaks,3. variance spikes,size,15 to 30°,123,56.0596
+games,2. rate peaks,3. variance spikes,size,30 to 60°,295,91.3613
+games,2. rate peaks,3. variance spikes,size,60 to 120°,649,94.9223
+games,2. rate peaks,3. variance spikes,size,over 120°,881,97.1805
+games,2. rate peaks,3. variance spikes,length,up to 0.3 s,158,28.1737
+games,2. rate peaks,3. variance spikes,length,0.4 to 0.6,232,78.0494
+games,2. rate peaks,3. variance spikes,length,0.7 to 1,468,92.5288
+games,2. rate peaks,3. variance spikes,length,1.1 to 2,783,99.1388
+games,2. rate peaks,3. variance spikes,length,over 2,381,100.0000
+games,2. rate peaks,3. variance spikes,speed,a frame under 1 yd/s,1012,82.5393
+games,2. rate peaks,3. variance spikes,speed,never under 1 yd/s,1010,96.9418
+games,3. variance spikes,1. slope changes,size,under 15°,243,32.8768
+games,3. variance spikes,1. slope changes,size,15 to 30°,267,62.3439
+games,3. variance spikes,1. slope changes,size,30 to 60°,447,82.3256
+games,3. variance spikes,1. slope changes,size,60 to 120°,645,77.9748
+games,3. variance spikes,1. slope changes,size,over 120°,687,81.3739
+games,3. variance spikes,1. slope changes,length,up to 0.3 s,317,38.8580
+games,3. variance spikes,1. slope changes,length,0.4 to 0.6,456,74.4355
+games,3. variance spikes,1. slope changes,length,0.7 to 1,829,75.8531
+games,3. variance spikes,1. slope changes,length,1.1 to 2,591,82.7104
+games,3. variance spikes,1. slope changes,length,over 2,96,100.0000
+games,3. variance spikes,1. slope changes,speed,a frame under 1 yd/s,836,78.0699
+games,3. variance spikes,1. slope changes,speed,never under 1 yd/s,1453,70.8861
+games,3. variance spikes,2. rate peaks,size,under 15°,243,23.7934
+games,3. variance spikes,2. rate peaks,size,15 to 30°,267,41.4268
+games,3. variance spikes,2. rate peaks,size,30 to 60°,447,73.3451
+games,3. variance spikes,2. rate peaks,size,60 to 120°,645,90.9173
+games,3. variance spikes,2. rate peaks,size,over 120°,687,95.1421
+games,3. variance spikes,2. rate peaks,length,up to 0.3 s,317,34.2257
+games,3. variance spikes,2. rate peaks,length,0.4 to 0.6,456,63.4655
+games,3. variance spikes,2. rate peaks,length,0.7 to 1,829,83.8391
+games,3. variance spikes,2. rate peaks,length,1.1 to 2,591,91.0084
+games,3. variance spikes,2. rate peaks,length,over 2,96,99.4444
+games,3. variance spikes,2. rate peaks,speed,a frame under 1 yd/s,836,91.6486
+games,3. variance spikes,2. rate peaks,speed,never under 1 yd/s,1453,67.2372
+combine,1. slope changes,2. rate peaks,size,under 15°,17,70.8333
+combine,1. slope changes,2. rate peaks,size,15 to 30°,211,60.4808
+combine,1. slope changes,2. rate peaks,size,30 to 60°,399,61.8052
+combine,1. slope changes,2. rate peaks,size,60 to 120°,795,84.8039
+combine,1. slope changes,2. rate peaks,size,over 120°,704,99.7781
+combine,1. slope changes,2. rate peaks,length,up to 0.3 s,348,99.6068
+combine,1. slope changes,2. rate peaks,length,0.4 to 0.6,265,95.8053
+combine,1. slope changes,2. rate peaks,length,0.7 to 1,369,86.6413
+combine,1. slope changes,2. rate peaks,length,1.1 to 2,760,69.4077
+combine,1. slope changes,2. rate peaks,length,over 2,384,77.5078
+combine,1. slope changes,2. rate peaks,speed,a frame under 1 yd/s,1007,96.3608
+combine,1. slope changes,2. rate peaks,speed,never under 1 yd/s,1119,70.0342
+combine,1. slope changes,3. variance spikes,size,under 15°,17,0.0000
+combine,1. slope changes,3. variance spikes,size,15 to 30°,211,44.7480
+combine,1. slope changes,3. variance spikes,size,30 to 60°,399,77.6855
+combine,1. slope changes,3. variance spikes,size,60 to 120°,795,95.6809
+combine,1. slope changes,3. variance spikes,size,over 120°,704,97.7605
+combine,1. slope changes,3. variance spikes,length,up to 0.3 s,348,89.5729
+combine,1. slope changes,3. variance spikes,length,0.4 to 0.6,265,85.0954
+combine,1. slope changes,3. variance spikes,length,0.7 to 1,369,86.2262
+combine,1. slope changes,3. variance spikes,length,1.1 to 2,760,82.7254
+combine,1. slope changes,3. variance spikes,length,over 2,384,93.9787
+combine,1. slope changes,3. variance spikes,speed,a frame under 1 yd/s,1007,88.9427
+combine,1. slope changes,3. variance spikes,speed,never under 1 yd/s,1119,85.4227
+combine,2. rate peaks,1. slope changes,size,under 15°,98,16.8462
+combine,2. rate peaks,1. slope changes,size,15 to 30°,175,66.2981
+combine,2. rate peaks,1. slope changes,size,30 to 60°,248,88.7609
+combine,2. rate peaks,1. slope changes,size,60 to 120°,604,94.2512
+combine,2. rate peaks,1. slope changes,size,over 120°,861,87.3173
+combine,2. rate peaks,1. slope changes,length,up to 0.3 s,377,56.7670
+combine,2. rate peaks,1. slope changes,length,0.4 to 0.6,334,77.9387
+combine,2. rate peaks,1. slope changes,length,0.7 to 1,385,85.6847
+combine,2. rate peaks,1. slope changes,length,1.1 to 2,647,95.7998
+combine,2. rate peaks,1. slope changes,length,over 2,243,98.5129
+combine,2. rate peaks,1. slope changes,speed,a frame under 1 yd/s,1129,74.5188
+combine,2. rate peaks,1. slope changes,speed,never under 1 yd/s,857,95.6376
+combine,2. rate peaks,3. variance spikes,size,under 15°,98,0.6667
+combine,2. rate peaks,3. variance spikes,size,15 to 30°,175,53.6083
+combine,2. rate peaks,3. variance spikes,size,30 to 60°,248,96.0221
+combine,2. rate peaks,3. variance spikes,size,60 to 120°,604,96.1727
+combine,2. rate peaks,3. variance spikes,size,over 120°,861,97.3706
+combine,2. rate peaks,3. variance spikes,length,up to 0.3 s,377,52.3940
+combine,2. rate peaks,3. variance spikes,length,0.4 to 0.6,334,86.5375
+combine,2. rate peaks,3. variance spikes,length,0.7 to 1,385,94.5158
+combine,2. rate peaks,3. variance spikes,length,1.1 to 2,647,99.4244
+combine,2. rate peaks,3. variance spikes,length,over 2,243,99.4624
+combine,2. rate peaks,3. variance spikes,speed,a frame under 1 yd/s,1129,79.6889
+combine,2. rate peaks,3. variance spikes,speed,never under 1 yd/s,857,97.0722
+combine,3. variance spikes,1. slope changes,size,under 15°,98,37.0527
+combine,3. variance spikes,1. slope changes,size,15 to 30°,184,73.5102
+combine,3. variance spikes,1. slope changes,size,30 to 60°,488,87.2803
+combine,3. variance spikes,1. slope changes,size,60 to 120°,522,87.7169
+combine,3. variance spikes,1. slope changes,size,over 120°,735,79.3634
+combine,3. variance spikes,1. slope changes,length,up to 0.3 s,280,65.4388
+combine,3. variance spikes,1. slope changes,length,0.4 to 0.6,493,76.2083
+combine,3. variance spikes,1. slope changes,length,0.7 to 1,796,82.5030
+combine,3. variance spikes,1. slope changes,length,1.1 to 2,362,90.1539
+combine,3. variance spikes,1. slope changes,length,over 2,96,98.9583
+combine,3. variance spikes,1. slope changes,speed,a frame under 1 yd/s,913,76.8143
+combine,3. variance spikes,1. slope changes,speed,never under 1 yd/s,1114,83.4149
+combine,3. variance spikes,2. rate peaks,size,under 15°,98,35.0306
+combine,3. variance spikes,2. rate peaks,size,15 to 30°,184,68.3667
+combine,3. variance spikes,2. rate peaks,size,30 to 60°,488,76.9364
+combine,3. variance spikes,2. rate peaks,size,60 to 120°,522,96.3610
+combine,3. variance spikes,2. rate peaks,size,over 120°,735,95.2633
+combine,3. variance spikes,2. rate peaks,length,up to 0.3 s,280,73.0010
+combine,3. variance spikes,2. rate peaks,length,0.4 to 0.6,493,84.4341
+combine,3. variance spikes,2. rate peaks,length,0.7 to 1,796,82.8726
+combine,3. variance spikes,2. rate peaks,length,1.1 to 2,362,94.4453
+combine,3. variance spikes,2. rate peaks,length,over 2,96,99.4792
+combine,3. variance spikes,2. rate peaks,speed,a frame under 1 yd/s,913,94.8739
+combine,3. variance spikes,2. rate peaks,speed,never under 1 yd/s,1114,76.6057

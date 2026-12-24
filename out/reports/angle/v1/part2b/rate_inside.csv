@@ -1,0 +1,13 @@
+set,limits,made from,pieces,"typical ratio to the average, all pieces",inside a type,"left inside, % of the variation","with shuffled types, %","within 1.35x of the type's average, %","within 1.5x of the type's average, %","within 1.75x of the type's average, %","90% point / 10% point, middle type of 20 or more pieces",largest
+B1,B: 20°,finished pieces only,finished,2.4092,1.6385,31.5339,95.5434,45.2981,58.9087,74.0773,3.3032,5.3321
+B2,B: 30°,finished pieces only,finished,2.4092,1.6876,35.4163,98.4814,43.8318,57.6342,72.5622,3.0244,5.9660
+B3,B: 40°,finished pieces only,finished,2.4092,1.7475,40.3009,99.4669,42.6635,55.3248,70.2771,2.6251,6.1728
+B1,B: 20°,all pieces,finished,2.4092,1.6265,30.6057,93.7252,46.8205,59.8055,74.7825,3.3844,5.7912
+B1,B: 20°,all pieces,last,2.7017,1.6472,25.2138,90.3448,43.6522,56.2169,72.4889,3.5553,6.2968
+B1,B: 20°,all pieces,no cuts,2.2302,1.5048,25.9586,83.5616,54.0732,67.1922,80.8081,2.6939,6.9675
+B2,B: 30°,all pieces,finished,2.4092,1.6824,35.0035,97.7809,46.3390,58.8985,73.2338,3.2459,6.0914
+B2,B: 30°,all pieces,last,2.7017,1.7335,30.6383,96.4981,43.9106,55.8953,70.2285,3.4970,7.4536
+B2,B: 30°,all pieces,no cuts,2.2302,1.6094,35.1977,93.8125,48.7285,62.6075,76.6746,3.0904,7.1578
+B3,B: 40°,all pieces,finished,2.4092,1.7728,42.4023,99.3497,40.3540,54.0458,69.4728,3.0136,5.9918
+B3,B: 40°,all pieces,last,2.7017,1.8474,38.1364,98.9757,38.2954,49.1874,65.1235,3.4651,7.4548
+B3,B: 40°,all pieces,no cuts,2.2302,1.7101,44.7517,98.0128,44.5841,57.1431,71.6563,3.5044,7.0248

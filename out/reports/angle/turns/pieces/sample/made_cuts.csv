@@ -1,0 +1,289 @@
+by,group,cost,picked,real cuts,"found, %","too late, s: average"
+all,all,10.0000,False,2585,89.1683,-0.0061
+all,all,20.0000,False,2585,86.0348,-0.0085
+all,all,30.0000,False,2585,84.1393,-0.0065
+all,all,50.0000,False,2585,80.8897,-0.0044
+all,all,100.0000,False,2585,76.1315,-0.0046
+all,all,150.0000,False,2585,72.2244,-0.0028
+all,all,200.0000,False,2585,68.7814,-0.0018
+all,all,300.0000,True,2585,63.8298,-0.0004
+all,all,500.0000,False,2585,57.6015,-0.0020
+all,all,1000.0000,False,2585,48.0851,-0.0022
+all,all,2000.0000,False,2585,39.8453,0.0000
+all,all,3000.0000,False,2585,35.6286,0.0004
+kind of cut,corner before a snap,10.0000,False,192,92.7083,-0.0652
+kind of cut,corner before a snap,20.0000,False,192,92.1875,-0.0853
+kind of cut,corner before a snap,30.0000,False,192,89.5833,-0.0948
+kind of cut,corner before a snap,50.0000,False,192,87.5000,-0.1030
+kind of cut,corner before a snap,100.0000,False,192,81.7708,-0.1006
+kind of cut,corner before a snap,150.0000,False,192,78.6458,-0.1020
+kind of cut,corner before a snap,200.0000,False,192,75.5208,-0.1062
+kind of cut,corner before a snap,300.0000,True,192,68.7500,-0.1091
+kind of cut,corner before a snap,500.0000,False,192,58.3333,-0.1152
+kind of cut,corner before a snap,1000.0000,False,192,44.2708,-0.1224
+kind of cut,corner before a snap,2000.0000,False,192,32.8125,-0.1175
+kind of cut,corner before a snap,3000.0000,False,192,29.6875,-0.1211
+kind of cut,turn ends,10.0000,False,1198,89.0651,0.0076
+kind of cut,turn ends,20.0000,False,1198,86.2270,0.0122
+kind of cut,turn ends,30.0000,False,1198,84.9750,0.0161
+kind of cut,turn ends,50.0000,False,1198,82.3038,0.0220
+kind of cut,turn ends,100.0000,False,1198,77.9633,0.0272
+kind of cut,turn ends,150.0000,False,1198,74.1235,0.0286
+kind of cut,turn ends,200.0000,False,1198,71.6194,0.0309
+kind of cut,turn ends,300.0000,True,1198,66.9449,0.0400
+kind of cut,turn ends,500.0000,False,1198,60.3506,0.0418
+kind of cut,turn ends,1000.0000,False,1198,50.7513,0.0410
+kind of cut,turn ends,2000.0000,False,1198,42.8214,0.0398
+kind of cut,turn ends,3000.0000,False,1198,38.3973,0.0396
+kind of cut,turn starts,10.0000,False,1195,88.7029,-0.0099
+kind of cut,turn starts,20.0000,False,1195,84.8536,-0.0161
+kind of cut,turn starts,30.0000,False,1195,82.4268,-0.0144
+kind of cut,turn starts,50.0000,False,1195,78.4100,-0.0144
+kind of cut,turn starts,100.0000,False,1195,73.3891,-0.0212
+kind of cut,turn starts,150.0000,False,1195,69.2887,-0.0185
+kind of cut,turn starts,200.0000,False,1195,64.8536,-0.0185
+kind of cut,turn starts,300.0000,True,1195,59.9163,-0.0257
+kind of cut,turn starts,500.0000,False,1195,54.7280,-0.0310
+kind of cut,turn starts,1000.0000,False,1195,46.0251,-0.0313
+kind of cut,turn starts,2000.0000,False,1195,37.9916,-0.0286
+kind of cut,turn starts,3000.0000,False,1195,33.8075,-0.0270
+"turn size, °",15.0,10.0000,False,486,77.7778,0.0024
+"turn size, °",15.0,20.0000,False,486,70.1646,0.0009
+"turn size, °",15.0,30.0000,False,486,66.8724,0.0058
+"turn size, °",15.0,50.0000,False,486,59.0535,0.0167
+"turn size, °",15.0,100.0000,False,486,45.2675,0.0109
+"turn size, °",15.0,150.0000,False,486,36.0082,0.0080
+"turn size, °",15.0,200.0000,False,486,25.9259,0.0040
+"turn size, °",15.0,300.0000,True,486,17.4897,0.0059
+"turn size, °",15.0,500.0000,False,486,10.4938,-0.0039
+"turn size, °",15.0,1000.0000,False,486,5.9671,0.0103
+"turn size, °",15.0,2000.0000,False,486,3.2922,0.0375
+"turn size, °",15.0,3000.0000,False,486,1.8519,0.0444
+"turn size, °",30.0,10.0000,False,397,87.9093,0.0003
+"turn size, °",30.0,20.0000,False,397,85.3904,-0.0000
+"turn size, °",30.0,30.0000,False,397,81.8640,0.0012
+"turn size, °",30.0,50.0000,False,397,77.3300,0.0010
+"turn size, °",30.0,100.0000,False,397,72.2922,-0.0017
+"turn size, °",30.0,150.0000,False,397,64.7355,0.0027
+"turn size, °",30.0,200.0000,False,397,61.2091,-0.0004
+"turn size, °",30.0,300.0000,True,397,52.8967,0.0019
+"turn size, °",30.0,500.0000,False,397,41.8136,-0.0060
+"turn size, °",30.0,1000.0000,False,397,17.8841,-0.0127
+"turn size, °",30.0,2000.0000,False,397,8.3123,-0.0424
+"turn size, °",30.0,3000.0000,False,397,5.7935,-0.0391
+"turn size, °",45.0,10.0000,False,434,89.4009,-0.0049
+"turn size, °",45.0,20.0000,False,434,85.7143,-0.0075
+"turn size, °",45.0,30.0000,False,434,82.7189,-0.0025
+"turn size, °",45.0,50.0000,False,434,78.8018,-0.0029
+"turn size, °",45.0,100.0000,False,434,75.8065,0.0024
+"turn size, °",45.0,150.0000,False,434,73.5023,0.0034
+"turn size, °",45.0,200.0000,False,434,70.9677,0.0016
+"turn size, °",45.0,300.0000,True,434,65.4378,0.0053
+"turn size, °",45.0,500.0000,False,434,58.0645,0.0016
+"turn size, °",45.0,1000.0000,False,434,40.3226,0.0046
+"turn size, °",45.0,2000.0000,False,434,23.2719,0.0129
+"turn size, °",45.0,3000.0000,False,434,14.2857,0.0290
+"turn size, °",90.0,10.0000,False,472,92.1610,-0.0124
+"turn size, °",90.0,20.0000,False,472,91.1017,-0.0100
+"turn size, °",90.0,30.0000,False,472,90.0424,-0.0108
+"turn size, °",90.0,50.0000,False,472,87.9237,-0.0046
+"turn size, °",90.0,100.0000,False,472,85.3814,-0.0032
+"turn size, °",90.0,150.0000,False,472,83.6864,-0.0020
+"turn size, °",90.0,200.0000,False,472,83.4746,-0.0025
+"turn size, °",90.0,300.0000,True,472,80.2966,-0.0016
+"turn size, °",90.0,500.0000,False,472,75.4237,0.0020
+"turn size, °",90.0,1000.0000,False,472,71.1864,0.0015
+"turn size, °",90.0,2000.0000,False,472,61.0169,0.0045
+"turn size, °",90.0,3000.0000,False,472,54.2373,-0.0020
+"turn size, °",135.0,10.0000,False,316,92.0886,-0.0093
+"turn size, °",135.0,20.0000,False,316,90.1899,-0.0123
+"turn size, °",135.0,30.0000,False,316,89.8734,-0.0116
+"turn size, °",135.0,50.0000,False,316,89.2405,-0.0110
+"turn size, °",135.0,100.0000,False,316,86.0759,-0.0062
+"turn size, °",135.0,150.0000,False,316,84.8101,-0.0037
+"turn size, °",135.0,200.0000,False,316,82.9114,-0.0011
+"turn size, °",135.0,300.0000,True,316,80.6962,-0.0039
+"turn size, °",135.0,500.0000,False,316,75.3165,-0.0017
+"turn size, °",135.0,1000.0000,False,316,68.6709,-0.0041
+"turn size, °",135.0,2000.0000,False,316,65.5063,-0.0053
+"turn size, °",135.0,3000.0000,False,316,61.7089,-0.0010
+"turn size, °",180.0,10.0000,False,480,96.6667,-0.0108
+"turn size, °",180.0,20.0000,False,480,95.2083,-0.0186
+"turn size, °",180.0,30.0000,False,480,95.2083,-0.0166
+"turn size, °",180.0,50.0000,False,480,95.4167,-0.0179
+"turn size, °",180.0,100.0000,False,480,95.2083,-0.0190
+"turn size, °",180.0,150.0000,False,480,94.3750,-0.0148
+"turn size, °",180.0,200.0000,False,480,92.7083,-0.0063
+"turn size, °",180.0,300.0000,True,480,91.0417,-0.0034
+"turn size, °",180.0,500.0000,False,480,88.7500,-0.0059
+"turn size, °",180.0,1000.0000,False,480,86.4583,-0.0060
+"turn size, °",180.0,2000.0000,False,480,80.2083,-0.0018
+"turn size, °",180.0,3000.0000,False,480,78.3333,-0.0005
+"turn length, s",0.2,10.0000,False,420,97.3810,-0.0024
+"turn length, s",0.2,20.0000,False,420,96.4286,-0.0042
+"turn length, s",0.2,30.0000,False,420,94.7619,-0.0038
+"turn length, s",0.2,50.0000,False,420,90.9524,-0.0003
+"turn length, s",0.2,100.0000,False,420,86.4286,0.0008
+"turn length, s",0.2,150.0000,False,420,79.7619,-0.0003
+"turn length, s",0.2,200.0000,False,420,76.1905,-0.0012
+"turn length, s",0.2,300.0000,True,420,75.0000,-0.0016
+"turn length, s",0.2,500.0000,False,420,70.2381,-0.0020
+"turn length, s",0.2,1000.0000,False,420,61.6667,-0.0004
+"turn length, s",0.2,2000.0000,False,420,53.3333,0.0004
+"turn length, s",0.2,3000.0000,False,420,47.6190,-0.0025
+"turn length, s",0.3,10.0000,False,416,99.0385,-0.0012
+"turn length, s",0.3,20.0000,False,416,97.5962,-0.0015
+"turn length, s",0.3,30.0000,False,416,96.8750,-0.0000
+"turn length, s",0.3,50.0000,False,416,95.4327,-0.0053
+"turn length, s",0.3,100.0000,False,416,91.8269,-0.0134
+"turn length, s",0.3,150.0000,False,416,88.7019,-0.0127
+"turn length, s",0.3,200.0000,False,416,85.8173,-0.0073
+"turn length, s",0.3,300.0000,True,416,78.6058,-0.0006
+"turn length, s",0.3,500.0000,False,416,74.7596,-0.0026
+"turn length, s",0.3,1000.0000,False,416,62.7404,-0.0057
+"turn length, s",0.3,2000.0000,False,416,53.3654,-0.0041
+"turn length, s",0.3,3000.0000,False,416,45.6731,-0.0005
+"turn length, s",0.5,10.0000,False,407,97.7887,-0.0156
+"turn length, s",0.5,20.0000,False,407,95.5774,-0.0247
+"turn length, s",0.5,30.0000,False,407,95.3317,-0.0258
+"turn length, s",0.5,50.0000,False,407,92.8747,-0.0185
+"turn length, s",0.5,100.0000,False,407,89.9263,-0.0145
+"turn length, s",0.5,150.0000,False,407,85.9951,-0.0114
+"turn length, s",0.5,200.0000,False,407,82.5553,-0.0057
+"turn length, s",0.5,300.0000,True,407,78.8698,-0.0034
+"turn length, s",0.5,500.0000,False,407,72.4816,-0.0044
+"turn length, s",0.5,1000.0000,False,407,62.1622,-0.0020
+"turn length, s",0.5,2000.0000,False,407,51.3514,0.0038
+"turn length, s",0.5,3000.0000,False,407,44.2260,0.0061
+"turn length, s",1.0,10.0000,False,442,92.5339,-0.0098
+"turn length, s",1.0,20.0000,False,442,89.3665,-0.0091
+"turn length, s",1.0,30.0000,False,442,86.8778,-0.0013
+"turn length, s",1.0,50.0000,False,442,84.1629,0.0032
+"turn length, s",1.0,100.0000,False,442,80.7692,0.0045
+"turn length, s",1.0,150.0000,False,442,77.3756,0.0082
+"turn length, s",1.0,200.0000,False,442,72.1719,0.0028
+"turn length, s",1.0,300.0000,True,442,66.7421,0.0014
+"turn length, s",1.0,500.0000,False,442,56.3348,0.0024
+"turn length, s",1.0,1000.0000,False,442,48.6425,0.0009
+"turn length, s",1.0,2000.0000,False,442,38.6878,0.0012
+"turn length, s",1.0,3000.0000,False,442,36.4253,0.0012
+"turn length, s",2.0,10.0000,False,474,79.9578,0.0018
+"turn length, s",2.0,20.0000,False,474,76.1603,0.0055
+"turn length, s",2.0,30.0000,False,474,73.8397,0.0051
+"turn length, s",2.0,50.0000,False,474,69.8312,0.0042
+"turn length, s",2.0,100.0000,False,474,61.6034,0.0041
+"turn length, s",2.0,150.0000,False,474,56.1181,0.0064
+"turn length, s",2.0,200.0000,False,474,52.9536,0.0036
+"turn length, s",2.0,300.0000,True,474,47.4684,0.0053
+"turn length, s",2.0,500.0000,False,474,40.5063,-0.0042
+"turn length, s",2.0,1000.0000,False,474,31.8565,-0.0060
+"turn length, s",2.0,2000.0000,False,474,25.1055,-0.0143
+"turn length, s",2.0,3000.0000,False,474,23.4177,-0.0153
+"turn length, s",3.0,10.0000,False,426,69.9531,-0.0101
+"turn length, s",3.0,20.0000,False,426,62.9108,-0.0198
+"turn length, s",3.0,30.0000,False,426,59.1549,-0.0155
+"turn length, s",3.0,50.0000,False,426,54.2254,-0.0108
+"turn length, s",3.0,100.0000,False,426,48.8263,-0.0082
+"turn length, s",3.0,150.0000,False,426,48.1221,-0.0049
+"turn length, s",3.0,200.0000,False,426,45.7746,-0.0005
+"turn length, s",3.0,300.0000,True,426,39.2019,-0.0030
+"turn length, s",3.0,500.0000,False,426,34.5070,-0.0007
+"turn length, s",3.0,1000.0000,False,426,24.4131,0.0010
+"turn length, s",3.0,2000.0000,False,426,19.9531,0.0176
+"turn length, s",3.0,3000.0000,False,426,18.5446,0.0177
+shape,bend then snap,10.0000,False,576,88.7153,-0.0076
+shape,bend then snap,20.0000,False,576,85.7639,-0.0105
+shape,bend then snap,30.0000,False,576,83.3333,-0.0067
+shape,bend then snap,50.0000,False,576,79.3403,-0.0074
+shape,bend then snap,100.0000,False,576,72.2222,-0.0041
+shape,bend then snap,150.0000,False,576,68.4028,-0.0018
+shape,bend then snap,200.0000,False,576,65.1042,-0.0013
+shape,bend then snap,300.0000,True,576,58.5069,-0.0027
+shape,bend then snap,500.0000,False,576,49.1319,-0.0014
+shape,bend then snap,1000.0000,False,576,36.9792,0.0000
+shape,bend then snap,2000.0000,False,576,27.0833,0.0058
+shape,bend then snap,3000.0000,False,576,24.8264,0.0063
+shape,even,10.0000,False,964,93.6722,-0.0063
+shape,even,20.0000,False,964,91.1826,-0.0053
+shape,even,30.0000,False,964,89.5228,-0.0037
+shape,even,50.0000,False,964,86.9295,-0.0020
+shape,even,100.0000,False,964,82.5726,0.0006
+shape,even,150.0000,False,964,78.8382,0.0028
+shape,even,200.0000,False,964,75.3112,0.0025
+shape,even,300.0000,True,964,71.9917,0.0040
+shape,even,500.0000,False,964,64.0041,0.0015
+shape,even,1000.0000,False,964,54.3568,0.0011
+shape,even,2000.0000,False,964,47.5104,0.0026
+shape,even,3000.0000,False,964,43.5685,0.0024
+shape,humped,10.0000,False,1045,85.2632,-0.0049
+shape,humped,20.0000,False,1045,81.4354,-0.0105
+shape,humped,30.0000,False,1045,79.6172,-0.0093
+shape,humped,50.0000,False,1045,76.1722,-0.0050
+shape,humped,100.0000,False,1045,72.3445,-0.0103
+shape,humped,150.0000,False,1045,68.2297,-0.0094
+shape,humped,200.0000,False,1045,64.7847,-0.0066
+shape,humped,300.0000,True,1045,59.2344,-0.0042
+shape,humped,500.0000,False,1045,56.3636,-0.0059
+shape,humped,1000.0000,False,1045,48.4211,-0.0065
+shape,humped,2000.0000,False,1045,39.8086,-0.0050
+shape,humped,3000.0000,False,1045,34.2584,-0.0042
+change of slope,1. 10 deg/s or less,10.0000,False,192,50.0000,0.0021
+change of slope,1. 10 deg/s or less,20.0000,False,192,39.0625,0.0053
+change of slope,1. 10 deg/s or less,30.0000,False,192,35.4167,0.0088
+change of slope,1. 10 deg/s or less,50.0000,False,192,29.1667,0.0268
+change of slope,1. 10 deg/s or less,100.0000,False,192,21.3542,0.0244
+change of slope,1. 10 deg/s or less,150.0000,False,192,18.2292,0.0314
+change of slope,1. 10 deg/s or less,200.0000,False,192,17.1875,0.0364
+change of slope,1. 10 deg/s or less,300.0000,True,192,10.4167,0.0450
+change of slope,1. 10 deg/s or less,500.0000,False,192,5.2083,0.0000
+change of slope,1. 10 deg/s or less,1000.0000,False,192,4.1667,0.0375
+change of slope,1. 10 deg/s or less,2000.0000,False,192,2.0833,0.0500
+change of slope,1. 10 deg/s or less,3000.0000,False,192,1.0417,-0.1000
+change of slope,2. 10 to 30,10.0000,False,370,77.2973,0.0049
+change of slope,2. 10 to 30,20.0000,False,370,69.7297,0.0019
+change of slope,2. 10 to 30,30.0000,False,370,64.0541,0.0080
+change of slope,2. 10 to 30,50.0000,False,370,57.0270,0.0137
+change of slope,2. 10 to 30,100.0000,False,370,50.8108,0.0101
+change of slope,2. 10 to 30,150.0000,False,370,43.7838,0.0148
+change of slope,2. 10 to 30,200.0000,False,370,37.0270,-0.0015
+change of slope,2. 10 to 30,300.0000,True,370,30.2703,-0.0063
+change of slope,2. 10 to 30,500.0000,False,370,24.3243,-0.0111
+change of slope,2. 10 to 30,1000.0000,False,370,13.7838,-0.0059
+change of slope,2. 10 to 30,2000.0000,False,370,9.1892,0.0147
+change of slope,2. 10 to 30,3000.0000,False,370,8.3784,0.0097
+change of slope,3. 30 to 90,10.0000,False,711,87.6231,-0.0096
+change of slope,3. 30 to 90,20.0000,False,711,83.5443,-0.0101
+change of slope,3. 30 to 90,30.0000,False,711,81.1533,-0.0075
+change of slope,3. 30 to 90,50.0000,False,711,76.5120,-0.0048
+change of slope,3. 30 to 90,100.0000,False,711,66.2447,-0.0040
+change of slope,3. 30 to 90,150.0000,False,711,59.9156,-0.0019
+change of slope,3. 30 to 90,200.0000,False,711,53.5865,0.0003
+change of slope,3. 30 to 90,300.0000,True,711,45.9916,0.0049
+change of slope,3. 30 to 90,500.0000,False,711,35.8650,0.0039
+change of slope,3. 30 to 90,1000.0000,False,711,25.3165,0.0094
+change of slope,3. 30 to 90,2000.0000,False,711,17.8622,0.0102
+change of slope,3. 30 to 90,3000.0000,False,711,15.3305,0.0220
+change of slope,4. 90 to 300,10.0000,False,764,98.4293,-0.0106
+change of slope,4. 90 to 300,20.0000,False,764,98.0366,-0.0097
+change of slope,4. 90 to 300,30.0000,False,764,97.5131,-0.0059
+change of slope,4. 90 to 300,50.0000,False,764,95.8115,-0.0031
+change of slope,4. 90 to 300,100.0000,False,764,94.2408,-0.0003
+change of slope,4. 90 to 300,150.0000,False,764,91.2304,-0.0006
+change of slope,4. 90 to 300,200.0000,False,764,88.8743,0.0001
+change of slope,4. 90 to 300,300.0000,True,764,84.5550,0.0003
+change of slope,4. 90 to 300,500.0000,False,764,78.1414,-0.0005
+change of slope,4. 90 to 300,1000.0000,False,764,63.7435,-0.0037
+change of slope,4. 90 to 300,2000.0000,False,764,49.2147,-0.0008
+change of slope,4. 90 to 300,3000.0000,False,764,41.2304,-0.0010
+change of slope,5. over 300,10.0000,False,548,100.0000,-0.0029
+change of slope,5. over 300,20.0000,False,548,100.0000,-0.0117
+change of slope,5. over 300,30.0000,False,548,100.0000,-0.0144
+change of slope,5. over 300,50.0000,False,548,100.0000,-0.0157
+change of slope,5. over 300,100.0000,False,548,100.0000,-0.0179
+change of slope,5. over 300,150.0000,False,548,99.8175,-0.0139
+change of slope,5. over 300,200.0000,False,548,100.0000,-0.0080
+change of slope,5. over 300,300.0000,True,548,99.4526,-0.0050
+change of slope,5. over 300,500.0000,False,548,97.9927,-0.0050
+change of slope,5. over 300,1000.0000,False,548,94.3431,-0.0050
+change of slope,5. over 300,2000.0000,False,548,89.2336,-0.0035
+change of slope,5. over 300,3000.0000,False,548,84.6715,-0.0039

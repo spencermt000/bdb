@@ -1,0 +1,29 @@
+stretches,scale,inside,different labels,"left inside, %","shuffled, %","left for players not used, %","too few examples, %"
+B's pieces,deg/s,path type,164,48.5214,99.2855,50.1858,0.3193
+B's pieces,deg/s,path type + direction,808,47.1173,97.0408,50.8200,3.0274
+B's pieces,deg/s,path type + speed type,3857,29.1512,86.6923,43.2742,20.1888
+B's pieces,deg/s,B type,357,30.0068,98.6247,34.1986,0.9312
+B's pieces,deg/s,speed type,153,65.2239,99.3930,66.3462,0.1754
+B's pieces,deg/s,path type + direction + speed type,10088,20.1397,66.3834,47.0066,52.5717
+B's pieces,deg/s,path type + direction + speed type + B type,18010,4.5373,41.9670,48.6574,73.8130
+B's pieces,ratio,path type,164,43.7206,99.2824,44.6801,0.3193
+B's pieces,ratio,path type + direction,808,42.9689,96.9967,44.8878,3.0274
+B's pieces,ratio,path type + speed type,3857,26.3641,86.6250,35.4074,20.1888
+B's pieces,ratio,B type,357,30.8531,98.6099,33.2974,0.9312
+B's pieces,ratio,speed type,153,60.3763,99.3905,61.3752,0.1754
+B's pieces,ratio,path type + direction + speed type,10088,19.9419,66.4810,39.7373,52.5717
+B's pieces,ratio,path type + direction + speed type + B type,18010,8.8371,41.8851,42.0486,73.8130
+path's segments,deg/s,path type,181,65.4539,99.0987,69.5280,1.2096
+path's segments,deg/s,path type + direction,671,64.0366,96.9147,69.1021,3.8440
+path's segments,deg/s,path type + speed type,2151,30.9619,89.7038,43.2835,13.2815
+path's segments,deg/s,B type,233,30.4207,98.8071,34.0897,1.0668
+path's segments,deg/s,speed type,133,49.2286,99.2985,50.0949,0.2134
+path's segments,deg/s,path type + direction + speed type,5724,24.5526,74.1208,51.6071,38.7540
+path's segments,deg/s,path type + direction + speed type + B type,11341,8.6152,50.7074,56.8483,67.1032
+path's segments,ratio,path type,181,69.4901,99.0934,72.2366,1.2096
+path's segments,ratio,path type + direction,671,68.0771,96.8710,71.5992,3.8440
+path's segments,ratio,path type + speed type,2151,32.1495,89.8448,41.9336,13.2815
+path's segments,ratio,B type,233,42.0403,98.7720,44.5743,1.0668
+path's segments,ratio,speed type,133,45.7796,99.2922,46.4995,0.2134
+path's segments,ratio,path type + direction + speed type,5724,26.4720,74.0713,50.6719,38.7540
+path's segments,ratio,path type + direction + speed type + B type,11341,13.4913,50.5249,58.0040,67.1032

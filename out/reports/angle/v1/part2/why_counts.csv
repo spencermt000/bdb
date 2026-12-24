@@ -1,0 +1,14 @@
+limits,made from,pieces,has to fit,types
+15° and 20 deg/s,all pieces,34046,angle only,2528
+15° and 20 deg/s,all pieces,34046,rate only,3410
+20° and 30 deg/s,all pieces,34046,angle only,1231
+20° and 30 deg/s,all pieces,34046,rate only,1389
+30° and 45 deg/s,all pieces,34046,angle only,359
+30° and 45 deg/s,all pieces,34046,rate only,467
+15° and 20 deg/s,finished pieces only,16850,angle and rate,3483
+20° and 30 deg/s,finished pieces only,16850,angle and rate,2079
+30° and 45 deg/s,finished pieces only,16850,angle and rate,1003
+30° and 45 deg/s,random pieces,2000,angle and rate,339
+30° and 45 deg/s,random pieces,4000,angle and rate,521
+30° and 45 deg/s,random pieces,8000,angle and rate,842
+30° and 45 deg/s,random pieces,16000,angle and rate,1323

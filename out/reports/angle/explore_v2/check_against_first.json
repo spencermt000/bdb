@@ -1,0 +1,12 @@
+{
+ "frames": 969417,
+ "speed, largest change": 0.0,
+ "unsigned rate, largest change": 6.838433819211787e-08,
+ "offense: angle, largest change": 0.0,
+ "offense: signed rate, largest change": 0.0,
+ "defense: new angle against 180 - old": 2.5718009055708535e-08,
+ "defense: new direction against 360 - old": 2.5718009055708535e-08,
+ "defense: new signed angle against 180 - old": 2.5718009055708535e-08,
+ "defense: new rate against minus the old": 2.559812628533109e-07,
+ "defense: frames with exactly half a turn, no sign to compare": 39
+}
