@@ -1,0 +1,21 @@
+{
+ "frames": 1331302,
+ "usable": 707315,
+ "cut off, %": 46.87043210330939,
+ "cut off in path, %": 33.31317762611338,
+ "cut off in speed, %": 37.02691049814392,
+ "cut off in angle, %": 28.348789380621376,
+ "held, usable": 50187,
+ "not placed": 0,
+ "fitting frames": 24000,
+ "per cell": 2000,
+ "plays with no usable frame, %": 17.411504424778762,
+ "usable frames per play: middle": 30.0,
+ "clusters": {
+  "A6": 6,
+  "A9": 3,
+  "B6": 9,
+  "B9": 14
+ },
+ "LB frames": 9238
+}

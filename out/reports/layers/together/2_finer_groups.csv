@@ -1,0 +1,15 @@
+data,kind of turn,"share, %",range
+games,"before, lowest at the start",16.473,15.8 to 17.1
+games,"before, lowest later",42.939,42.1 to 43.8
+games,can't tell,6.350,5.9 to 6.8
+games,"during, starts later",10.252,9.7 to 10.8
+games,"during, starts with the turn",10.721,10.2 to 11.3
+games,"never, but a slowdown ended up to 1 s before",6.120,5.8 to 6.5
+games,"never, nothing in the second before",7.144,6.7 to 7.6
+combine,"before, lowest at the start",24.524,23.1 to 25.8
+combine,"before, lowest later",33.108,32.0 to 34.4
+combine,can't tell,6.007,5.4 to 6.6
+combine,"during, starts later",6.033,5.4 to 6.7
+combine,"during, starts with the turn",11.597,10.8 to 12.4
+combine,"never, but a slowdown ended up to 1 s before",8.362,7.6 to 9.1
+combine,"never, nothing in the second before",10.369,9.6 to 11.2

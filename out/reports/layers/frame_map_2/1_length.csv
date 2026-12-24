@@ -1,0 +1,151 @@
+layer,by,group,pieces,way,"length: typical miss, factor","length: estimate / right, middle",position at the end: typical miss,"position at the end: estimate - right, average","position off by over 0.2, %","right length inside 10 to 90%, %"
+path,all,all,41731,fill in,1.286,1.194,0.118,-0.084,27.336,65.600
+path,all,all,41731,cut-off length as real,1.647,0.607,0.393,0.410,72.950,
+path,all,all,41731,one typical length,1.280,0.914,0.130,0.070,32.158,
+path,frames so far,1-2,1165,fill in,2.118,2.118,0.044,-0.066,2.313,29.292
+path,frames so far,1-2,1165,cut-off length as real,12.000,0.083,0.917,0.892,98.739,
+path,frames so far,1-2,1165,one typical length,1.500,1.471,0.027,-0.047,2.313,
+path,frames so far,3-5,1932,fill in,2.059,2.059,0.111,-0.125,15.688,29.516
+path,frames so far,3-5,1932,cut-off length as real,4.600,0.217,0.783,0.765,99.881,
+path,frames so far,3-5,1932,one typical length,1.471,1.412,0.068,-0.077,7.591,
+path,frames so far,6-10,8563,fill in,1.591,1.565,0.135,-0.151,33.067,50.014
+path,frames so far,6-10,8563,cut-off length as real,2.778,0.360,0.640,0.610,98.198,
+path,frames so far,6-10,8563,one typical length,1.333,1.136,0.094,-0.065,20.665,
+path,frames so far,11-15,8619,fill in,1.435,1.400,0.170,-0.163,43.129,58.604
+path,frames so far,11-15,8619,cut-off length as real,1.818,0.550,0.450,0.428,85.831,
+path,frames so far,11-15,8619,one typical length,1.292,1.042,0.136,-0.048,30.431,
+path,frames so far,16-20,7247,fill in,1.286,1.207,0.144,-0.116,36.192,72.791
+path,frames so far,16-20,7247,cut-off length as real,1.529,0.654,0.346,0.341,74.985,
+path,frames so far,16-20,7247,one typical length,1.240,0.893,0.140,0.062,31.099,
+path,frames so far,21-30,9451,fill in,1.194,1.088,0.127,-0.042,24.432,78.383
+path,frames so far,21-30,9451,cut-off length as real,1.333,0.750,0.250,0.272,60.109,
+path,frames so far,21-30,9451,one typical length,1.269,0.788,0.200,0.224,49.822,
+path,frames so far,31+,4754,fill in,1.103,1.008,0.082,0.021,16.227,86.000
+path,frames so far,31+,4754,cut-off length as real,1.189,0.841,0.159,0.200,39.763,
+path,frames so far,31+,4754,one typical length,1.189,0.841,0.159,0.200,39.763,
+path,share of the piece seen,0 to 20%,2737,fill in,1.714,1.636,0.044,-0.029,0.827,51.754
+path,share of the piece seen,0 to 20%,2737,cut-off length as real,7.714,0.130,0.870,0.877,100.000,
+path,share of the piece seen,0 to 20%,2737,one typical length,1.400,1.136,0.035,0.012,3.839,
+path,share of the piece seen,20 to 40%,8524,fill in,1.481,1.250,0.099,-0.025,15.339,57.260
+path,share of the piece seen,20 to 40%,8524,cut-off length as real,3.286,0.304,0.696,0.699,100.000,
+path,share of the piece seen,20 to 40%,8524,one typical length,1.400,0.889,0.095,0.086,19.997,
+path,share of the piece seen,40 to 60%,9933,fill in,1.361,1.129,0.150,-0.032,34.289,64.143
+path,share of the piece seen,40 to 60%,9933,cut-off length as real,2.000,0.500,0.500,0.502,100.000,
+path,share of the piece seen,40 to 60%,9933,one typical length,1.440,0.828,0.180,0.137,45.922,
+path,share of the piece seen,60 to 80%,9583,fill in,1.207,1.156,0.129,-0.107,31.779,73.350
+path,share of the piece seen,60 to 80%,9583,cut-off length as real,1.429,0.700,0.300,0.301,100.000,
+path,share of the piece seen,60 to 80%,9583,one typical length,1.316,0.806,0.219,0.092,58.155,
+path,share of the piece seen,80 to 100%,10954,fill in,1.176,1.174,0.135,-0.164,33.529,69.612
+path,share of the piece seen,80 to 100%,10954,cut-off length as real,1.111,0.900,0.100,0.097,0.000,
+path,share of the piece seen,80 to 100%,10954,one typical length,1.121,0.949,0.106,0.003,14.032,
+path,side,games,32680,fill in,1.241,1.182,0.096,-0.083,19.079,70.918
+path,side,games,32680,cut-off length as real,1.750,0.571,0.429,0.437,74.578,
+path,side,games,32680,one typical length,1.250,0.921,0.111,0.051,25.511,
+path,side,combine,9051,fill in,1.333,1.200,0.145,-0.085,35.593,60.281
+path,side,combine,9051,cut-off length as real,1.564,0.639,0.361,0.383,71.322,
+path,side,combine,9051,one typical length,1.296,0.903,0.152,0.090,38.805,
+path,start found,same start,41560,fill in,1.286,1.194,0.118,-0.084,27.244,65.673
+path,start found,same start,41560,cut-off length as real,1.647,0.607,0.393,0.410,72.947,
+path,start found,same start,41560,one typical length,1.280,0.914,0.130,0.071,32.018,
+path,start found,other start,171,fill in,1.543,1.129,0.223,-0.207,57.114,41.892
+path,start found,other start,171,cut-off length as real,1.588,0.630,0.370,0.350,73.804,
+path,start found,other start,171,one typical length,1.774,0.846,0.385,-0.112,77.208,
+speed,all,all,39575,fill in,1.175,0.947,0.123,0.049,29.018,75.200
+speed,all,all,39575,cut-off length as real,1.333,0.750,0.250,0.276,58.629,
+speed,all,all,39575,one typical length,1.286,0.806,0.203,0.181,50.031,
+speed,frames so far,3-5,1247,fill in,1.400,1.000,0.143,0.008,38.680,67.434
+speed,frames so far,3-5,1247,cut-off length as real,2.400,0.417,0.583,0.567,93.458,
+speed,frames so far,3-5,1247,one typical length,1.556,1.273,0.143,-0.103,30.039,
+speed,frames so far,6-10,12329,fill in,1.364,0.857,0.188,0.067,46.583,77.242
+speed,frames so far,6-10,12329,cut-off length as real,1.833,0.545,0.455,0.435,81.137,
+speed,frames so far,6-10,12329,one typical length,1.400,1.000,0.171,-0.013,40.110,
+speed,frames so far,11-15,9971,fill in,1.267,0.923,0.164,0.046,39.185,77.580
+speed,frames so far,11-15,9971,cut-off length as real,1.538,0.650,0.350,0.328,69.609,
+speed,frames so far,11-15,9971,one typical length,1.357,0.737,0.236,0.224,60.447,
+speed,frames so far,16-20,6629,fill in,1.190,0.957,0.133,0.046,29.927,75.765
+speed,frames so far,16-20,6629,cut-off length as real,1.389,0.720,0.280,0.283,65.852,
+speed,frames so far,16-20,6629,one typical length,1.389,0.720,0.280,0.283,65.852,
+speed,frames so far,21-30,6421,fill in,1.154,0.966,0.115,0.052,26.704,72.562
+speed,frames so far,21-30,6421,cut-off length as real,1.276,0.784,0.216,0.231,52.936,
+speed,frames so far,21-30,6421,one typical length,1.276,0.784,0.216,0.231,52.936,
+speed,frames so far,31+,2978,fill in,1.103,0.957,0.085,0.046,13.354,74.821
+speed,frames so far,31+,2978,cut-off length as real,1.189,0.841,0.159,0.172,37.967,
+speed,frames so far,31+,2978,one typical length,1.189,0.841,0.159,0.172,37.967,
+speed,share of the piece seen,0 to 20%,633,fill in,3.545,0.282,0.429,0.406,88.395,4.134
+speed,share of the piece seen,0 to 20%,633,cut-off length as real,6.125,0.163,0.837,0.841,100.000,
+speed,share of the piece seen,0 to 20%,633,one typical length,3.000,0.333,0.311,0.317,75.406,
+speed,share of the piece seen,20 to 40%,5364,fill in,2.037,0.491,0.330,0.328,81.914,38.682
+speed,share of the piece seen,20 to 40%,5364,cut-off length as real,3.000,0.333,0.667,0.680,100.000,
+speed,share of the piece seen,20 to 40%,5364,one typical length,2.071,0.483,0.330,0.349,67.186,
+speed,share of the piece seen,40 to 60%,9727,fill in,1.417,0.710,0.207,0.205,52.011,58.902
+speed,share of the piece seen,40 to 60%,9727,cut-off length as real,1.938,0.516,0.484,0.490,100.000,
+speed,share of the piece seen,40 to 60%,9727,one typical length,1.750,0.574,0.415,0.328,76.828,
+speed,share of the piece seen,60 to 80%,12115,fill in,1.163,0.886,0.112,0.078,19.162,78.733
+speed,share of the piece seen,60 to 80%,12115,cut-off length as real,1.424,0.702,0.298,0.300,100.000,
+speed,share of the piece seen,60 to 80%,12115,one typical length,1.385,0.732,0.269,0.233,84.516,
+speed,share of the piece seen,80 to 100%,11736,fill in,1.104,1.083,0.087,-0.090,18.005,86.141
+speed,share of the piece seen,80 to 100%,11736,cut-off length as real,1.100,0.909,0.091,0.092,0.000,
+speed,share of the piece seen,80 to 100%,11736,one typical length,1.114,0.927,0.103,0.048,7.282,
+speed,side,games,31573,fill in,1.200,0.952,0.133,0.044,31.573,75.672
+speed,side,games,31573,cut-off length as real,1.375,0.727,0.273,0.300,62.147,
+speed,side,games,31573,one typical length,1.286,0.800,0.200,0.176,49.768,
+speed,side,combine,8002,fill in,1.158,0.944,0.113,0.055,26.463,74.727
+speed,side,combine,8002,cut-off length as real,1.300,0.769,0.231,0.251,55.111,
+speed,side,combine,8002,one typical length,1.273,0.810,0.205,0.187,50.293,
+speed,start found,same start,32518,fill in,1.167,0.983,0.118,0.030,28.116,77.716
+speed,start found,same start,32518,cut-off length as real,1.292,0.774,0.226,0.263,53.896,
+speed,start found,same start,32518,one typical length,1.258,0.842,0.175,0.155,44.754,
+speed,start found,other start,7057,fill in,1.208,0.857,0.139,0.114,31.922,67.096
+speed,start found,other start,7057,cut-off length as real,1.444,0.692,0.308,0.316,73.874,
+speed,start found,other start,7057,one typical length,1.375,0.727,0.265,0.267,67.024,
+angle,all,all,44453,fill in,1.200,0.900,0.141,0.091,33.685,75.329
+angle,all,all,44453,cut-off length as real,1.375,0.727,0.273,0.290,61.536,
+angle,all,all,44453,one typical length,1.343,0.750,0.244,0.235,57.557,
+angle,frames so far,1-2,1019,fill in,1.500,1.000,0.333,0.180,55.419,44.305
+angle,frames so far,1-2,1019,cut-off length as real,1.500,0.667,0.333,0.359,56.849,
+angle,frames so far,1-2,1019,one typical length,3.000,3.000,0.444,-0.418,64.652,
+angle,frames so far,3-5,5420,fill in,1.500,0.714,0.250,0.222,59.074,50.764
+angle,frames so far,3-5,5420,cut-off length as real,1.750,0.571,0.429,0.420,76.238,
+angle,frames so far,3-5,5420,one typical length,1.500,1.286,0.178,-0.120,47.595,
+angle,frames so far,6-10,16934,fill in,1.333,0.833,0.189,0.102,45.720,67.786
+angle,frames so far,6-10,16934,cut-off length as real,1.700,0.588,0.412,0.391,78.086,
+angle,frames so far,6-10,16934,one typical length,1.500,0.692,0.286,0.257,64.812,
+angle,frames so far,11-15,11359,fill in,1.231,0.889,0.159,0.091,38.700,76.985
+angle,frames so far,11-15,11359,cut-off length as real,1.429,0.700,0.300,0.298,66.397,
+angle,frames so far,11-15,11359,one typical length,1.429,0.700,0.300,0.298,66.397,
+angle,frames so far,16-20,5594,fill in,1.176,0.909,0.135,0.094,29.675,77.728
+angle,frames so far,16-20,5594,cut-off length as real,1.312,0.762,0.238,0.258,55.432,
+angle,frames so far,16-20,5594,one typical length,1.312,0.762,0.238,0.258,55.432,
+angle,frames so far,21-30,3352,fill in,1.154,0.897,0.124,0.101,26.957,80.864
+angle,frames so far,21-30,3352,cut-off length as real,1.276,0.784,0.216,0.235,53.331,
+angle,frames so far,21-30,3352,one typical length,1.276,0.784,0.216,0.235,53.331,
+angle,frames so far,31+,775,fill in,1.111,0.983,0.082,0.007,11.197,82.622
+angle,frames so far,31+,775,cut-off length as real,1.208,0.828,0.172,0.193,41.814,
+angle,frames so far,31+,775,one typical length,1.208,0.828,0.172,0.193,41.814,
+angle,share of the piece seen,0 to 20%,918,fill in,4.000,0.250,0.466,0.483,87.282,7.827
+angle,share of the piece seen,0 to 20%,918,cut-off length as real,6.167,0.162,0.838,0.846,100.000,
+angle,share of the piece seen,0 to 20%,918,one typical length,3.444,0.290,0.427,0.441,69.006,
+angle,share of the piece seen,20 to 40%,4948,fill in,2.273,0.440,0.441,0.401,85.298,19.244
+angle,share of the piece seen,20 to 40%,4948,cut-off length as real,3.000,0.333,0.667,0.679,100.000,
+angle,share of the piece seen,20 to 40%,4948,one typical length,2.667,0.375,0.603,0.511,90.498,
+angle,share of the piece seen,40 to 60%,10956,fill in,1.516,0.667,0.267,0.264,73.135,52.717
+angle,share of the piece seen,40 to 60%,10956,cut-off length as real,1.947,0.514,0.486,0.491,100.000,
+angle,share of the piece seen,40 to 60%,10956,one typical length,1.846,0.542,0.450,0.420,90.320,
+angle,share of the piece seen,60 to 80%,13715,fill in,1.182,0.857,0.126,0.111,20.107,81.650
+angle,share of the piece seen,60 to 80%,13715,cut-off length as real,1.432,0.698,0.302,0.303,100.000,
+angle,share of the piece seen,60 to 80%,13715,one typical length,1.417,0.714,0.286,0.262,90.760,
+angle,share of the piece seen,80 to 100%,13916,fill in,1.111,1.095,0.091,-0.083,13.288,93.683
+angle,share of the piece seen,80 to 100%,13916,cut-off length as real,1.100,0.909,0.091,0.089,0.000,
+angle,share of the piece seen,80 to 100%,13916,one typical length,1.111,0.917,0.097,0.057,5.083,
+angle,side,games,35071,fill in,1.200,0.897,0.142,0.093,33.905,74.870
+angle,side,games,35071,cut-off length as real,1.375,0.727,0.273,0.287,61.173,
+angle,side,games,35071,one typical length,1.333,0.773,0.233,0.204,55.943,
+angle,side,combine,9382,fill in,1.200,0.903,0.141,0.090,33.466,75.788
+angle,side,combine,9382,cut-off length as real,1.385,0.722,0.278,0.294,61.898,
+angle,side,combine,9382,one typical length,1.357,0.739,0.261,0.266,59.172,
+angle,start found,same start,32407,fill in,1.176,0.955,0.129,0.058,30.126,79.662
+angle,start found,same start,32407,cut-off length as real,1.308,0.765,0.235,0.269,54.635,
+angle,start found,same start,32407,one typical length,1.286,0.812,0.200,0.197,49.783,
+angle,start found,other start,12046,fill in,1.250,0.810,0.172,0.158,40.859,66.596
+angle,start found,other start,12046,cut-off length as real,1.500,0.667,0.333,0.333,75.443,
+angle,start found,other start,12046,one typical length,1.467,0.684,0.312,0.312,73.228,

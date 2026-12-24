@@ -1,0 +1,42 @@
+{
+ "frames": 1331302,
+ "in the build pool": 1331302,
+ "used before": 707315,
+ "clusters": {
+  "count": 12,
+  "fill": 8,
+  "old": 14
+ },
+ "slid by, frames: middle": {
+  "all": 20.0,
+  "before": 13.0,
+  "recovered": 9.0,
+  "old, inside the used part": 8.0
+ },
+ "cut-off pieces too short, %": {
+  "path": 48.50510181348305,
+  "speed": 78.79516998618723,
+  "angle": 0.7886646170298088
+ },
+ "frames in a too short piece, %": {
+  "path": 6.507770785702152,
+  "speed": 19.97025850836821,
+  "angle": 0.019054399955864457,
+  "any": 21.339542228956244
+ },
+ "explained by k-means, real and slid": {
+  "count": [
+   0.5651,
+   0.5069666666666667
+  ],
+  "fill": [
+   0.4459,
+   0.39973333333333333
+  ]
+ },
+ "same clusters": {
+  "count, fill": 0.37006215993632524,
+  "count, old": 0.40776651581143286,
+  "fill, old": 0.5093742394154428
+ }
+}

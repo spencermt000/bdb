@@ -1,0 +1,25 @@
+run,guessed from,"right, %","most common cluster, %","same as clusters of these layers alone (AMI, 1 = the same)"
+A6,path,49.6958,21.0042,0.1666
+A6,speed,46.5042,21.0042,0.1079
+A6,angle,83.0292,21.0042,0.3788
+A6,path and speed,57.3625,21.0042,0.1812
+A6,path and angle,90.0792,21.0042,0.3547
+A6,speed and angle,90.9333,21.0042,0.3086
+A9,path,80.0458,43.4792,0.1365
+A9,speed,74.8250,43.4792,0.0850
+A9,angle,71.5625,43.4792,0.1142
+A9,path and speed,87.9000,43.4792,0.1185
+A9,path and angle,86.4417,43.4792,0.1517
+A9,speed and angle,85.8833,43.4792,0.0976
+B6,path,52.6083,22.4083,0.2788
+B6,speed,67.9125,22.4083,0.3998
+B6,angle,58.2417,22.4083,0.3494
+B6,path and speed,80.3250,22.4083,0.5129
+B6,path and angle,73.9958,22.4083,0.4764
+B6,speed and angle,86.3417,22.4083,0.6378
+B9,path,53.6917,14.7333,0.3240
+B9,speed,64.1833,14.7333,0.4211
+B9,angle,52.4833,14.7333,0.3734
+B9,path and speed,77.9708,14.7333,0.5498
+B9,path and angle,72.3875,14.7333,0.4874
+B9,speed and angle,84.5667,14.7333,0.6648

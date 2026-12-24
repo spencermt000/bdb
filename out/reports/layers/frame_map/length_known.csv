@@ -1,0 +1,13 @@
+layer,known from,"share of its length known, %","typical miss, factor"
+path,own type,48.2239,1.2327
+path,own type and position,50.0463,1.2219
+path,all six values,78.8962,1.1340
+path,all six and the other two lengths,82.3466,1.1149
+speed,own type,69.4543,1.2270
+speed,own type and position,71.6730,1.2141
+speed,all six values,80.2593,1.1664
+speed,all six and the other two lengths,82.8385,1.1456
+angle,own type,57.7648,1.2761
+angle,own type and position,64.3966,1.2445
+angle,all six values,83.7850,1.1866
+angle,all six and the other two lengths,86.4548,1.1662

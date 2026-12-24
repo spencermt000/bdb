@@ -1,0 +1,3 @@
+run,"used before, over the line, %","recovered, over the line, %","far: speed, yd/s",far: place in the play,"far: combine, %","far: path so far, s","far: speed so far, s","far: angle so far, s","far: slow piece, %","near: speed, yd/s",near: place in the play,"near: combine, %","near: path so far, s","near: speed so far, s","near: angle so far, s","near: slow piece, %",clusters of the far ones
+count,5.0000,3.7958,1.4763,0.7333,30.0768,0.7000,0.7000,0.4000,24.3688,5.1061,0.7625,50.7861,1.4000,1.4000,0.9000,5.6780,"10 (22%), 9 (17%), 7 (16%), 8 (10%)"
+fill,5.0000,5.2250,1.5321,0.7224,27.2727,1.0000,1.0000,0.5000,22.0893,5.1782,0.7641,51.2530,1.4000,1.4000,0.9000,5.3988,"4 (35%), 2 (21%), 7 (14%), 3 (9%)"

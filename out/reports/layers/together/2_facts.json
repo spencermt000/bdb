@@ -1,0 +1,13 @@
+{
+ "main turns": 24296,
+ "WR turns by the throw": 543,
+ "WR turns still going or later than the throw": 2080,
+ "of them, still going at the throw": 907,
+ "more than one usable slowdown, %": 2.3131379650971353,
+ "another group with the last one, %": 1.51465261771485,
+ "places in the play: middle": 38.0,
+ "slowed turns that never speed up again by 0.4, %": {
+  "games": 15.437853107344631,
+  "combine": 3.0151757188498403
+ }
+}

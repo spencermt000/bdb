@@ -1,0 +1,5 @@
+data,group,turns,"over 0.2 s before the turn, %","at its start, %","inside it, %","at its end, %","after it, %"
+combine,slowed before,3831,0.000,42.706,43.365,9.979,3.951
+combine,slowed during,1177,0.000,0.642,40.887,20.873,37.598
+games,slowed before,10529,0.000,27.674,39.729,15.153,17.444
+games,slowed during,3631,0.000,0.277,15.568,15.052,69.104

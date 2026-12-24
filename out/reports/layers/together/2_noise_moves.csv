@@ -1,0 +1,9 @@
+data,group,slowed before,slowed during,never slowed,can't tell
+combine,slowed before,94.371,4.195,1.083,0.352
+combine,slowed during,13.097,84.159,1.504,1.239
+combine,never slowed,4.029,4.351,88.316,3.304
+combine,can't tell,4.121,11.813,9.066,75.000
+games,slowed before,95.012,3.492,1.240,0.256
+games,slowed during,9.480,87.526,0.822,2.172
+games,never slowed,8.161,3.325,83.938,4.577
+games,can't tell,3.170,10.279,9.798,76.753

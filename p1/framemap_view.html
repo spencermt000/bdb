@@ -1,0 +1,24 @@
+<style>
+#right{display:grid;grid-template-rows:.86fr 1fr;gap:8px;min-height:0}body{min-height:800px}#map svg{cursor:default}
+#side{position:absolute;right:0;top:0;bottom:0;width:236px;border-left:1px solid var(--grid);padding:8px 10px;display:flex;flex-direction:column;gap:5px;background:var(--card);overflow:auto}#runs{display:flex;gap:4px}#runs button{flex:1;padding:4px 0}#side p{margin:0;color:var(--ink2);font-size:11.5px;line-height:1.3}#cl{font-size:20px;font-weight:600;display:flex;align-items:center;gap:8px}#cl i{width:15px;height:15px;border-radius:50%;flex:none}#side p b{color:var(--ink);font-weight:600}text.m{fill:var(--ink);font-size:12px;font-weight:700;paint-order:stroke;stroke:#fff;stroke-width:3.5px}
+</style>
+<script>
+let R0=Object.keys(DATA.map)[0],mp={};
+const cuts=t=>LAY.filter(l=>piece(l).slice(1).some(p=>p.a==t));
+function drawMap(){
+  const box=$('map'),M=DATA.map[R0],Q=D.map[R0],W=box.clientWidth-236,H=box.clientHeight;box.innerHTML='';const s=E(box,'svg',{viewBox:`0 0 ${W+236} ${H}`}),k=Math.min(W,H)-8,ox=(W-k)/2,oy=(H-k)/2,[x0,y0,w]=M.box,X=v=>ox+(v-x0)/w*k,Y=v=>oy+k-(v-y0)/w*k;
+  E(s,'image',{href:M.image,x:ox,y:oy,width:k,height:k,preserveAspectRatio:'none'});M.at.forEach((p,i)=>p&&E(s,'text',{x:X(p[0]),y:Y(p[1])+4,class:'m','text-anchor':'middle'},i+1));
+  const g1=E(s,'g',{opacity:.25}),g2=E(s,'g'),step=[],dots=[],color=i=>Q.c[i]?M.color[Q.c[i]-1]:'#8a8a8a';
+  for(let t=1;t<D.n;t++){if(!Q.xy[t]||!Q.xy[t-1])continue;const c=cuts(t),o={x1:X(Q.xy[t-1][0]),y1:Y(Q.xy[t-1][1]),x2:X(Q.xy[t][0]),y2:Y(Q.xy[t][1]),stroke:c.length?(c.length>1?'#191919':SHADE[c[0]][1]):color(t),'stroke-width':c.length?.9:2.6,'stroke-linecap':'round','stroke-dasharray':c.length?'5 2':'none'};step.push([t,c.length,E(g1,'line',o),E(g2,'line',o)])}
+  for(let t=0;t<D.n;t++){if(!Q.xy[t])continue;const late=t>=D.usable,o={cx:X(Q.xy[t][0]),cy:Y(Q.xy[t][1]),r:3.2,fill:late?'#fff':color(t),stroke:late?color(t):'#fff','stroke-width':late?1.5:.8};dots.push([t,E(g1,'circle',o),E(g2,'circle',o)])}
+  const dot=E(s,'circle',{r:7.5,stroke:'#191919','stroke-width':2.5}),e=document.createElement('div');e.id='side';e.innerHTML='<div id="runs"></div><div id="cl"></div><p id="ab"></p><p id="late"></p><p style="margin-top:auto">Faint: all frames of all plays. Thin dashed line: a jump at a cut, in the color of the cut layer (black: several). Empty dots: placed afterward. For looking only: gaps can mislead.</p>';box.appendChild(e);
+  for(const r in DATA.map){const b=document.createElement('button');b.textContent=r;b.dataset.r=r;b.title=DATA.map[r].name;b.setAttribute('aria-pressed',r==R0);b.onclick=()=>{R0=r;drawMap();showMap()};$('runs').appendChild(b)}
+  mp={X,Y,g1,step,dots,dot,color}
+}
+function showMap(){
+  const M=DATA.map[R0],Q=D.map[R0],c=Q.c[f],p=Q.xy[f];mp.g1.style.display=ahead?'':'none';for(const z of mp.step)z[3].style.display=z[0]<=f?'':'none';for(const z of mp.dots)z[2].style.display=z[0]<=f?'':'none';
+  mp.dot.style.display=p?'':'none';if(p){mp.dot.setAttribute('cx',mp.X(p[0]));mp.dot.setAttribute('cy',mp.Y(p[1]));mp.dot.setAttribute('fill',mp.color(f))}$('map').dataset.frame=f;$('map').dataset.cluster=c;
+  $('cl').innerHTML=c?`<i style="background:${M.color[c-1]}"></i>Cluster ${c}<span style="font-size:12px;font-weight:400;color:var(--ink2)">of ${M.color.length}</span>`:'No place: he never moves';$('ab').innerHTML=c?`<b>${M.name}</b><br>${M.about[c-1]}`:'';
+  const o=LAY.filter(l=>{const q=piece(l);return !q.length||f>=q[q.length-1].a});$('late').textContent=f>=D.usable?`Placed afterward: the ${o.join(' and ')} piece${o.length>1?'s are':' is'} cut off by the end, so its length and position are not real.`:''
+}
+</script>

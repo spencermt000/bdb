@@ -1,0 +1,7 @@
+run,old step,new step,"old frames held, %",times,"share, %","slid layers, %","in recovered frames, %","recovered, all frames, %"
+count,6 to 10,5 to 8,86 and 96,11504.0000,48.9553,23.5864,,
+count,10 to 11,8 to 7,96 and 70,12189.0000,54.6004,21.7738,,
+count,arrivals in 10,8,,23687.0000,,,25.7736,46.8672
+fill,6 to 10,6 to 7,71 and 99,7576.0000,60.1747,30.0482,,
+fill,10 to 11,7 to 7,99 and 52,,,,,
+fill,arrivals in 10,7,,21896.0000,,,18.6061,46.8672

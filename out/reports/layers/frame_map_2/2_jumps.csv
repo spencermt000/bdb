@@ -1,0 +1,37 @@
+run,layers,step,steps,"share of steps, %","distance, full values",times a normal step,"goes to another cluster, %"
+count,real,no cut,201509,87.0591,0.1231,1.0000,7.1425
+count,real,any cut,29862,12.9409,1.9206,15.5967,73.7670
+count,real,path cut only,5228,2.3085,1.9072,15.4874,49.0550
+count,real,speed cut only,7719,3.3056,2.0394,16.5613,87.7907
+count,real,angle cut only,15321,6.5762,1.7970,14.5927,73.5121
+count,real,two or three layers cut,1594,0.7505,2.7956,22.7020,90.2443
+count,slid,no cut,194479,87.0075,0.1361,1.0000,9.2364
+count,slid,any cut,28892,12.9925,1.9160,14.0779,76.7478
+count,slid,path cut only,5154,2.3471,1.9096,14.0312,66.7892
+count,slid,speed cut only,7506,3.3522,2.0540,15.0920,86.7786
+count,slid,angle cut only,15014,6.7145,1.7981,13.2122,73.7711
+count,slid,two or three layers cut,1218,0.5787,2.7623,20.2964,93.5716
+fill,real,no cut,201509,87.0591,0.1315,1.0000,3.4353
+fill,real,any cut,29862,12.9409,1.9341,14.7067,55.9453
+fill,real,path cut only,5228,2.3085,1.7597,13.3804,56.9601
+fill,real,speed cut only,7719,3.3056,2.0432,15.5361,66.2110
+fill,real,angle cut only,15321,6.5762,1.8779,14.2789,49.4941
+fill,real,two or three layers cut,1594,0.7505,2.8076,21.3484,64.1353
+fill,slid,no cut,194479,87.0075,0.1376,1.0000,4.6567
+fill,slid,any cut,28892,12.9925,1.9304,14.0258,60.9746
+fill,slid,path cut only,5154,2.3471,1.7583,12.7760,54.8667
+fill,slid,speed cut only,7506,3.3522,2.0522,14.9111,75.0193
+fill,slid,angle cut only,15014,6.7145,1.8785,13.6491,54.4717
+fill,slid,two or three layers cut,1218,0.5787,2.8055,20.3848,79.8426
+old,real,no cut,106927,86.0627,0.1517,1.0000,5.3795
+old,real,any cut,16362,13.9373,1.8761,12.3640,78.0690
+old,real,path cut only,1739,1.5705,1.7526,11.5498,47.7022
+old,real,speed cut only,4355,3.7548,1.9467,12.8288,89.7479
+old,real,angle cut only,9504,7.8409,1.8025,11.8785,77.0966
+old,real,two or three layers cut,764,0.7710,2.6844,17.6904,92.9385
+old,slid,no cut,101140,85.9754,0.1565,1.0000,7.8180
+old,slid,any cut,15465,14.0246,1.8720,11.9577,75.3704
+old,slid,path cut only,1623,1.5192,1.7581,11.2306,58.6247
+old,slid,speed cut only,4068,3.7839,1.9548,12.4867,87.7497
+old,slid,angle cut only,9055,8.0130,1.7967,11.4768,71.7353
+old,slid,two or three layers cut,719,0.7084,2.7744,17.7223,86.2761

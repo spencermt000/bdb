@@ -1,0 +1,55 @@
+data,number,in the menu,position,"turn from, s","to, s"
+games,58005,Named plays,OL,,
+games,1024,Named plays,WR,,
+games,24898,Named plays,WR,,
+games,12098,Named plays,WR,,
+games,95296,Named plays,DB,,
+games,131050,"Random plays, WR",WR,,
+games,140180,"Random plays, WR",WR,,
+games,7334,"Random plays, WR",WR,,
+games,115215,"Random plays, TE",TE,,
+games,68794,"Random plays, TE",TE,,
+games,68167,"Random plays, TE",TE,,
+games,72258,"Random plays, DB",DB,,
+games,154569,"Random plays, DB",DB,,
+games,19560,"Random plays, DB",DB,,
+games,80963,"Random plays, EDGE",EDGE,,
+games,40920,"Random plays, EDGE",EDGE,,
+games,158302,"Random plays, EDGE",EDGE,,
+games,117899,"Random plays, DL",DL,,
+games,158242,"Random plays, DL",DL,,
+games,118285,"Random plays, DL",DL,,
+games,137210,"Random plays, OL",OL,,
+games,74982,"Random plays, OL",OL,,
+games,150303,"Random plays, OL",OL,,
+games,28785,"Random plays, LB (only 2 players)",LB,,
+games,75893,"Random plays, LB (only 2 players)",LB,,
+games,67386,"Random plays, LB (only 2 players)",LB,,
+combine,5887,Combine,WR,,
+combine,5865,Combine,WR,,
+combine,2366,Combine,DL,,
+combine,5014,Combine,DB,,
+games,59052,Turns: slowed before,OL,3.0,4.5
+games,12135,Turns: slowed before,DB,5.6,6.1
+games,19829,Turns: slowed before,OL,2.6,4.8
+combine,3797,Turns: slowed before,WR,2.6,2.9
+combine,2431,Turns: slowed before,DL,4.3,5.0
+combine,2530,Turns: slowed before,EDGE,1.7,1.8
+games,50390,Turns: slowed during,EDGE,3.2,4.3
+games,97161,Turns: slowed during,TE,1.6,2.9
+games,66798,Turns: slowed during,DB,1.9,2.9
+combine,5069,Turns: slowed during,OL,7.6,8.7
+combine,5385,Turns: slowed during,OL,3.4,4.6
+combine,3238,Turns: slowed during,TE,2.3,4.4
+games,72245,Turns: never slowed,DB,1.2,2.3
+games,94103,Turns: never slowed,DL,1.2,2.2
+games,129472,Turns: never slowed,TE,2.3,3.6
+combine,5061,Turns: never slowed,OL,12.0,13.2
+combine,4931,Turns: never slowed,DB,3.5,4.3
+combine,1838,Turns: never slowed,OL,1.9,2.6
+games,147411,Turns: can't tell,DL,4.4,6.1
+games,146031,Turns: can't tell,OL,2.1,4.7
+games,147926,Turns: can't tell,TE,1.2,2.9
+combine,4575,Turns: can't tell,DL,3.5,4.4
+combine,2830,Turns: can't tell,DB,4.8,6.7
+combine,1140,Turns: can't tell,TE,1.9,4.1
