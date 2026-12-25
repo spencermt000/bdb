@@ -2396,3 +2396,69 @@ place. Nothing is imported from there; the V3 logic is ported into `p1/units.py`
   - **A2, nearest 20 that agree, fill A and B / past-only / same time:** drill 53.7 / 37.4 / 6.4, route 26.8 / 21.4 / 11.3, position in games 42.9 / 46.1 / 16.5. Targeted plays 20.2 against 17.2%, pressure allowed 16.4 against 12.4%.
   - **Time:** A4 5 minutes, A2 6, A1 15 (plus 5 for the added row).
   - **Checks:** a selection of numbers from A4, A1 and A2 worked out again with separate code agrees (`checks_step3.csv`). **Full test suite:** 809 passed.
+
+## 2026-12-24: phase 2, C8, C9, D11 and D13, logged before the code was written
+- **User's request:** C8, C9, D11, D13, then stop. C8 reports the between-player share with its range, and lists the types where it is highest and lowest per layer and position. D11 shuffles rising and falling speed pieces separately. D13 uses the corner version of path cuts, tested on the hand-worked paths first, with the saved version beside it, and says 2 of 3 layers everywhere. Time D13 and C9 on 1 play in 40 first, stop if over 3 hours. Nothing committed, no winner, no pass marks, development players only, LB and the 60 marked plays out.
+- **Direction (user):** "option 3 from the thread", for every later experiment that compares fill A with fill B. **Claude Code doesn't have that thread, so the content is still open** (noted in `PHASE2.md`). None of these four compares the fills.
+- **Everywhere:** finished pieces, games and combine apart, by position, positions equal in "all". Ranges: 1,000 redraws of players inside positions.
+- **C8:**
+  1. A type counts at a position with at least 20 players and 100 finished pieces there (S4).
+  2. Between-player share = how much of the spread from piece to piece goes along with the player. A player's games are dealt into two halves, 10 times. What the two halves have in common across players (their covariance, players weighted by pieces) is the between-player part. Total = between + the spread inside players. 0% = knowing the player says nothing. Because the halves are separate games, luck gives 0 on average and it can come out below 0.
+  3. Combine: no games, so whole reps are dealt into halves, and each number is first taken minus the average of its drill at his position (10 players or more), because which drill he runs isn't how he does it.
+  4. A type's share = the average over its numbers. "Highest and lowest" = by that average, 3 each per layer and position. The highest of many is partly luck, so the range is beside it.
+  5. Luck: whole games (combine: reps) handed to random players at the same position.
+  6. Beside it (Claude's addition): games minus the average of his lined-up position, because a position group mixes roles (for example a tackle and a center).
+- **C9:**
+  1. Same size rule as C8. Two sets of frames: no cut-off layer (main) and all frames.
+  2. Per type: the 5 most common types of each other layer with their shares, and 5 numbers: speed kept (average end speed / average start speed of the speed pieces he is in at that time, so pieces that start near 0 don't blow it up), frames per piece, share of frames in a layer 4 dip, the same for rise and fall, and layer 4 direction (games: own way, combine: first direction. Never mixed).
+  3. Luck = the other layers' frames shuffled inside the play, worked out exactly: every frame gets the average of its own play. It says what goes with the type beyond which play it is. It doesn't take away the time in the play.
+- **D11:**
+  1. Pairs of neighboring finished pieces in the same play. 200 shuffles of the order inside the play. Speed: rising (ends faster than it starts) and falling pieces shuffled separately, each staying in its own places. Path: beside it, with last pieces.
+  2. Per position, over all positions, and by moment: the pair's border in the 1st second, the 2nd second, or later (B5's levels) (in a shuffled play the borders move with the lengths).
+  3. A pair is reported if 10 or more players have it and it comes more often than in 97.5% of the shuffles. Luck: how many pairs would pass if one of the shuffles were the real order. Pairs that come less often are only in the csv.
+  4. Gap level: average gap between neighbors, real against shuffled.
+  5. Beside it (Claude's addition): the first piece stays first and only the rest is shuffled, because every play starts from almost standing still, and that alone gives an order.
+  6. Drawn: 20 pairs per layer, by the low end of the range of real / shuffled.
+- **D13:**
+  1. **Corner rule:** a path cut between two pieces moves back to the point inside the piece before it where two straight lines recover the most path (`corner` in `p1/together.py`), then to the first frame at which he has traveled that far. Tested on the hand-worked paths before anything runs.
+  2. Path (corner), speed and angle count. Layer 4 doesn't. **Agreed = 2 of 3 layers**, all 3 beside it. Cuts within 1 frame, or within 2 frames, of the first cut of a moment belong to it (the rule behind the 2.1 and 3.7%). The saved path cut beside it.
+  3. Luck a: each layer slid around the play by at least a quarter from the others (S10), 50 times. Luck b (Claude's addition): path, speed and angle from three different players at the same position (combine: same drill) with plays of nearly the same length, on the same clock, 20 times, because cuts also share the time since the snap.
+  4. A boundary's frame = the average frame of its cuts, rounded. Boundaries per play and per 10 s.
+  5. Move = the stretch between two agreed boundaries, from the snap to the end. The last one ends because the play did, so it is kept apart. Pieces inside = those with at least half of their frames in the move, or else the one at its middle.
+  6. Drawn: 6 random plays per position and side as pictures with the four strips. The viewer itself isn't changed.
+- Code `p1/phase2_inside.py` (C8, C9), `p1/phase2_follow.py` (D11), `p1/phase2_agree.py` (D13), plots, report and check beside them, tests `tests/test_phase2_moves.py`.
+- **Added to D13 after seeing the drawings (Claude):** the two kinds of luck also per pair of layers (path and speed, path and angle, speed and angle; a moment with all 3 counts for each). Angle cuts at the start and end of a turn and the corner is in the middle, so one pair can meet more often than the clock gives while another meets less often, and the total hides both.
+- **Results (2026-12-24), `report.md` in `C8/`, `C9/`, `D11/` and `D13/` of `out/reports/phase2/`. Not judged by the user yet.**
+  - **C8, average between-player share inside a type, games / combine:** path 1.2 / -0.5%, speed 6.0 / 10.1%, angle -0.6 / 2.2%, layer 4 1.5 / 2.0%. Minus his lined-up position, speed 2.9% and layer 4 0.8% in games.
+  - **C9:** the most common other type, real against shuffled inside the play, games: angle to layer 4 28 and 9%, speed to layer 4 27 and 15%, path to layer 4 17 and 15%, path to speed 7 and 6%.
+  - **D11, pairs more often than shuffled in games (by luck):** path 36 of 144 (4.4), speed 202 of 280 (5.5), angle 262 of 757 (23.7), layer 4 540 of 1,167 (44.1). With the first piece kept in place: 5 (2.5), 70 (1.9), 221 (24.3), 536 (45.2).
+  - **D13, agreed (2 of 3 layers, path at its corner, within 2 frames), real / same clock / slid:** games 1.36 / 1.35 / 1.13 per play, combine 1.85 / 1.88 / 1.70. All 3 layers 0.11 / 0.10 / 0.05 and 0.25 / 0.23 / 0.11. Within 1 frame, path corner and speed 0.28 against 0.20 on the same clock in games, path corner and angle 0.25 against 0.33. 2.4 and 2.7 moves per play.
+  - **Time:** seconds each (D13 34 s, C8 and C9 10 s, D11 8 s). The samples on 1 play in 40 took 2 to 3 s.
+  - **Checks:** a selection of numbers from all four worked out again with separate code agrees (`checks_step4.csv`). **Full test suite:** 828 passed.
+
+## 2026-12-24: phase 2, D12, logged before the code was written
+- **User's decisions:** direction is its own block beside the four layers, neither fill contains it, and every table comparing fills reports fill A, fill B, direction alone, and all three. T4: the line still held both choices, so it is open. D12 only, then stop. Stop too if the full run looks longer than 15 minutes.
+- **Unit:** a cut where the type changes (all four layers, saved path cut). Left out and counted: a cut-off piece on either side, and cuts without the whole window (0.5 s before to 1 s after) inside the play. Layer 4's still = type 0.
+- **Numbers per cut, at frame c:**
+  1. Speed lost = speed at c - 5 minus the lowest from c to c + 10. Below 0 = he only got faster.
+  2. Frames to recover = from the cut to the first frame back at 90% of the speed at c - 5, after falling under it within 1 s. 0 = never fell under it. Capped at 20 frames. Never recovers = not within 20 frames. If the play ends before that is known, blank and counted.
+  3. Different layer 4 types from c - 5 to c + 10, and whether one of those pieces has the dip mark.
+  4. Amount turned = all turning of the angle pieces inside the window, both ways added up. Direction change = the net change from start to end of the window, 0 to 180.
+- **A layer's own numbers are marked with \* and kept out of the plain answer's comparisons:** speed cuts: speed lost, recover, never. Layer 4 cuts: types passed and dip. Angle cuts: both turning numbers.
+- **Pairs:** at least 20 players and 100 cuts on that side, all positions together. The usual cost (average, middle, 10 and 90%) is given per position where 10 players have it. At one position alone, path and speed would keep only 1 or 2 pairs. "All" = the average of those positions.
+- **Costliest and cheapest:** by average speed lost. Speed cuts by frames to recover, because speed lost is how they are cut. 10 each, or half of the pairs if there are fewer than 20.
+- **Per player:** cost minus the average for that pair at his position (10 players or more), averaged over his cuts. Between-player share as in C8, positions with 20 players and 100 cuts, positions equal. Halves: whole games (combine: reps) dealt 10 times, 5 cuts or more in each half, correlation inside positions with 10 or more players, positions equal.
+- **Luck:** the same cuts at random frames of the play (averages exact, over every frame with a whole window; shares and halves from 5 draws), and games (reps) handed to random players at the same position.
+- **Beside it (Claude's additions):** the same clock time in another player's play at the same position (combine: same drill), because D13 showed how much the clock does. Shares minus his speed going in (a straight line per pair and position), because who runs faster has more to lose. Minus his lined-up position (games) and minus the drill (combine, 10 players), as in C8.
+- **Pairs with a between-player share above luck:** share above 97.5% of 200 shuffles of the players. 2.5% pass by luck.
+- **Games against combine:** per player the pairs he has at least 5 cuts of on both sides, his cost minus the usual on each side, averaged over those pairs, correlation inside positions. Beside it: pairs with fewer cuts, if all his shared pairs together have 5 on both sides.
+- Code `p1/phase2_cost.py`, tests in `tests/test_phase2_cost.py`.
+- **Added after seeing the results (Claude):** pairs with *any* number above luck need their own luck, because each pair has up to 7 tries. It is the share of shuffles in which any number of the pair passes (the two groups of numbers put together as if independent, so about right).
+- **Mistake found by the separate check and fixed (Claude):** amount turned first came from the angle pieces' fitted slope. The slope and the layer's own amount turned differ by up to 25 degrees per piece. It now uses the amount turned, spread evenly over the piece. All of D12 was run again.
+- **Results (`out/reports/phase2/D12/report.md`), 1.5 minutes, all 11 separate checks pass, 836 tests pass:**
+  - The cost depends on the pair: angle in games from 3.0 yd/s lost (1 to 7) to 1.1 gained (7 to 1), 0.4 at random frames. For layer 4 part of this is built in, because its types use speed change.
+  - Between players: under 1% in games for angle and layer 4, about the same at random frames. Steadiest is never recovering: halves 0.26 (layer 4) and 0.21 (angle), at random frames 0.24 and 0.15.
+  - Combine: almost nothing. Minus the drill, layer 4 speed lost 0.10 and never recovering 0.09 between halves.
+  - Pairs above luck, layer 4 in games: 56 of 152, 21 expected. Angle 10 of 64, 9 expected.
+  - Games against combine on the same pairs: nothing with 5 cuts on both sides. Path and speed have 2 to 4 cuts per player in large pairs, too few.
+  - Not judged by the user yet.

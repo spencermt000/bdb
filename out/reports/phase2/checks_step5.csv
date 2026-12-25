@@ -1,0 +1,12 @@
+check,numbers,wrong,largest difference
+test players used,430,0,0.0
+LB or marked plays used,2,0,0.0
+"types before and after, both finished and different",480,0,0.0
+speed lost,480,0,6.047726213154192e-07
+frames to recover,464,0,0.0
+layer 4 types passed,480,0,0.0
+dip,480,0,0.0
+amount turned,480,0,1.1368683772161603e-13
+not known because the play ends,16,0,0.0
+usual cost: average and middle,80,0,0.0
+"two halves, 60 other deals (within 0.1)",4,0,0.061043980923211096

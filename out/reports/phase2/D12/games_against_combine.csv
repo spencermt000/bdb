@@ -1,0 +1,57 @@
+layer,number,own layer,rule,players,kinds of pairs,correlation,low,high,"luck, 95% under"
+path,"speed lost, yd/s",False,5 cuts of the pair on both sides,0,,,,,
+path,"speed lost, yd/s",False,5 cuts over all shared pairs,0,2.0,,,,
+path,frames to recover,False,5 cuts of the pair on both sides,0,,,,,
+path,frames to recover,False,5 cuts over all shared pairs,0,2.0,,,,
+path,"never recovers, %",False,5 cuts of the pair on both sides,0,,,,,
+path,"never recovers, %",False,5 cuts over all shared pairs,0,2.0,,,,
+path,layer 4 types passed,False,5 cuts of the pair on both sides,0,,,,,
+path,layer 4 types passed,False,5 cuts over all shared pairs,0,2.0,,,,
+path,"dip, %",False,5 cuts of the pair on both sides,0,,,,,
+path,"dip, %",False,5 cuts over all shared pairs,0,2.0,,,,
+path,"amount turned, degrees",False,5 cuts of the pair on both sides,0,,,,,
+path,"amount turned, degrees",False,5 cuts over all shared pairs,0,2.0,,,,
+path,"direction change, degrees",False,5 cuts of the pair on both sides,0,,,,,
+path,"direction change, degrees",False,5 cuts over all shared pairs,0,2.0,,,,
+speed,"speed lost, yd/s",True,5 cuts of the pair on both sides,0,,,,,
+speed,"speed lost, yd/s",True,5 cuts over all shared pairs,0,1.0,,,,
+speed,frames to recover,True,5 cuts of the pair on both sides,0,,,,,
+speed,frames to recover,True,5 cuts over all shared pairs,0,1.0,,,,
+speed,"never recovers, %",True,5 cuts of the pair on both sides,0,,,,,
+speed,"never recovers, %",True,5 cuts over all shared pairs,0,1.0,,,,
+speed,layer 4 types passed,False,5 cuts of the pair on both sides,0,,,,,
+speed,layer 4 types passed,False,5 cuts over all shared pairs,0,1.0,,,,
+speed,"dip, %",False,5 cuts of the pair on both sides,0,,,,,
+speed,"dip, %",False,5 cuts over all shared pairs,0,1.0,,,,
+speed,"amount turned, degrees",False,5 cuts of the pair on both sides,0,,,,,
+speed,"amount turned, degrees",False,5 cuts over all shared pairs,0,1.0,,,,
+speed,"direction change, degrees",False,5 cuts of the pair on both sides,0,,,,,
+speed,"direction change, degrees",False,5 cuts over all shared pairs,0,1.0,,,,
+angle,"speed lost, yd/s",False,5 cuts of the pair on both sides,31,3.0,-0.11315311330624392,-0.44975540578755274,0.2269630089417241,0.3770760641853346
+angle,"speed lost, yd/s",False,5 cuts over all shared pairs,306,34.0,0.023939666371326038,-0.1044009331411136,0.1587195575779395,0.12381298831618325
+angle,frames to recover,False,5 cuts of the pair on both sides,26,2.0,-0.044303684739194965,-0.44158336316676305,0.36593482348703643,0.3782089736823852
+angle,frames to recover,False,5 cuts over all shared pairs,305,34.0,0.10971425150816745,-0.01323610893097342,0.2293226162748034,0.119366008188383
+angle,"never recovers, %",False,5 cuts of the pair on both sides,26,2.0,-0.08194600126670494,-0.36013533639633455,0.20605340765766272,0.3879222739141405
+angle,"never recovers, %",False,5 cuts over all shared pairs,305,34.0,0.06679797877640994,-0.04139782198880591,0.17792365023933207,0.11306472837043141
+angle,layer 4 types passed,False,5 cuts of the pair on both sides,31,3.0,-0.12156031223957098,-0.3889227664839638,0.1352214663389999,0.39502440263087213
+angle,layer 4 types passed,False,5 cuts over all shared pairs,306,34.0,0.018618330874176643,-0.10235229347902686,0.13418671773281318,0.11027659774864886
+angle,"dip, %",False,5 cuts of the pair on both sides,31,3.0,0.1168372712236433,-0.21960982602934276,0.4210401303105299,0.40296831946249106
+angle,"dip, %",False,5 cuts over all shared pairs,306,34.0,0.05942654283623531,-0.05361163207614728,0.17960184537023063,0.11015680283624704
+angle,"amount turned, degrees",True,5 cuts of the pair on both sides,31,3.0,-0.04271145318880487,-0.32730770305976886,0.22550667577529995,0.39751213926701606
+angle,"amount turned, degrees",True,5 cuts over all shared pairs,306,34.0,0.20484948693523536,0.0800333379551367,0.3216714583141294,0.12253377796265542
+angle,"direction change, degrees",True,5 cuts of the pair on both sides,31,3.0,-0.10671058387125516,-0.3865662017131071,0.16412612614035615,0.33496710975354554
+angle,"direction change, degrees",True,5 cuts over all shared pairs,306,34.0,0.05679915978872053,-0.060584066189486654,0.17550509988556326,0.1162909149647246
+layer4,"speed lost, yd/s",False,5 cuts of the pair on both sides,270,33.0,0.07881523453336772,-0.04945363579437553,0.20151810097212414,0.13096512559796375
+layer4,"speed lost, yd/s",False,5 cuts over all shared pairs,332,104.0,0.04352700210338221,-0.11955933181948965,0.18749298204317305,0.10937110566609289
+layer4,frames to recover,False,5 cuts of the pair on both sides,270,30.0,-0.010390714290376305,-0.20358220620276124,0.19281218645380804,0.12522270852061215
+layer4,frames to recover,False,5 cuts over all shared pairs,331,104.0,0.05712115636862903,-0.09466335975323456,0.2058400035548154,0.11472523304806906
+layer4,"never recovers, %",False,5 cuts of the pair on both sides,270,30.0,-0.16136814509798647,-0.37443827185490747,0.09732868112915948,0.14568437686445299
+layer4,"never recovers, %",False,5 cuts over all shared pairs,331,104.0,0.03174087449586707,-0.08458360055245305,0.14435944249878138,0.1077817535237426
+layer4,layer 4 types passed,True,5 cuts of the pair on both sides,270,33.0,0.00011612240352306527,-0.11789961053271378,0.11836072866628666,0.12001039907595554
+layer4,layer 4 types passed,True,5 cuts over all shared pairs,332,104.0,-0.0580224691633644,-0.18102771928888095,0.0714800035315861,0.11773681484061489
+layer4,"dip, %",True,5 cuts of the pair on both sides,270,33.0,0.02325892973880572,-0.15863834299194152,0.19549900496722844,0.17301562549650126
+layer4,"dip, %",True,5 cuts over all shared pairs,332,104.0,-0.022690843337774717,-0.13163640689726674,0.10169264143797836,0.11244613071202543
+layer4,"amount turned, degrees",False,5 cuts of the pair on both sides,270,33.0,-0.0494012490067955,-0.19416756002774443,0.09318642061077151,0.15055542649901665
+layer4,"amount turned, degrees",False,5 cuts over all shared pairs,332,104.0,-0.011996784614057359,-0.13582467346938973,0.12150358249797508,0.11358230597694825
+layer4,"direction change, degrees",False,5 cuts of the pair on both sides,270,33.0,-0.00031158978447841514,-0.17223723608460978,0.16555881052177213,0.16850244891293809
+layer4,"direction change, degrees",False,5 cuts over all shared pairs,332,104.0,0.06202512007417629,-0.05394195133845451,0.18265437802502127,0.10807412656885836

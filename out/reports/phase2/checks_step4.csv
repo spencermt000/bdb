@@ -1,0 +1,12 @@
+check,numbers,wrong,largest difference
+test players used,430,0,0.0
+marked plays used,17136,0,0.0
+LB used,22443,0,0.0
+C8: share from pairs of pieces of different games instead of halves (within 4 points),12,0,1.6083247269954464
+C9: share of the other type,25,0,0.0
+"C9: the same, shuffled inside the play",25,0,3.2635782609702346e-07
+D11: how often the pair comes,28,0,0.0
+"D11: shuffled average against the exact one, in standard errors (within 4)",28,0,1.7108744959797715
+D13: moments with 2 of 3 and with all 3 layers,3200,0,0.0
+"D13: corner frames, every point tried again",293,0,0.0
+D13: moves of a play add up to the play,89772,0,0.0
