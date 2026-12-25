@@ -1,0 +1,93 @@
+data,layer,factor,pieces_used,tested,clear,"clear, %","shuffled, clear %"
+games,path,position,finished,155,88,56.774193548387096,7.067137809187279
+games,speed,position,finished,632,428,67.72151898734177,6.847585989271064
+games,angle,position,finished,180,94,52.22222222222222,6.415929203539823
+games,layer4,position,finished,114,89,78.0701754385965,5.7894736842105265
+games,path,lined up,finished,168,34,20.238095238095237,7.701421800947867
+games,speed,lined up,finished,486,155,31.893004115226336,7.702020202020202
+games,angle,lined up,finished,259,54,20.84942084942085,6.909937888198757
+games,layer4,lined up,finished,282,94,33.333333333333336,7.4854651162790695
+games,path,route,finished,35,19,54.285714285714285,7.514450867052023
+games,speed,route,finished,54,36,66.66666666666667,8.960573476702509
+games,angle,route,finished,68,31,45.588235294117645,6.876790830945558
+games,layer4,route,finished,169,111,65.68047337278107,6.526806526806527
+games,path,coverage assignment,finished,144,26,18.055555555555557,9.593023255813954
+games,speed,coverage assignment,finished,167,63,37.724550898203596,17.80821917808219
+games,angle,coverage assignment,finished,251,29,11.55378486055777,8.766233766233766
+games,layer4,coverage assignment,finished,374,101,27.005347593582886,6.515885837372106
+games,path,"coverage assignment, without NO_ASSIGNMENT",finished,131,20,15.267175572519085,8.108108108108109
+games,speed,"coverage assignment, without NO_ASSIGNMENT",finished,109,35,32.11009174311926,9.21985815602837
+games,angle,"coverage assignment, without NO_ASSIGNMENT",finished,228,22,9.649122807017545,7.538601271571299
+games,layer4,"coverage assignment, without NO_ASSIGNMENT",finished,355,83,23.380281690140844,7.155025553662692
+games,path,blitzing,finished,25,7,28.0,10.92436974789916
+games,speed,blitzing,finished,94,40,42.5531914893617,29.290617848970253
+games,angle,blitzing,finished,43,10,23.25581395348837,13.20754716981132
+games,layer4,blitzing,finished,38,14,36.8421052631579,5.2631578947368425
+games,path,formation,finished,118,10,8.474576271186441,6.57672849915683
+games,speed,formation,finished,387,83,21.44702842377261,6.907216494845361
+games,angle,formation,finished,139,11,7.913669064748201,6.160458452722063
+games,layer4,formation,finished,112,35,31.25,4.401408450704225
+games,path,coverage type,finished,153,10,6.5359477124183005,3.6939313984168867
+games,speed,coverage type,finished,572,43,7.5174825174825175,7.205934298834334
+games,angle,coverage type,finished,190,13,6.842105263157895,7.9113924050632916
+games,layer4,coverage type,finished,152,27,17.763157894736842,3.7184594953519254
+games,path,pass rushers,finished,51,17,33.333333333333336,18.431372549019606
+games,speed,pass rushers,finished,100,10,10.0,13.7524557956778
+games,angle,pass rushers,finished,59,2,3.389830508474576,6.206896551724138
+games,layer4,pass rushers,finished,57,7,12.280701754385966,4.56140350877193
+games,path,moment,finished,95,70,73.6842105263158,52.8421052631579
+games,speed,moment,finished,362,328,90.60773480662984,52.430939226519335
+games,angle,moment,finished,97,90,92.78350515463917,51.75257731958763
+games,layer4,moment,finished,57,53,92.98245614035088,33.333333333333336
+games,path,throw,finished,80,41,51.25,50.25
+games,speed,throw,finished,254,188,74.01574803149606,37.16535433070866
+games,angle,throw,finished,66,64,96.96969696969697,37.57575757575758
+games,layer4,throw,finished,38,36,94.73684210526316,28.42105263157895
+combine,path,position,finished,114,85,74.56140350877193,7.744107744107744
+combine,speed,position,finished,395,295,74.68354430379746,7.024128686327078
+combine,angle,position,finished,173,104,60.115606936416185,5.5813953488372094
+combine,layer4,position,finished,114,96,84.21052631578948,5.964912280701754
+combine,path,drill,finished,236,187,79.23728813559322,6.933115823817292
+combine,speed,drill,finished,274,223,81.38686131386861,6.920684292379471
+combine,angle,drill,finished,488,339,69.4672131147541,8.043654001616815
+combine,layer4,drill,finished,837,685,81.83990442054959,7.464512971120901
+combine,path,moment,finished,69,42,60.869565217391305,53.333333333333336
+combine,speed,moment,finished,232,201,86.63793103448276,37.8448275862069
+combine,angle,moment,finished,90,68,75.55555555555556,47.55555555555556
+combine,layer4,moment,finished,57,53,92.98245614035088,53.68421052631579
+games,path,position,cut off,61,26,42.622950819672134,
+games,speed,position,cut off,333,200,60.06006006006006,
+games,angle,position,cut off,102,20,19.607843137254903,
+games,path,lined up,cut off,82,4,4.878048780487805,
+games,speed,lined up,cut off,215,28,13.023255813953488,
+games,angle,lined up,cut off,115,6,5.217391304347826,
+games,path,coverage assignment,cut off,78,5,6.410256410256411,
+games,speed,coverage assignment,cut off,67,14,20.895522388059703,
+games,angle,coverage assignment,cut off,76,4,5.2631578947368425,
+games,path,"coverage assignment, without NO_ASSIGNMENT",cut off,70,6,8.571428571428571,
+games,speed,"coverage assignment, without NO_ASSIGNMENT",cut off,52,9,17.307692307692307,
+games,angle,"coverage assignment, without NO_ASSIGNMENT",cut off,68,2,2.9411764705882355,
+games,path,blitzing,cut off,12,1,8.333333333333334,
+games,speed,blitzing,cut off,26,7,26.923076923076923,
+games,angle,blitzing,cut off,16,3,18.75,
+games,path,formation,cut off,49,2,4.081632653061225,
+games,speed,formation,cut off,196,33,16.836734693877553,
+games,angle,formation,cut off,69,8,11.594202898550725,
+games,path,coverage type,cut off,64,5,7.8125,
+games,speed,coverage type,cut off,267,22,8.239700374531836,
+games,angle,coverage type,cut off,95,4,4.2105263157894735,
+games,path,pass rushers,cut off,25,2,8.0,
+games,speed,pass rushers,cut off,62,9,14.516129032258064,
+games,angle,pass rushers,cut off,26,7,26.923076923076923,
+games,path,moment,cut off,33,19,57.57575757575758,
+games,speed,moment,cut off,144,111,77.08333333333333,
+games,angle,moment,cut off,40,35,87.5,
+combine,path,position,cut off,31,24,77.41935483870968,
+combine,speed,position,cut off,114,83,72.80701754385964,
+combine,angle,position,cut off,40,24,60.0,
+combine,path,drill,cut off,132,96,72.72727272727273,
+combine,speed,drill,cut off,100,85,85.0,
+combine,angle,drill,cut off,77,62,80.51948051948052,
+combine,path,moment,cut off,15,12,80.0,
+combine,speed,moment,cut off,62,55,88.70967741935483,
+combine,angle,moment,cut off,20,19,95.0,

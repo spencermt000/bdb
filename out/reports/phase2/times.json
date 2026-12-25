@@ -1,0 +1,11 @@
+{
+ "loading the plays": 4.53072714805603,
+ "every play": 46.618749141693115,
+ "event tags": 6.067400932312012,
+ "pieces table": 2.3901307582855225,
+ "frames table": 11.291877269744873,
+ "past-only columns, processor seconds": 87.00918190088123,
+ "the rest of every play, processor seconds": 293.90038404334337,
+ "frames": 1331302,
+ "frames in the full run": 1331302
+}
