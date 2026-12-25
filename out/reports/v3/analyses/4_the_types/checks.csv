@@ -1,0 +1,16 @@
+check,wrong,of,note
+test players,0,430,
+plays to mark,0,1232292,
+speed: which types are stronger,0,13,
+"speed: share of time, passed through, on its own, half-view, next to a stronger one",0,65,largest difference 1.4e-14
+"speed: luck, with all other plays (within 1 point)",0,13,"largest difference 0.09, type 5"
+"speed: what follows what, times",0,182,
+speed: positions against usual,0,156,
+speed: half the weight lies under the middle turn or speed change (within 1%),0,13,largest 0.30%
+angle: which types are stronger,0,13,
+"angle: share of time, passed through, on its own, half-view, next to a stronger one",0,65,largest difference 1.4e-14
+"angle: luck, with all other plays (within 1 point)",0,13,"largest difference 0.10, type 12"
+"angle: what follows what, times",0,182,
+angle: positions against usual,0,156,
+angle: half the weight lies under the middle turn or speed change (within 1%),0,13,largest 0.63%
+saved numbers that aren't numbers,0,5772,

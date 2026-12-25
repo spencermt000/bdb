@@ -1,0 +1,109 @@
+version,layer,reading,limit,mode,types,"largest, %","keeps by luck, %"
+as now,angle,fixed,0.5,same limit,67,7.811695451658745,3.7369392991515
+larger floor,angle,fixed,0.5,same limit,65,7.731110427075152,3.8072133832660904
+square root,angle,fixed,0.5,same limit,72,7.42729048652855,3.95602479578796
+no squeeze,angle,fixed,0.5,same limit,83,8.726469680329107,4.933462649668445
+"as now, other start",angle,fixed,0.5,same limit,67,7.811695451658745,3.7369173475635313
+as now,angle,fixed,0.75,same limit,13,21.731034218932955,14.818073625759133
+larger floor,angle,fixed,0.75,same limit,18,18.403630050855398,13.216700315880418
+square root,angle,fixed,0.75,same limit,19,18.43021836018863,13.219661292423105
+no squeeze,angle,fixed,0.75,same limit,20,28.914575689081865,17.774302088467078
+"as now, other start",angle,fixed,0.75,same limit,13,21.731034218932955,14.818073625759133
+as now,angle,fixed,1.0,same limit,7,34.91234833276085,26.254769143952277
+larger floor,angle,fixed,1.0,same limit,6,48.944172690672424,36.213983483814246
+square root,angle,fixed,1.0,same limit,6,48.805753887082446,36.1058688803582
+no squeeze,angle,fixed,1.0,same limit,9,50.04943554556218,35.7682566376403
+"as now, other start",angle,fixed,1.0,same limit,7,34.91234833276085,26.254769143952277
+larger floor,angle,fixed,0.5,same number,67,5.543990534317682,3.3190354953079386
+square root,angle,fixed,0.5,same number,67,7.42729048652855,3.9704208950793447
+no squeeze,angle,fixed,0.5,same number,67,8.726469680329107,4.943913721557854
+"as now, other start",angle,fixed,0.5,same number,67,7.811695451658745,3.7369173475635313
+larger floor,angle,fixed,0.75,same number,13,18.406811238590954,13.558495301422314
+square root,angle,fixed,0.75,same number,13,19.240623316279837,13.948017698103568
+no squeeze,angle,fixed,0.75,same number,13,29.36412649068202,18.635872658969564
+"as now, other start",angle,fixed,0.75,same number,13,21.731034218932955,14.818073625759133
+larger floor,angle,fixed,1.0,same number,7,33.69810964171422,25.139407378775697
+square root,angle,fixed,1.0,same number,7,34.01735788167016,25.153864196545108
+no squeeze,angle,fixed,1.0,same number,7,50.04943554556218,35.93204936983759
+"as now, other start",angle,fixed,1.0,same number,7,34.91234833276085,26.254769143952277
+as now,angle,sliding,0.5,same limit,69,7.8796345144008,3.770887625840643
+larger floor,angle,sliding,0.5,same limit,68,7.798911582693065,3.9949315983913056
+square root,angle,sliding,0.5,same limit,78,7.821127992212297,3.996187205298913
+no squeeze,angle,sliding,0.5,same limit,84,8.889805980680379,5.427100169363274
+"as now, other start",angle,sliding,0.5,same limit,69,7.879817490701605,3.8262667457229425
+as now,angle,sliding,0.75,same limit,13,21.826044727477377,14.899988375330258
+larger floor,angle,sliding,0.75,same limit,17,18.57153969723642,13.417900001822922
+square root,angle,sliding,0.75,same limit,18,19.04267669227281,13.652359419419273
+no squeeze,angle,sliding,0.75,same limit,19,29.06581856224089,17.987872732636703
+"as now, other start",angle,sliding,0.75,same limit,13,21.826044727477377,14.899973615289776
+as now,angle,sliding,1.0,same limit,7,34.8965747769653,26.349828959859174
+larger floor,angle,sliding,1.0,same limit,6,49.13135169582254,36.4413458462633
+square root,angle,sliding,1.0,same limit,6,48.93016717933055,36.32590198254552
+no squeeze,angle,sliding,1.0,same limit,8,50.065725092791475,35.976165452131355
+"as now, other start",angle,sliding,1.0,same limit,7,34.896360966614346,26.349847718811695
+larger floor,angle,sliding,0.5,same number,69,6.225102701851006,3.66936884973266
+square root,angle,sliding,0.5,same number,69,7.821127992212297,4.010738857728767
+no squeeze,angle,sliding,0.5,same number,69,8.889805980680379,5.43566462968163
+"as now, other start",angle,sliding,0.5,same number,69,7.879817490701605,3.8262667457229425
+larger floor,angle,sliding,0.75,same number,13,18.57443379217229,13.693407749396904
+square root,angle,sliding,0.75,same number,13,19.43851292412087,14.103471357831484
+no squeeze,angle,sliding,0.75,same number,13,29.52805194097256,18.67751655316806
+"as now, other start",angle,sliding,0.75,same number,13,21.826044727477377,14.899973615289776
+larger floor,angle,sliding,1.0,same number,7,33.85220943923421,25.26401295419383
+square root,angle,sliding,1.0,same number,7,34.15336610500511,25.29003485488542
+no squeeze,angle,sliding,1.0,same number,7,50.065816220839736,36.15922100228906
+"as now, other start",angle,sliding,1.0,same number,7,34.896360966614346,26.349847718811695
+as now,speed,fixed,0.5,same limit,47,6.302488202956491,3.2224474772269316
+larger floor,speed,fixed,0.5,same limit,50,6.073096456157075,3.032134957922483
+square root,speed,fixed,0.5,same limit,50,6.207121264318019,3.282905844651669
+no squeeze,speed,fixed,0.5,same limit,52,4.330892331041783,2.5449990598428367
+"as now, other start",speed,fixed,0.5,same limit,47,6.303915095853848,3.222406687703696
+as now,speed,fixed,0.75,same limit,13,17.63088671585458,10.546456476087535
+larger floor,speed,fixed,0.75,same limit,11,18.55278406807279,11.758742913999054
+square root,speed,fixed,0.75,same limit,11,19.104897450651723,12.076127544727084
+no squeeze,speed,fixed,0.75,same limit,13,12.931459867762726,9.281250021282066
+"as now, other start",speed,fixed,0.75,same limit,13,17.63088671585458,10.546463515340001
+as now,speed,fixed,1.0,same limit,6,32.40651464860016,21.79802388918026
+larger floor,speed,fixed,1.0,same limit,5,31.579129587192533,23.878781838616746
+square root,speed,fixed,1.0,same limit,5,32.36174051148268,24.274390250311683
+no squeeze,speed,fixed,1.0,same limit,5,28.376340477286856,21.965669630233617
+"as now, other start",speed,fixed,1.0,same limit,6,32.40651464860016,21.79802388918026
+larger floor,speed,fixed,0.5,same number,47,6.073096456157075,3.0638418449585645
+square root,speed,fixed,0.5,same number,47,6.207121264318019,3.302867764321086
+no squeeze,speed,fixed,0.5,same number,47,4.330892331041783,2.6023918002667084
+"as now, other start",speed,fixed,0.5,same number,47,6.303915095853848,3.222406687703696
+larger floor,speed,fixed,0.75,same number,13,12.31865849376721,8.72351264083431
+square root,speed,fixed,0.75,same number,13,12.492366457371606,8.83284758047696
+no squeeze,speed,fixed,0.75,same number,13,12.931459867762726,9.281250021282066
+"as now, other start",speed,fixed,0.75,same number,13,17.63088671585458,10.546463515340001
+larger floor,speed,fixed,1.0,same number,6,29.57154660966012,20.09646291260355
+square root,speed,fixed,1.0,same number,6,25.842431694703855,19.263155261174063
+no squeeze,speed,fixed,1.0,same number,6,23.6955487934287,18.284848868481653
+"as now, other start",speed,fixed,1.0,same number,6,32.40651464860016,21.79802388918026
+as now,speed,sliding,0.5,same limit,46,6.385039213014451,3.278413653063102
+larger floor,speed,sliding,0.5,same limit,51,5.954124071430495,2.9451531202565855
+square root,speed,sliding,0.5,same limit,50,6.190710374707183,3.1531957763203753
+no squeeze,speed,sliding,0.5,same limit,51,4.933078504522571,2.6289908903200487
+"as now, other start",speed,sliding,0.5,same limit,46,6.384635814601655,3.278381262710939
+as now,speed,sliding,0.75,same limit,13,18.091576368127743,10.635031619027732
+larger floor,speed,sliding,0.75,same limit,11,18.843903031804654,11.76722811602859
+square root,speed,sliding,0.75,same limit,11,19.398200576973725,12.13015968334825
+no squeeze,speed,sliding,0.75,same limit,11,15.876981789224939,10.746714287242613
+"as now, other start",speed,sliding,0.75,same limit,13,18.091576368127743,10.635031619027732
+as now,speed,sliding,1.0,same limit,5,31.939559524455504,24.051481066018148
+larger floor,speed,sliding,1.0,same limit,5,30.831056828293896,23.572500691671678
+square root,speed,sliding,1.0,same limit,5,31.562660659303834,23.912851438447532
+no squeeze,speed,sliding,1.0,same limit,5,28.330901592923865,21.951761518130052
+"as now, other start",speed,sliding,1.0,same limit,5,31.939559524455504,24.051481066018148
+larger floor,speed,sliding,0.5,same number,46,5.954124071430495,3.005217054348669
+square root,speed,sliding,0.5,same number,46,6.190710374707183,3.178705375376791
+no squeeze,speed,sliding,0.5,same number,46,4.933078504522571,2.6906685050235986
+"as now, other start",speed,sliding,0.5,same number,46,6.384635814601655,3.278381262710939
+larger floor,speed,sliding,0.75,same number,13,12.3172390432031,8.712716247730858
+square root,speed,sliding,0.75,same number,13,12.706166397156295,8.821444537982732
+no squeeze,speed,sliding,0.75,same number,13,13.156733141429045,8.520168217430063
+"as now, other start",speed,sliding,0.75,same number,13,18.091576368127743,10.635031619027732
+larger floor,speed,sliding,1.0,same number,5,30.831056828293896,23.572500691671678
+square root,speed,sliding,1.0,same number,5,31.562660659303834,23.912851438447532
+no squeeze,speed,sliding,1.0,same number,5,28.330901592923865,21.951761518130052
+"as now, other start",speed,sliding,1.0,same number,5,31.939559524455504,24.051481066018148

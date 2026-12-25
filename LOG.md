@@ -2696,3 +2696,185 @@ place. Nothing is imported from there; the V3 logic is ported into `p1/units.py`
 - **The final set:** `windows.parquet` (1,240,902 windows, 27 columns), `scaling.json`, `README.md`. `load` and `new_play` in `p1/feat3_final.py`.
 - **Checks:** all OK. The table equals step 0, the prepared values come out again with separate code, `new_play` gives the same on the raw csv tracks of 60 plays, 80 scores worked out from the saved table: 0 wrong. Step 4's rows come out again exactly. Full runs: "what is lost" 98 s, scores 63 s. Full test suite: 892 passed.
 - `CLAUDE.md` and `PHASE2.md` not changed. No types made, nothing committed. Stopped here for the user.
+
+## 2026-12-24: v3.0 analyses, setup and analysis 1 (do fixed and sliding windows make different types?), logged before the code was written
+- **User:** `CLAUDE_v3.0_analyses.md` (saved word for word, it says 2026-12-25). Splitting is an experiment here. Main goal: sliding against fixed. Each layer has its own types, the number of layers isn't fixed. One analysis at a time, then stop. No winner, no chosen limit, types get numbers only, nothing committed. This run: section 4 (setup) and section 5 (analysis 1).
+- **User, added to the plan:** sliding without the fixed windows, compared with fixed. Sliding includes every fixed window, a quarter of its data, which could make the two look more alike than they are. The user doesn't expect it to change the answer.
+- **From the draft, Claude's starting choices, not approved one by one:** limits 0.5, 0.75 and 1.0 (S1), 5% outside (S2), features the same weight (S3), windows with 53 blank don't help make types and get the closest one by the other 3 (S4), close = averages within the limit (S8), seeds 20261233 and 20261234 (S12).
+- **Claude's settings:**
+  1. **29 sets per layer:** fixed, fixed 1, 2 and 3 frames later, sliding, a random quarter of sliding, sliding without fixed, fixed and sliding again with another random start of the splitting, and 10 halves of the players (5 times two) each for fixed and sliding.
+  2. Seeds: 20261233 deals the players into halves (inside positions, a player's games and combine together, game position first), 20261234 picks the quarter. The splitting starts from seed 0, "again" from seed 1, halves from 1 + their number.
+  3. Weights are worked out again for the windows of each set: positions equal, games and combine half each. Prepared features of the final set, as saved.
+  4. Every set sorts the same windows: all sliding windows without still and LB, and once only the fixed ones.
+  5. **Agreement** = adjusted Rand index, every window the same, as in the v1.0 layers. Beside it once with the usual weights.
+  6. **Ranges:** 300 redraws of players inside positions. They don't make the types again. The halves show that part.
+  7. **Halves are a harsher test** (other players and half the data), so fixed and sliding are also compared on the same half, 10 times.
+  8. **Partners:** also at half the limit, because a set that covers 95% of windows within the limit nearly always has a close type.
+  9. Fit on unseen players = the types of one half, on the players of the other half.
+- Code `p1/types3_make.py`, `p1/types3_same.py`, `p1/types3_check.py`, `p1/types3_report.py`, tests `tests/test_types3.py`. Output `out/reports/v3/analyses/`. A tenth of the players first. Stop and ask if the full run looks longer than 15 minutes.
+- **Added after the first results:** `p1/types3_line.py`, how near the 5% line the groups are at limit 1.0, to explain speed at 1.0.
+- **Results (2026-12-24), `out/reports/v3/analyses/1_same_types/report.md`. Not judged by the user yet.** Agreement (1 = the same, 0 = chance), all sliding windows:
+
+  | Two sets | Speed 0.5, 0.75, 1.0 | Angle 0.5, 0.75, 1.0 |
+  |:--|:--|:--|
+  | Fixed and sliding | 0.83, 0.93, 0.81 | 0.94, 0.99, 0.99 |
+  | Fixed and sliding without fixed | 0.80, 0.91, 0.80 | 0.86, 0.98, 0.98 |
+  | Fixed, other start frame (6 pairs) | 0.78, 0.88, 0.88 | 0.86, 0.98, 0.98 |
+  | Other players, fixed | 0.84, 0.89, 0.83 | 0.78, 0.93, 0.78 |
+  | Other players, sliding | 0.86, 0.90, 0.95 | 0.86, 0.94, 0.79 |
+  | Fixed and sliding, same half | 0.81, 0.90, 0.86 | 0.87, 0.96, 0.98 |
+
+  - Angle at every limit and speed at 0.75: no more different than from another start frame or other players. Speed at 0.5: no more than another start frame, a bit more than other players.
+  - Speed at 1.0: fixed has 6 types, sliding 5. One group has 5.06% outside in fixed (split) and 4.85% in sliding (not split). Fixed from frame 0 also disagrees with the later starts (0.78 to 0.81). Half sets with 6 or more types: 8 of 10 fixed, 1 of 10 sliding.
+  - The shared windows raised the agreement (speed 0.5 by 0.035, angle 0.5 by 0.079, else at most 0.023). The answer stays.
+  - Number of types, fixed and sliding: speed 47 and 46, 13 and 13, 6 and 5. Angle 67 and 69, 13 and 13, 7 and 7. Fit 97 to 99.5% in both. Every type has a partner within the limit.
+- **Checks:** all 16 OK. Full runs: types 145 s, tables 77 s, check 38 s. Full test suite: 899 passed. Nothing saved before has changed.
+- `CLAUDE.md` and `PHASE2.md` not changed. Nothing picked, nothing committed. Stopped here for the user.
+
+## 2026-12-24: v3.0 analyses, analysis 2 (what do fixed windows miss?), logged before the code was written
+- **User:** go on with analysis 2. O2: yes, 30° and 1.5 yd/s stay. Yes, a fixed window only counts for a turn if it turns the same way.
+- **From the draft:** sections 6.1 to 6.3 of `CLAUDE_v3.0_analyses.md`. Both readings use the same types, once the fixed types and once the sliding types of the setup, at all three limits. S5 to S8 as in the draft. Sliding can't lose here, so the question is how much fixed loses.
+- **Claude's settings:**
+  1. **Event** = a window (4 moves) whose net turn, speed lost or speed gained is the largest of all windows of that kind that start up to 3 frames before or after it (the first one if equal), and at least 30° or 1.5 yd/s. So two events of a kind are always 4 or more frames apart. Turns of both sides compete with each other. From the saved features 20, 19's side and 9, which are measured on the smoothed track. Still windows and LB out.
+  2. **Fixed windows of an event** = those that share at least one move with the full window (one or two). For turns only those that turn the same way count, for speed those that change the same way. If none does, nothing is left (0%).
+  3. **Off** = first frame of the full window modulo 4.
+  4. **Shown apart, not in the main numbers:** full window starts in the first 0.5 s (frames 0 to 4). Turns at under 2 yd/s (average of the full window). Events with under 3 frames after them, because the last moves of a play may have no fixed window at all. The order: start, end, slow.
+  5. **Type changed** = the fixed window with the most left has another type than the full window. Given twice: any other type, and a type that isn't close either (averages within the limit). A still fixed window has type 0, which is close to nothing. If no window counts, the one that shares the most moves is used.
+  6. **Never seen** = none of the event's fixed windows has the type of the full window. Also given as "nor a close one".
+  7. **Next to ordinary moments (added):** never seen, for all other windows, not within 3 frames of an event of that kind, by the same rules. Types change between neighboring windows anyway, so this shows what is special about events.
+  8. **Numbers:** players the same inside positions, positions the same, games and combine half each. 1,000 redraws of players.
+  9. **How often it matters** = share of plays with at least one main event that is cut in two, players weighted as above.
+  10. **Made-up plays:** 2 s straight at 3, 5 or 7 yd/s, then the movement spread evenly over 4 moves, then 2 s straight on. Turns 30, 60, 90 and 135°, brakes and speed-ups of 1.5, 2 and 2.5 yd/s. **The track stays the same and the fixed windows move** by 0 to 3 frames, because moving the movement would also change feature 53. 0.5x noise, 100 draws. "The right type" = the type of the window right on the movement, without noise.
+  11. **Pictures:** 12 events, 12 players, 4 per kind, half at random, half from those cut in two, seed 20261234. Main events only. Types shown = the sliding types, at all three limits.
+- Code `p1/types3_miss.py`, `p1/types3_miss_check.py`, `p1/types3_miss_report.py`, tests `tests/test_types3_miss.py`. Output `out/reports/v3/analyses/2_what_fixed_misses/`.
+- **Changed after the first run, before the report:** a still window now counts as having no turn and no speed change. Its direction is only wobble, and in the first 0.5 s it sometimes showed "more than all" of a turn.
+- **Seen in the first run:** three times as many sharp turns happen at under 2 yd/s as in the main group, and those are sharper. They stay apart, as logged, but get their own row next to the main one.
+- **Added before the report was done:** ordinary moments under 2 yd/s, because slow turns were compared with ordinary moments that left slow windows out.
+- **Results (2026-12-24), `out/reports/v3/analyses/2_what_fixed_misses/report.md`. Not judged by the user yet.**
+  - Main events cut in two: sharp turns 0.6% (of 5,691), hard brakes 8.4% (6,970), hard speed-ups 3.7% (12,296). Left on average 92 to 95%. Exactly halfway (2 off) 83 to 89% is still left, because the movements last longer than one window. Games 0.4, 3.8 and 2.1%, combine 0.8, 13.0 and 5.4%.
+  - Turns at under 2 yd/s (16,546, 74% of the sharp turns after 0.5 s): 14.9% cut in two. End of the play: 33% of turns, 12% of brakes, 35% of speed-ups.
+  - Type of the full window never seen in the fixed reading, sliding types, limits 0.5 / 0.75 / 1.0: turns 20 / 1.5 / 0.3%, brakes 15 / 0.7 / 0.1%, speed-ups 24 / 1.3 / 0.0%. Ordinary moments: angle 25 / 8 / 4%, speed 16 / 6 / 2.5%. Slow turns 47 / 18 / 12%, ordinary slow moments 34 / 15 / 9%. The fixed types give nearly the same.
+  - Plays with a main event cut in two: 5.7% (games 1.6%, combine 9.8%). With a slow turn cut in two: 9%.
+  - Made-up movements of exactly 4 moves: 64 to 65% left at 2 off, 1.3 to 2.4 different types from the four starts.
+- **Checks:** all 7 OK (events of 800 plays found again from the tracks). Full run 25 s. Full test suite 905 passed. Nothing saved before has changed.
+- Nothing picked, nothing committed. Stopped here for the user.
+
+## 2026-12-24: v3.0 analyses, analysis 3 (what does a play look like when sliding reads it?), logged before the code was written
+- **User:** go on to analysis 3, and run the "same type later" test also without features 7 and 53. Reason: 7 uses the top speed of the whole play and 53 his start point, so windows of one play share something even when they share no tracking.
+- **From the draft:** section 7 of `CLAUDE_v3.0_analyses.md`. Sliding windows with the sliding types, next to fixed windows with the fixed types, at all three limits. S9 as in the draft: flicker and passing through are runs of 1 or 2 frames. Nothing is cleaned up.
+- **Claude's settings:**
+  1. **Run** = the same type in windows that follow each other. Still (type 0) counts as a type. Length = how many frames its windows start at. A fixed window counts as 4 frames. LB out.
+  2. **Flicker** and **passing through** need a run on both sides, so the first and the last run of a play are neither.
+  3. **Border** = halfway between the middles of the two windows (window start + 2.5 frames, for fixed windows + 4).
+  4. **The same type later:** 1 to 15 frames, all windows that have one so much later. **Luck** = the type of other players' plays that much later: same side, same position, combine also the same drill, 80% of the length, still running, at least 5 plays (`check1_setup.others`). At most 100 of them per play, picked at random.
+  5. **Without 7 and 53:** types made again from sliding windows with 1, 9, 36 (speed) and 20, 34, 36 (angle), the same rule, limits and weights. Only for this test, saved with this analysis.
+  6. **Do borders come back:** saved 0.5x noisy copy, features and types worked out again with the same types. One to one, within 0.2 s (`check1_setup.came_back`). Luck = as many borders as the noisy copy has, at random places, 20 draws.
+  7. **Where something happens:** share of borders within 0.2 s of a v1.0 speed cut (speed) or angle cut (angle), and the other way round. Luck = all borders of the play moved by the same random number of frames, around the end back to the start, 20 draws.
+  8. **How many runs would be left:** the shortest run first (the earliest if equal) takes the type of the neighbor whose average is closer, then equal neighbors become one run, until no run of 1 (or of 1 and 2) frames is left. Still is farther than any type. Only counted, not saved.
+  9. **Numbers:** players the same inside positions, positions the same, games and combine half each, 1,000 redraws of players. Lengths of runs: every play has the weight that follows from that.
+  10. **Pictures:** 12 plays, 2 per position, 12 players, at random (seed 20261234). Shade = the type's average speed or its net turn, numbers = the type.
+- Code `p1/types3_runs.py`, `p1/types3_runs_check.py`, `p1/types3_runs_report.py`, tests `tests/test_types3_runs.py`. Output `out/reports/v3/analyses/3_reading_a_play/`.
+- **Results (2026-12-24), `out/reports/v3/analyses/3_reading_a_play/report.md`. Not judged by the user yet.** Limits 0.5 / 0.75 / 1.0:
+
+  | | Speed | Angle |
+  |:--|:--|:--|
+  | Sliding runs per play | 18.5 / 11.7 / 7.5 | 25.0 / 13.4 / 9.8 |
+  | Fixed runs per play (15.1 windows) | 12.2 / 9.2 / 6.6 | 12.4 / 9.2 / 7.3 |
+  | Middle length of a sliding run, frames | 3 / 4 / 6 | 2 / 3 / 4 |
+  | Flicker, % of runs | 2.6 / 3.0 / 3.2 | 6.1 / 6.6 / 7.8 |
+  | Passing through, % of runs | 39 / 21 / 10 | 59 / 29 / 18 |
+  | Same type 4 frames later, points over luck | 7 / 15 / 16 | 7 / 13 / 15 |
+  | Same type 12 frames later, points over luck | -1.2 / -2.7 / -1.3 | 0.3 / -0.1 / 0.3 |
+  | Borders back after 0.5x noise, % (luck) | 92 (70) / 93 (58) / 95 (45) | 90 (75) / 91 (61) / 91 (51) |
+  | v1.0 cuts near a border, % (luck) | 99 (85) / 96 (64) / 70 (45) | 97 (86) / 86 (65) / 70 (51) |
+
+  - From 9 frames later on, the same type is no more common than in other players' plays (-2.8 to +1.9 points). **Without 7 and 53 the same** (-2.4 to +1.4). They only seem to help a little for angle at 1.0, 5 to 11 frames later. Types without them: speed 48, 13, 6, angle 29, 8, 4.
+- **Tests:** two of the new tests failed at first, because the expected numbers were added up wrong by hand. The code was right and wasn't changed.
+- **Checks:** all 9 OK. Full run 78 s. Full test suite 912 passed. Nothing saved before has changed.
+- Nothing picked, nothing committed. Stopped here for the user: the limit for analysis 4 (O1).
+
+## 2026-12-24: v3.0 analyses, analysis 4 (what are the sliding window's types?), logged before the code was written
+- **User:** limit 0.75 for speed and for angle (O1). Go on with analysis 4. 13 speed and 13 angle types, still trial types.
+- **From the draft:** section 8 of `CLAUDE_v3.0_analyses.md`, S9 to S11. Only the sliding types on sliding windows, still and LB out. Types get numbers only. Nothing is compared for better or worse.
+- **Claude's settings:**
+  1. **Usual weights:** windows of a play together, players the same inside positions, positions the same, games and combine half each. Middle, 10 and 90% of the features with these weights, in real units.
+  2. **Average path:** every window turned so that it starts upward, and flipped so that its net turn is to the right. The average of the 5 points in yards. Average speed curve with its 10 to 90% band. 12 random windows from 12 players, seed 20261234, not flipped.
+  3. **Position more or less than usual:** a position's share of time in the type ÷ the average of the six positions, games and combine apart. It only counts outside the middle 99% of 1,000 shuffles of the position labels between players. 312 numbers are tested, so about 3 would pass by luck.
+  4. **Stronger type** = its middle turn (angle) or speed change without its sign (speed) is at least 1.5 times as large (S11). **Second version:** and at least 10° or 0.5 yd/s more, because 3° is also 1.5 times 2°. The second one is used for the plain answer, the first one stands beside it.
+  5. **The same way (added):** a stronger window only counts if it turns to the same side, or also speeds up or also slows down. The same idea as the user's rule in analysis 2.
+  6. **For runs:** passed through = 1 or 2 frames. **On its own** = 4 frames or more, and no stronger window the same way within 3 frames before or after the run. **Half-view (added, to have both sides)** = 1 or 2 frames and a stronger one within 3 frames. The rest is neither. No line is drawn between types.
+  7. **Next to a stronger one:** share of its windows with one within 3 frames, next to luck: the same for the windows of other players at the same moment (at most 100 plays, as in analysis 3), the same way too. **Changed after the first run:** luck first counted a stronger one either way, which made it far too high, because the real count needs the same way.
+  8. **Steady:** keeps the type after 0.5x noise (the saved noisy copy). Second type = the second closest average, "almost as close" = within 1.25 times the gap.
+  9. **What follows what:** from one run to the next, still counts as a type. Luck = the runs of the same play in random order, 100 times, equal neighbors skipped.
+  10. **Map:** the averages of the 4 prepared features on 2 axes that keep the gaps as well as possible (metric scaling). How well it keeps them is reported.
+- Code `p1/types3_what.py`, `p1/types3_what_check.py`, `p1/types3_what_report.py`, tests `tests/test_types3_what.py`. Output `out/reports/v3/analyses/4_the_types/`.
+- **Results (2026-12-24), `out/reports/v3/analyses/4_the_types/report.md`, with a page per type. Not judged by the user yet.**
+  - No type exists only because the window slides: all 26 have a fixed type within 0.08 (the limit is 0.75).
+  - Speed types 1 to 4 hold 52% of the time, angle types 1 to 5 hold 81%.
+  - More often a half-view than on their own with both rules: speed 6, 10, 11 and angle 8, 9, 11, 12, 13. Clearest: angle 12 (68% of its windows next to a stronger turn, luck 28%, 3% of runs on their own). Speed 10 is not above luck.
+  - More often on their own with both rules: speed 8, angle 3. Speed 1, 3, 4 and angle 6 have no stronger type, so they can't be half-views by the rule.
+  - Both ways: angle 1 (21% on its own, 27% half-view) and 7, speed 2. The other nine depend on which rule for "stronger" is used.
+  - From one run to the next he moves to a closer type than in random order (gap 0.85 and 0.83 against 1.20 and 1.20).
+- **Checks:** 15 checks OK. One first failed (luck for one speed type 3.4 points off, line 3), because the check only used a third of the plays. On all plays the largest difference is 0.1, and the line is now 1. Another first left out still windows, a mistake in the check. Full test suite 919 passed. Nothing saved before has changed.
+- All four analyses are run. No winner, no types saved as a version, nothing committed.
+
+## 2026-12-25: v3.0 analyses, analysis 5 (do milder squeezes keep sharp and mild apart?), logged before the code was written
+- **User's request, before any types become a version:** the types mix sharp and mild movements. Test other ways to prepare 20 (net turn size) and 9 (net speed change): as now, a larger floor from the noise test, square root, no squeeze. Everything else the same. Also at about the same number of types. No winner, no version. The plan is section 12 of `CLAUDE_v3.0_analyses.md`, approved the same day.
+- **Checked first, on the saved types:** the numbers are right. The squeeze explains the wide angle types (but 48% of angle type 6 is under 2 yd/s), and only part of the wide speed types (15% of speed type 4's spread is the speed change). **User:** go on with both, and don't expect much for speed.
+- **Floors (user):** 8.6° and 0.17 yd/s = what 0.5x noise changes in 95% of all fixed windows.
+- **Claude's settings, next to the plan:**
+  1. Fixed types are measured on fixed windows, sliding types on sliding ones. Weights as in analysis 4. Still and LB out.
+  2. Sharp bands: 30 up to 60°, 60 up to 90°, 90° and more. 1.5 yd/s or more lost, or gained.
+  3. A type is mild if more than half of its windows (by weight, all speeds) are under the line: 30° or 15° for turn. For speed lost: lost less than 1.5 or 0.75 yd/s, so gaining counts as mild. The same the other way around for speed gained.
+  4. **Added:** the average width (10 to 90%) of the types that sharp windows land in. It is over the same windows in every version. The average over types with a middle above 30° isn't, because each version has other types above that line.
+  5. Same number of types = the numbers of version 1, for fixed and sliding each their own, with that limit's order of splitting.
+  6. Keeps its type: from the saved noisy copy. Luck = a random window's type. Gain = (real - luck) / (100 - luck).
+  7. Scores: the main check of the final features only, 300 redraws, differences from version 1 on the same draws.
+  8. Ranges (1,000 redraws of players) for shares. Not for widths of single types.
+- Code `p1/types3_squeeze.py`, `_check.py`, `_report.py`, tests `tests/test_types3_squeeze.py`. Output `out/reports/v3/analyses/5_squeeze/`.
+- **A mistake of mine, found by the check on version 1 before any table was made:** version 1 had the right number of angle types, but not the saved ones. The weights have to be worked out after the windows with a blank 53 are left out, as in the setup, and mine were worked out before. Fixed. Version 1 now gives the saved types exactly. (I first blamed rounding. Tested apart, that moves nothing by more than 0.00000001.)
+- **Added:** a fifth row, version 1 made with another random start. That small mistake in the weights already gave other angle types at limit 0.5, so this row shows how much every number moves by chance.
+- **Results (2026-12-25), `out/reports/v3/analyses/5_squeeze/report.md`. Not judged by the user yet.** Sliding, limit 0.75, the same number of types (13 and 13):
+
+  | | As now | Larger floor | Square root | No squeeze |
+  |:--|:--|:--|:--|:--|
+  | Width of the type a 30 to 60° turn is in | 62° | 38° | 31° | 28° |
+  | The same for 60 to 90° | 74° | 77° | 63° | 35° |
+  | 60 to 90° in a mild type (under 30°) | 73% | 7% | 4% | 4% |
+  | 90° and more in a mild type | 49% | 0% | 0% | 0% |
+  | Hardest braking type, 10 to 90%, yd/s | -2.1 to -0.2 | -2.0 to -0.2 | -2.1 to -0.2 | -2.4 to -1.2 |
+  | Keeps its type at 0.5x noise, angle / speed | 86 / 90% | 87 / 91% | 86 / 91% | 88 / 92% |
+  | Largest angle type | 22% | 19% | 19% | 30% |
+  | Angle list on drills / position, against now | | -0.3 / +0.2 | -0.4 / +0.3 | -1.1 / +0.5 |
+
+  - The squeeze was the main reason for the wide angle types. For speed only no squeeze changes much at 0.75. At 0.5 the other two help as well.
+  - No squeeze is coarser at the mild end (largest angle type 1 to 12°), and 3 of its 13 angle types are more than 90% windows under 2 yd/s.
+  - From 2 yd/s up, the type of a 30 to 60° turn was 27° wide and becomes 23°. Most of the extra width came from slow windows.
+- **Checks:** all 9 OK. The score check first differed by 0.17 points, because it also counted plays without enough partners. With the score's own rule it is the same. Types and tables about 80 s, scores 35 s. Full test suite 926 passed. Nothing saved before has changed.
+- No winner, no version saved, nothing committed. Stopped here for the user.
+- **User's decisions after analysis 5 (2026-12-25):** 9 without a squeeze (version 4), 20 with a floor of 8.6° (version 2), the other five as before. Windows under 2 yd/s keep helping to make the angle types. Fixed and sliding are both used, each in its own layers. Written in section 1 of `CLAUDE_v3.0_analyses.md` and `CLAUDE_v3.0_features.md`.
+- Saved in a new file, `out/reports/v3/features/final/scaling_milder_squeeze.json`. `scaling.json` wasn't touched. Prepared values from the new file equal analysis 5's exactly.
+- Next, asked by the user: analysis 6, the earlier answers with the new types. Planned in section 13, not approved and not run.
+
+## 2026-12-25: v3.0 analyses, analysis 6 (do the earlier answers still hold with the new types?), logged before the code was written
+- **User:** run it as planned (section 13 of `CLAUDE_v3.0_analyses.md`), with 1x noise next to 0.5x for the slow types.
+- **Claude's settings, next to the plan:**
+  1. Switch: `V3_PREP=new` uses `scaling_milder_squeeze.json` and always writes to `out/reports/v3/analyses/6_new_types/`. `V3_OUT=folder` sends the output somewhere else. That is used to run the old analyses again in a temporary folder and compare them with the saved ones.
+  2. The code of analysis 3 also works out the test without 7 and 53 and the match with v1.0 cuts. They stay in the tables but not in the report.
+  3. Slow type = more than half of its windows (by weight) under 2 yd/s. Luck for keeping a type = the share of all noisy windows in that type.
+  4. Turn change = the difference between the turns with their side, never more than 180. A flip = the side changes.
+  5. Compared windows: from 2 yd/s up, weighted so that their turn (or speed change) is spread like the type's, in bins (0, 2, 5, 10, 20, 30, 45, 60, 90, 120° and 0, 0.1, 0.25, 0.5, 0.75, 1, 1.5, 2 yd/s with plus or minus). Bins with fewer than 30 fast windows are left out, and the share of the type that is covered is reported.
+  6. Yards = average speed x 0.4 s.
+  7. The same numbers for the old types stand beside them.
+- Code `p1/types3_new.py`, `_check.py`, `_report.py`, tests `tests/test_types3_new.py`. Small changes: the switch in `feat3_final.py` and `types3_make.py`, the folders in the check files, the number of types in the title of the maps, and `types3_squeeze.scores` can take another version.
+- **Run (2026-12-25).** Report: `out/reports/v3/analyses/6_new_types/report.md`. Results, old → new:
+  - Agreement of fixed and sliding at 0.5 / 0.75 / 1.0: speed 0.83 → 0.76, 0.93 → 0.80, 0.81 → 0.96. Angle 0.94 → 0.88, 0.99 → 0.98, 0.99 → 0.99. Speed at 0.75 fell because a group with 18% of the time is on the 5% line (5.1% outside in fixed, 4.7% in sliding). Another start frame does the same (0.88 → 0.82).
+  - Type lost in the best fixed window at 0.75, fixed types: turns 8 → 16%, brakes 9 → 18%, speed-ups 10 → 26%.
+  - Reading a play: mostly the same. From 9 frames on, the same type is -0.7 to +2.5 points from luck.
+  - Sliding types at 0.75: 11 speed, 17 angle. All have a fixed type close by (largest gap 0.25).
+  - Slow types at 0.75 keep their type at 0.5x / 1x noise: speed 4 96 / 93%, speed 7 92 / 84%, angle 6 91 / 84%, angle 15 91 / 84%, angle 17 87 / 78%. Angle 17 is the weakest: 10% of its windows change by more than 23 / 44°, and the side flips in 7 / 12%. Four types with small turns (10 to 13) are shakier: 64 to 73% and 36 to 52%.
+  - Both lists together, sliding: routes -0.1, drills -0.5, position +0.7 points.
+- **Checks:** 52 with separate code, all right. The old analyses run again without the switch equal the saved tables (only the run times differ). Fixed and sliding types equal analysis 5's. 930 tests pass. Nothing saved before has changed.
+- **Corrected on the way:** the separate check handled turns more than 360° apart badly (2 of 80 numbers, up to 0.14° off). The mistake was in the check, not the results.
+- **Added after the settings were logged:** `1_same_types/near_the_line_0.75.csv`, to see why speed at 0.75 fell.
+- The user has not judged it yet. No limit picked, no version saved, nothing committed.

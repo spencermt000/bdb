@@ -1,0 +1,17 @@
+check,wrong,of,note
+speed: windows other than the final set's,0,1240902,
+speed: test players,0,433,
+speed: plays to mark,0,1240902,
+speed: blank mark,0,1240902,
+"speed: still windows with a type, or others without",0,7445412,
+speed: closest and second type of 200 windows,0,1200,largest difference in the gap 5.9e-08
+angle: windows other than the final set's,0,1240902,
+angle: test players,0,433,
+angle: plays to mark,0,1240902,
+angle: blank mark,0,1240902,
+"angle: still windows with a type, or others without",0,7445412,
+angle: closest and second type of 220 windows,0,1320,largest difference in the gap 5.9e-08
+"fixed windows of 60 plays, features made again from the track",0,5992,
+"agreement of fixed and sliding, from the saved types",0,36,largest difference 2.2e-16
+a range that leaves out its own value by more than 0.02,0,180,
+sets made a second time that differ,0,24,

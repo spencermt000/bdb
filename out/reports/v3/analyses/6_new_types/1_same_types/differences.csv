@@ -1,0 +1,217 @@
+layer,limit,side,a,b,value,low,high
+speed,0.5,both,fixed and sliding,other start frame,-0.029023349390157493,-0.0307464785633077,-0.027108922105049543
+speed,0.5,both,fixed and sliding,"fixed, other random start",-0.2400692164511763,-0.24389624603604063,-0.2358262345140018
+speed,0.5,both,fixed and sliding,"sliding, other random start",-0.23974244389166688,-0.2435582407913448,-0.23553734659322287
+speed,0.5,both,fixed and sliding without fixed,other start frame,-0.05275714466258863,-0.05418668478989051,-0.05136372055252223
+speed,0.5,both,fixed and sliding without fixed,"fixed, other random start",-0.26380301172360743,-0.26740113892242945,-0.26030183443661953
+speed,0.5,both,fixed and sliding without fixed,"sliding, other random start",-0.263476239164098,-0.26704483058956346,-0.26001294651584056
+speed,0.5,both,fixed and a quarter of sliding,other start frame,0.0075920368974999874,0.00607773257663072,0.008913671405904988
+speed,0.5,both,fixed and a quarter of sliding,"fixed, other random start",-0.2034538301635188,-0.20549022804720588,-0.2012154415670392
+speed,0.5,both,fixed and a quarter of sliding,"sliding, other random start",-0.2031270576040094,-0.2051618403796433,-0.2009099782852765
+speed,0.5,both,"fixed and sliding, same half","other players, fixed",-0.00031576264131027987,-0.0020126181666305894,0.0013723291206191534
+speed,0.5,both,"fixed and sliding, same half","other players, sliding",-0.03910667392293943,-0.04091905297763281,-0.03705036215642237
+speed,0.5,both,fixed and sliding,fixed and sliding without fixed,0.023733795272431135,0.023195308557604998,0.02443659349762051
+speed,0.5,games,fixed and sliding,other start frame,-0.034784647079656894,-0.03669458713914271,-0.032605675506425326
+speed,0.5,games,fixed and sliding,"fixed, other random start",-0.26274908771742145,-0.2667136044238475,-0.2588312790616904
+speed,0.5,games,fixed and sliding,"sliding, other random start",-0.2624281614219779,-0.26633169286382097,-0.258570659412615
+speed,0.5,games,fixed and sliding without fixed,other start frame,-0.05735908082126773,-0.05879720125844767,-0.05574533891510559
+speed,0.5,games,fixed and sliding without fixed,"fixed, other random start",-0.2853235214590323,-0.2889002691619047,-0.2818212243144593
+speed,0.5,games,fixed and sliding without fixed,"sliding, other random start",-0.2850025951635887,-0.28860848518020826,-0.28157924563541026
+speed,0.5,games,fixed and a quarter of sliding,other start frame,0.01756266446578525,0.015374928572197319,0.019300772843079083
+speed,0.5,games,fixed and a quarter of sliding,"fixed, other random start",-0.2104017761719793,-0.212752202027092,-0.2081902585611416
+speed,0.5,games,fixed and a quarter of sliding,"sliding, other random start",-0.21008084987653575,-0.21247578761253053,-0.20783972423706903
+speed,0.5,games,"fixed and sliding, same half","other players, fixed",-0.0005948119283689657,-0.0029659937140437435,0.0021893541977972206
+speed,0.5,games,"fixed and sliding, same half","other players, sliding",-0.022041906236198172,-0.02524716969100859,-0.018966906829148717
+speed,0.5,games,fixed and sliding,fixed and sliding without fixed,0.022574433741610833,0.02190736084925201,0.023339270463164804
+speed,0.5,combine,fixed and sliding,other start frame,-0.00713008608372967,-0.008360839321166633,-0.005813012382024756
+speed,0.5,combine,fixed and sliding,"fixed, other random start",-0.15346281701711695,-0.15585447657757787,-0.150741687140685
+speed,0.5,combine,fixed and sliding,"sliding, other random start",-0.15314843299794856,-0.1555276624709352,-0.15042954910966058
+speed,0.5,combine,fixed and sliding without fixed,other start frame,-0.03118740117348673,-0.032247484094393805,-0.030106687279402116
+speed,0.5,combine,fixed and sliding without fixed,"fixed, other random start",-0.177520132106874,-0.17990057610709226,-0.17475106842730942
+speed,0.5,combine,fixed and sliding without fixed,"sliding, other random start",-0.17720574808770562,-0.1795899839047318,-0.1743576358070396
+speed,0.5,combine,fixed and a quarter of sliding,other start frame,-0.0026323365449969494,-0.0038862533660856736,-0.001465188773284329
+speed,0.5,combine,fixed and a quarter of sliding,"fixed, other random start",-0.14896506747838423,-0.1511352616188414,-0.1465085649074202
+speed,0.5,combine,fixed and a quarter of sliding,"sliding, other random start",-0.14865068345921584,-0.15079253919787827,-0.1462094398358538
+speed,0.5,combine,"fixed and sliding, same half","other players, fixed",0.0030065907793084268,0.0014282583919627944,0.004380855254871076
+speed,0.5,combine,"fixed and sliding, same half","other players, sliding",-0.046129837543453456,-0.047921868144551405,-0.04450896422980551
+speed,0.5,combine,fixed and sliding,fixed and sliding without fixed,0.02405731508975706,0.02324723373041618,0.024973658290218984
+angle,0.5,both,fixed and sliding,other start frame,0.15954860377452196,0.1571547964917552,0.16161963908385596
+angle,0.5,both,fixed and sliding,"fixed, other random start",-0.11603522000591271,-0.11822504928664014,-0.11402556732662374
+angle,0.5,both,fixed and sliding,"sliding, other random start",-0.11617632863993776,-0.11837525292100382,-0.11417930910350674
+angle,0.5,both,fixed and sliding without fixed,other start frame,0.05137884784897173,0.04798557506175834,0.054182444274057454
+angle,0.5,both,fixed and sliding without fixed,"fixed, other random start",-0.22420497593146294,-0.228468815071971,-0.22012565425415054
+angle,0.5,both,fixed and sliding without fixed,"sliding, other random start",-0.224346084565488,-0.22857713253061723,-0.22027509508575968
+angle,0.5,both,fixed and a quarter of sliding,other start frame,0.1525463697437316,0.1501838937489549,0.15473987288462562
+angle,0.5,both,fixed and a quarter of sliding,"fixed, other random start",-0.12303745403670308,-0.12501167313267092,-0.12107463587319513
+angle,0.5,both,fixed and a quarter of sliding,"sliding, other random start",-0.12317856267072813,-0.12515452223954132,-0.12121874072382913
+angle,0.5,both,"fixed and sliding, same half","other players, fixed",0.007670533843784355,0.00669321182824234,0.00860491931897392
+angle,0.5,both,"fixed and sliding, same half","other players, sliding",0.08545936278897037,0.08449688819043098,0.08654766017701662
+angle,0.5,both,fixed and sliding,fixed and sliding without fixed,0.10816975592555023,0.10424875594766353,0.11203996006494983
+angle,0.5,games,fixed and sliding,other start frame,0.17786896727535728,0.17529713591519996,0.18045141753180372
+angle,0.5,games,fixed and sliding,"fixed, other random start",-0.11811963612982779,-0.12115798450796256,-0.1156898177536434
+angle,0.5,games,fixed and sliding,"sliding, other random start",-0.11827054531678494,-0.12131107938029399,-0.11582753226899574
+angle,0.5,games,fixed and sliding without fixed,other start frame,0.0675489253838173,0.06302398053244591,0.07149112251480486
+angle,0.5,games,fixed and sliding without fixed,"fixed, other random start",-0.22843967802136778,-0.23361945926336017,-0.22346974686905374
+angle,0.5,games,fixed and sliding without fixed,"sliding, other random start",-0.22859058720832492,-0.23375013226932462,-0.22361843100218431
+angle,0.5,games,fixed and a quarter of sliding,other start frame,0.1709482194883596,0.16823504654630628,0.17370563273828812
+angle,0.5,games,fixed and a quarter of sliding,"fixed, other random start",-0.12504038391682548,-0.12809863964200405,-0.12257734460103326
+angle,0.5,games,fixed and a quarter of sliding,"sliding, other random start",-0.12519129310378263,-0.12825871419013674,-0.12270100648297526
+angle,0.5,games,"fixed and sliding, same half","other players, fixed",0.003882159095118798,0.0028145165615523827,0.004871296113197512
+angle,0.5,games,"fixed and sliding, same half","other players, sliding",0.09159375137151915,0.0903920795396368,0.0928996895643097
+angle,0.5,games,fixed and sliding,fixed and sliding without fixed,0.11032004189153999,0.10505752995929626,0.11608289627253154
+angle,0.5,combine,fixed and sliding,other start frame,0.10958715656561846,0.10682842604524181,0.11262259282876402
+angle,0.5,combine,fixed and sliding,"fixed, other random start",-0.11300892338469315,-0.11553379843244448,-0.11043953101959096
+angle,0.5,combine,fixed and sliding,"sliding, other random start",-0.11311688336862258,-0.11566703708281886,-0.1105451216970066
+angle,0.5,combine,fixed and sliding without fixed,other start frame,0.015934117197799802,0.01405277572904968,0.018003997980686002
+angle,0.5,combine,fixed and sliding without fixed,"fixed, other random start",-0.2066619627525118,-0.21038966378151142,-0.2023984450550151
+angle,0.5,combine,fixed and sliding without fixed,"sliding, other random start",-0.20676992273644124,-0.21047682420279332,-0.20246271679816483
+angle,0.5,combine,fixed and a quarter of sliding,other start frame,0.10016698803240165,0.09707316721644998,0.10307757322021902
+angle,0.5,combine,fixed and a quarter of sliding,"fixed, other random start",-0.12242909191790996,-0.12521902296953827,-0.11981003333062762
+angle,0.5,combine,fixed and a quarter of sliding,"sliding, other random start",-0.12253705190183939,-0.12532328303689624,-0.11989787172559101
+angle,0.5,combine,"fixed and sliding, same half","other players, fixed",0.016465989695621075,0.015210552823463095,0.01791545600474706
+angle,0.5,combine,"fixed and sliding, same half","other players, sliding",0.06775286056641072,0.06639420752110127,0.06906955403674206
+angle,0.5,combine,fixed and sliding,fixed and sliding without fixed,0.09365303936781866,0.09075250652642114,0.0962840358750806
+speed,0.75,both,fixed and sliding,other start frame,-0.02059629127409046,-0.022628360003179297,-0.018816100422968867
+speed,0.75,both,fixed and sliding,"fixed, other random start",-0.19572176269395825,-0.20029932443096213,-0.1916209189983953
+speed,0.75,both,fixed and sliding,"sliding, other random start",-0.19562557969955308,-0.2002221927077234,-0.1915129928725854
+speed,0.75,both,fixed and sliding without fixed,other start frame,-0.03695923566852943,-0.03875614052434792,-0.035336715401163774
+speed,0.75,both,fixed and sliding without fixed,"fixed, other random start",-0.21208470708839722,-0.21685774224058585,-0.20823260988079956
+speed,0.75,both,fixed and sliding without fixed,"sliding, other random start",-0.21198852409399205,-0.21677091984351546,-0.20811032683712996
+speed,0.75,both,fixed and a quarter of sliding,other start frame,-0.020015529442419577,-0.02215888325035841,-0.01811007690016173
+speed,0.75,both,fixed and a quarter of sliding,"fixed, other random start",-0.19514100086228736,-0.1997987236191899,-0.19096390389981166
+speed,0.75,both,fixed and a quarter of sliding,"sliding, other random start",-0.1950448178678822,-0.19973512195392232,-0.19086701109526638
+speed,0.75,both,"fixed and sliding, same half","other players, fixed",-0.08042764938390978,-0.08303624139925381,-0.07810573362252089
+speed,0.75,both,"fixed and sliding, same half","other players, sliding",-0.10614659545388727,-0.10877120471257999,-0.10381742505371934
+speed,0.75,both,fixed and sliding,fixed and sliding without fixed,0.016362944394438972,0.015958425999188723,0.016826693833015847
+speed,0.75,games,fixed and sliding,other start frame,-0.016176601382965172,-0.018986698608170822,-0.013678028586336027
+speed,0.75,games,fixed and sliding,"fixed, other random start",-0.1915850542709292,-0.19878502780691173,-0.18575357891616356
+speed,0.75,games,fixed and sliding,"sliding, other random start",-0.19149729009376237,-0.19869292948501552,-0.18566191556049277
+speed,0.75,games,fixed and sliding without fixed,other start frame,-0.03372652497796769,-0.03645652306151778,-0.031585001506060764
+speed,0.75,games,fixed and sliding without fixed,"fixed, other random start",-0.20913497786593171,-0.21627057295905117,-0.20368501570299852
+speed,0.75,games,fixed and sliding without fixed,"sliding, other random start",-0.2090472136887649,-0.2161775903116369,-0.20359947290694336
+speed,0.75,games,fixed and a quarter of sliding,other start frame,-0.0149145935174535,-0.017850527487318968,-0.012306082085184035
+speed,0.75,games,fixed and a quarter of sliding,"fixed, other random start",-0.19032304640541753,-0.19772904611391562,-0.1842729898171064
+speed,0.75,games,fixed and a quarter of sliding,"sliding, other random start",-0.1902352822282507,-0.1976242087637692,-0.18418084619522024
+speed,0.75,games,"fixed and sliding, same half","other players, fixed",-0.07635195913541681,-0.08063990030863905,-0.07298948290810961
+speed,0.75,games,"fixed and sliding, same half","other players, sliding",-0.09697425948027483,-0.10108090221680344,-0.09370912600366664
+speed,0.75,games,fixed and sliding,fixed and sliding without fixed,0.017549923595002515,0.017018430713023485,0.018120850496025232
+speed,0.75,combine,fixed and sliding,other start frame,-0.025471658620959126,-0.0267267630711309,-0.024412768286368375
+speed,0.75,combine,fixed and sliding,"fixed, other random start",-0.17340313106805494,-0.17588517411937263,-0.1711102459434136
+speed,0.75,combine,fixed and sliding,"sliding, other random start",-0.17331133115355868,-0.17577998637432526,-0.1710200105744805
+speed,0.75,combine,fixed and sliding without fixed,other start frame,-0.037576442092986495,-0.0386339047257147,-0.03655630367357642
+speed,0.75,combine,fixed and sliding without fixed,"fixed, other random start",-0.1855079145400823,-0.188283847259111,-0.183187015320295
+speed,0.75,combine,fixed and sliding without fixed,"sliding, other random start",-0.18541611462558605,-0.18819198682280763,-0.18308404842422382
+speed,0.75,combine,fixed and a quarter of sliding,other start frame,-0.02594165025412809,-0.027231962487167936,-0.024886461532953427
+speed,0.75,combine,fixed and a quarter of sliding,"fixed, other random start",-0.1738731227012239,-0.17636578175033868,-0.17163263591392525
+speed,0.75,combine,fixed and a quarter of sliding,"sliding, other random start",-0.17378132278672764,-0.176265392608434,-0.17154834950688766
+speed,0.75,combine,"fixed and sliding, same half","other players, fixed",-0.07364174289040526,-0.07488868308586638,-0.07253737956594304
+speed,0.75,combine,"fixed and sliding, same half","other players, sliding",-0.10449537880802051,-0.10633127903518258,-0.10295753947456752
+speed,0.75,combine,fixed and sliding,fixed and sliding without fixed,0.01210478347202737,0.011413259891060257,0.012687251083598064
+angle,0.75,both,fixed and sliding,other start frame,0.015335107388276037,0.014795798500124269,0.01591598039466021
+angle,0.75,both,fixed and sliding,"fixed, other random start",-0.01972591935820789,-0.020215911875082253,-0.019229826776174345
+angle,0.75,both,fixed and sliding,"sliding, other random start",-0.01972560142538926,-0.020215577437943246,-0.019229228751812537
+angle,0.75,both,fixed and sliding without fixed,other start frame,0.01152422899557648,0.010984569470663993,0.01211191985383916
+angle,0.75,both,fixed and sliding without fixed,"fixed, other random start",-0.023536797750907446,-0.02410303687464341,-0.022983907055009613
+angle,0.75,both,fixed and sliding without fixed,"sliding, other random start",-0.023536479818088818,-0.02410303687464341,-0.02298295553697998
+angle,0.75,both,fixed and a quarter of sliding,other start frame,0.008750752334306222,0.008224515130480692,0.009237246808080737
+angle,0.75,both,fixed and a quarter of sliding,"fixed, other random start",-0.026310274412177703,-0.026935010132252624,-0.025685465133019062
+angle,0.75,both,fixed and a quarter of sliding,"sliding, other random start",-0.026309956479359076,-0.026934515705862538,-0.025685465133019062
+angle,0.75,both,"fixed and sliding, same half","other players, fixed",0.03512738156963946,0.034378299169693295,0.03585600909647976
+angle,0.75,both,"fixed and sliding, same half","other players, sliding",0.029498234333913742,0.028665490089951933,0.030280691811818066
+angle,0.75,both,fixed and sliding,fixed and sliding without fixed,0.003810878392699557,0.0036454266743865234,0.003960113847253005
+angle,0.75,games,fixed and sliding,other start frame,0.018142551615246583,0.017478659889150865,0.018881286393756042
+angle,0.75,games,fixed and sliding,"fixed, other random start",-0.020584276340711027,-0.021268012308580754,-0.01994004901781659
+angle,0.75,games,fixed and sliding,"sliding, other random start",-0.020584276340711027,-0.021268012308580754,-0.01994004901781659
+angle,0.75,games,fixed and sliding without fixed,other start frame,0.014316789198563828,0.013676814920082561,0.015046683475416283
+angle,0.75,games,fixed and sliding without fixed,"fixed, other random start",-0.02441003875739378,-0.025149221502758046,-0.023714413611756174
+angle,0.75,games,fixed and sliding without fixed,"sliding, other random start",-0.02441003875739378,-0.025149221502758046,-0.023714413611756174
+angle,0.75,games,fixed and a quarter of sliding,other start frame,0.01078953809445915,0.01020527067850461,0.011313021250707952
+angle,0.75,games,fixed and a quarter of sliding,"fixed, other random start",-0.02793728986149846,-0.028860097621660717,-0.027015422340679565
+angle,0.75,games,fixed and a quarter of sliding,"sliding, other random start",-0.02793728986149846,-0.028860097621660717,-0.027015422340679565
+angle,0.75,games,"fixed and sliding, same half","other players, fixed",0.039613882700092695,0.038733922956783476,0.040516648511731895
+angle,0.75,games,"fixed and sliding, same half","other players, sliding",0.0341794769918391,0.03312225617369843,0.03526593748248599
+angle,0.75,games,fixed and sliding,fixed and sliding without fixed,0.003825762416682754,0.0036315041765081686,0.004009589598015511
+angle,0.75,combine,fixed and sliding,other start frame,0.007128673280820341,0.006572395923703655,0.007686146831194118
+angle,0.75,combine,fixed and sliding,"fixed, other random start",-0.017480766576583928,-0.01820082056248757,-0.016706002431378517
+angle,0.75,combine,fixed and sliding,"sliding, other random start",-0.01747945977312093,-0.018197735309625186,-0.01670417134649902
+angle,0.75,combine,fixed and sliding without fixed,other start frame,0.003526043074787877,0.0030105145749426076,0.004091870753896762
+angle,0.75,combine,fixed and sliding without fixed,"fixed, other random start",-0.021083396782616393,-0.02192486344279782,-0.020276008768325478
+angle,0.75,combine,fixed and sliding without fixed,"sliding, other random start",-0.021082089979153396,-0.021924234269970554,-0.020276008768325478
+angle,0.75,combine,fixed and a quarter of sliding,other start frame,0.002827313196191783,0.0022782000675299506,0.003373044173376979
+angle,0.75,combine,fixed and a quarter of sliding,"fixed, other random start",-0.021782126661212486,-0.022553987863314504,-0.020941993670606725
+angle,0.75,combine,fixed and a quarter of sliding,"sliding, other random start",-0.02178081985774949,-0.022552803333471646,-0.02094004527233726
+angle,0.75,combine,"fixed and sliding, same half","other players, fixed",0.022247741499070495,0.021463488976642728,0.023093510877953655
+angle,0.75,combine,"fixed and sliding, same half","other players, sliding",0.016057611488837553,0.015308431347975498,0.016812443117631717
+angle,0.75,combine,fixed and sliding,fixed and sliding without fixed,0.0036026302060324644,0.0033079218474164644,0.003922355588669482
+speed,1.0,both,fixed and sliding,other start frame,0.0067838517624650985,0.006275411016099494,0.007191484164129239
+speed,1.0,both,fixed and sliding,"fixed, other random start",-0.0431379029126121,-0.04381192730458479,-0.042354690521468306
+speed,1.0,both,fixed and sliding,"sliding, other random start",-0.04313375652294815,-0.04380861638137351,-0.04235199171689739
+speed,1.0,both,fixed and sliding without fixed,other start frame,-0.007799400937663181,-0.008223220461173622,-0.007404848918938037
+speed,1.0,both,fixed and sliding without fixed,"fixed, other random start",-0.05772115561274038,-0.05855802890204601,-0.05676122725330209
+speed,1.0,both,fixed and sliding without fixed,"sliding, other random start",-0.05771700922307643,-0.05855341921038489,-0.056759568952620194
+speed,1.0,both,fixed and a quarter of sliding,other start frame,0.005649635053827651,0.005178689092550365,0.006028264814135101
+speed,1.0,both,fixed and a quarter of sliding,"fixed, other random start",-0.04427211962124955,-0.045034420742202624,-0.04349463147551929
+speed,1.0,both,fixed and a quarter of sliding,"sliding, other random start",-0.0442679732315856,-0.045032543635894484,-0.04349635584866832
+speed,1.0,both,"fixed and sliding, same half","other players, fixed",-0.016062743917977684,-0.016635308610831564,-0.015535106752910458
+speed,1.0,both,"fixed and sliding, same half","other players, sliding",-0.018068594825175865,-0.018671802829868474,-0.017473038160646343
+speed,1.0,both,fixed and sliding,fixed and sliding without fixed,0.01458325270012828,0.014209643712020367,0.014910212869445397
+speed,1.0,games,fixed and sliding,other start frame,0.0074269065569823045,0.006806453514546115,0.007936754483903958
+speed,1.0,games,fixed and sliding,"fixed, other random start",-0.04597698089903823,-0.04692582861319794,-0.04494188635459715
+speed,1.0,games,fixed and sliding,"sliding, other random start",-0.04596827305704754,-0.046916963937628196,-0.04493109177091373
+speed,1.0,games,fixed and sliding without fixed,other start frame,-0.008177871937157244,-0.008691512109578952,-0.0076905468416744675
+speed,1.0,games,fixed and sliding without fixed,"fixed, other random start",-0.06158175939317778,-0.06261257995707281,-0.060348832430567746
+speed,1.0,games,fixed and sliding without fixed,"sliding, other random start",-0.061573051551187086,-0.06260863759199016,-0.06034578006239054
+speed,1.0,games,fixed and a quarter of sliding,other start frame,0.006600201977523867,0.0059841627188953975,0.007098603265702635
+speed,1.0,games,fixed and a quarter of sliding,"fixed, other random start",-0.04680368547849667,-0.04775639262266544,-0.04586439306835686
+speed,1.0,games,fixed and a quarter of sliding,"sliding, other random start",-0.046794977636505974,-0.04775472545488415,-0.04584890575083524
+speed,1.0,games,"fixed and sliding, same half","other players, fixed",-0.016695751533004732,-0.017334591800461922,-0.015992829868799553
+speed,1.0,games,"fixed and sliding, same half","other players, sliding",-0.01854335919441341,-0.01933019382674154,-0.017826062085793213
+speed,1.0,games,fixed and sliding,fixed and sliding without fixed,0.015604778494139548,0.015167295420543117,0.016012027904521647
+speed,1.0,combine,fixed and sliding,other start frame,0.00472706438728121,0.00398724265189169,0.005520023493419643
+speed,1.0,combine,fixed and sliding,"fixed, other random start",-0.03597079963885552,-0.037004893266342556,-0.03484656066679467
+speed,1.0,combine,fixed and sliding,"sliding, other random start",-0.035979757087886366,-0.03700456641800259,-0.03483365201687246
+speed,1.0,combine,fixed and sliding without fixed,other start frame,-0.007142418634456638,-0.007753988589453778,-0.0064873817914709725
+speed,1.0,combine,fixed and sliding without fixed,"fixed, other random start",-0.04784028266059337,-0.04903013094753704,-0.046579707162180954
+speed,1.0,combine,fixed and sliding without fixed,"sliding, other random start",-0.047849240109624214,-0.04903273657110309,-0.04660235195135758
+speed,1.0,combine,fixed and a quarter of sliding,other start frame,0.0030095086888825007,0.0022458628727058975,0.0038257849685793097
+speed,1.0,combine,fixed and a quarter of sliding,"fixed, other random start",-0.03768835533725423,-0.0386439793065572,-0.03667760872225931
+speed,1.0,combine,fixed and a quarter of sliding,"sliding, other random start",-0.037697312786285075,-0.03865473939323996,-0.036678024593395864
+speed,1.0,combine,"fixed and sliding, same half","other players, fixed",-0.016024647111080093,-0.016944741005408683,-0.015041029149306797
+speed,1.0,combine,"fixed and sliding, same half","other players, sliding",-0.018142942891000935,-0.018998719031978535,-0.01726532783774879
+speed,1.0,combine,fixed and sliding,fixed and sliding without fixed,0.011869483021737848,0.0113223399012389,0.012537653307659472
+angle,1.0,both,fixed and sliding,other start frame,0.0034678376665978616,0.0032712958325424755,0.003650550642728894
+angle,1.0,both,fixed and sliding,"fixed, other random start",-0.00517674392864409,-0.005358964641472491,-0.004962039738085658
+angle,1.0,both,fixed and sliding,"sliding, other random start",-0.00517674392864409,-0.005358964641472491,-0.004962039738085658
+angle,1.0,both,fixed and sliding without fixed,other start frame,0.0016478639306335419,0.001441509020938675,0.0018632510440250605
+angle,1.0,both,fixed and sliding without fixed,"fixed, other random start",-0.0069967176646084095,-0.007204638986117356,-0.006741820013169636
+angle,1.0,both,fixed and sliding without fixed,"sliding, other random start",-0.0069967176646084095,-0.007204638986117356,-0.006741820013169636
+angle,1.0,both,fixed and a quarter of sliding,other start frame,0.0008255289082708117,0.0006233922594667263,0.0010351340627276022
+angle,1.0,both,fixed and a quarter of sliding,"fixed, other random start",-0.00781905268697114,-0.008074603886608248,-0.007538795871934013
+angle,1.0,both,fixed and a quarter of sliding,"sliding, other random start",-0.00781905268697114,-0.008074603886608248,-0.007538795871934013
+angle,1.0,both,"fixed and sliding, same half","other players, fixed",0.015571573207785794,0.015270420667741882,0.015866744558409283
+angle,1.0,both,"fixed and sliding, same half","other players, sliding",0.011785494275523445,0.011474561100938141,0.012075612743310463
+angle,1.0,both,fixed and sliding,fixed and sliding without fixed,0.0018199737359643198,0.0016811323117348841,0.0019310438292294062
+angle,1.0,games,fixed and sliding,other start frame,0.0033719374130953828,0.0030944272751977668,0.0036056857484714155
+angle,1.0,games,fixed and sliding,"fixed, other random start",-0.0056839584775698615,-0.0059522209530482985,-0.00539125309921717
+angle,1.0,games,fixed and sliding,"sliding, other random start",-0.0056839584775698615,-0.0059522209530482985,-0.00539125309921717
+angle,1.0,games,fixed and sliding without fixed,other start frame,0.0014326752075382032,0.0011920885460977692,0.001698050147745403
+angle,1.0,games,fixed and sliding without fixed,"fixed, other random start",-0.007623220683127041,-0.007922462571498812,-0.0072936719425249485
+angle,1.0,games,fixed and sliding without fixed,"sliding, other random start",-0.007623220683127041,-0.007922462571498812,-0.0072936719425249485
+angle,1.0,games,fixed and a quarter of sliding,other start frame,0.0003112995498426585,5.762551895806822e-05,0.0005993815459637172
+angle,1.0,games,fixed and a quarter of sliding,"fixed, other random start",-0.008744596340822586,-0.009066713741344625,-0.008378059252531812
+angle,1.0,games,fixed and a quarter of sliding,"sliding, other random start",-0.008744596340822586,-0.009066713741344625,-0.008378059252531812
+angle,1.0,games,"fixed and sliding, same half","other players, fixed",0.016729029766736847,0.01635920009506497,0.017119709067216958
+angle,1.0,games,"fixed and sliding, same half","other players, sliding",0.012709621540446414,0.012312179195246391,0.013098442763936237
+angle,1.0,games,fixed and sliding,fixed and sliding without fixed,0.0019392622055571795,0.0017545583601290243,0.0020868144053216822
+angle,1.0,combine,fixed and sliding,other start frame,0.003738502080438466,0.003418262044780754,0.004067954038959681
+angle,1.0,combine,fixed and sliding,"fixed, other random start",-0.003877902331500982,-0.004166483259508103,-0.0035665244928277666
+angle,1.0,combine,fixed and sliding,"sliding, other random start",-0.003877902331500982,-0.004166483259508103,-0.0035665244928277666
+angle,1.0,combine,fixed and sliding without fixed,other start frame,0.002222053923332079,0.001951669700901118,0.002537457333866752
+angle,1.0,combine,fixed and sliding without fixed,"fixed, other random start",-0.005394350488607369,-0.005759473777375471,-0.004992235948840615
+angle,1.0,combine,fixed and sliding without fixed,"sliding, other random start",-0.005394350488607369,-0.005759473777375471,-0.004992235948840615
+angle,1.0,combine,fixed and a quarter of sliding,other start frame,0.002165111584376267,0.0018723307001172029,0.0025073282123272006
+angle,1.0,combine,fixed and a quarter of sliding,"fixed, other random start",-0.005451292827563181,-0.005852967979959808,-0.005073414667641671
+angle,1.0,combine,fixed and a quarter of sliding,"sliding, other random start",-0.005451292827563181,-0.005852967979959808,-0.005073414667641671
+angle,1.0,combine,"fixed and sliding, same half","other players, fixed",0.012639480600363684,0.01213108074195673,0.013173438396763753
+angle,1.0,combine,"fixed and sliding, same half","other players, sliding",0.009410171418066327,0.008889140013634975,0.009887920031358851
+angle,1.0,combine,fixed and sliding,fixed and sliding without fixed,0.001516448157106387,0.001282510963029651,0.0016975833293737335

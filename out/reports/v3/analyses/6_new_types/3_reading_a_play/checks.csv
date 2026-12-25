@@ -1,0 +1,10 @@
+check,wrong,of,note
+speed: test players,0,430,
+speed: plays to mark,0,1232292,
+angle: test players,0,430,
+angle: plays to mark,0,1232292,
+"runs, flicker and passing through, averages",0,16,largest difference 4.3e-14
+borders near a v1.0 cut,0,4,
+"the same type 4 and 12 frames later and by luck, a third of the plays (within 1.5 points)",0,8,largest difference 0.32
+"borders that come back after noise, 60 plays",0,120,
+saved averages that aren't numbers,0,1584,

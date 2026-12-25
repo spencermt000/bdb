@@ -1,0 +1,10 @@
+check,wrong,of,note
+test players,0,430,
+plays to mark,0,1232292,
+prepared other than now: only 20 and 9,0,28,
+version 1's types equal the saved ones,0,12,
+same number of types as version 1,0,48,
+"10 and 90% of turn and speed change in every type, limit 0.75",0,231,largest difference 0.0e+00
+"where sharp windows go, limit 0.75",0,64,largest difference 2.8e-14
+"same label closer, one position's drills, two new versions (within 0.001 points)",0,4,"1008 of 1023 plays have enough partners, largest difference 2.7e-06"
+shares that aren't numbers,0,8046,
