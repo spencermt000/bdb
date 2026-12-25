@@ -73,5 +73,22 @@ stats_game.npz
 /out/reports/layers/frame_map/model.npz
 /out/reports/layers/frame_map/viewer.html
 
+# Large files of phase 2, the phase 1 check and the v3.0 features and analyses (over 1 MB)
+/out/reports/phase1_check/path_needed/differences.csv
+/out/reports/phase1_check/path_needed/work.npz
+/out/reports/phase2/A2/found.npz
+/out/reports/phase2/B5/ratios_path.csv
+/out/reports/phase2/B5/ratios_speed.csv
+/out/reports/phase2/C9/numbers.csv
+/out/reports/phase2/C9/other_types.csv
+/out/reports/phase2/D11/pairs.csv
+/out/reports/phase2/D12/usual_cost.csv
+/out/reports/phase2/D12/viewer_combine.html
+/out/reports/phase2/D12/viewer_games.html
+/out/reports/phase2/T2/each_type.csv
+/out/reports/v3/analyses/5_squeeze/sharp_and_noise.csv
+/out/reports/v3/analyses/5_squeeze/types.csv
+/out/reports/v3/features/step4/work.npz
+
 # Report templates the code reads
 !/p1/*_words.md
