@@ -1,0 +1,8 @@
+first,minus,difference,low,high
+1. how often each type,5. simple baseline (speeds),-2.3080,-7.3769,2.3818
+"2. how, inside each type",5. simple baseline (speeds),-1.1983,-4.7645,2.3910
+3. 1 and 2 together,5. simple baseline (speeds),-2.4523,-6.4480,1.8008
+7a. 2 without average speed,"2. how, inside each type",-0.0251,-1.7890,1.6266
+7b. 2 plus the baseline,5. simple baseline (speeds),0.1805,-1.7377,1.8283
+1. how often each type,"8. path and speed, earlier test",-1.8219,-5.9829,2.2857
+"2. how, inside each type","8. path and speed, earlier test",-0.7123,-4.5102,3.5480

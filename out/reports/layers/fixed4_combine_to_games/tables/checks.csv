@@ -1,0 +1,33 @@
+check,row,"score, %",low,high
+main,1. how often each type,50.8602,47.7825,54.1392
+main,"2. how, inside each type",51.9699,49.1553,55.0907
+main,3. 1 and 2 together,50.7159,47.9299,53.8262
+main,5. simple baseline (speeds),53.1682,49.7553,56.6448
+only pieces that end by the throw,1. how often each type,51.0631,48.0785,54.1497
+only pieces that end by the throw,"2. how, inside each type",53.2893,50.4121,56.5328
+only pieces that end by the throw,3. 1 and 2 together,52.6645,49.5275,55.6450
+only pieces that end by the throw,5. simple baseline (speeds),52.6051,49.4571,56.2799
+without pieces that have slow frames,1. how often each type,51.8335,48.5768,55.2510
+without pieces that have slow frames,"2. how, inside each type",52.9794,50.2382,55.9954
+without pieces that have slow frames,3. 1 and 2 together,52.3594,49.5786,55.3426
+without pieces that have slow frames,5. simple baseline (speeds),52.9072,49.4208,56.4807
+pieces start 2 frames later,1. how often each type,47.8473,45.2515,50.6688
+pieces start 2 frames later,"2. how, inside each type",53.7232,51.0372,56.6685
+pieces start 2 frames later,3. 1 and 2 together,51.3187,48.6680,54.0497
+pieces start 2 frames later,5. simple baseline (speeds),53.2778,49.7706,56.9540
+0.5x noise on both sides,1. how often each type,50.3114,47.1471,53.4430
+0.5x noise on both sides,"2. how, inside each type",52.3882,49.3685,55.3929
+0.5x noise on both sides,3. 1 and 2 together,51.4313,48.3788,54.4731
+0.5x noise on both sides,5. simple baseline (speeds),54.2987,50.7855,57.9597
+same year group,1. how often each type,50.8632,47.4969,54.4715
+same year group,"2. how, inside each type",52.1360,48.3897,55.9985
+same year group,3. 1 and 2 together,50.9955,47.5692,54.5193
+same year group,5. simple baseline (speeds),52.6624,48.8178,56.7722
+2023-24 only,1. how often each type,50.8335,47.1473,54.8077
+2023-24 only,"2. how, inside each type",52.2814,47.8402,56.8080
+2023-24 only,3. 1 and 2 together,51.2307,47.3040,55.2976
+2023-24 only,5. simple baseline (speeds),52.2002,47.8342,56.8655
+2025 only,1. how often each type,52.0537,42.4305,61.9862
+2025 only,"2. how, inside each type",49.6360,41.0243,56.7219
+2025 only,3. 1 and 2 together,50.6232,41.6273,59.5366
+2025 only,5. simple baseline (speeds),55.9206,46.3730,63.7840

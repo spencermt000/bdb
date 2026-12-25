@@ -1,0 +1,16 @@
+"inside, at least 3 pieces of a type",row,"score, %",low,high
+games,1. how often each type,65.7405,63.2748,68.1840
+games,"2. how, inside each type",72.7170,70.2596,75.3865
+games,3. 1 and 2 together,73.2418,70.9014,75.6213
+games,5. simple baseline (speeds),71.9170,69.3976,74.3579
+games,"6. the 6 features, no types",71.0992,68.3372,73.4947
+"games, as few pieces as half a combine",1. how often each type,56.2020,54.7935,57.6354
+"games, as few pieces as half a combine","2. how, inside each type",60.6773,59.1505,62.2738
+"games, as few pieces as half a combine",3. 1 and 2 together,60.7959,59.3682,62.4863
+"games, as few pieces as half a combine",5. simple baseline (speeds),61.4220,59.6368,63.1008
+"games, as few pieces as half a combine","6. the 6 features, no types",59.8946,58.1111,61.6472
+combine,1. how often each type,53.8924,51.4436,56.4401
+combine,"2. how, inside each type",55.9369,53.7454,57.9735
+combine,3. 1 and 2 together,56.2927,53.8752,58.6017
+combine,5. simple baseline (speeds),67.9950,65.7884,70.1362
+combine,"6. the 6 features, no types",60.1000,57.5745,62.4291

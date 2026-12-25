@@ -1,0 +1,25 @@
+position,row,compared,pairs,"score, %",low,high
+DL,1. how often each type,all pairs,1540,60.1299,52.9404,66.6594
+DL,1. how often each type,same listed position,665,57.3684,49.0494,66.2612
+DL,1. how often each type,different listed position,875,62.2286,55.1966,69.1161
+DL,"2. how, inside each type",all pairs,1539,60.8512,55.0988,66.4903
+DL,"2. how, inside each type",same listed position,664,54.9699,49.3274,60.7363
+DL,"2. how, inside each type",different listed position,875,65.3143,57.5577,72.3412
+DL,3. 1 and 2 together,all pairs,1540,63.1494,56.7147,69.0156
+DL,3. 1 and 2 together,same listed position,665,58.7970,52.0310,65.4234
+DL,3. 1 and 2 together,different listed position,875,66.4571,58.8500,73.6594
+DL,5. simple baseline (speeds),all pairs,1540,65.6818,57.8874,72.6724
+DL,5. simple baseline (speeds),same listed position,665,58.3459,50.4581,65.6269
+DL,5. simple baseline (speeds),different listed position,875,71.2571,60.3045,80.2896
+OL,1. how often each type,all pairs,2346,52.0887,46.7831,57.5337
+OL,1. how often each type,same listed position,928,50.7004,45.1481,56.4212
+OL,1. how often each type,different listed position,1418,52.9972,46.5727,59.8349
+OL,"2. how, inside each type",all pairs,2345,50.7781,46.3529,55.4554
+OL,"2. how, inside each type",same listed position,928,48.6530,43.2493,53.7025
+OL,"2. how, inside each type",different listed position,1417,52.1693,46.4449,58.3908
+OL,3. 1 and 2 together,all pairs,2346,51.8968,47.6829,56.4637
+OL,3. 1 and 2 together,same listed position,928,49.3534,45.1538,54.0591
+OL,3. 1 and 2 together,different listed position,1418,53.5614,47.8926,59.8445
+OL,5. simple baseline (speeds),all pairs,2346,46.6965,41.5585,51.6759
+OL,5. simple baseline (speeds),same listed position,928,45.0970,39.0861,51.1634
+OL,5. simple baseline (speeds),different listed position,1418,47.7433,40.9805,54.1607

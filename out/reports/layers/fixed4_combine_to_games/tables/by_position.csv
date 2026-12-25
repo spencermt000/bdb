@@ -1,0 +1,55 @@
+row,position,players,"score, %",low,high
+1. how often each type,WR,64,45.3869,40.6593,50.5307
+1. how often each type,TE,23,48.5944,37.4439,59.7521
+1. how often each type,DB,70,47.7640,42.7664,52.8052
+1. how often each type,EDGE,19,51.1976,40.7643,61.9669
+1. how often each type,DL,56,60.1299,52.9404,66.6594
+1. how often each type,OL,69,52.0887,46.7831,57.5337
+"2. how, inside each type",WR,64,53.0886,47.6909,58.0422
+"2. how, inside each type",TE,23,52.6104,43.4311,62.5013
+"2. how, inside each type",DB,70,47.7847,43.0278,52.7384
+"2. how, inside each type",EDGE,19,46.7066,36.3346,58.3975
+"2. how, inside each type",DL,56,60.8512,55.0988,66.4903
+"2. how, inside each type",OL,69,50.7781,46.3529,55.4554
+3. 1 and 2 together,WR,64,48.5863,43.8218,53.6339
+3. 1 and 2 together,TE,23,47.9920,38.2975,58.1634
+3. 1 and 2 together,DB,70,46.5631,41.9212,51.1171
+3. 1 and 2 together,EDGE,19,46.1078,35.8434,56.7922
+3. 1 and 2 together,DL,56,63.1494,56.7147,69.0156
+3. 1 and 2 together,OL,69,51.8968,47.6829,56.4637
+4. which type follows which,WR,64,52.3562,46.5600,58.0305
+4. which type follows which,TE,23,41.9679,30.2871,54.8936
+4. which type follows which,DB,70,53.9752,47.7199,60.1631
+4. which type follows which,EDGE,19,51.7964,41.3462,61.3029
+4. which type follows which,DL,56,60.1299,52.8083,67.4269
+4. which type follows which,OL,69,49.4459,42.9895,55.4333
+5. simple baseline (speeds),WR,64,52.3810,46.3961,58.6578
+5. simple baseline (speeds),TE,23,46.7871,37.1236,56.9643
+5. simple baseline (speeds),DB,70,49.3789,44.5743,54.3934
+5. simple baseline (speeds),EDGE,19,58.0838,44.7514,71.4757
+5. simple baseline (speeds),DL,56,65.6818,57.8874,72.6724
+5. simple baseline (speeds),OL,69,46.6965,41.5585,51.6759
+"6. the 6 features, no types",WR,64,51.8601,46.1513,57.6095
+"6. the 6 features, no types",TE,23,51.4056,38.6430,63.6593
+"6. the 6 features, no types",DB,70,55.2174,49.2247,61.3078
+"6. the 6 features, no types",EDGE,19,47.0060,36.9034,56.3701
+"6. the 6 features, no types",DL,56,60.9740,53.8983,67.7860
+"6. the 6 features, no types",OL,69,53.4740,47.8359,59.4657
+7a. 2 without average speed,WR,64,50.3101,44.9934,55.3781
+7a. 2 without average speed,TE,23,53.8153,44.4637,62.9632
+7a. 2 without average speed,DB,70,48.5921,43.5842,53.9377
+7a. 2 without average speed,EDGE,19,48.5030,38.2348,59.1521
+7a. 2 without average speed,DL,56,58.9669,53.3298,64.3528
+7a. 2 without average speed,OL,69,51.4816,47.3715,55.8141
+7b. 2 plus the baseline,WR,64,51.5129,45.7344,57.5220
+7b. 2 plus the baseline,TE,23,50.4016,39.5811,60.9711
+7b. 2 plus the baseline,DB,70,48.6542,43.9158,53.7742
+7b. 2 plus the baseline,EDGE,19,57.1856,44.1353,70.6796
+7b. 2 plus the baseline,DL,56,65.8117,58.0732,72.4242
+7b. 2 plus the baseline,OL,69,46.5260,41.6990,51.1492
+"8. path and speed, earlier test",WR,64,48.8591,45.0436,52.9769
+"8. path and speed, earlier test",TE,23,53.8153,43.9552,64.1975
+"8. path and speed, earlier test",DB,70,51.1387,47.7052,54.7922
+"8. path and speed, earlier test",EDGE,19,56.2874,46.2187,67.5935
+"8. path and speed, earlier test",DL,56,55.0974,49.1403,60.8443
+"8. path and speed, earlier test",OL,69,50.8951,47.2487,54.3297

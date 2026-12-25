@@ -1,0 +1,4 @@
+row,"score, %",average of 300 shuffles,"95% of shuffles, low",high,"shuffles at least as high, %"
+1. how often each type,50.8602,50.1589,47.4823,52.9578,29.6667
+"2. how, inside each type",51.9699,49.7655,47.1476,52.4252,3.6667
+3. 1 and 2 together,50.7159,49.9531,47.3143,52.7862,27.3333
