@@ -1,0 +1,25 @@
+data,check,wrong,of,differ but tied,plays not found in the csv
+combine,path: first and last frames,0,100,0,0
+combine,path: types,0,276,0,0
+combine,speed: first and last frames,0,100,3,0
+combine,speed: types,0,330,0,0
+combine,layer 4: first and last frames,0,100,0,0
+combine,layer 4: types,0,1676,1,0
+combine,direction: groups,0,1676,1,0
+combine,average speed: groups,0,1676,0,0
+combine,angle: first and last frame of the play,0,100,0,0
+combine,"angle: a cut added, removed or moved fits better",0,100,0,0
+combine,angle: types,0,524,3,0
+games,path: first and last frames,0,100,0,0
+games,path: types,0,242,0,0
+games,speed: first and last frames,0,100,0,0
+games,speed: types,0,309,0,0
+games,layer 4: first and last frames,0,100,0,0
+games,layer 4: types,0,1364,0,0
+games,direction: groups,0,1364,0,0
+games,average speed: groups,0,1364,0,0
+games,angle: first and last frame of the play,0,100,0,0
+games,"angle: a cut added, removed or moved fits better",0,100,0,0
+games,angle: types,0,447,0,0
+games,raw x and y beside the noisy copies,0,100,0,0
+combine,raw x and y beside the noisy copies,0,100,0,0

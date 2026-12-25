@@ -1,0 +1,9 @@
+check,wrong,of,note
+"plays that are not development plays, are marked, or LB",0,14358,
+"look-back: distance, ratio, net turn from raw x and y",0,12375,"400 plays, 5 ties: an exact half turn, left or right"
+"routes: same one closer, every row",0,18,largest difference 0.0000 points
+"drills: same one closer, every row",0,18,largest difference 0.0000 points
+"position: same one closer, every row",0,18,largest difference 0.0000 points
+the line read again,0,3,
+shuffled labels: more than 1.5 points from 50%,0,57,49.4 to 50.2%
+known rows from the earlier reports,0,28,largest difference 0.0000 points

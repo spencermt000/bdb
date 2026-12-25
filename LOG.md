@@ -2462,3 +2462,74 @@ place. Nothing is imported from there; the V3 logic is ported into `p1/units.py`
   - Pairs above luck, layer 4 in games: 56 of 152, 21 expected. Angle 10 of 64, 9 expected.
   - Games against combine on the same pairs: nothing with 5 cuts on both sides. Path and speed have 2 to 4 cuts per player in large pairs, too few.
   - Not judged by the user yet.
+
+## 2026-12-24: phase 1 check, step 0 (the shared setup), logged before the code was written
+- **User's request:** test path, speed, angle and layer 4 one at a time with the same tests (`CLAUDE_phase1_check.md`, saved word for word from the user's paste). Step 0 only: build and check the shared setup, report, stop. No pass marks, no winner, no layer changed, nothing committed.
+- **User's additions at approval** (also in the spec, marked): (1) `others()` knows the moment being compared, only plays still running then count, and it returns how many other plays each play has. In the report by position and drill, fewer than 5 marked. (2) Every later noise test reports the 2023-24 and 2025 combine apart.
+- **Plays:** `together_run.allowed` and `tracking`: 17,256 game plays, 5,344 reps, the 60 marked plays out. LB kept, marked, in no total.
+- **Settings:** a cut comes back within 2 frames, one to one, closest first (S1). 18 average speed groups (S7), the borders of `fixed4_sequences`. Tiny types: under 10 players, as saved with each layer. Ranges: 1,000 redraws of players inside positions.
+- **Claude's choices:**
+  1. 0.5x and 1x noise use the same random draw per play, so 1x is the same wobble at twice the size. Seed: 20261226, side, id.
+  2. The combine gets the same noise as games, rounded to 0.01 yd, not put back on its 1/30 yd grid.
+  3. Beside it, a small table of how much still players wobble in games, 2023-24 and 2025. The noise model was measured on games only.
+  4. Still pieces (layer 4 type 0) have direction group 0.
+  5. Other plays: another player, same position (combine: same drill too), and the shorter play has at least 80% of the frames of the longer one. The drill or the position is let go when it is what is tested. Still running at a moment = has a frame there.
+  6. How many other plays there are is counted at 0, 1, 2, ... seconds, for as long as the play itself runs.
+- **Checks:** every cut and type made again equals the saved one, on all plays. 200 random plays (100 games, 100 combine) worked out from the raw csv with separate code. Angle cuts get a weaker check there: adding, removing or moving a cut by up to 3 frames may not fit better.
+- Code `p1/check1_setup.py`, `p1/check1_setup_check.py`, `p1/check1_setup_report.py`, tests `tests/test_check1_setup.py`. Output `out/reports/phase1_check/setup/`.
+- **Mistakes in the separate check, found and fixed (Claude):** a loose tie rule for speed, and the combine's ball rows weren't left out (8 reps couldn't be rebuilt). One run of the check left out the whole combine without failing, so it now stops if any play is missing.
+- **Found on the way:** saved positions are rounded to about 0.000004 yd. In the 2023-24 combine (1/30 yd grid) two frames can be exactly equally fast, and that rounding decides which one gets the speed cut. The other frame is 1 to 3 frames away. 9 of 300 combine reps and 1 of 300 game plays. Counted as ties. Nothing was changed.
+- **Results (2026-12-24), `out/reports/phase1_check/setup/report.md`. Not judged by the user yet.**
+  - All cuts and types of the four layers made again equal the saved ones, on 17,256 game plays and 5,344 reps.
+  - Fewer than 5 other plays at the start: 17 of 17,136 game plays, 100 of 5,307 reps (LB out). At 8 s in the combine 6.9%, at 14 s in games 51.5%. 18 of 92 pairs of position and drill have fewer than 5 for the middle rep.
+  - Still players wobble 0.040 yd in games, 0.052 in the 2023-24 combine (41 stretches) and 0.040 in 2025 (39). The noise model comes from games only.
+  - Separate code on three sets of 200 plays: 0 wrong. Angle cuts only by the weaker check.
+  - **Time:** 1 minute 45 s. **Full test suite:** 844 passed.
+
+## 2026-12-24: phase 1 check, step 1 (do the pieces hold up?), logged before the code was written
+- **User's decisions:** step 0 approved. O1: no extra split of players, the 75 locked players are used once, at the very end, all four layers together. O2: the 60 plays are not marked by hand and stay out. O3: made-up plays for path, speed and angle. All in `CLAUDE_phase1_check.md`.
+- **Real plays:** noise 0.5x and 1x (step 0's copies), first 5 and 10, last 5 and 10 frames and the last third removed. Every changed play goes through the whole layer again. Layer 4, average speed and direction have no cuts.
+- **A cut comes back** within 0.2 s, one to one, closest first, 0.1 and 0.3 s beside it. Path at the saved cut (main) and at its corner. Path's old 0.5 yd rule beside it, for noise in games.
+- **Main chance:** per cut, 20 random other plays (`others()`, moment = the cut's time) that got the same change and still run at that time after it. Fewer than 5 = the cut is left out on both sides and counted, and shown in a second table. **Older chance:** the same number of random cuts in the changed play, 20 draws, each layer's smallest piece kept.
+- **Splits:** position, speed at the cut (2, 4, 6 yd/s), and size: path corner (30, 60, 90, 135 degrees), speed's smaller change beside the cut (0.8, 1.6, 3 yd/s), angle's change of slope (30, 60, 120 deg/s). Games, combine 2023-24 and combine 2025 apart in noise. Games and combine apart in removed frames.
+- **User's addition:** for removed frames, the share that came back by distance from the removed edge: under 0.5 s, 0.5 to 1 s, over 1 s, the same groups for all layers.
+- **Made-up plays,** 6,000 per set, at no noise, 0.5x and 1x (one draw per play, the same at every level), new seeds.
+  - **Set A (path, angle):** `plan`, `lay`, `positions`, 0 to 4 turns, speed curve from a random real game play (positions drawn evenly, LB and the 60 plays out), half with a turn over the slowest moment.
+  - **Set B (speed):** 0 to 5 changes, sizes 0.1, 0.2, 0.3, 0.5, 0.8, 1.5, 3, 5 yd/s (each up to 10% off), 3, 5, 8, 12, 20, 30 frames, at most 7 yd/s2 on average, even or slow-fast-slow, level for 0, 5, 10 or 20 frames, speed between 1 and 9.5 yd/s, 1 to 3 turns in half of them. No changes: 30 to 80 frames at one speed. At least 30 frames.
+  - **Right, angle:** start and end of every turn. **Path:** one cut per turn, its corner inside the turn or within 0.2 s. **Speed (user):** highs and lows between changes of 0.4 yd/s or more on the planned curve, before noise or smoothing. A small dip inside a bigger rise doesn't end it. Anywhere in a level stretch is right.
+  - Set B is shown with and without turns apart (user).
+  - Invented angle and path cuts split in inside a turn and outside. A turn's start or end where the slope doesn't change is left out and counted.
+- **Claude's settings:** (1) removing the first frames also removes everything before the snap. (2) "Could still be there": the layer's own rule allows a piece that short: path 1 yd from a new start and any length before a new end (its last piece has no minimum), speed 3 frames, angle 1 frame. (3) Other plays in the combine can be from either draft year. (4) "No noise" is still rounded to 0.01 yd. (5) Ranges on made-up plays redraw plays. (6) A play needs 6 frames left after a change.
+- **No ranking of the layers by the made-up plays, and no setting changes because of any result.**
+- Code `p1/check1_pieces.py`, `p1/check1_made.py`, `p1/check1_pieces_report.py`, `p1/check1_pieces_check.py`, tests `tests/test_check1_pieces.py`. Output `out/reports/phase1_check/step1/`. Stop and ask if the full run looks longer than 15 minutes.
+- **Results (2026-12-24, `out/reports/phase1_check/step1/report.md`).** All 22,600 plays, 1,284,100 cut comparisons, made-up plays 6,000 per set. About 6 minutes in all.
+  - Came back within 0.2 s, games / combine. 0.5x noise: path 98.2 / 98.3, path corner 91.8 / 89.0, speed 95.2 / 95.7, angle 92.5 / 92.2%. 1x: 96.0 / 96.3, 88.1 / 85.4, 90.4 / 91.7, 85.9 / 87.2%. Other plays (chance): 18 to 46%.
+  - Without the first 10 frames: path 74.5 / 84.3, speed 93.7 / 98.6, angle 90.8 / 92.2%. Over 1 s from the edge: path 77 / 88%, speed and angle 98% or more. Without the end: path 99.6% or more, speed 91 to 97%, angle 87 to 94%.
+  - Made-up plays at 0.5x: path finds 66.2% of turns (random cuts 36.9%), 5 to 15% of the 15-degree ones. Angle finds 67.8% of starts and ends (28.5%). Speed finds 91.2% without turns and 87.6% with turns (23.3 and 30.2%).
+  - One constant speed, no noise: speed cuts in 57% of the plays with turns, in 0% of the straight ones.
+  - The two combine groups are close in every row. Leaving out plays with fewer than 5 others changes nothing by more than 0.2 points.
+- **What went wrong on the way:** the full run stopped while making the tables, because `ranges` leaves LB out and the LB table was only LB. LB now has plain shares, and the tables were made again from the saved cuts (counts equal the sample run). The separate check first counted angle's chance without one-to-one matching (40.6 against 37.2%), and was corrected (36.7%).
+- **Checks:** all OK. Full test suite 852 passed, before the fix to the tables. This step's 8 tests were run again after it.
+- Nothing committed. Stopped here for the user.
+
+## 2026-12-24: phase 1 check, can the path layer be dropped? (logged before the code was written)
+- **User:** step 1 is judged. Plan approved with the three extra rows and 2 s as the main look-back. The line, path at half weight and the difference 1 - 4 are the user's, word for word in `CLAUDE_phase1_check.md` section 5a. Nothing is remade or deleted.
+- **How I read the line where it left room (set before the run):**
+  - It is read at start 0, the main start. The other three starts are shown beside it.
+  - "Drills" = the six positions averaged, "position" = the first random pick of plays.
+  - "Both weights" also counts for 3 - 2: look-back has to pass against row 2 at full and at half weight.
+- **Look-back:** layer 4's smoothed frames, from the window's last frame back 10, 15 or 20 frames, never before frame 0. Net turn = turns between frames added up with their sign, then without sign, as in layer 4. Prepared like layer 4's features (log, cut off at 0.1 and 99.9%, divided by the spread; positions equal, games and combine half each), both numbers the same weight. Under 1 yd traveled = no look-back, treated like still: its gap to any look-back is the average gap.
+- **16 groups:** each number in 4 groups of equal weight. Gap = distance between the group averages.
+- **Weights:** every part is divided by its average over the compared pairs and counts the same, path half in "row 2, half". With direction = direction is half of the total.
+- **Plays:** routes = the 3,217 WR plays of `fixed4_direction`, ended at the throw. Drills = the 5,277 reps of `fixed4_sequences`. Position = games with a throw and at least 11 frames after the snap, LB out, up to 10 random plays per player, ended at the throw, three picks. Same rules for partners (other player, 80% of the length, 20 partners, 5 players with the same label) and 300 redraws of players (position: inside each position, six positions equal).
+- **Also:** noise 0.5x and 1x from step 0's copies, everything cut again, 2023-24 and 2025 apart. Windows with a full 2 s only. Shuffled labels.
+- Code `p1/pathneeded.py`, `p1/pathneeded_run.py`, `p1/pathneeded_check.py`, `p1/pathneeded_report.py`, tests `tests/test_pathneeded.py`. Stop and ask if the full run looks longer than 15 minutes.
+- **Results (2026-12-24, `out/reports/phase1_check/path_needed/report.md`), 11 minutes:**
+  - **The line:** path can go: yes. Look-back can replace path: yes. Look-back earns its place: no.
+  - 2 - 1 (full / half weight): routes -0.1 / +0.2, with direction -0.1 / 0.0. Drills 0.0 / +0.4, with direction -0.3 / -0.1. Position -1.5 / -0.7. Highest top of a range +0.6. Over all starts, noise levels, years, picks and the slip +0.95.
+  - 3 - 1: routes 0.0, with direction -0.2 (-0.3 to -0.0). Drills +2.6, with direction +0.7. Position -0.3 (-0.6 to -0.1).
+  - 1 - 4 (angle): routes -0.2 and -0.2, drills -0.1 and -0.3, position -1.8.
+  - Path helps DB drills without direction (+1.5 and +1.2), TE and OL get worse.
+- **Weak spot of look-back:** net turn follows layer 4's rule, so wobble while standing counts. About 34% of look-backs in games start while he still stands (400 plays). Not changed after the run.
+- **Checks:** all OK, 28 known numbers exactly the same, 857 tests passed. The look-back check first used the angle layer's rule for standing still (928 of 12,375 differed). The check was corrected, not the run. 5 of 4,125 are exact half turns.
+- Nothing committed. Stopped here for the user.

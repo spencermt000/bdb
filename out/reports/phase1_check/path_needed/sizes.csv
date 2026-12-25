@@ -1,0 +1,103 @@
+check,test,plays,players,labels
+start 0,routes,3187,70,10
+start 0,position,3209,333,6
+start 0,WR,1483,90,16
+start 0,TE,465,36,12
+start 0,OL,1008,103,10
+start 0,DL,765,75,11
+start 0,EDGE,323,26,14
+start 0,DB,1159,100,11
+start 1,routes,3187,70,10
+start 1,position,3209,333,6
+start 1,WR,1483,90,16
+start 1,TE,465,36,12
+start 1,OL,1008,103,10
+start 1,DL,765,75,11
+start 1,EDGE,323,26,14
+start 1,DB,1159,100,11
+start 2,routes,3187,70,10
+start 2,position,3209,333,6
+start 2,WR,1483,90,16
+start 2,TE,465,36,12
+start 2,OL,1008,103,10
+start 2,DL,765,75,11
+start 2,EDGE,323,26,14
+start 2,DB,1159,100,11
+start 3,routes,3187,70,10
+start 3,position,3209,333,6
+start 3,WR,1483,90,16
+start 3,TE,465,36,12
+start 3,OL,1008,103,10
+start 3,DL,765,75,11
+start 3,EDGE,323,26,14
+start 3,DB,1159,100,11
+noise 0.5x,routes,3187,70,10
+noise 1x,routes,3187,70,10
+windows with a full 2 s,routes,2756,70,10
+labels shuffled,routes,3183,70,10
+noise 0.5x,position,3209,333,6
+noise 1x,position,3209,333,6
+windows with a full 2 s,position,2710,332,6
+labels shuffled,position,3207,333,6
+noise 0.5x,WR,1483,90,16
+noise 1x,WR,1483,90,16
+windows with a full 2 s,WR,1483,90,16
+labels shuffled,WR,1473,90,16
+noise 0.5x,TE,465,36,12
+noise 1x,TE,465,36,12
+windows with a full 2 s,TE,465,36,12
+labels shuffled,TE,435,36,12
+noise 0.5x,OL,1008,103,10
+noise 1x,OL,1008,103,10
+windows with a full 2 s,OL,1008,103,10
+labels shuffled,OL,988,103,10
+noise 0.5x,DL,765,75,11
+noise 1x,DL,765,75,11
+windows with a full 2 s,DL,765,75,11
+labels shuffled,DL,760,75,11
+noise 0.5x,EDGE,323,26,14
+noise 1x,EDGE,323,26,14
+windows with a full 2 s,EDGE,323,26,14
+labels shuffled,EDGE,253,26,10
+noise 0.5x,DB,1159,100,11
+noise 1x,DB,1159,100,11
+windows with a full 2 s,DB,1159,100,11
+labels shuffled,DB,1162,100,11
+start 0,"position, pick 2",3206,333,6
+start 0,"position, pick 3",3205,333,6
+"clean, 2023-24",WR,963,58,15
+"noise 0.5x, 2023-24",WR,963,58,15
+"noise 1x, 2023-24",WR,963,58,15
+"clean, 2023-24",TE,258,22,12
+"noise 0.5x, 2023-24",TE,258,22,12
+"noise 1x, 2023-24",TE,258,22,12
+"clean, 2023-24",OL,689,72,10
+"noise 0.5x, 2023-24",OL,689,72,10
+"noise 1x, 2023-24",OL,689,72,10
+"clean, 2023-24",DL,527,49,11
+"noise 0.5x, 2023-24",DL,527,49,11
+"noise 1x, 2023-24",DL,527,49,11
+"clean, 2023-24",EDGE,166,15,9
+"noise 0.5x, 2023-24",EDGE,166,15,9
+"noise 1x, 2023-24",EDGE,166,15,9
+"clean, 2023-24",DB,801,71,11
+"noise 0.5x, 2023-24",DB,801,71,11
+"noise 1x, 2023-24",DB,801,71,11
+"clean, 2025",WR,519,32,16
+"noise 0.5x, 2025",WR,519,32,16
+"noise 1x, 2025",WR,519,32,16
+"clean, 2025",TE,189,14,12
+"noise 0.5x, 2025",TE,189,14,12
+"noise 1x, 2025",TE,189,14,12
+"clean, 2025",OL,285,31,10
+"noise 0.5x, 2025",OL,285,31,10
+"noise 1x, 2025",OL,285,31,10
+"clean, 2025",DL,234,26,9
+"noise 0.5x, 2025",DL,234,26,9
+"noise 1x, 2025",DL,234,26,9
+"clean, 2025",EDGE,128,11,11
+"noise 0.5x, 2025",EDGE,128,11,11
+"noise 1x, 2025",EDGE,128,11,11
+"clean, 2025",DB,357,29,11
+"noise 0.5x, 2025",DB,357,29,11
+"noise 1x, 2025",DB,357,29,11

@@ -1,0 +1,97 @@
+layer,side,plays,players,pieces,finished,tiny,types,position
+angle,combine,5307,430,29323,24016,8,43,all without LB
+angle,games,17133,334,78238,61105,31,48,all without LB
+average speed,combine,5307,430,87313,87313,0,18,all without LB
+average speed,games,17136,334,229129,229129,0,18,all without LB
+direction,combine,5307,430,87313,87313,0,6,all without LB
+direction,games,17136,334,229129,229129,0,6,all without LB
+layer 4,combine,5307,430,87313,87313,0,19,all without LB
+layer 4,games,17136,334,229129,229129,0,19,all without LB
+path,combine,5307,430,15034,9727,234,150,all without LB
+path,games,17136,334,41102,23966,450,181,all without LB
+speed,combine,5307,430,18656,13349,17,146,all without LB
+speed,games,17136,334,52505,35369,33,155,all without LB
+angle,combine,1174,100,6120,4946,0,36,DB
+angle,combine,786,75,5607,4821,0,37,DL
+angle,combine,334,26,2355,2021,1,39,EDGE
+angle,combine,37,3,193,156,0,24,LB
+angle,combine,1023,103,7172,6149,4,39,OL
+angle,combine,485,36,2139,1654,0,32,TE
+angle,combine,1505,90,5930,4425,3,35,WR
+angle,games,3897,76,17235,13338,7,43,DB
+angle,games,3279,61,16352,13073,4,42,DL
+angle,games,1071,23,5284,4213,2,40,EDGE
+angle,games,120,2,567,447,0,29,LB
+angle,games,3924,76,19581,15657,10,43,OL
+angle,games,1285,28,5304,4019,4,37,TE
+angle,games,3677,70,14482,10805,4,40,WR
+average speed,combine,1174,100,21590,21590,0,18,DB
+average speed,combine,786,75,13741,13741,0,18,DL
+average speed,combine,334,26,6061,6061,0,18,EDGE
+average speed,combine,37,3,665,665,0,18,LB
+average speed,combine,1023,103,16106,16106,0,18,OL
+average speed,combine,485,36,7495,7495,0,18,TE
+average speed,combine,1505,90,22320,22320,0,18,WR
+average speed,games,3897,76,51664,51664,0,18,DB
+average speed,games,3281,61,44555,44555,0,18,DL
+average speed,games,1071,23,14311,14311,0,18,EDGE
+average speed,games,120,2,1548,1548,0,18,LB
+average speed,games,3925,76,51971,51971,0,17,OL
+average speed,games,1285,28,17235,17235,0,18,TE
+average speed,games,3677,70,49393,49393,0,18,WR
+direction,combine,1174,100,21590,21590,0,6,DB
+direction,combine,786,75,13741,13741,0,6,DL
+direction,combine,334,26,6061,6061,0,6,EDGE
+direction,combine,37,3,665,665,0,6,LB
+direction,combine,1023,103,16106,16106,0,6,OL
+direction,combine,485,36,7495,7495,0,6,TE
+direction,combine,1505,90,22320,22320,0,6,WR
+direction,games,3897,76,51664,51664,0,6,DB
+direction,games,3281,61,44555,44555,0,6,DL
+direction,games,1071,23,14311,14311,0,6,EDGE
+direction,games,120,2,1548,1548,0,6,LB
+direction,games,3925,76,51971,51971,0,6,OL
+direction,games,1285,28,17235,17235,0,6,TE
+direction,games,3677,70,49393,49393,0,6,WR
+layer 4,combine,1174,100,21590,21590,0,19,DB
+layer 4,combine,786,75,13741,13741,0,19,DL
+layer 4,combine,334,26,6061,6061,0,19,EDGE
+layer 4,combine,37,3,665,665,0,19,LB
+layer 4,combine,1023,103,16106,16106,0,19,OL
+layer 4,combine,485,36,7495,7495,0,19,TE
+layer 4,combine,1505,90,22320,22320,0,19,WR
+layer 4,games,3897,76,51664,51664,0,19,DB
+layer 4,games,3281,61,44555,44555,0,19,DL
+layer 4,games,1071,23,14311,14311,0,19,EDGE
+layer 4,games,120,2,1548,1548,0,19,LB
+layer 4,games,3925,76,51971,51971,0,19,OL
+layer 4,games,1285,28,17235,17235,0,19,TE
+layer 4,games,3677,70,49393,49393,0,19,WR
+path,combine,1174,100,3268,2094,18,61,DB
+path,combine,786,75,2653,1867,26,79,DL
+path,combine,334,26,1145,811,8,54,EDGE
+path,combine,37,3,105,68,0,19,LB
+path,combine,1023,103,3370,2347,165,136,OL
+path,combine,485,36,1117,632,9,54,TE
+path,combine,1505,90,3481,1976,8,43,WR
+path,games,3897,76,9594,5697,116,137,DB
+path,games,3281,61,7966,4685,73,122,DL
+path,games,1071,23,2730,1659,29,80,EDGE
+path,games,120,2,298,178,2,42,LB
+path,games,3925,76,9166,5241,159,146,OL
+path,games,1285,28,3067,1782,26,73,TE
+path,games,3677,70,8579,4902,47,93,WR
+speed,combine,1174,100,3882,2708,3,124,DB
+speed,combine,786,75,3469,2683,0,127,DL
+speed,combine,334,26,1472,1138,3,120,EDGE
+speed,combine,37,3,118,81,0,51,LB
+speed,combine,1023,103,4178,3155,6,121,OL
+speed,combine,485,36,1381,896,5,119,TE
+speed,combine,1505,90,4274,2769,0,131,WR
+speed,games,3897,76,11721,7824,16,153,DB
+speed,games,3281,61,11135,7854,4,147,DL
+speed,games,1071,23,3624,2553,0,142,EDGE
+speed,games,120,2,377,257,1,102,LB
+speed,games,3925,76,12435,8510,6,139,OL
+speed,games,1285,28,3716,2431,2,144,TE
+speed,games,3677,70,9874,6197,5,148,WR

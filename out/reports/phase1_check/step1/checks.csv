@@ -1,0 +1,45 @@
+check,wrong,of,note
+unchanged plays: cuts that don't come back,0,3000,
+angle: changed plays cut again (weaker: no small change to a cut fits better),0,580,90 plays
+path: changed plays cut again,0,630,90 plays
+speed: changed plays cut again,0,630,90 plays
+"path, noise 1x, games: came back",0,1,96.0 and 96.0%
+"path, noise 1x, combine: came back",0,1,96.3 and 96.3%
+"path corner, noise 1x, games: came back",0,1,88.1 and 88.1%
+"path corner, noise 1x, combine: came back",0,1,85.4 and 85.4%
+"speed, noise 1x, games: came back",0,1,90.4 and 90.4%
+"speed, noise 1x, combine: came back",0,1,91.7 and 91.7%
+"angle, noise 1x, games: came back",0,1,85.9 and 85.9%
+"angle, noise 1x, combine: came back",0,1,87.2 and 87.2%
+"path, first 10 frames removed, games: came back",0,1,74.5 and 74.5%
+"path, first 10 frames removed, combine: came back",0,1,84.3 and 84.3%
+"path corner, first 10 frames removed, games: came back",0,1,74.8 and 74.8%
+"path corner, first 10 frames removed, combine: came back",0,1,79.1 and 79.1%
+"speed, first 10 frames removed, games: came back",0,1,93.7 and 93.7%
+"speed, first 10 frames removed, combine: came back",0,1,98.6 and 98.6%
+"angle, first 10 frames removed, games: came back",0,1,90.8 and 90.8%
+"angle, first 10 frames removed, combine: came back",0,1,92.2 and 92.2%
+"path, last third removed, games: came back",0,1,99.7 and 99.7%
+"path, last third removed, combine: came back",0,1,99.7 and 99.7%
+"path corner, last third removed, games: came back",0,1,95.7 and 95.7%
+"path corner, last third removed, combine: came back",0,1,94.4 and 94.4%
+"speed, last third removed, games: came back",0,1,91.4 and 91.4%
+"speed, last third removed, combine: came back",0,1,93.0 and 93.0%
+"angle, last third removed, games: came back",0,1,87.1 and 87.1%
+"angle, last third removed, combine: came back",0,1,91.0 and 91.0%
+"path, noise 0.5x: how many other plays",0,400,
+"path, noise 0.5x: 20 drawn against every other play, average",0,1,25.4 and 24.7%
+"speed, noise 0.5x: how many other plays",0,400,
+"speed, noise 0.5x: 20 drawn against every other play, average",0,1,29.1 and 29.4%
+"angle, noise 0.5x: how many other plays",0,400,
+"angle, noise 0.5x: 20 drawn against every other play, average",0,1,37.2 and 36.7%
+"path, last third removed: how many other plays",0,400,
+"path, last third removed: 20 drawn against every other play, average",0,1,27.6 and 27.8%
+"speed, last third removed: how many other plays",0,400,
+"speed, last third removed: 20 drawn against every other play, average",0,1,29.8 and 29.8%
+"angle, last third removed: how many other plays",0,400,
+"angle, last third removed: 20 drawn against every other play, average",0,1,34.1 and 34.4%
+set B: right highs and lows found another way,0,6000,plays
+set B: rows that don't add up,0,2,
+set A: rows that don't add up,0,2,
+"set A: changes of slope that are no start, end or part of a turn",0,1000,plays

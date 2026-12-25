@@ -1,0 +1,4 @@
+question,passes,why
+Path can go,True,over the line: nothing
+Look-back can replace path,True,under the line: nothing
+Look-back earns its place,False,fully above 0: drills; drills with direction. Fully below 0: routes with direction; position

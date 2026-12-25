@@ -1,0 +1,17 @@
+check,wrong,of,note
+average speed groups: borders other than in fixed4_sequences,0,17,
+"path, games: cuts and types made again equal the saved ones",0,41400,"17,256 plays"
+"path, combine: cuts and types made again equal the saved ones",0,15139,"5,344 plays"
+"speed, games: cuts and types made again equal the saved ones",0,52882,"17,256 plays"
+"speed, combine: cuts and types made again equal the saved ones",0,18774,"5,344 plays"
+"angle, games: cuts and types made again equal the saved ones",0,78805,"17,253 plays"
+"angle, combine: cuts and types made again equal the saved ones",0,29516,"5,344 plays"
+"layer 4: pieces, types, direction and features made again equal the saved ones",0,318655,"22,600 plays"
+noisy copies that a layer can't cut,0,1130,"1 play in 40, both levels"
+"test players, or players in no split",0,433,
+"marked plays in plays, pieces or noisy copies",0,60,
+LB without the mark,0,1192481,
+plays and noisy copies are not the same plays,0,22600,
+noisy copies made a second time differ,0,226,
+noise is not the planned size (within 3%),0,4,"combine 0.5x 0.0177, games 0.5x 0.0178, combine 1x 0.0351, games 1x 0.0352"
+1x is not twice 0.5x (beyond rounding),0,2990760,

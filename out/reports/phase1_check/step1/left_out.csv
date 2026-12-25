@@ -1,0 +1,57 @@
+row,change,data,cuts,left out: fewer than 5 others
+path,noise 0.5x,games,23568,35
+path corner,noise 0.5x,games,23568,31
+speed,noise 0.5x,games,35369,39
+angle,noise 0.5x,games,61105,90
+path,noise 1x,games,23568,35
+path corner,noise 1x,games,23568,31
+speed,noise 1x,games,35369,39
+angle,noise 1x,games,61105,90
+path,first 5 frames removed,games,23417,35
+path corner,first 5 frames removed,games,23382,31
+speed,first 5 frames removed,games,34772,39
+angle,first 5 frames removed,games,60028,90
+path,first 10 frames removed,games,23055,35
+path corner,first 10 frames removed,games,22293,31
+speed,first 10 frames removed,games,31634,38
+angle,first 10 frames removed,games,56839,89
+path,last 5 frames removed,games,20837,35
+path corner,last 5 frames removed,games,20837,28
+speed,last 5 frames removed,games,33188,43
+angle,last 5 frames removed,games,58487,93
+path,last 10 frames removed,games,17722,34
+path corner,last 10 frames removed,games,17722,29
+speed,last 10 frames removed,games,29173,43
+angle,last 10 frames removed,games,52271,95
+path,last third removed,games,12240,22
+path corner,last third removed,games,12240,21
+speed,last third removed,games,22663,25
+angle,last third removed,games,40430,62
+angle,noise 0.5x,combine,24016,691
+angle,noise 1x,combine,24016,691
+angle,first 5 frames removed,combine,22240,660
+angle,first 10 frames removed,combine,21207,634
+angle,last 5 frames removed,combine,23879,722
+angle,last 10 frames removed,combine,22668,721
+angle,last third removed,combine,17691,597
+speed,noise 0.5x,combine,13349,341
+speed,noise 1x,combine,13349,341
+speed,first 5 frames removed,combine,12978,334
+speed,first 10 frames removed,combine,12113,312
+speed,last 5 frames removed,combine,13064,344
+speed,last 10 frames removed,combine,12198,323
+path,noise 0.5x,combine,9656,252
+path corner,noise 0.5x,combine,9656,230
+path,noise 1x,combine,9656,252
+path corner,noise 1x,combine,9656,230
+path,first 5 frames removed,combine,9600,251
+path corner,first 5 frames removed,combine,9570,228
+path,first 10 frames removed,combine,9300,248
+path corner,first 10 frames removed,combine,9101,221
+path,last 5 frames removed,combine,9148,264
+path corner,last 5 frames removed,combine,9148,230
+path,last 10 frames removed,combine,8272,256
+path corner,last 10 frames removed,combine,8272,214
+path,last third removed,combine,5655,166
+path corner,last third removed,combine,5655,141
+speed,last third removed,combine,9535,265
