@@ -1,0 +1,157 @@
+side,frames,guessed,row,seconds
+combine,no cut-off layer,drill,time since snap alone,9.46688723564148
+combine,any cut-off layer,drill,time since snap alone,16.4590163230896
+combine,no cut-off layer,drill,positions and lengths,30.60186219215393
+combine,no cut-off layer,drill,past only,33.74334120750427
+combine,any cut-off layer,drill,positions and lengths,37.71124196052551
+combine,any cut-off layer,drill,past only,48.97714614868164
+combine,all frames,drill,time since snap alone,14.225646734237671
+combine,all frames,drill,positions and lengths,49.26474070549011
+combine,all frames,drill,past only,57.40781283378601
+combine,no cut-off layer,position,fill A and B,51.696452140808105
+combine,no cut-off layer,real or slid,fill A and B,34.35673809051514
+combine,no cut-off layer,"real or slid, without layer 4",fill A and B,29.196072101593018
+combine,no cut-off layer,drill,fill A,152.48794603347778
+combine,no cut-off layer,moment,fill A and B,66.97605490684509
+combine,any cut-off layer,"real or slid, without layer 4",fill A and B,36.851539850234985
+combine,any cut-off layer,position,fill A and B,68.01409482955933
+combine,any cut-off layer,real or slid,fill A and B,43.87132287025452
+combine,any cut-off layer,drill,fill A,213.85366582870483
+combine,any cut-off layer,moment,fill A and B,80.75701713562012
+combine,all frames,real or slid,fill A and B,49.04700207710266
+combine,all frames,"real or slid, without layer 4",fill A and B,40.69557309150696
+combine,all frames,position,fill A and B,83.94154286384583
+combine,all frames,moment,fill A and B,90.06614184379578
+combine,no cut-off layer,drill,fill B,300.086443901062
+combine,all frames,drill,fill A,285.3593771457672
+games,no cut-off layer,route,fill A and B,58.995619773864746
+games,any cut-off layer,route,fill A and B,37.550631284713745
+games,no cut-off layer,"real or slid, without layer 4",fill A and B,97.91617512702942
+games,no cut-off layer,real or slid,fill A and B,121.45693802833557
+games,no cut-off layer,position,fill A and B,174.25870418548584
+games,no cut-off layer,moment,fill A and B,213.3813660144806
+combine,no cut-off layer,drill,fill A and B,469.6193039417267
+combine,any cut-off layer,drill,fill B,473.5458779335022
+games,any cut-off layer,real or slid,fill A and B,129.14912676811218
+games,any cut-off layer,"real or slid, without layer 4",fill A and B,109.28797793388367
+games,any cut-off layer,position,fill A and B,200.62222909927368
+combine,no cut-off layer,position,fill A,25.998250246047974
+combine,no cut-off layer,position,past only,6.045645713806152
+combine,no cut-off layer,position,time since snap alone,1.2829837799072266
+combine,no cut-off layer,position,positions and lengths,4.805728912353516
+combine,no cut-off layer,position,fill B,39.21025514602661
+combine,no cut-off layer,moment,past only,4.1955907344818115
+games,all frames,route,fill A and B,75.61124467849731
+combine,no cut-off layer,moment,positions and lengths,8.732293844223022
+games,any cut-off layer,moment,fill A and B,236.65343689918518
+combine,no cut-off layer,real or slid,past only,4.662213087081909
+combine,no cut-off layer,moment,fill B,42.49311184883118
+combine,no cut-off layer,moment,fill A,46.07804012298584
+combine,no cut-off layer,real or slid,fill A,22.00075888633728
+combine,no cut-off layer,real or slid,positions and lengths,4.191792249679565
+combine,no cut-off layer,"real or slid, without layer 4",positions and lengths,4.14457106590271
+combine,no cut-off layer,real or slid,fill B,21.985212326049805
+combine,no cut-off layer,"real or slid, without layer 4",fill B,17.134724140167236
+combine,no cut-off layer,"real or slid, without layer 4",fill A,19.58573889732361
+combine,any cut-off layer,position,past only,9.223578691482544
+combine,any cut-off layer,position,time since snap alone,2.0450639724731445
+combine,any cut-off layer,position,positions and lengths,6.246021032333374
+combine,any cut-off layer,moment,past only,3.3143460750579834
+games,all frames,"real or slid, without layer 4",fill A and B,107.93900609016418
+combine,any cut-off layer,position,fill A,32.47566103935242
+combine,any cut-off layer,moment,positions and lengths,9.524864196777344
+combine,any cut-off layer,real or slid,past only,5.154381990432739
+games,all frames,real or slid,fill A and B,130.02033710479736
+combine,any cut-off layer,real or slid,positions and lengths,5.3064188957214355
+combine,any cut-off layer,position,fill B,46.401484966278076
+combine,any cut-off layer,real or slid,fill A,28.652092933654785
+combine,any cut-off layer,"real or slid, without layer 4",positions and lengths,4.646619081497192
+combine,all frames,drill,fill B,581.4579210281372
+combine,any cut-off layer,real or slid,fill B,24.76176404953003
+combine,any cut-off layer,moment,fill B,43.4972562789917
+combine,all frames,position,time since snap alone,1.500319004058838
+combine,any cut-off layer,moment,fill A,46.351171016693115
+combine,all frames,position,positions and lengths,6.549834966659546
+combine,all frames,position,past only,8.646229028701782
+combine,any cut-off layer,"real or slid, without layer 4",fill B,19.936678886413574
+games,all frames,moment,fill A and B,222.8328640460968
+combine,any cut-off layer,"real or slid, without layer 4",fill A,24.78245496749878
+games,all frames,position,fill A and B,228.11971879005432
+combine,all frames,moment,past only,4.704174280166626
+combine,all frames,real or slid,positions and lengths,5.042891979217529
+combine,all frames,real or slid,past only,5.452773094177246
+combine,all frames,moment,positions and lengths,10.25532078742981
+combine,all frames,"real or slid, without layer 4",positions and lengths,4.685940980911255
+combine,all frames,real or slid,fill B,25.309945106506348
+combine,all frames,real or slid,fill A,27.370265007019043
+combine,all frames,"real or slid, without layer 4",fill A,23.94734001159668
+combine,all frames,"real or slid, without layer 4",fill B,20.444406747817993
+combine,all frames,position,fill A,41.09346604347229
+games,no cut-off layer,position,time since snap alone,2.2829039096832275
+games,no cut-off layer,position,positions and lengths,7.816503047943115
+games,no cut-off layer,position,past only,16.5984787940979
+combine,all frames,position,fill B,52.93639302253723
+games,no cut-off layer,moment,past only,13.701081037521362
+combine,all frames,moment,fill B,46.96461582183838
+games,no cut-off layer,route,past only,5.030585050582886
+games,no cut-off layer,route,time since snap alone,1.3586719036102295
+games,no cut-off layer,route,positions and lengths,4.1097259521484375
+combine,all frames,moment,fill A,51.91106629371643
+games,no cut-off layer,moment,positions and lengths,19.79506206512451
+games,no cut-off layer,real or slid,past only,12.638466119766235
+games,no cut-off layer,route,fill A,22.507161855697632
+games,no cut-off layer,real or slid,positions and lengths,11.16654896736145
+games,no cut-off layer,route,fill B,31.239179134368896
+games,no cut-off layer,"real or slid, without layer 4",positions and lengths,11.537360191345215
+games,no cut-off layer,position,fill A,70.81009316444397
+games,no cut-off layer,position,fill B,79.27385187149048
+games,any cut-off layer,position,past only,17.307215213775635
+games,any cut-off layer,position,positions and lengths,6.65638279914856
+games,any cut-off layer,position,time since snap alone,2.8017778396606445
+games,no cut-off layer,real or slid,fill B,54.80771088600159
+games,no cut-off layer,"real or slid, without layer 4",fill B,43.86863589286804
+games,no cut-off layer,real or slid,fill A,61.29338598251343
+games,any cut-off layer,moment,past only,7.948533058166504
+games,no cut-off layer,"real or slid, without layer 4",fill A,51.60879898071289
+games,any cut-off layer,route,past only,3.650783061981201
+games,any cut-off layer,route,positions and lengths,2.7412109375
+games,any cut-off layer,route,time since snap alone,1.5342779159545898
+games,any cut-off layer,route,fill A,13.419336795806885
+games,no cut-off layer,moment,fill B,95.4291262626648
+games,any cut-off layer,moment,positions and lengths,21.18043327331543
+games,any cut-off layer,route,fill B,21.09926676750183
+games,any cut-off layer,position,fill A,60.89480018615723
+games,no cut-off layer,moment,fill A,107.32064890861511
+games,any cut-off layer,real or slid,past only,10.981119871139526
+games,any cut-off layer,real or slid,positions and lengths,12.013980150222778
+games,any cut-off layer,"real or slid, without layer 4",positions and lengths,11.836891889572144
+combine,any cut-off layer,drill,fill A and B,779.5407841205597
+games,all frames,position,positions and lengths,8.475273132324219
+games,all frames,position,time since snap alone,2.1602649688720703
+games,all frames,position,past only,21.721623182296753
+games,any cut-off layer,position,fill B,96.01447606086731
+games,any cut-off layer,real or slid,fill B,54.861905336380005
+games,any cut-off layer,"real or slid, without layer 4",fill B,46.52411699295044
+games,any cut-off layer,real or slid,fill A,64.69106578826904
+games,all frames,moment,past only,15.03512716293335
+games,any cut-off layer,"real or slid, without layer 4",fill A,58.06564998626709
+games,all frames,route,past only,6.2656519412994385
+games,all frames,route,time since snap alone,1.7056629657745361
+games,all frames,route,positions and lengths,4.637900114059448
+games,any cut-off layer,moment,fill B,98.95953512191772
+games,all frames,moment,positions and lengths,21.251245260238647
+games,all frames,route,fill A,28.84797692298889
+games,all frames,real or slid,past only,14.397690773010254
+games,all frames,real or slid,positions and lengths,12.854114055633545
+games,any cut-off layer,moment,fill A,120.71659803390503
+games,all frames,position,fill A,83.86105132102966
+games,all frames,route,fill B,36.73848104476929
+games,all frames,"real or slid, without layer 4",positions and lengths,11.865151166915894
+games,all frames,position,fill B,106.49620199203491
+games,all frames,real or slid,fill B,54.018061876297
+games,all frames,real or slid,fill A,56.93175196647644
+games,all frames,"real or slid, without layer 4",fill B,40.39657807350159
+games,all frames,"real or slid, without layer 4",fill A,45.560049057006836
+games,all frames,moment,fill B,88.67515325546265
+combine,all frames,drill,fill A and B,879.7476301193237
+games,all frames,moment,fill A,92.76439881324768

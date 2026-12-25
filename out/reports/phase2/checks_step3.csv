@@ -1,0 +1,36 @@
+check,numbers,wrong,largest difference
+test players in the frames,1265768,0,0.0
+"A4, past_yards, games (plain averages, within 2.5 points)",1,0,2.0476632605633824
+"A4, past_yards, combine (plain averages, within 2.5 points)",1,0,0.09597357549205299
+"A4, past_max_speed, games (plain averages, within 2.5 points)",1,0,0.09866506513944273
+"A4, past_max_speed, combine (plain averages, within 2.5 points)",1,0,0.11314769823138704
+"A4, past_speed, games (plain averages, within 2.5 points)",1,0,0.082690735778435
+"A4, past_speed, combine (plain averages, within 2.5 points)",1,0,0.012841450557971257
+"A4, layer4_average_speed, games (plain averages, within 2.5 points)",1,0,0.08849310919406861
+"A4, layer4_average_speed, combine (plain averages, within 2.5 points)",1,0,0.013037837410038833
+"A4, speed_pct_of_play_max, games (plain averages, within 2.5 points)",1,0,0.08025239806770657
+"A4, speed_pct_of_play_max, combine (plain averages, within 2.5 points)",1,0,0.025635097411601748
+"A4, acceleration, games (plain averages, within 2.5 points)",1,0,0.0603576202070073
+"A4, acceleration, combine (plain averages, within 2.5 points)",1,0,0.06407773421465279
+"A4, path_position, games (plain averages, within 2.5 points)",1,0,0.10752882579081557
+"A4, path_position, combine (plain averages, within 2.5 points)",1,0,0.044692333371898485
+"A4, layer4_position, games (plain averages, within 2.5 points)",1,0,0.17766935963558694
+"A4, layer4_position, combine (plain averages, within 2.5 points)",1,0,0.3171847773638916
+"A2, games, fill A and B: neighbors that are himself or not allowed",240000,0,0.0
+"A2, games, fill A and B: position agrees",1,0,0.0
+"A2, games, fill A and B: moment agrees",1,0,0.0
+"A2, games, past only: neighbors that are himself or not allowed",240000,0,0.0
+"A2, games, past only: position agrees",1,0,7.105427357601002e-15
+"A2, games, past only: moment agrees",1,0,0.0
+"A2, combine, fill A and B: neighbors that are himself or not allowed",240000,0,0.0
+"A2, combine, fill A and B: position agrees",1,0,7.105427357601002e-15
+"A2, combine, fill A and B: moment agrees",1,0,2.842170943040401e-14
+"A2, combine, fill A and B: drill agrees",1,0,0.0
+"A2, combine, past only: neighbors that are himself or not allowed",240000,0,0.0
+"A2, combine, past only: position agrees",1,0,7.105427357601002e-15
+"A2, combine, past only: moment agrees",1,0,2.842170943040401e-14
+"A2, combine, past only: drill agrees",1,0,0.0
+"A2, games: the 20 nearest, past only",60,0,5.35305933681261e-05
+"A2, combine: the 20 nearest, past only",60,0,4.2321111077145424e-05
+"A1, games: position from the past-only row (other frames, within 2 points)",1,0,0.1587134579357965
+"A1, combine: position from the past-only row (other frames, within 2 points)",1,0,0.03575990622527314
