@@ -1,0 +1,112 @@
+{
+ "note": "Preparation of the v3.0 types (user, 2026-12-25). The same numbers as features/final/scaling_milder_squeeze.json. Features are rounded to float32 before and after.",
+ "how": {
+  "plain": "u = value",
+  "log": "u = log(value + floor)",
+  "sign x log": "u = sign(value) x log(1 + |value| / floor)",
+  "then": "cut u off at low and high, take off mean (not for sign x log, where 0 stays 0), divide by sd. Blank stays blank"
+ },
+ "set on": "back-to-back windows without still and LB, positions equal, games and combine half each",
+ "limit": 0.75,
+ "layers": {
+  "speed": [
+   "1",
+   "7",
+   "9",
+   "36"
+  ],
+  "angle": [
+   "20",
+   "34",
+   "36",
+   "53"
+  ]
+ },
+ "features": {
+  "1": {
+   "name": "1 average speed",
+   "layers": [
+    "speed"
+   ],
+   "how": "plain",
+   "floor": 0.0,
+   "low": 0.26067087054252625,
+   "high": 11.067139625549316,
+   "mean": 4.186709009990883,
+   "sd": 2.513387852937903
+  },
+  "7": {
+   "name": "7 % of his top speed in that play",
+   "layers": [
+    "speed"
+   ],
+   "how": "plain",
+   "floor": 0.0,
+   "low": 3.6718783378601074,
+   "high": 100.28368377685547,
+   "mean": 62.07872821172363,
+   "sd": 28.855657997123227
+  },
+  "9": {
+   "name": "9 net speed change",
+   "layers": [
+    "speed"
+   ],
+   "how": "plain",
+   "floor": 0.0,
+   "low": -2.8620057106018066,
+   "high": 2.7349438667297363,
+   "mean": 0.3196812753129677,
+   "sd": 0.8831805279058257
+  },
+  "36": {
+   "name": "36 average total acceleration",
+   "layers": [
+    "speed",
+    "angle"
+   ],
+   "how": "log",
+   "floor": 0.4550566298519601,
+   "low": -0.4829411180435611,
+   "high": 2.231204519241114,
+   "mean": 1.090224745920505,
+   "sd": 0.5447511352529056
+  },
+  "20": {
+   "name": "20 net turn, size only",
+   "layers": [
+    "angle"
+   ],
+   "how": "log",
+   "floor": 8.6,
+   "low": 2.151762203259462,
+   "high": 5.255109821267028,
+   "mean": 2.947342817087248,
+   "sd": 0.6568457641007359
+  },
+  "34": {
+   "name": "34 average sideways acceleration",
+   "layers": [
+    "angle"
+   ],
+   "how": "log",
+   "floor": 0.2798693037877297,
+   "low": -1.2734325569716156,
+   "high": 2.0477361251021495,
+   "mean": 0.3840803229792056,
+   "sd": 0.787835793648339
+  },
+  "53": {
+   "name": "53 away from or back toward his start",
+   "layers": [
+    "angle"
+   ],
+   "how": "plain",
+   "floor": 0.0,
+   "low": -0.9995787739753723,
+   "high": 0.9999993443489075,
+   "mean": 0.6495946049541628,
+   "sd": 0.5689136339815314
+  }
+ }
+}

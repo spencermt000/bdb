@@ -2878,3 +2878,18 @@ place. Nothing is imported from there; the V3 logic is ported into `p1/units.py`
 - **Corrected on the way:** the separate check handled turns more than 360° apart badly (2 of 80 numbers, up to 0.14° off). The mistake was in the check, not the results.
 - **Added after the settings were logged:** `1_same_types/near_the_line_0.75.csv`, to see why speed at 0.75 fell.
 - The user has not judged it yet. No limit picked, no version saved, nothing committed.
+
+## 2026-12-25: v3.0 types saved (logged before the code was written)
+- **User, after reading analysis 6:** the types are made with the splitting rule at 0.75 for speed and angle, with the new preparation, for fixed and sliding windows, each in its own layers. They are no longer trial types. Make them again and save them as v3.0 in `out/reports/v3/final/`: speed fixed (13), speed sliding (11), angle fixed (18), angle sliding (17). They must equal analysis 6 exactly, with the same numbers, or nothing is saved. No runs, no phase 2, no commit. Small unclear things: the simplest way, written in the report.
+- **Claude's settings:**
+  1. One folder per set, each with `windows.parquet`, `types.csv`, `averages.npz`, `gaps_between_types.csv`. The preparation is one file for all sets. Every windows file has the 4 features of its own layer.
+  2. Before anything is written: averages and the type and second type of every window equal analysis 6's.
+  3. 0.5x noise = the saved noisy copies. Shares are weighted as in analyses 4 to 6.
+  4. Rule for the marks, set after seeing analysis 6's numbers so that it gives the user's sliding types: keeps its type in under 75% of windows at 0.5x noise, or a middle turn of 60° or more with a side that swaps in 5% or more. The same rule for the fixed angle types.
+  5. 53 is also marked blank in still windows. "Under 2 yd/s" also counts still windows.
+- Code `p1/v3final.py` (the function), `v3final_save.py`, `v3final_check.py`, `v3final_report.py`, tests `tests/test_v3final.py`.
+- **Saved (2026-12-25)** in `out/reports/v3/final/`, report `report.md`. 13, 11, 18 and 17 types. Averages and the type, gap and second type of every window equal analysis 6, checked before anything was written.
+- **Marked "careful":** angle sliding 10, 11, 12, 13 (often change type) and 17 (side can swap), as the user said. By the same rule angle fixed 9, 11, 12, 13, 14 (keep their type in 62 to 72%) and 18 (side swaps in 9%).
+- **Checks:** 49, all right. The function gives the saved windows exactly on all 22,600 plays and reps, in every column it makes, for all four sets. No test players, none of the 60 plays. 938 tests pass. Size and time of every file under `out/reports` outside `v3/final` are the same as before, and the contents of layer 4 v1.0, analysis 6 and the final features too (md5).
+- **Found on the way:** a play can have moving windows without ever holding 0.5 yd/s for 3 frames. Then 7 is blank and the type comes from the other 3 features, as in analysis 6. It only happens in noisy copies, never in the saved windows.
+- Nothing committed. No runs made, phase 2 not started. `CLAUDE.md` and `PHASE2.md` are not changed.

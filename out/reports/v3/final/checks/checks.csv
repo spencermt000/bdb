@@ -1,0 +1,50 @@
+check,wrong,of,note
+the preparation equals scaling_milder_squeeze.json,0,1,
+"speed fixed: the function gives the saved windows, every column",0,318655,"22,600 plays and reps, 21 columns "
+"speed fixed: windows the function gives and the file doesn't have, or the other way",0,318655,
+speed fixed: averages equal analysis 6,0,13,
+speed fixed: types equal analysis 6,0,318655,
+speed fixed: test players,0,433,
+speed fixed: plays to mark,0,60,
+"speed fixed: LB without the mark, or helping to make the types",0,2213,
+"speed fixed: moving windows without a type, still ones with one, or a wrong 'fits'",0,318655,
+"speed fixed: share of time, one middle value and share under 2 yd/s, made again",0,39,largest difference 1.7e-03
+speed fixed: share that keeps its type equals analysis 6,0,13,largest difference 0.0e+00
+speed fixed: gaps between types,0,169,
+"speed sliding: the function gives the saved windows, every column",0,1240902,"22,600 plays and reps, 21 columns "
+"speed sliding: windows the function gives and the file doesn't have, or the other way",0,1240902,
+speed sliding: averages equal analysis 6,0,11,
+speed sliding: types equal analysis 6,0,1240902,
+speed sliding: test players,0,433,
+speed sliding: plays to mark,0,60,
+"speed sliding: LB without the mark, or helping to make the types",0,8610,
+"speed sliding: moving windows without a type, still ones with one, or a wrong 'fits'",0,1240902,
+"speed sliding: share of time, one middle value and share under 2 yd/s, made again",0,33,largest difference 1.3e-03
+speed sliding: share that keeps its type equals analysis 6,0,11,largest difference 0.0e+00
+speed sliding: share of time and closest gap equal analysis 6,0,11,largest difference 0.0e+00
+speed sliding: gaps between types,0,121,
+"angle fixed: the function gives the saved windows, every column",0,318655,"22,600 plays and reps, 21 columns "
+"angle fixed: windows the function gives and the file doesn't have, or the other way",0,318655,
+angle fixed: averages equal analysis 6,0,18,
+angle fixed: types equal analysis 6,0,318655,
+angle fixed: test players,0,433,
+angle fixed: plays to mark,0,60,
+"angle fixed: LB without the mark, or helping to make the types",0,2213,
+"angle fixed: moving windows without a type, still ones with one, or a wrong 'fits'",0,318655,
+"angle fixed: share of time, one middle value and share under 2 yd/s, made again",0,54,largest difference 1.6e-03
+angle fixed: share that keeps its type equals analysis 6,0,18,largest difference 0.0e+00
+angle fixed: share whose side swaps equals analysis 6,0,18,largest difference 0.0e+00
+angle fixed: gaps between types,0,324,
+"angle sliding: the function gives the saved windows, every column",0,1240902,"22,600 plays and reps, 21 columns "
+"angle sliding: windows the function gives and the file doesn't have, or the other way",0,1240902,
+angle sliding: averages equal analysis 6,0,17,
+angle sliding: types equal analysis 6,0,1240902,
+angle sliding: test players,0,433,
+angle sliding: plays to mark,0,60,
+"angle sliding: LB without the mark, or helping to make the types",0,8610,
+"angle sliding: moving windows without a type, still ones with one, or a wrong 'fits'",0,1240902,
+"angle sliding: share of time, one middle value and share under 2 yd/s, made again",0,51,largest difference 1.8e-03
+angle sliding: share that keeps its type equals analysis 6,0,17,largest difference 0.0e+00
+angle sliding: share whose side swaps equals analysis 6,0,17,largest difference 0.0e+00
+angle sliding: share of time and closest gap equal analysis 6,0,17,largest difference 0.0e+00
+angle sliding: gaps between types,0,289,
