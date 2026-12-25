@@ -1,0 +1,1941 @@
+check,test,what,a,b,kind,diff,low,high
+main,routes,closer,speed list without 1,speed list,without,-0.4778113807661768,-0.7826371562719352,-0.27115917712158694
+main,routes,closer,speed list without 7,speed list,without,0.012426705693783902,-0.07930722946829238,0.10330245908374316
+main,routes,closer,speed list without 9,speed list,without,-0.616273398987154,-0.8944856838225282,-0.2955692737289781
+main,routes,closer,speed list without 17,speed list,without,0.780155738662863,0.48577345440185304,1.1225571206006724
+main,routes,closer,speed list without 36,speed list,without,-0.48448326263555686,-0.7413157993260931,-0.3158697344607379
+main,routes,closer,speed list with 10 added back,speed list,added back,-0.020513490321590666,-0.1036796136165112,0.04908071898309751
+main,routes,closer,speed list with 15 added back,speed list,added back,0.5922260014004337,0.41168044872368303,0.760134923080657
+main,routes,closer,speed list with 41a added back,speed list,added back,0.432803787892567,0.26446199829589345,0.5867164046720844
+main,routes,closer,angle list without 20,angle list,without,-0.06834060055960833,-0.2273396871927927,0.06610822934548861
+main,routes,closer,angle list without 24,angle list,without,0.5886275065922035,0.4142561469701825,0.7972236966145194
+main,routes,closer,angle list without 34,angle list,without,-0.36260350703411603,-0.6985123783402628,-0.0449957818107293
+main,routes,closer,angle list without 36,angle list,without,-0.8759298923389522,-1.203446370463478,-0.539415972273575
+main,routes,closer,angle list without 53,angle list,without,0.06140572657965038,-0.006395761110640839,0.11961591971989803
+main,routes,closer,angle list with 38 added back,angle list,added back,0.6076852174147902,0.43879735734239383,0.7812540102078595
+main,routes,closer,"speed, all after step 2",speed list,added back,0.6433435088220634,0.3603759607758034,0.8916421551643339
+main,routes,closer,speed list with 41a in place of 9,speed list,swap,0.33694358801799495,0.24544621790525856,0.4200449820689576
+main,routes,closer,both lists without 17,both lists,without,0.3084501423009911,0.1724392386674973,0.4532003796220689
+main,routes,closer,both lists without 24,both lists,without,0.43691548861707474,0.3103132637113191,0.5948745396459417
+main,routes,closer,both lists without 36,both lists,without,-0.1637245143101893,-0.2705688744770461,-0.0621298357113198
+main,routes,closer,both lists,speed list,both,0.29194538391548264,-0.13365299972987668,0.7820882854767612
+main,routes,closer,both lists,angle list,both,1.6346517590094223,1.0670331395670907,2.0949992329164386
+main,routes,closer,speed list,layer 4's 6 features,before,-0.8942236476313425,-1.5441734208120954,-0.32420192157490735
+main,routes,closer,speed list,average speed in 18 groups,before,0.8556565505385691,-0.23105732147638972,1.56121493531715
+main,routes,closer,angle list,layer 4's 6 features,before,-2.236930022725282,-2.690242970507995,-1.7054496030414328
+main,routes,closer,angle list,average speed in 18 groups,before,-0.4870498245553705,-1.815033629291111,0.6364179918571903
+main,routes,closer,both lists,layer 4's 6 features,before,-0.6022782637158599,-0.8530112748898103,-0.3564094051294711
+main,routes,closer,both lists,average speed in 18 groups,before,1.1476019344540518,-0.08490027188452219,1.988275636058068
+main,routes,closer,"speed list, 7 from the whole play",speed list,throw,0.09538529608766311,-0.0004674990835695779,0.19871576762838383
+main,routes,closer,"both lists, 7 from the whole play",both lists,throw,0.04559699470100753,-0.014988330539144811,0.11458833561816875
+main,routes,closer,"7 alone, from the whole play",7 alone,throw,0.40742874913648564,0.09263506213723947,0.7917772360055201
+main,routes,ten,speed list without 1,speed list,without,-0.6829949870853724,-1.2505167964837642,0.1864752715750037
+main,routes,ten,speed list without 7,speed list,without,-0.43945272671611946,-1.118144335466961,0.23944057391627924
+main,routes,ten,speed list without 9,speed list,without,-0.44407069031515434,-1.0348182344645451,0.15175928595024468
+main,routes,ten,speed list without 17,speed list,without,-0.09642612143387197,-1.4279624073723376,1.3337670718436143
+main,routes,ten,speed list without 36,speed list,without,-2.312423941237512,-3.075986954167802,-1.2465903479515568
+main,routes,ten,speed list with 10 added back,speed list,added back,-0.13336821818531774,-0.3772895772256172,0.2545154196152113
+main,routes,ten,speed list with 15 added back,speed list,added back,0.1582181547156587,-0.09843910043354658,0.6966603965424246
+main,routes,ten,speed list with 41a added back,speed list,added back,0.07045883512159179,-0.2555483596738937,0.5565535848740709
+main,routes,ten,angle list without 20,angle list,without,0.4241970955936907,-0.39281931966407946,1.0314351680991511
+main,routes,ten,angle list without 24,angle list,without,0.1801636273914866,-0.6635322214560483,1.366776533675764
+main,routes,ten,angle list without 34,angle list,without,-0.6828670266622971,-1.4334384294812947,0.13433630168360133
+main,routes,ten,angle list without 36,angle list,without,-2.215959834355502,-2.9318717413393482,-1.1233718224380183
+main,routes,ten,angle list without 53,angle list,without,-0.009126432398591788,-0.26050929498398095,0.3499390335561634
+main,routes,ten,angle list with 38 added back,angle list,added back,0.8271356519959738,0.16956951398034809,1.568950477593303
+main,routes,ten,"speed, all after step 2",speed list,added back,0.1565479375982406,-0.33184467048153377,0.7930072623286087
+main,routes,ten,speed list with 41a in place of 9,speed list,swap,0.23759394123093003,-0.14691049014817653,0.6618883777482394
+main,routes,ten,both lists without 17,both lists,without,0.4010575526012339,-0.4993942474269568,0.9783489368700824
+main,routes,ten,both lists without 24,both lists,without,0.08637447711009472,-0.7541215693114108,1.0413685769730832
+main,routes,ten,both lists without 36,both lists,without,-0.36273475854902415,-1.0391363473552715,0.3157980527593188
+main,routes,ten,both lists,speed list,both,0.05184271863940282,-1.303395288576522,1.4533788205001725
+main,routes,ten,both lists,angle list,both,3.3652411497421753,2.309944480773301,4.557712452263334
+main,routes,ten,speed list,layer 4's 6 features,before,-0.674077942012616,-2.620501073519907,0.8241643208040407
+main,routes,ten,speed list,average speed in 18 groups,before,5.489246625823128,3.6613412316270884,7.077576368525324
+main,routes,ten,angle list,layer 4's 6 features,before,-3.9874763731153884,-5.205017531518994,-2.811696592029398
+main,routes,ten,angle list,average speed in 18 groups,before,2.1758481947203556,0.2943367525525368,4.171155836678536
+main,routes,ten,both lists,layer 4's 6 features,before,-0.6222352233732131,-1.6759672634379092,0.4067568305062768
+main,routes,ten,both lists,average speed in 18 groups,before,5.541089344462531,4.074412052470566,7.272336496466103
+main,routes,ten,"speed list, 7 from the whole play",speed list,throw,0.1827197054457841,-0.4510409844492431,0.7921123305600632
+main,routes,ten,"both lists, 7 from the whole play",both lists,throw,0.2591380087758921,-0.17572126580291342,0.7185915101337108
+main,routes,ten,"7 alone, from the whole play",7 alone,throw,0.9987510762275029,0.11908605706261934,2.310454267459916
+main,position,closer,speed list without 1,speed list,without,-2.3239139659894903,-2.5812140134687684,-2.125905508727895
+main,position,closer,speed list without 7,speed list,without,0.5828592821245877,0.4249763643956193,0.7508531284531613
+main,position,closer,speed list without 9,speed list,without,0.9271291237677843,0.6898294020514907,1.156566501657966
+main,position,closer,speed list without 17,speed list,without,0.5924792440246449,0.4082235206479933,0.786105873381712
+main,position,closer,speed list without 36,speed list,without,-1.8195802644278274,-2.0613763313467057,-1.5964720276065776
+main,position,closer,speed list with 10 added back,speed list,added back,-0.9284765801244816,-1.0251708553815473,-0.8316488459517083
+main,position,closer,speed list with 15 added back,speed list,added back,-0.9916072176801549,-1.122228619684987,-0.8569964045801057
+main,position,closer,speed list with 41a added back,speed list,added back,-0.2763130907126481,-0.37431156161057544,-0.15730404321149474
+main,position,closer,angle list without 20,angle list,without,0.5072155472548587,0.3301087672661545,0.6849198618295368
+main,position,closer,angle list without 24,angle list,without,1.8674594517330974,1.6645225484831463,2.08730540127882
+main,position,closer,angle list without 34,angle list,without,0.9943130168120291,0.8486739683713319,1.1744303671266465
+main,position,closer,angle list without 36,angle list,without,-5.389913256325457,-5.811309995578979,-4.9894555296926395
+main,position,closer,angle list without 53,angle list,without,0.0060759862891899274,-0.09720107585358555,0.11804767429227103
+main,position,closer,angle list with 38 added back,angle list,added back,0.3195812569424561,0.15259393672765426,0.49268437730439657
+main,position,closer,"speed, all after step 2",speed list,added back,-1.671427028132669,-1.854941244874032,-1.447907944806315
+main,position,closer,speed list with 41a in place of 9,speed list,swap,0.4517939508537694,0.3831607685098735,0.5377501585342802
+main,position,closer,both lists without 17,both lists,without,-0.1592794416751957,-0.29748850687990147,-0.014687553122708915
+main,position,closer,both lists without 24,both lists,without,1.0715110340737368,0.9561050024495042,1.2066428329574137
+main,position,closer,both lists without 36,both lists,without,-1.8831209190925549,-2.071067127634326,-1.7080906690841071
+main,position,closer,both lists,speed list,both,-2.9316609178280544,-3.260584439344945,-2.598736196845927
+main,position,closer,both lists,angle list,both,5.100943417441918,4.53438120070399,5.648433278439057
+main,position,closer,speed list,layer 4's 6 features,before,5.61928362262929,5.088760873063228,6.160031025721181
+main,position,closer,speed list,average speed in 18 groups,before,-0.08374000175855656,-0.8423905982693508,0.5464189910036571
+main,position,closer,angle list,layer 4's 6 features,before,-2.413320712640683,-2.9536792784062627,-1.8975763733459647
+main,position,closer,angle list,average speed in 18 groups,before,-8.11634433702853,-9.032813457666691,-7.380748176799387
+main,position,closer,both lists,layer 4's 6 features,before,2.6876227048012353,2.3576388985311754,3.006480908780575
+main,position,closer,both lists,average speed in 18 groups,before,-3.015400919586611,-3.808099648419777,-2.360058142694279
+main,position,closer,"speed list, 7 from the whole play",speed list,throw,0.07114363717350614,-0.13143401412274008,0.28153211543458084
+main,position,closer,"both lists, 7 from the whole play",both lists,throw,0.07851003466642226,-0.07049812824221498,0.22816561507381855
+main,position,closer,"7 alone, from the whole play",7 alone,throw,-0.7442033656825444,-1.415938759563621,-0.06719851890455207
+main,position,ten,speed list without 1,speed list,without,-1.6798910074714257,-2.1930774771793056,-0.9943870097325738
+main,position,ten,speed list without 7,speed list,without,0.23661324382500482,-0.3798535426279704,0.6500624802807126
+main,position,ten,speed list without 9,speed list,without,0.09887177633041233,-0.49690982524967847,0.7623519915005094
+main,position,ten,speed list without 17,speed list,without,0.41749065279879716,-0.5614427581601606,1.4039787698740338
+main,position,ten,speed list without 36,speed list,without,-1.3822958224163102,-2.42939205412988,-0.6241053896558085
+main,position,ten,speed list with 10 added back,speed list,added back,-0.19598424393904423,-0.7017989510288594,0.09393654307279811
+main,position,ten,speed list with 15 added back,speed list,added back,-0.2786231514079347,-0.8345928595665286,0.10667767569836362
+main,position,ten,speed list with 41a added back,speed list,added back,-0.062249580298889384,-0.5511264249123765,0.36953181795285167
+main,position,ten,angle list without 20,angle list,without,0.029733515352099005,-0.6596962835558887,0.6154912866858928
+main,position,ten,angle list without 24,angle list,without,2.3306921282512008,1.2327092132081214,3.2088841181221026
+main,position,ten,angle list without 34,angle list,without,0.22538793108537192,-0.4511349562792727,0.7708388114579623
+main,position,ten,angle list without 36,angle list,without,-8.396637621575742,-9.25629932560724,-7.40747066089805
+main,position,ten,angle list without 53,angle list,without,-0.08742137850074272,-0.4218361759956803,0.3172557555542573
+main,position,ten,angle list with 38 added back,angle list,added back,0.4909410510889387,-0.10219309299670108,1.058557300521859
+main,position,ten,"speed, all after step 2",speed list,added back,-0.6071984393306167,-1.2293524824701805,-0.06506825106126247
+main,position,ten,speed list with 41a in place of 9,speed list,swap,0.04221579745170345,-0.5523519121670631,0.39232067093150313
+main,position,ten,both lists without 17,both lists,without,-0.4234747492767852,-0.9707943322645857,0.32434307524790773
+main,position,ten,both lists without 24,both lists,without,0.943578482438646,0.2367290409493725,1.7119866278407811
+main,position,ten,both lists without 36,both lists,without,-1.48995672443764,-2.148826772173638,-1.0275218829217647
+main,position,ten,both lists,speed list,both,-1.3563783308909905,-2.4661668277861772,-0.1607607498677696
+main,position,ten,both lists,angle list,both,3.9146037514472596,2.835081578582316,4.741179856728604
+main,position,ten,speed list,layer 4's 6 features,before,2.888708230620523,1.6645877164298744,4.466883734832743
+main,position,ten,speed list,average speed in 18 groups,before,2.6296976427423573,0.9381072357329591,4.034069145724241
+main,position,ten,angle list,layer 4's 6 features,before,-2.382273851717727,-3.2426609928632155,-0.9952146411009828
+main,position,ten,angle list,average speed in 18 groups,before,-2.6412844395958928,-4.246572066876773,-0.9775686209375098
+main,position,ten,both lists,layer 4's 6 features,before,1.5323298997295325,0.6464730776553058,2.617016337875838
+main,position,ten,both lists,average speed in 18 groups,before,1.2733193118513668,-0.2520806758370739,2.631450936928084
+main,position,ten,"speed list, 7 from the whole play",speed list,throw,0.9561127646351011,0.3147358885517031,1.8280113170726502
+main,position,ten,"both lists, 7 from the whole play",both lists,throw,0.8577384342045633,0.17222985770437074,1.4319509527027965
+main,position,ten,"7 alone, from the whole play",7 alone,throw,1.14505685488502,0.06716601313526366,2.3830218996710877
+main,WR,closer,speed list without 1,speed list,without,-2.107334262551106,-2.360344200300242,-1.8561313430981612
+main,WR,closer,speed list without 7,speed list,without,-0.018213765495474377,-0.10981787752404167,0.07749192852352346
+main,WR,closer,speed list without 9,speed list,without,1.0384928485830045,0.874445867698731,1.197358467365506
+main,WR,closer,speed list without 17,speed list,without,1.5363697075741811,1.3511899730431065,1.7222008874986154
+main,WR,closer,speed list without 36,speed list,without,-4.509992460314422,-4.944928772227066,-4.10310261309147
+main,WR,closer,speed list with 10 added back,speed list,added back,-0.657388203209905,-0.7558310641393902,-0.5652391421269002
+main,WR,closer,speed list with 15 added back,speed list,added back,-0.5535596559854099,-0.6529789380141178,-0.4514608165711948
+main,WR,closer,speed list with 41a added back,speed list,added back,-0.9864523275945061,-1.1230816705537614,-0.8441196102425877
+main,WR,closer,angle list without 20,angle list,without,-0.33046217645329534,-0.44139957519972695,-0.22509755608966955
+main,WR,closer,angle list without 24,angle list,without,1.0537155640431592,0.884026236327409,1.2222977941772282
+main,WR,closer,angle list without 34,angle list,without,-0.7401413428683412,-0.8479147527377766,-0.6369342411262602
+main,WR,closer,angle list without 36,angle list,without,-0.8157897124677049,-0.9699543089104026,-0.6563499568229441
+main,WR,closer,angle list without 53,angle list,without,-0.5617114812004615,-0.6827518228094256,-0.4246059699609925
+main,WR,closer,angle list with 38 added back,angle list,added back,0.41833766647550874,0.3221406319993559,0.5112381777947619
+main,WR,closer,"speed, all after step 2",speed list,added back,-1.7640464559077316,-1.9549107516204116,-1.5363176283993736
+main,WR,closer,speed list with 41a in place of 9,speed list,swap,-0.3096446881517636,-0.418554807964756,-0.20209298705608222
+main,WR,closer,both lists without 17,both lists,without,0.9329648507740416,0.7990838057185631,1.069035864734632
+main,WR,closer,both lists without 24,both lists,without,0.6617388939077529,0.5551641284142612,0.7660640388449085
+main,WR,closer,both lists without 36,both lists,without,-0.5477976157340265,-0.6491477795200364,-0.4507429761237864
+main,WR,closer,both lists,speed list,both,1.62918150171528,1.4155204025339976,1.8733380025681037
+main,WR,closer,both lists,angle list,both,0.7583965428589607,0.5278836202201816,0.9954369153387044
+main,WR,closer,speed list,layer 4's 6 features,before,-1.5320109169960716,-1.8927697453281116,-1.233706497928244
+main,WR,closer,speed list,average speed in 18 groups,before,2.4326145989081738,1.8391719915866076,3.1042644103013846
+main,WR,closer,angle list,layer 4's 6 features,before,-0.6612259581397524,-0.9351683364246679,-0.41011987350762025
+main,WR,closer,angle list,average speed in 18 groups,before,3.303399557764493,2.5855733432155956,4.1686964851253006
+main,WR,closer,both lists,layer 4's 6 features,before,0.09717058471920836,-0.09591470129393365,0.31188577489446834
+main,WR,closer,both lists,average speed in 18 groups,before,4.061796100623454,3.3753488016963322,4.850198479560617
+main,WR,ten,speed list without 1,speed list,without,-2.8965163006669314,-3.6675335459770793,-2.267294372849341
+main,WR,ten,speed list without 7,speed list,without,-0.1705944794963301,-0.5150937117658287,0.11674998085587901
+main,WR,ten,speed list without 9,speed list,without,0.2091746464174662,-0.3219252272559977,0.6497831110946162
+main,WR,ten,speed list without 17,speed list,without,1.0079639147172372,0.2536923527683417,1.6368304962547202
+main,WR,ten,speed list without 36,speed list,without,-7.282610489603201,-8.426860186833666,-6.370303148682177
+main,WR,ten,speed list with 10 added back,speed list,added back,-0.27629697975481804,-0.498932062592975,-0.04435928862349788
+main,WR,ten,speed list with 15 added back,speed list,added back,-0.4551490350325338,-0.7872530408022673,0.015375291494411287
+main,WR,ten,speed list with 41a added back,speed list,added back,-0.8971990072686395,-1.449390187735775,-0.45994351585234583
+main,WR,ten,angle list without 20,angle list,without,-0.12707766042676383,-0.5254586099213849,0.2967355204661692
+main,WR,ten,angle list without 24,angle list,without,0.8494498388328964,0.3847307337390113,1.5525391220170421
+main,WR,ten,angle list without 34,angle list,without,-0.10373403736991804,-0.563136640979943,0.40259533828902966
+main,WR,ten,angle list without 36,angle list,without,-2.0695924368857987,-2.787023752211438,-1.3469156078727373
+main,WR,ten,angle list without 53,angle list,without,-1.279945999809982,-1.7404199544021477,-0.9196187323566539
+main,WR,ten,angle list with 38 added back,angle list,added back,0.31692054047286433,-0.1907517017393225,0.8467517430673449
+main,WR,ten,"speed, all after step 2",speed list,added back,-1.3983172907706063,-2.0591338972145645,-0.954421601467842
+main,WR,ten,speed list with 41a in place of 9,speed list,swap,-0.6037062082419027,-1.1230769364677642,-0.04897611638418029
+main,WR,ten,both lists without 17,both lists,without,0.5823182119693513,0.09343227080705177,1.0230368058770187
+main,WR,ten,both lists without 24,both lists,without,0.38771471052210416,0.06713289092582643,0.728901292557921
+main,WR,ten,both lists without 36,both lists,without,-0.10158325926752809,-0.41914130724675863,0.15811541218057878
+main,WR,ten,both lists,speed list,both,2.1609036597066194,1.5000017363616176,2.907204138757593
+main,WR,ten,both lists,angle list,both,4.003988832154917,3.326599790881968,5.288439901260749
+main,WR,ten,speed list,layer 4's 6 features,before,0.3681950680005883,-0.3702010052901201,1.4108719879145681
+main,WR,ten,speed list,average speed in 18 groups,before,10.878821066290428,9.18784352015511,12.718404925036037
+main,WR,ten,angle list,layer 4's 6 features,before,-1.4748901044477094,-2.6183707641771665,-0.6175289293685841
+main,WR,ten,angle list,average speed in 18 groups,before,9.03573589384213,6.931875835002417,10.832447551949203
+main,WR,ten,both lists,layer 4's 6 features,before,2.5290987277072077,1.987814487409457,3.4018994103494364
+main,WR,ten,both lists,average speed in 18 groups,before,13.039724725997047,11.330325197196993,14.884612221873162
+main,TE,closer,speed list without 1,speed list,without,-3.233375698322419,-3.830543386015207,-2.553041667411673
+main,TE,closer,speed list without 7,speed list,without,-0.04797678921926263,-0.2311820874226253,0.1488133123582379
+main,TE,closer,speed list without 9,speed list,without,1.2846678385388657,0.7220123357274584,1.705970107257831
+main,TE,closer,speed list without 17,speed list,without,2.0212993181247185,1.4896755395794314,2.466151906759024
+main,TE,closer,speed list without 36,speed list,without,-3.1819369417472387,-3.9749508945483774,-2.408991174729734
+main,TE,closer,speed list with 10 added back,speed list,added back,-0.833424505340659,-1.1235191911785887,-0.5475393148789347
+main,TE,closer,speed list with 15 added back,speed list,added back,-0.5241629427758028,-0.8136368792115671,-0.2398751164482168
+main,TE,closer,speed list with 41a added back,speed list,added back,-0.5304315127383745,-0.9315595933158676,-0.19153018631819307
+main,TE,closer,angle list without 20,angle list,without,-0.3904866051569087,-0.7354175617180531,-0.06591336583117877
+main,TE,closer,angle list without 24,angle list,without,1.7671150133247124,1.1794341683256389,2.2497761838467403
+main,TE,closer,angle list without 34,angle list,without,-0.8292528160236401,-1.0954491275741696,-0.5391265961685674
+main,TE,closer,angle list without 36,angle list,without,-1.6499792455935136,-2.31565853546572,-0.9945340841716707
+main,TE,closer,angle list without 53,angle list,without,-0.8141004007349437,-1.3266196082895978,-0.35223274652373454
+main,TE,closer,angle list with 38 added back,angle list,added back,0.6129439796145277,0.3724446535497002,0.8422864083696342
+main,TE,closer,"speed, all after step 2",speed list,added back,-1.3756527127307976,-1.9912254370243254,-0.8010912420410095
+main,TE,closer,speed list with 41a in place of 9,speed list,swap,0.22284483368264318,-0.07882530997637999,0.4158792470559852
+main,TE,closer,both lists without 17,both lists,without,1.0326353772559997,0.743617357586432,1.2708151706718882
+main,TE,closer,both lists without 24,both lists,without,0.9246927957916995,0.5795011497195084,1.1994476898720845
+main,TE,closer,both lists without 36,both lists,without,-0.590063801915278,-0.9926918747700583,-0.23628804555470503
+main,TE,closer,both lists,speed list,both,0.942246095725011,0.46639375017390067,1.4773578698938261
+main,TE,closer,both lists,angle list,both,1.5639805724152467,0.7946611092737544,2.6180106260219445
+main,TE,closer,speed list,layer 4's 6 features,before,-0.5843187924704267,-1.4609963272649242,0.4330899520908454
+main,TE,closer,speed list,average speed in 18 groups,before,-1.2927952015453315,-3.0667374835050003,0.43943303950501256
+main,TE,closer,angle list,layer 4's 6 features,before,-1.2060532691606625,-2.1775047965645418,-0.3674452247291459
+main,TE,closer,angle list,average speed in 18 groups,before,-1.9145296782355672,-3.835932034785732,0.12716711877241316
+main,TE,closer,both lists,layer 4's 6 features,before,0.3579273032545842,-0.3102479122242762,1.1266212014698593
+main,TE,closer,both lists,average speed in 18 groups,before,-0.3505491058203205,-2.2865791533643893,1.5195859187834808
+main,TE,ten,speed list without 1,speed list,without,-4.211272772022156,-5.545307461831576,-2.834225447655635
+main,TE,ten,speed list without 7,speed list,without,-0.8872842041122766,-1.5852718460400372,-0.08056584352874242
+main,TE,ten,speed list without 9,speed list,without,0.48963790084910386,-0.2668917769482799,2.0947345284766876
+main,TE,ten,speed list without 17,speed list,without,1.7705689176422368,0.09794341612543503,3.0291916359340627
+main,TE,ten,speed list without 36,speed list,without,-6.089445376799901,-8.321720764619302,-4.322420310102114
+main,TE,ten,speed list with 10 added back,speed list,added back,-0.5620114734627748,-1.0262547796884534,0.05137467156370369
+main,TE,ten,speed list with 15 added back,speed list,added back,-0.4544171732976281,-1.1901885934871526,0.25978446824829604
+main,TE,ten,speed list with 41a added back,speed list,added back,-0.8275426167956397,-1.638623665602978,-0.007679702077461612
+main,TE,ten,angle list without 20,angle list,without,-0.30058297101000164,-1.1054507194561456,0.4541636458445679
+main,TE,ten,angle list without 24,angle list,without,1.324977493101926,0.31642308970708477,2.613868666533733
+main,TE,ten,angle list without 34,angle list,without,-0.8218953747973927,-1.9879635523927874,-0.22596331605339914
+main,TE,ten,angle list without 36,angle list,without,-2.3120251202503397,-3.445487383709698,-1.231010968320322
+main,TE,ten,angle list without 53,angle list,without,-2.196787242636958,-2.9098191533719744,-1.2193531774163375
+main,TE,ten,angle list with 38 added back,angle list,added back,0.6732628979185051,-0.1684106473810672,1.4126579559367398
+main,TE,ten,"speed, all after step 2",speed list,added back,-1.4931982216716477,-2.628240919382219,-0.543818297184475
+main,TE,ten,speed list with 41a in place of 9,speed list,swap,-0.3031988883269605,-1.0050175297430115,0.5744125933167153
+main,TE,ten,both lists without 17,both lists,without,0.8117650972698129,0.2669285870466062,2.0635961830397043
+main,TE,ten,both lists without 24,both lists,without,0.6520526059129139,-0.07382184097120897,1.5731619502530065
+main,TE,ten,both lists without 36,both lists,without,-0.922332969302488,-1.483185910813793,0.1030560794280581
+main,TE,ten,both lists,speed list,both,3.1579436882803833,1.0985612126049655,5.420939300558507
+main,TE,ten,both lists,angle list,both,2.5284490019550816,0.9374366008571987,3.7343045429241357
+main,TE,ten,speed list,layer 4's 6 features,before,-0.9538339211981253,-3.766051620724499,1.423011869010175
+main,TE,ten,speed list,average speed in 18 groups,before,7.895654682550813,5.197770908580794,10.068101053724368
+main,TE,ten,angle list,layer 4's 6 features,before,-0.32433923487282357,-1.7378269928336632,1.5368356126193838
+main,TE,ten,angle list,average speed in 18 groups,before,8.525149368876114,5.621253313543282,11.37438796046409
+main,TE,ten,both lists,layer 4's 6 features,before,2.204109767082258,0.43048134811224975,3.5496715791267484
+main,TE,ten,both lists,average speed in 18 groups,before,11.053598370831196,8.148552358031266,13.365126721408451
+main,OL,closer,speed list without 1,speed list,without,-2.0740231735349397,-2.2851436814998265,-1.6235572049870883
+main,OL,closer,speed list without 7,speed list,without,-1.1203093362435368,-1.3445762959392584,-0.7702734162607948
+main,OL,closer,speed list without 9,speed list,without,1.375963251174909,0.6814275379388025,1.6193636174261452
+main,OL,closer,speed list without 17,speed list,without,2.0773859268101944,1.659881324471908,2.431619759606144
+main,OL,closer,speed list without 36,speed list,without,-1.9205889605701145,-2.182027192171307,-1.4840392667107962
+main,OL,closer,speed list with 10 added back,speed list,added back,-1.180866558105933,-1.3439057550182105,-0.7222881796699221
+main,OL,closer,speed list with 15 added back,speed list,added back,-0.5474242048712057,-0.6609409696597816,-0.17208156576664177
+main,OL,closer,speed list with 41a added back,speed list,added back,-0.3964293125280136,-0.5217018889256743,-0.15975117571082934
+main,OL,closer,angle list without 20,angle list,without,0.4504787999175619,0.24129679083677155,0.8813938368913734
+main,OL,closer,angle list without 24,angle list,without,3.2625041484752444,2.6126567574787534,3.750469250553444
+main,OL,closer,angle list without 34,angle list,without,-1.9961814529684858,-2.265693194373036,-1.5246296058412319
+main,OL,closer,angle list without 36,angle list,without,-2.3985505920379637,-2.823336120877833,-2.003459163316535
+main,OL,closer,angle list without 53,angle list,without,-1.4483163200541185,-2.1805771690287097,-1.0574869926266346
+main,OL,closer,angle list with 38 added back,angle list,added back,1.216761474777769,1.0315320223364857,1.530735818826104
+main,OL,closer,"speed, all after step 2",speed list,added back,-1.6665979829911066,-1.8805695834804474,-0.9214607876752933
+main,OL,closer,speed list with 41a in place of 9,speed list,swap,0.5353099577943823,0.32555590104915383,0.6862882789983267
+main,OL,closer,both lists without 17,both lists,without,1.2608869731912051,0.8727512825454546,1.435583198044785
+main,OL,closer,both lists without 24,both lists,without,2.075594390098786,1.7413552375215027,2.384160818873314
+main,OL,closer,both lists without 36,both lists,without,-0.8807496793514247,-1.1040995224008465,-0.6065490301920756
+main,OL,closer,both lists,speed list,both,-0.6416913038652154,-1.5904700086052657,-0.14029394252254873
+main,OL,closer,both lists,angle list,both,2.933653838497051,2.5291594276564284,3.6446567553814693
+main,OL,closer,speed list,layer 4's 6 features,before,2.1036511254621644,1.3682792227867502,2.9959439727070913
+main,OL,closer,speed list,average speed in 18 groups,before,-3.515651866158535,-4.272997969704633,-2.5834306313491022
+main,OL,closer,angle list,layer 4's 6 features,before,-1.471694016900102,-2.4381403841313394,-0.9558901769898076
+main,OL,closer,angle list,average speed in 18 groups,before,-7.090997008520802,-8.803121153097916,-5.7941410054472815
+main,OL,closer,both lists,layer 4's 6 features,before,1.461959821596949,0.8953763075001809,1.9086531162970066
+main,OL,closer,both lists,average speed in 18 groups,before,-4.157343170023751,-5.388084465294187,-3.0456753414062607
+main,OL,ten,speed list without 1,speed list,without,-0.6258611661705515,-1.1112117610820245,-0.3253743378503878
+main,OL,ten,speed list without 7,speed list,without,-0.17168453984817234,-0.759510900373731,-0.0374781202773953
+main,OL,ten,speed list without 9,speed list,without,0.5227200085717243,0.044955911344840165,0.8185462733560979
+main,OL,ten,speed list without 17,speed list,without,1.5026144744934697,0.6077984877475646,1.9268750349734673
+main,OL,ten,speed list without 36,speed list,without,-2.1363034948311537,-2.9743399382750746,-1.5076952852328882
+main,OL,ten,speed list with 10 added back,speed list,added back,-0.258687085013662,-0.7374203850473873,-0.08556377994931888
+main,OL,ten,speed list with 15 added back,speed list,added back,-0.06785256561100539,-0.535581066858208,0.1329433304608984
+main,OL,ten,speed list with 41a added back,speed list,added back,0.005993772950532161,-0.5075769840233203,0.17645445729424222
+main,OL,ten,angle list without 20,angle list,without,0.1438577773932792,-0.3420415519928781,0.4539278615591123
+main,OL,ten,angle list without 24,angle list,without,1.4509428509997235,0.6450457768737323,1.985928688425742
+main,OL,ten,angle list without 34,angle list,without,-0.6995871314760507,-1.3197810732319604,-0.22029373241535388
+main,OL,ten,angle list without 36,angle list,without,-1.2516130164107295,-1.9388083496094084,-0.8453116508926459
+main,OL,ten,angle list without 53,angle list,without,-1.181106923865599,-1.992533895682999,-0.8734108320264087
+main,OL,ten,angle list with 38 added back,angle list,added back,0.6716600722997441,0.13169024468634624,0.9362115015734915
+main,OL,ten,"speed, all after step 2",speed list,added back,-0.41495667897878263,-1.0966610218956507,-0.1606527875955241
+main,OL,ten,speed list with 41a in place of 9,speed list,swap,0.23090586193838192,-0.17286470904997203,0.4475635978341127
+main,OL,ten,both lists without 17,both lists,without,0.4134632881181517,-0.019753847306934344,0.7792714158898587
+main,OL,ten,both lists without 24,both lists,without,0.44933491178032625,-0.03831675566620909,0.994357888370204
+main,OL,ten,both lists without 36,both lists,without,-0.34427277728343597,-0.605354464904952,-0.048650844867238294
+main,OL,ten,both lists,speed list,both,0.938901737732138,0.11219831066222348,1.5073212855409355
+main,OL,ten,both lists,angle list,both,1.0892228240023059,0.5357782557464297,1.7030662622188113
+main,OL,ten,speed list,layer 4's 6 features,before,-0.14948293777192134,-0.8409024194243919,0.9019874026010372
+main,OL,ten,speed list,average speed in 18 groups,before,3.7182501143829967,2.620023846431259,5.225854874141368
+main,OL,ten,angle list,layer 4's 6 features,before,-0.29980402404208917,-1.0445261608313317,0.3732436817753232
+main,OL,ten,angle list,average speed in 18 groups,before,3.567929028112829,2.260237302495926,4.94100137749227
+main,OL,ten,both lists,layer 4's 6 features,before,0.7894187999602167,0.11463519591523409,1.3855546148920441
+main,OL,ten,both lists,average speed in 18 groups,before,4.657151852115135,3.393565757017107,5.935434586794382
+main,DL,closer,speed list without 1,speed list,without,-2.1258009264858657,-2.4236881169816002,-1.8400696611957477
+main,DL,closer,speed list without 7,speed list,without,-1.3963375475785256,-1.6116047121933346,-1.212687261735216
+main,DL,closer,speed list without 9,speed list,without,1.7572017375346007,1.4235330493309397,2.178613465844101
+main,DL,closer,speed list without 17,speed list,without,2.4215349881670676,2.0404438025020175,2.8930773368504683
+main,DL,closer,speed list without 36,speed list,without,-1.7860042826131206,-2.073740509469166,-1.5663412320978867
+main,DL,closer,speed list with 10 added back,speed list,added back,-0.9321652238659084,-1.124721814982984,-0.7507840979772812
+main,DL,closer,speed list with 15 added back,speed list,added back,-0.6262902710374192,-0.8554037419803724,-0.41428258569507614
+main,DL,closer,speed list with 41a added back,speed list,added back,-0.8395275297875315,-1.0617748395085076,-0.6262834844154317
+main,DL,closer,angle list without 20,angle list,without,-0.039069614794740914,-0.2107785056395592,0.1518836218804239
+main,DL,closer,angle list without 24,angle list,without,1.925434884315564,1.5613483423902519,2.3177372070100946
+main,DL,closer,angle list without 34,angle list,without,-0.5419479658696389,-0.7179792298380882,-0.3512256814716538
+main,DL,closer,angle list without 36,angle list,without,-0.566327460368413,-0.7784956692348753,-0.35357932389193464
+main,DL,closer,angle list without 53,angle list,without,-3.062429732330912,-3.4573102704756957,-2.695335475078399
+main,DL,closer,angle list with 38 added back,angle list,added back,0.4446646436581574,0.2600093719064532,0.6374772091421073
+main,DL,closer,"speed, all after step 2",speed list,added back,-1.8197494649832748,-2.2572916940273076,-1.4103118726995005
+main,DL,closer,speed list with 41a in place of 9,speed list,swap,0.11769348802883428,-0.033495894968240944,0.284683412116838
+main,DL,closer,both lists without 17,both lists,without,1.094392997956291,0.9245161510590382,1.2969268944343872
+main,DL,closer,both lists without 24,both lists,without,1.3246312163612686,1.0884749448366058,1.5565704898504986
+main,DL,closer,both lists without 36,both lists,without,-0.3142117847049377,-0.44530668966255826,-0.18634455250032772
+main,DL,closer,both lists,speed list,both,1.6367811450531917,1.2675172164585633,2.0262283347950176
+main,DL,closer,both lists,angle list,both,-0.0009733600507928486,-0.29851267468812104,0.23704648854936392
+main,DL,closer,speed list,layer 4's 6 features,before,-0.5883764567990255,-1.0852577025855765,-0.10426466808579744
+main,DL,closer,speed list,average speed in 18 groups,before,-3.347881711292729,-4.485216427456395,-2.300502903595147
+main,DL,closer,angle list,layer 4's 6 features,before,1.049378048304959,0.5820522096509354,1.5417064077453195
+main,DL,closer,angle list,average speed in 18 groups,before,-1.7101272061887443,-2.8566464984929256,-0.8044736718244568
+main,DL,closer,both lists,layer 4's 6 features,before,1.0484046882541662,0.5494161507412557,1.5038335036632269
+main,DL,closer,both lists,average speed in 18 groups,before,-1.711100566239537,-2.8356022078510605,-0.7608178982833723
+main,DL,ten,speed list without 1,speed list,without,-0.44504773179660617,-0.8992513510177315,-0.16081148326190306
+main,DL,ten,speed list without 7,speed list,without,-0.7248218044294674,-1.1415801192348307,-0.4012102537612496
+main,DL,ten,speed list without 9,speed list,without,0.4498028189198635,0.019994127329308147,1.1835749317882394
+main,DL,ten,speed list without 17,speed list,without,0.8497426971510862,0.27404904956832254,1.706717487717171
+main,DL,ten,speed list without 36,speed list,without,-1.6899378072473894,-2.3889226934217276,-0.9703894425235527
+main,DL,ten,speed list with 10 added back,speed list,added back,-0.3688692981498889,-0.8168557852207851,-0.08391411781792626
+main,DL,ten,speed list with 15 added back,speed list,added back,-0.18161484951066598,-0.5352281620041268,0.21322752694249394
+main,DL,ten,speed list with 41a added back,speed list,added back,-0.2895963080360957,-0.6981536284545925,0.08038484248195871
+main,DL,ten,angle list without 20,angle list,without,0.03969068127936737,-0.2695457204584997,0.40875241051069233
+main,DL,ten,angle list without 24,angle list,without,1.252082198016268,0.5928860103719551,1.95411484667442
+main,DL,ten,angle list without 34,angle list,without,-0.02854556561955235,-0.5871787671974136,0.2812403352061933
+main,DL,ten,angle list without 36,angle list,without,-0.6420894398173829,-1.1102486772238955,-0.3136423101501482
+main,DL,ten,angle list without 53,angle list,without,-2.0005949152077562,-3.037519436920266,-1.5249467318445584
+main,DL,ten,angle list with 38 added back,angle list,added back,0.5591998717427629,0.09600077579044922,1.015673723711045
+main,DL,ten,"speed, all after step 2",speed list,added back,-0.7224386312210243,-1.2084884494523738,-0.166125687538437
+main,DL,ten,speed list with 41a in place of 9,speed list,swap,-0.026991531318600437,-0.45492838822071774,0.4155897126876162
+main,DL,ten,both lists without 17,both lists,without,0.6323554326866088,0.09287806535260403,1.0446005014772297
+main,DL,ten,both lists without 24,both lists,without,0.6497632285024935,0.15794672711248695,1.1476959079703202
+main,DL,ten,both lists without 36,both lists,without,-0.6193066019421991,-0.91833482911569,-0.22391942634958117
+main,DL,ten,both lists,speed list,both,0.6707196493661058,0.055653104493883665,1.4790838798385637
+main,DL,ten,both lists,angle list,both,0.051832947557244324,-0.6059053232625125,0.6021478545939025
+main,DL,ten,speed list,layer 4's 6 features,before,-0.4365195579187571,-1.4783679323894774,0.3829271052884954
+main,DL,ten,speed list,average speed in 18 groups,before,-0.00793671983188915,-1.5874809316297473,0.7976818817041659
+main,DL,ten,angle list,layer 4's 6 features,before,0.18236714389010444,-0.65107247652486,1.1078291266383045
+main,DL,ten,angle list,average speed in 18 groups,before,0.6109499819769724,-1.1038597744692003,1.784746493473917
+main,DL,ten,both lists,layer 4's 6 features,before,0.23420009144734877,-0.5471075392721036,0.9440457903962219
+main,DL,ten,both lists,average speed in 18 groups,before,0.6627829295342167,-0.9102302342149645,1.689098495326112
+main,EDGE,closer,speed list without 1,speed list,without,-3.1479216289457383,-3.708034585155996,-2.634502865796182
+main,EDGE,closer,speed list without 7,speed list,without,-1.7190976691972395,-2.053763642864946,-1.3912429198323688
+main,EDGE,closer,speed list without 9,speed list,without,2.3773082451679244,1.7659749227531658,3.011228352544218
+main,EDGE,closer,speed list without 17,speed list,without,2.790352285061587,2.0379387245549303,3.511574235310086
+main,EDGE,closer,speed list without 36,speed list,without,-0.8757307264307315,-1.3522729692240536,-0.30776588073869793
+main,EDGE,closer,speed list with 10 added back,speed list,added back,-1.2318804011609785,-1.5140141097655875,-0.9531677363916161
+main,EDGE,closer,speed list with 15 added back,speed list,added back,-0.6444458785441753,-0.9251626120264828,-0.3192202833729586
+main,EDGE,closer,speed list with 41a added back,speed list,added back,-0.8478647869163751,-1.1347438959017395,-0.5392969105158978
+main,EDGE,closer,angle list without 20,angle list,without,0.09183211269235869,-0.2731024146999591,0.4687051645271834
+main,EDGE,closer,angle list without 24,angle list,without,2.596717013335308,1.7767110119066138,3.4377251874150803
+main,EDGE,closer,angle list without 34,angle list,without,-0.7935380956769222,-1.2562320262421234,-0.34967966268269207
+main,EDGE,closer,angle list without 36,angle list,without,-0.20921066929578558,-0.6362243089020272,0.2578440512093318
+main,EDGE,closer,angle list without 53,angle list,without,-3.7861762507984196,-4.606809770461148,-3.084552189941716
+main,EDGE,closer,angle list with 38 added back,angle list,added back,0.6947605468104427,0.2981853725609486,1.1127639218663703
+main,EDGE,closer,"speed, all after step 2",speed list,added back,-1.950826661974503,-2.4781208616442876,-1.381209755059537
+main,EDGE,closer,speed list with 41a in place of 9,speed list,swap,0.42221792812192405,0.14146430460078108,0.7172004964287619
+main,EDGE,closer,both lists without 17,both lists,without,1.5111161150577885,1.1497253997963264,1.9318419718223148
+main,EDGE,closer,both lists without 24,both lists,without,1.6437057263045034,1.216926412581757,2.129483043285325
+main,EDGE,closer,both lists without 36,both lists,without,0.013077350449520964,-0.23950920381660729,0.2955813464698321
+main,EDGE,closer,both lists,speed list,both,1.7323661354746918,0.8850850977431115,2.5970571105083775
+main,EDGE,closer,both lists,angle list,both,0.07586447003902208,-0.6174107657068887,0.8859537702808942
+main,EDGE,closer,speed list,layer 4's 6 features,before,-0.17274275836145137,-1.2559664901999739,0.8373880245502054
+main,EDGE,closer,speed list,average speed in 18 groups,before,-5.604274692675247,-7.026873233655638,-4.3345502984615365
+main,EDGE,closer,angle list,layer 4's 6 features,before,1.4837589070742183,0.3373802283543714,2.6112119440441623
+main,EDGE,closer,angle list,average speed in 18 groups,before,-3.9477730272395775,-5.82515210379547,-2.5522177248210194
+main,EDGE,closer,both lists,layer 4's 6 features,before,1.5596233771132404,0.8018297510410427,2.3474797300657615
+main,EDGE,closer,both lists,average speed in 18 groups,before,-3.8719085572005554,-5.283892528251542,-2.550686536696981
+main,EDGE,ten,speed list without 1,speed list,without,-1.22363643286576,-1.8874561029099357,-0.312740636044033
+main,EDGE,ten,speed list without 7,speed list,without,-1.770231364766886,-2.568599364695525,-0.7981774450491212
+main,EDGE,ten,speed list without 9,speed list,without,0.4784175394986647,-0.2058007288443946,1.8038682463273692
+main,EDGE,ten,speed list without 17,speed list,without,1.9006825051631182,0.6713691235268857,3.4985856697667086
+main,EDGE,ten,speed list without 36,speed list,without,-1.2242752220299025,-2.1091441774790347,0.11076201078428853
+main,EDGE,ten,speed list with 10 added back,speed list,added back,-0.47238492467214144,-0.943895698333224,0.12460980912049764
+main,EDGE,ten,speed list with 15 added back,speed list,added back,-0.4491453870057427,-1.096419967357955,0.42718675401715145
+main,EDGE,ten,speed list with 41a added back,speed list,added back,-0.6663838348788005,-1.2475918399977939,0.2828715622115486
+main,EDGE,ten,angle list without 20,angle list,without,-0.06393757962635505,-1.2129785569963267,0.4570494473263052
+main,EDGE,ten,angle list without 24,angle list,without,2.877557424187046,1.1163399922539377,3.9749787375021866
+main,EDGE,ten,angle list without 34,angle list,without,-0.5809525792822114,-1.4830346025438115,0.29190205652477413
+main,EDGE,ten,angle list without 36,angle list,without,-0.6477726148434897,-1.9029408128195306,0.38022779337616097
+main,EDGE,ten,angle list without 53,angle list,without,-3.937416665759045,-5.90901618500256,-2.8344313642436494
+main,EDGE,ten,angle list with 38 added back,angle list,added back,1.2841827155543797,0.16173900902153057,2.184187642021245
+main,EDGE,ten,"speed, all after step 2",speed list,added back,-0.9323683810219308,-1.7912208476447464,0.14244583774673505
+main,EDGE,ten,speed list with 41a in place of 9,speed list,swap,-0.11724385993753117,-0.6173811662439569,0.8266689065606009
+main,EDGE,ten,both lists without 17,both lists,without,0.8687455045350703,0.10751166301210734,1.602653205938336
+main,EDGE,ten,both lists without 24,both lists,without,1.0884206994194727,0.3622004880194087,2.0261673932683544
+main,EDGE,ten,both lists without 36,both lists,without,-0.49978392978518116,-1.045676555892446,0.29421247981497556
+main,EDGE,ten,both lists,speed list,both,1.3231804819331927,-0.3379677954328418,2.974008392653426
+main,EDGE,ten,both lists,angle list,both,1.8901757348282757,0.256408377368097,3.147186922999476
+main,EDGE,ten,speed list,layer 4's 6 features,before,-0.09712976372982496,-1.9287343140027513,2.029092141542324
+main,EDGE,ten,speed list,average speed in 18 groups,before,-1.464256673558694,-4.095926651862346,0.06058761563810752
+main,EDGE,ten,angle list,layer 4's 6 features,before,-0.664125016624908,-2.076422500337066,1.3582855664992315
+main,EDGE,ten,angle list,average speed in 18 groups,before,-2.031251926453777,-4.905108599172911,0.09618898726343778
+main,EDGE,ten,both lists,layer 4's 6 features,before,1.2260507182033678,-0.23053908182265878,2.4716745511840896
+main,EDGE,ten,both lists,average speed in 18 groups,before,-0.14107619162550122,-2.5333829857058663,1.3441426573525668
+main,DB,closer,speed list without 1,speed list,without,-1.6923694660225124,-1.9509811058740893,-1.4230879964764502
+main,DB,closer,speed list without 7,speed list,without,-0.8333479982426297,-0.9795210614701351,-0.697863506488903
+main,DB,closer,speed list without 9,speed list,without,1.549831756969425,1.3101220031859147,1.7873797206664903
+main,DB,closer,speed list without 17,speed list,without,2.5295073039364695,2.2177725816249847,2.8036027063593925
+main,DB,closer,speed list without 36,speed list,without,-4.330003203637531,-4.85224897491161,-3.873964349003742
+main,DB,closer,speed list with 10 added back,speed list,added back,-0.9581339388859504,-1.080940982458138,-0.832378686879422
+main,DB,closer,speed list with 15 added back,speed list,added back,-0.4643649285203395,-0.5690677998004879,-0.3687364790703661
+main,DB,closer,speed list with 41a added back,speed list,added back,-0.9237203104506335,-1.0514879856670376,-0.8189462107912157
+main,DB,closer,angle list without 20,angle list,without,-0.21146797957378283,-0.31872220657802475,-0.11088807274309234
+main,DB,closer,angle list without 24,angle list,without,2.1146846484596864,1.878605651012671,2.3513379999197337
+main,DB,closer,angle list without 34,angle list,without,0.021810860074637617,-0.07311852816643132,0.12857475306024063
+main,DB,closer,angle list without 36,angle list,without,-1.789551455492898,-2.117167302949426,-1.4938938582493644
+main,DB,closer,angle list without 53,angle list,without,-1.8946101878705974,-2.0539743652124174,-1.6971742913863408
+main,DB,closer,angle list with 38 added back,angle list,added back,0.34400958718380537,0.21647127422420348,0.4563754477037008
+main,DB,closer,"speed, all after step 2",speed list,added back,-1.7135131376585377,-1.8955195593104175,-1.5313345522067405
+main,DB,closer,speed list with 41a in place of 9,speed list,swap,0.000984553599408855,-0.10373363777172884,0.10085702480362144
+main,DB,closer,both lists without 17,both lists,without,1.4506998582262014,1.2773844441133377,1.6173252303728685
+main,DB,closer,both lists without 24,both lists,without,1.2937259092282716,1.1332309814539727,1.4557137526352328
+main,DB,closer,both lists without 36,both lists,without,-0.9979727521434825,-1.1505657874879496,-0.8611705804545275
+main,DB,closer,both lists,speed list,both,1.3373282026213786,1.0433531037836499,1.6681075356740998
+main,DB,closer,both lists,angle list,both,-0.014179471469404348,-0.35778612094622453,0.2591211244698493
+main,DB,closer,speed list,layer 4's 6 features,before,-1.7071643444307938,-2.164838063537265,-1.279257187082391
+main,DB,closer,speed list,average speed in 18 groups,before,-0.8438747277288456,-1.5388925775836142,-0.10221456085266425
+main,DB,closer,angle list,layer 4's 6 features,before,-0.3556566703400108,-0.6545253045923267,0.015840511476821622
+main,DB,closer,angle list,average speed in 18 groups,before,0.5076329463619373,-0.35653236601414556,1.555109393760858
+main,DB,closer,both lists,layer 4's 6 features,before,-0.36983614180941515,-0.6951488629069644,0.021224293032949804
+main,DB,closer,both lists,average speed in 18 groups,before,0.493453474892533,-0.2773183004592884,1.3984107462515243
+main,DB,ten,speed list without 1,speed list,without,-0.5800706442082486,-1.0015319948530164,-0.34712271547083495
+main,DB,ten,speed list without 7,speed list,without,-0.6802391632885332,-1.075736783570934,-0.3884017430870597
+main,DB,ten,speed list without 9,speed list,without,0.707323375823762,0.3019195596929688,1.0596116924808825
+main,DB,ten,speed list without 17,speed list,without,1.0771437383963303,0.6442184208643568,1.7372220918189398
+main,DB,ten,speed list without 36,speed list,without,-5.054586819198349,-6.25182997506756,-4.0808780763462424
+main,DB,ten,speed list with 10 added back,speed list,added back,-0.3304928191045491,-0.5201291453926554,-0.02514257693224009
+main,DB,ten,speed list with 15 added back,speed list,added back,-0.5616916220007653,-0.799287568632646,-0.10247619186267456
+main,DB,ten,speed list with 41a added back,speed list,added back,-0.5557696322419474,-0.9456526958137907,-0.2584408254137551
+main,DB,ten,angle list without 20,angle list,without,0.03792249478375709,-0.2261885988289027,0.3145261651400754
+main,DB,ten,angle list without 24,angle list,without,0.7923247417199235,0.40964400966635817,1.1952643401374727
+main,DB,ten,angle list without 34,angle list,without,-0.04185466992402098,-0.27143720252749615,0.2706574132867157
+main,DB,ten,angle list without 36,angle list,without,-1.6420423228040733,-2.385384343572846,-1.059564468825309
+main,DB,ten,angle list without 53,angle list,without,-2.4140410580367586,-3.2131927359249954,-1.9175286127648044
+main,DB,ten,angle list with 38 added back,angle list,added back,-0.026302993975491518,-0.24919750213191988,0.227526381976992
+main,DB,ten,"speed, all after step 2",speed list,added back,-1.0842043994576187,-1.5524779939556108,-0.6796563668359025
+main,DB,ten,speed list with 41a in place of 9,speed list,swap,-0.2019942824537253,-0.5288334826650761,0.11365375292729249
+main,DB,ten,both lists without 17,both lists,without,0.22084097585357654,0.04747501020630623,0.5795605148870626
+main,DB,ten,both lists without 24,both lists,without,0.25202102848382424,0.10583376134144658,0.5953587156193799
+main,DB,ten,both lists without 36,both lists,without,-0.19406677895635482,-0.3612543604439679,0.05529356114546673
+main,DB,ten,both lists,speed list,both,2.4436299317623025,1.8798535249286257,3.1055773698253253
+main,DB,ten,both lists,angle list,both,0.491610894509364,-0.0061563521277228864,0.8519722929130276
+main,DB,ten,speed list,layer 4's 6 features,before,0.086417162969326,-0.5815080217667348,0.883997651532436
+main,DB,ten,speed list,average speed in 18 groups,before,3.239277008839977,1.8050117412422277,4.703762452290881
+main,DB,ten,angle list,layer 4's 6 features,before,2.0384362002222645,1.4630909758036708,3.0045252857226963
+main,DB,ten,angle list,average speed in 18 groups,before,5.191296046092916,4.008669267114729,6.736031735808585
+main,DB,ten,both lists,layer 4's 6 features,before,2.5300470947316285,1.8518501738918296,3.3918095870139644
+main,DB,ten,both lists,average speed in 18 groups,before,5.68290694060228,4.321613869047589,7.251150239792595
+seed 1,routes,closer,speed list without 1,speed list,without,-0.42308987027131906,,
+seed 1,routes,closer,speed list without 7,speed list,without,0.010735141053352493,,
+seed 1,routes,closer,speed list without 9,speed list,without,-0.6719743772531004,,
+seed 1,routes,closer,speed list without 17,speed list,without,0.7347199193341467,,
+seed 1,routes,closer,speed list without 36,speed list,without,-0.4430471651946988,,
+seed 1,routes,closer,speed list with 10 added back,speed list,added back,-0.014244610777346622,,
+seed 1,routes,closer,speed list with 15 added back,speed list,added back,0.6062273051137694,,
+seed 1,routes,closer,speed list with 41a added back,speed list,added back,0.453695212491823,,
+seed 1,routes,closer,angle list without 20,angle list,without,-0.1190722283025778,,
+seed 1,routes,closer,angle list without 24,angle list,without,0.5580348428745339,,
+seed 1,routes,closer,angle list without 34,angle list,without,-0.40222794845695375,,
+seed 1,routes,closer,angle list without 36,angle list,without,-0.7900743549624991,,
+seed 1,routes,closer,angle list without 53,angle list,without,0.0628482075055743,,
+seed 1,routes,closer,angle list with 38 added back,angle list,added back,0.5653681248268683,,
+seed 1,routes,closer,"speed, all after step 2",speed list,added back,0.6802123763496226,,
+seed 1,routes,closer,speed list with 41a in place of 9,speed list,swap,0.33546867946161285,,
+seed 1,routes,closer,both lists without 17,both lists,without,0.3462220170519146,,
+seed 1,routes,closer,both lists without 24,both lists,without,0.4185975772527897,,
+seed 1,routes,closer,both lists without 36,both lists,without,-0.136258831420065,,
+seed 1,routes,closer,both lists,speed list,both,0.5098208975104797,,
+seed 1,routes,closer,both lists,angle list,both,1.4723240033289144,,
+seed 1,routes,closer,speed list,layer 4's 6 features,before,-1.2212229750880326,,
+seed 1,routes,closer,speed list,average speed in 18 groups,before,1.0157499267352676,,
+seed 1,routes,closer,angle list,layer 4's 6 features,before,-2.1837260809064674,,
+seed 1,routes,closer,angle list,average speed in 18 groups,before,0.05324682091683286,,
+seed 1,routes,closer,both lists,layer 4's 6 features,before,-0.7114020775775529,,
+seed 1,routes,closer,both lists,average speed in 18 groups,before,1.5255708242457473,,
+seed 1,routes,closer,"speed list, 7 from the whole play",speed list,throw,0.08642033170232821,,
+seed 1,routes,closer,"both lists, 7 from the whole play",both lists,throw,0.05331722120689619,,
+seed 1,routes,closer,"7 alone, from the whole play",7 alone,throw,0.41401701969458315,,
+seed 1,routes,ten,speed list without 1,speed list,without,-0.4302702155644553,,
+seed 1,routes,ten,speed list without 7,speed list,without,-0.3311802140875457,,
+seed 1,routes,ten,speed list without 9,speed list,without,-0.3192603196416357,,
+seed 1,routes,ten,speed list without 17,speed list,without,0.49236878841691123,,
+seed 1,routes,ten,speed list without 36,speed list,without,-2.101035912661775,,
+seed 1,routes,ten,speed list with 10 added back,speed list,added back,-0.13005171276592264,,
+seed 1,routes,ten,speed list with 15 added back,speed list,added back,0.5632411758350386,,
+seed 1,routes,ten,speed list with 41a added back,speed list,added back,0.05931313146158956,,
+seed 1,routes,ten,angle list without 20,angle list,without,0.29017843798430576,,
+seed 1,routes,ten,angle list without 24,angle list,without,0.9169892336521173,,
+seed 1,routes,ten,angle list without 34,angle list,without,0.036432517860042424,,
+seed 1,routes,ten,angle list without 36,angle list,without,-2.1726653583421403,,
+seed 1,routes,ten,angle list without 53,angle list,without,0.2277448470718575,,
+seed 1,routes,ten,angle list with 38 added back,angle list,added back,1.10492181075303,,
+seed 1,routes,ten,"speed, all after step 2",speed list,added back,0.31055417224181525,,
+seed 1,routes,ten,speed list with 41a in place of 9,speed list,swap,0.2773002415525241,,
+seed 1,routes,ten,both lists without 17,both lists,without,0.16115619501485767,,
+seed 1,routes,ten,both lists without 24,both lists,without,0.029612952220094968,,
+seed 1,routes,ten,both lists without 36,both lists,without,-0.1623459647148877,,
+seed 1,routes,ten,both lists,speed list,both,0.1580192108920997,,
+seed 1,routes,ten,both lists,angle list,both,3.352830759341181,,
+seed 1,routes,ten,speed list,layer 4's 6 features,before,-1.0437096008370936,,
+seed 1,routes,ten,speed list,average speed in 18 groups,before,5.060968708025243,,
+seed 1,routes,ten,angle list,layer 4's 6 features,before,-4.238521149286175,,
+seed 1,routes,ten,angle list,average speed in 18 groups,before,1.8661571595761615,,
+seed 1,routes,ten,both lists,layer 4's 6 features,before,-0.8856903899449939,,
+seed 1,routes,ten,both lists,average speed in 18 groups,before,5.2189879189173425,,
+seed 1,routes,ten,"speed list, 7 from the whole play",speed list,throw,0.5294427242329256,,
+seed 1,routes,ten,"both lists, 7 from the whole play",both lists,throw,0.6467053720839893,,
+seed 1,routes,ten,"7 alone, from the whole play",7 alone,throw,1.4638921666812905,,
+seed 1,position,closer,speed list without 1,speed list,without,-2.317033497529337,,
+seed 1,position,closer,speed list without 7,speed list,without,0.5083031386101453,,
+seed 1,position,closer,speed list without 9,speed list,without,0.8458790951257527,,
+seed 1,position,closer,speed list without 17,speed list,without,0.5220222906458218,,
+seed 1,position,closer,speed list without 36,speed list,without,-1.749945524527206,,
+seed 1,position,closer,speed list with 10 added back,speed list,added back,-0.8657080372812516,,
+seed 1,position,closer,speed list with 15 added back,speed list,added back,-0.9227477428658091,,
+seed 1,position,closer,speed list with 41a added back,speed list,added back,-0.33225646016943244,,
+seed 1,position,closer,angle list without 20,angle list,without,0.5576255537239447,,
+seed 1,position,closer,angle list without 24,angle list,without,1.6710236452695,,
+seed 1,position,closer,angle list without 34,angle list,without,1.0304884631597346,,
+seed 1,position,closer,angle list without 36,angle list,without,-5.245770614710786,,
+seed 1,position,closer,angle list without 53,angle list,without,-0.058135281254749316,,
+seed 1,position,closer,angle list with 38 added back,angle list,added back,0.19111179077005147,,
+seed 1,position,closer,"speed, all after step 2",speed list,added back,-1.623346052850664,,
+seed 1,position,closer,speed list with 41a in place of 9,speed list,swap,0.3295114659409961,,
+seed 1,position,closer,both lists without 17,both lists,without,-0.22248267391583454,,
+seed 1,position,closer,both lists without 24,both lists,without,1.0458136475860016,,
+seed 1,position,closer,both lists without 36,both lists,without,-1.8121159036033987,,
+seed 1,position,closer,both lists,speed list,both,-3.05846109264742,,
+seed 1,position,closer,both lists,angle list,both,5.494625523132953,,
+seed 1,position,closer,speed list,layer 4's 6 features,before,6.115912446445158,,
+seed 1,position,closer,speed list,average speed in 18 groups,before,0.3346699606529171,,
+seed 1,position,closer,angle list,layer 4's 6 features,before,-2.437174169335215,,
+seed 1,position,closer,angle list,average speed in 18 groups,before,-8.218416655127456,,
+seed 1,position,closer,both lists,layer 4's 6 features,before,3.057451353797738,,
+seed 1,position,closer,both lists,average speed in 18 groups,before,-2.7237911319945027,,
+seed 1,position,closer,"speed list, 7 from the whole play",speed list,throw,0.08762821475113469,,
+seed 1,position,closer,"both lists, 7 from the whole play",both lists,throw,0.07336948303549207,,
+seed 1,position,closer,"7 alone, from the whole play",7 alone,throw,-0.8422546350219804,,
+seed 1,position,ten,speed list without 1,speed list,without,-1.4336895560768923,,
+seed 1,position,ten,speed list without 7,speed list,without,0.06585649501413826,,
+seed 1,position,ten,speed list without 9,speed list,without,0.29585433779288195,,
+seed 1,position,ten,speed list without 17,speed list,without,0.48391585073418497,,
+seed 1,position,ten,speed list without 36,speed list,without,-1.0490107566007225,,
+seed 1,position,ten,speed list with 10 added back,speed list,added back,-0.332227303729006,,
+seed 1,position,ten,speed list with 15 added back,speed list,added back,-0.10981460315693425,,
+seed 1,position,ten,speed list with 41a added back,speed list,added back,-0.22636834885619805,,
+seed 1,position,ten,angle list without 20,angle list,without,0.041001175728666794,,
+seed 1,position,ten,angle list without 24,angle list,without,2.133736355657433,,
+seed 1,position,ten,angle list without 34,angle list,without,-0.09211858833877073,,
+seed 1,position,ten,angle list without 36,angle list,without,-8.707365192527046,,
+seed 1,position,ten,angle list without 53,angle list,without,-0.22034899947249187,,
+seed 1,position,ten,angle list with 38 added back,angle list,added back,0.44504664005984296,,
+seed 1,position,ten,"speed, all after step 2",speed list,added back,-0.212513103589842,,
+seed 1,position,ten,speed list with 41a in place of 9,speed list,swap,0.029794912980783295,,
+seed 1,position,ten,both lists without 17,both lists,without,-0.4405719840662812,,
+seed 1,position,ten,both lists without 24,both lists,without,0.8005067073505359,,
+seed 1,position,ten,both lists without 36,both lists,without,-1.6484915819801813,,
+seed 1,position,ten,both lists,speed list,both,-1.6518670760824605,,
+seed 1,position,ten,both lists,angle list,both,3.7791727182774792,,
+seed 1,position,ten,speed list,layer 4's 6 features,before,2.7224499947113827,,
+seed 1,position,ten,speed list,average speed in 18 groups,before,3.0578246321615907,,
+seed 1,position,ten,angle list,layer 4's 6 features,before,-2.708589799648557,,
+seed 1,position,ten,angle list,average speed in 18 groups,before,-2.373215162198349,,
+seed 1,position,ten,both lists,layer 4's 6 features,before,1.0705829186289222,,
+seed 1,position,ten,both lists,average speed in 18 groups,before,1.4059575560791302,,
+seed 1,position,ten,"speed list, 7 from the whole play",speed list,throw,0.9654195841197009,,
+seed 1,position,ten,"both lists, 7 from the whole play",both lists,throw,0.7885210200611894,,
+seed 1,position,ten,"7 alone, from the whole play",7 alone,throw,1.0154398796210629,,
+seed 1,WR,closer,speed list without 1,speed list,without,-1.9523997895076661,,
+seed 1,WR,closer,speed list without 7,speed list,without,-0.0232219504672031,,
+seed 1,WR,closer,speed list without 9,speed list,without,1.0288851971367734,,
+seed 1,WR,closer,speed list without 17,speed list,without,1.4901439492194157,,
+seed 1,WR,closer,speed list without 36,speed list,without,-4.608818314110266,,
+seed 1,WR,closer,speed list with 10 added back,speed list,added back,-0.6144600598824894,,
+seed 1,WR,closer,speed list with 15 added back,speed list,added back,-0.5608213389789114,,
+seed 1,WR,closer,speed list with 41a added back,speed list,added back,-1.0115277675576948,,
+seed 1,WR,closer,angle list without 20,angle list,without,-0.31273541979538777,,
+seed 1,WR,closer,angle list without 24,angle list,without,0.9229275750471686,,
+seed 1,WR,closer,angle list without 34,angle list,without,-0.7399239278849734,,
+seed 1,WR,closer,angle list without 36,angle list,without,-0.803179613973299,,
+seed 1,WR,closer,angle list without 53,angle list,without,-0.5358939907893472,,
+seed 1,WR,closer,angle list with 38 added back,angle list,added back,0.4066583377716313,,
+seed 1,WR,closer,"speed, all after step 2",speed list,added back,-1.7502678551197874,,
+seed 1,WR,closer,speed list with 41a in place of 9,speed list,swap,-0.35191106829148566,,
+seed 1,WR,closer,both lists without 17,both lists,without,0.8821406610257299,,
+seed 1,WR,closer,both lists without 24,both lists,without,0.5866937483861392,,
+seed 1,WR,closer,both lists without 36,both lists,without,-0.5125718782917232,,
+seed 1,WR,closer,both lists,speed list,both,1.6873718827293516,,
+seed 1,WR,closer,both lists,angle list,both,0.7758107846564997,,
+seed 1,WR,closer,speed list,layer 4's 6 features,before,-1.516752622205317,,
+seed 1,WR,closer,speed list,average speed in 18 groups,before,2.42337240772423,,
+seed 1,WR,closer,angle list,layer 4's 6 features,before,-0.605191524132465,,
+seed 1,WR,closer,angle list,average speed in 18 groups,before,3.334933505797082,,
+seed 1,WR,closer,both lists,layer 4's 6 features,before,0.17061926052403464,,
+seed 1,WR,closer,both lists,average speed in 18 groups,before,4.110744290453582,,
+seed 1,WR,ten,speed list without 1,speed list,without,-3.4117364943560773,,
+seed 1,WR,ten,speed list without 7,speed list,without,-0.3551187941900906,,
+seed 1,WR,ten,speed list without 9,speed list,without,-0.20070484879136075,,
+seed 1,WR,ten,speed list without 17,speed list,without,0.9737691244673243,,
+seed 1,WR,ten,speed list without 36,speed list,without,-7.524277583511449,,
+seed 1,WR,ten,speed list with 10 added back,speed list,added back,-0.20313471031647623,,
+seed 1,WR,ten,speed list with 15 added back,speed list,added back,-0.3153792832349325,,
+seed 1,WR,ten,speed list with 41a added back,speed list,added back,-0.577006048234523,,
+seed 1,WR,ten,angle list without 20,angle list,without,-0.10841255242145564,,
+seed 1,WR,ten,angle list without 24,angle list,without,0.7429037170730197,,
+seed 1,WR,ten,angle list without 34,angle list,without,-0.1365685170950286,,
+seed 1,WR,ten,angle list without 36,angle list,without,-2.1970791189751253,,
+seed 1,WR,ten,angle list without 53,angle list,without,-1.4094208730241746,,
+seed 1,WR,ten,angle list with 38 added back,angle list,added back,-0.05854154720360327,,
+seed 1,WR,ten,"speed, all after step 2",speed list,added back,-1.3307366487793502,,
+seed 1,WR,ten,speed list with 41a in place of 9,speed list,swap,-0.3345639718039308,,
+seed 1,WR,ten,both lists without 17,both lists,without,0.7768422322943564,,
+seed 1,WR,ten,both lists without 24,both lists,without,0.44045512198547954,,
+seed 1,WR,ten,both lists without 36,both lists,without,-0.34458018398703416,,
+seed 1,WR,ten,both lists,speed list,both,2.348453923153187,,
+seed 1,WR,ten,both lists,angle list,both,4.424150891744276,,
+seed 1,WR,ten,speed list,layer 4's 6 features,before,0.8070243314261063,,
+seed 1,WR,ten,speed list,average speed in 18 groups,before,10.056122462808176,,
+seed 1,WR,ten,angle list,layer 4's 6 features,before,-1.2686726371649826,,
+seed 1,WR,ten,angle list,average speed in 18 groups,before,7.980425494217087,,
+seed 1,WR,ten,both lists,layer 4's 6 features,before,3.155478254579293,,
+seed 1,WR,ten,both lists,average speed in 18 groups,before,12.404576385961363,,
+seed 1,TE,closer,speed list without 1,speed list,without,-2.6995103120339934,,
+seed 1,TE,closer,speed list without 7,speed list,without,0.08334392877422658,,
+seed 1,TE,closer,speed list without 9,speed list,without,1.0462363260829335,,
+seed 1,TE,closer,speed list without 17,speed list,without,1.7754211954504342,,
+seed 1,TE,closer,speed list without 36,speed list,without,-3.251907342260097,,
+seed 1,TE,closer,speed list with 10 added back,speed list,added back,-0.7019309089905619,,
+seed 1,TE,closer,speed list with 15 added back,speed list,added back,-0.5156840238706764,,
+seed 1,TE,closer,speed list with 41a added back,speed list,added back,-0.357491525228653,,
+seed 1,TE,closer,angle list without 20,angle list,without,-0.41074334526517475,,
+seed 1,TE,closer,angle list without 24,angle list,without,1.6350233611977387,,
+seed 1,TE,closer,angle list without 34,angle list,without,-1.0007528694394523,,
+seed 1,TE,closer,angle list without 36,angle list,without,-1.479446868464379,,
+seed 1,TE,closer,angle list without 53,angle list,without,-0.9293403170554484,,
+seed 1,TE,closer,angle list with 38 added back,angle list,added back,0.38844015343380534,,
+seed 1,TE,closer,"speed, all after step 2",speed list,added back,-1.126825757298917,,
+seed 1,TE,closer,speed list with 41a in place of 9,speed list,swap,0.2756549572748668,,
+seed 1,TE,closer,both lists without 17,both lists,without,0.8853043005807137,,
+seed 1,TE,closer,both lists without 24,both lists,without,0.8062958607208515,,
+seed 1,TE,closer,both lists without 36,both lists,without,-0.45123495039409534,,
+seed 1,TE,closer,both lists,speed list,both,1.338108896065492,,
+seed 1,TE,closer,both lists,angle list,both,1.124382049861893,,
+seed 1,TE,closer,speed list,layer 4's 6 features,before,-0.7746715470921259,,
+seed 1,TE,closer,speed list,average speed in 18 groups,before,-0.31016549923515413,,
+seed 1,TE,closer,angle list,layer 4's 6 features,before,-0.5609447008885269,,
+seed 1,TE,closer,angle list,average speed in 18 groups,before,-0.09643865303155508,,
+seed 1,TE,closer,both lists,layer 4's 6 features,before,0.5634373489733662,,
+seed 1,TE,closer,both lists,average speed in 18 groups,before,1.027943396830338,,
+seed 1,TE,ten,speed list without 1,speed list,without,-4.010085486482225,,
+seed 1,TE,ten,speed list without 7,speed list,without,-0.781832401788165,,
+seed 1,TE,ten,speed list without 9,speed list,without,0.02950833050878998,,
+seed 1,TE,ten,speed list without 17,speed list,without,1.1963492722693303,,
+seed 1,TE,ten,speed list without 36,speed list,without,-7.2741995259416115,,
+seed 1,TE,ten,speed list with 10 added back,speed list,added back,-0.7746875080931375,,
+seed 1,TE,ten,speed list with 15 added back,speed list,added back,-0.2822956424149936,,
+seed 1,TE,ten,speed list with 41a added back,speed list,added back,-0.40744584152010077,,
+seed 1,TE,ten,angle list without 20,angle list,without,-0.3085556431771437,,
+seed 1,TE,ten,angle list without 24,angle list,without,2.2209889605829716,,
+seed 1,TE,ten,angle list without 34,angle list,without,-1.2603314997429038,,
+seed 1,TE,ten,angle list without 36,angle list,without,-1.669632082155161,,
+seed 1,TE,ten,angle list without 53,angle list,without,-1.6453099279174523,,
+seed 1,TE,ten,angle list with 38 added back,angle list,added back,0.9326922693277453,,
+seed 1,TE,ten,"speed, all after step 2",speed list,added back,-1.3183837729641112,,
+seed 1,TE,ten,speed list with 41a in place of 9,speed list,swap,-0.04033691335671108,,
+seed 1,TE,ten,both lists without 17,both lists,without,1.418876542259298,,
+seed 1,TE,ten,both lists without 24,both lists,without,1.196285163799402,,
+seed 1,TE,ten,both lists without 36,both lists,without,-0.7283980816809645,,
+seed 1,TE,ten,both lists,speed list,both,3.4671871721805303,,
+seed 1,TE,ten,both lists,angle list,both,2.848940329596047,,
+seed 1,TE,ten,speed list,layer 4's 6 features,before,-1.731310455938953,,
+seed 1,TE,ten,speed list,average speed in 18 groups,before,8.636525185964757,,
+seed 1,TE,ten,angle list,layer 4's 6 features,before,-1.1130636133544698,,
+seed 1,TE,ten,angle list,average speed in 18 groups,before,9.25477202854924,,
+seed 1,TE,ten,both lists,layer 4's 6 features,before,1.7358767162415774,,
+seed 1,TE,ten,both lists,average speed in 18 groups,before,12.103712358145287,,
+seed 1,OL,closer,speed list without 1,speed list,without,-1.8336138758690907,,
+seed 1,OL,closer,speed list without 7,speed list,without,-0.7751776681397899,,
+seed 1,OL,closer,speed list without 9,speed list,without,0.7659991710111314,,
+seed 1,OL,closer,speed list without 17,speed list,without,1.706877699543682,,
+seed 1,OL,closer,speed list without 36,speed list,without,-1.5894711371709604,,
+seed 1,OL,closer,speed list with 10 added back,speed list,added back,-0.7792844463614728,,
+seed 1,OL,closer,speed list with 15 added back,speed list,added back,-0.2289373281809759,,
+seed 1,OL,closer,speed list with 41a added back,speed list,added back,-0.18848269162114661,,
+seed 1,OL,closer,angle list without 20,angle list,without,0.7407477109967431,,
+seed 1,OL,closer,angle list without 24,angle list,without,3.2019561921672306,,
+seed 1,OL,closer,angle list without 34,angle list,without,-1.727545680648504,,
+seed 1,OL,closer,angle list without 36,angle list,without,-2.0886610256686424,,
+seed 1,OL,closer,angle list without 53,angle list,without,-1.9120049491153424,,
+seed 1,OL,closer,angle list with 38 added back,angle list,added back,1.4014830759154933,,
+seed 1,OL,closer,"speed, all after step 2",speed list,added back,-1.014977393740196,,
+seed 1,OL,closer,speed list with 41a in place of 9,speed list,swap,0.39358239670451667,,
+seed 1,OL,closer,both lists without 17,both lists,without,0.9377467240282016,,
+seed 1,OL,closer,both lists without 24,both lists,without,1.9365474793840747,,
+seed 1,OL,closer,both lists without 36,both lists,without,-0.6567738364750682,,
+seed 1,OL,closer,both lists,speed list,both,-0.8296528976876232,,
+seed 1,OL,closer,both lists,angle list,both,3.287014287875266,,
+seed 1,OL,closer,speed list,layer 4's 6 features,before,2.0096010484328417,,
+seed 1,OL,closer,speed list,average speed in 18 groups,before,-3.5792716341916844,,
+seed 1,OL,closer,angle list,layer 4's 6 features,before,-2.1070661371300474,,
+seed 1,OL,closer,angle list,average speed in 18 groups,before,-7.6959388197545735,,
+seed 1,OL,closer,both lists,layer 4's 6 features,before,1.1799481507452185,,
+seed 1,OL,closer,both lists,average speed in 18 groups,before,-4.4089245318793076,,
+seed 1,OL,ten,speed list without 1,speed list,without,-0.9831323333079354,,
+seed 1,OL,ten,speed list without 7,speed list,without,-0.4405146873459671,,
+seed 1,OL,ten,speed list without 9,speed list,without,0.19684002828205394,,
+seed 1,OL,ten,speed list without 17,speed list,without,0.6544922269433044,,
+seed 1,OL,ten,speed list without 36,speed list,without,-2.344211780023727,,
+seed 1,OL,ten,speed list with 10 added back,speed list,added back,-0.49851146421433157,,
+seed 1,OL,ten,speed list with 15 added back,speed list,added back,-0.1496799084065259,,
+seed 1,OL,ten,speed list with 41a added back,speed list,added back,-0.2835603731331986,,
+seed 1,OL,ten,angle list without 20,angle list,without,0.3668866543831655,,
+seed 1,OL,ten,angle list without 24,angle list,without,1.8832395322451276,,
+seed 1,OL,ten,angle list without 34,angle list,without,-0.8185811420268578,,
+seed 1,OL,ten,angle list without 36,angle list,without,-1.5085950269240413,,
+seed 1,OL,ten,angle list without 53,angle list,without,-2.1274463962762553,,
+seed 1,OL,ten,angle list with 38 added back,angle list,added back,0.7991986239171212,,
+seed 1,OL,ten,"speed, all after step 2",speed list,added back,-0.7911220410712332,,
+seed 1,OL,ten,speed list with 41a in place of 9,speed list,swap,0.016149676714420025,,
+seed 1,OL,ten,both lists without 17,both lists,without,0.5691485144428015,,
+seed 1,OL,ten,both lists without 24,both lists,without,0.708079400185639,,
+seed 1,OL,ten,both lists without 36,both lists,without,-0.25805556252443296,,
+seed 1,OL,ten,both lists,speed list,both,0.6526218891588655,,
+seed 1,OL,ten,both lists,angle list,both,1.7055927051247863,,
+seed 1,OL,ten,speed list,layer 4's 6 features,before,0.056403123725274895,,
+seed 1,OL,ten,speed list,average speed in 18 groups,before,4.434206783570346,,
+seed 1,OL,ten,angle list,layer 4's 6 features,before,-0.9965676922406459,,
+seed 1,OL,ten,angle list,average speed in 18 groups,before,3.3812359676044252,,
+seed 1,OL,ten,both lists,layer 4's 6 features,before,0.7090250128841404,,
+seed 1,OL,ten,both lists,average speed in 18 groups,before,5.086828672729212,,
+seed 1,DL,closer,speed list without 1,speed list,without,-1.9904423029705072,,
+seed 1,DL,closer,speed list without 7,speed list,without,-1.5461388397645663,,
+seed 1,DL,closer,speed list without 9,speed list,without,1.6689547120107733,,
+seed 1,DL,closer,speed list without 17,speed list,without,2.394999725286823,,
+seed 1,DL,closer,speed list without 36,speed list,without,-1.7236677434754597,,
+seed 1,DL,closer,speed list with 10 added back,speed list,added back,-0.8939978472073307,,
+seed 1,DL,closer,speed list with 15 added back,speed list,added back,-0.5683964055935604,,
+seed 1,DL,closer,speed list with 41a added back,speed list,added back,-0.7976259118700852,,
+seed 1,DL,closer,angle list without 20,angle list,without,0.14557690383156796,,
+seed 1,DL,closer,angle list without 24,angle list,without,2.042621482339257,,
+seed 1,DL,closer,angle list without 34,angle list,without,-0.47349521056058563,,
+seed 1,DL,closer,angle list without 36,angle list,without,-0.5436565732980227,,
+seed 1,DL,closer,angle list without 53,angle list,without,-3.365655638697035,,
+seed 1,DL,closer,angle list with 38 added back,angle list,added back,0.5156499439424209,,
+seed 1,DL,closer,"speed, all after step 2",speed list,added back,-1.7004886136077175,,
+seed 1,DL,closer,speed list with 41a in place of 9,speed list,swap,0.13789630586197177,,
+seed 1,DL,closer,both lists without 17,both lists,without,1.058420303853623,,
+seed 1,DL,closer,both lists without 24,both lists,without,1.3814538650292718,,
+seed 1,DL,closer,both lists without 36,both lists,without,-0.2958842172654954,,
+seed 1,DL,closer,both lists,speed list,both,1.3538886858672043,,
+seed 1,DL,closer,both lists,angle list,both,0.18912657271404498,,
+seed 1,DL,closer,speed list,layer 4's 6 features,before,-0.1906999947095045,,
+seed 1,DL,closer,speed list,average speed in 18 groups,before,-3.3149748256096103,,
+seed 1,DL,closer,angle list,layer 4's 6 features,before,0.9740621184436549,,
+seed 1,DL,closer,angle list,average speed in 18 groups,before,-2.150212712456451,,
+seed 1,DL,closer,both lists,layer 4's 6 features,before,1.1631886911576999,,
+seed 1,DL,closer,both lists,average speed in 18 groups,before,-1.961086139742406,,
+seed 1,DL,ten,speed list without 1,speed list,without,-0.8711687794839378,,
+seed 1,DL,ten,speed list without 7,speed list,without,-1.0654160427869357,,
+seed 1,DL,ten,speed list without 9,speed list,without,0.9182635724329486,,
+seed 1,DL,ten,speed list without 17,speed list,without,1.5366182772152541,,
+seed 1,DL,ten,speed list without 36,speed list,without,-1.8201312954730327,,
+seed 1,DL,ten,speed list with 10 added back,speed list,added back,-0.6666762348635302,,
+seed 1,DL,ten,speed list with 15 added back,speed list,added back,-0.33968250846892545,,
+seed 1,DL,ten,speed list with 41a added back,speed list,added back,-0.3539779019583733,,
+seed 1,DL,ten,angle list without 20,angle list,without,-0.18138045971137728,,
+seed 1,DL,ten,angle list without 24,angle list,without,1.4970225953117478,,
+seed 1,DL,ten,angle list without 34,angle list,without,-0.433392557136699,,
+seed 1,DL,ten,angle list without 36,angle list,without,-0.5691486145844209,,
+seed 1,DL,ten,angle list without 53,angle list,without,-3.130539825031292,,
+seed 1,DL,ten,angle list with 38 added back,angle list,added back,0.5224963222291876,,
+seed 1,DL,ten,"speed, all after step 2",speed list,added back,-0.7490042949199989,,
+seed 1,DL,ten,speed list with 41a in place of 9,speed list,swap,-0.0396474403394933,,
+seed 1,DL,ten,both lists without 17,both lists,without,0.974808107004705,,
+seed 1,DL,ten,both lists without 24,both lists,without,1.1510341286265344,,
+seed 1,DL,ten,both lists without 36,both lists,without,-0.3999345245402992,,
+seed 1,DL,ten,both lists,speed list,both,0.8550953313424259,,
+seed 1,DL,ten,both lists,angle list,both,-0.339885992149803,,
+seed 1,DL,ten,speed list,layer 4's 6 features,before,-0.44160660164834553,,
+seed 1,DL,ten,speed list,average speed in 18 groups,before,-1.4012872569825703,,
+seed 1,DL,ten,angle list,layer 4's 6 features,before,0.7533747218438833,,
+seed 1,DL,ten,angle list,average speed in 18 groups,before,-0.20630593349034143,,
+seed 1,DL,ten,both lists,layer 4's 6 features,before,0.41348872969408035,,
+seed 1,DL,ten,both lists,average speed in 18 groups,before,-0.5461919256401444,,
+seed 1,EDGE,closer,speed list without 1,speed list,without,-3.4379505983443437,,
+seed 1,EDGE,closer,speed list without 7,speed list,without,-1.517598711509109,,
+seed 1,EDGE,closer,speed list without 9,speed list,without,2.295429844759468,,
+seed 1,EDGE,closer,speed list without 17,speed list,without,2.763945463236297,,
+seed 1,EDGE,closer,speed list without 36,speed list,without,-0.6293176292522276,,
+seed 1,EDGE,closer,speed list with 10 added back,speed list,added back,-1.1967306482799955,,
+seed 1,EDGE,closer,speed list with 15 added back,speed list,added back,-0.5829610332951205,,
+seed 1,EDGE,closer,speed list with 41a added back,speed list,added back,-0.7637940802848959,,
+seed 1,EDGE,closer,angle list without 20,angle list,without,-0.1946232427407324,,
+seed 1,EDGE,closer,angle list without 24,angle list,without,2.2014862235740225,,
+seed 1,EDGE,closer,angle list without 34,angle list,without,-1.0251185706428743,,
+seed 1,EDGE,closer,angle list without 36,angle list,without,-0.2812303869697246,,
+seed 1,EDGE,closer,angle list without 53,angle list,without,-3.6024397687124434,,
+seed 1,EDGE,closer,angle list with 38 added back,angle list,added back,0.8898246927830655,,
+seed 1,EDGE,closer,"speed, all after step 2",speed list,added back,-1.8914691687098752,,
+seed 1,EDGE,closer,speed list with 41a in place of 9,speed list,swap,0.4409437015953017,,
+seed 1,EDGE,closer,both lists without 17,both lists,without,1.3774407542195775,,
+seed 1,EDGE,closer,both lists without 24,both lists,without,1.4221904187330097,,
+seed 1,EDGE,closer,both lists without 36,both lists,without,0.007955134915633266,,
+seed 1,EDGE,closer,both lists,speed list,both,1.6572098077931088,,
+seed 1,EDGE,closer,both lists,angle list,both,0.17943725840477498,,
+seed 1,EDGE,closer,speed list,layer 4's 6 features,before,-0.085759151247089,,
+seed 1,EDGE,closer,speed list,average speed in 18 groups,before,-5.424269738255177,,
+seed 1,EDGE,closer,angle list,layer 4's 6 features,before,1.3920133981412448,,
+seed 1,EDGE,closer,angle list,average speed in 18 groups,before,-3.946497188866843,,
+seed 1,EDGE,closer,both lists,layer 4's 6 features,before,1.5714506565460198,,
+seed 1,EDGE,closer,both lists,average speed in 18 groups,before,-3.767059930462068,,
+seed 1,EDGE,ten,speed list without 1,speed list,without,-1.4294871954322588,,
+seed 1,EDGE,ten,speed list without 7,speed list,without,-1.720543383383017,,
+seed 1,EDGE,ten,speed list without 9,speed list,without,1.056013443462902,,
+seed 1,EDGE,ten,speed list without 17,speed list,without,1.9177349442240939,,
+seed 1,EDGE,ten,speed list without 36,speed list,without,-0.8278389282124436,,
+seed 1,EDGE,ten,speed list with 10 added back,speed list,added back,-0.6622406762884907,,
+seed 1,EDGE,ten,speed list with 15 added back,speed list,added back,-0.3406593899819086,,
+seed 1,EDGE,ten,speed list with 41a added back,speed list,added back,-0.5869964042949221,,
+seed 1,EDGE,ten,angle list without 20,angle list,without,0.1927656001696647,,
+seed 1,EDGE,ten,angle list without 24,angle list,without,2.2583943305102565,,
+seed 1,EDGE,ten,angle list without 34,angle list,without,-0.34676438520445174,,
+seed 1,EDGE,ten,angle list without 36,angle list,without,-0.15995105579541757,,
+seed 1,EDGE,ten,angle list without 53,angle list,without,-4.375305065398521,,
+seed 1,EDGE,ten,angle list with 38 added back,angle list,added back,0.9983212895172642,,
+seed 1,EDGE,ten,"speed, all after step 2",speed list,added back,-1.1958181754241508,,
+seed 1,EDGE,ten,speed list with 41a in place of 9,speed list,swap,0.3371489178889675,,
+seed 1,EDGE,ten,both lists without 17,both lists,without,1.6985652670355194,,
+seed 1,EDGE,ten,both lists without 24,both lists,without,1.902167244640367,,
+seed 1,EDGE,ten,both lists without 36,both lists,without,0.007936503517569804,,
+seed 1,EDGE,ten,both lists,speed list,both,0.3444750033323345,,
+seed 1,EDGE,ten,both lists,angle list,both,0.7087913004087625,,
+seed 1,EDGE,ten,speed list,layer 4's 6 features,before,0.8644689420313227,,
+seed 1,EDGE,ten,speed list,average speed in 18 groups,before,-2.586385831043515,,
+seed 1,EDGE,ten,angle list,layer 4's 6 features,before,0.5001526449548948,,
+seed 1,EDGE,ten,angle list,average speed in 18 groups,before,-2.950702128119943,,
+seed 1,EDGE,ten,both lists,layer 4's 6 features,before,1.2089439453636572,,
+seed 1,EDGE,ten,both lists,average speed in 18 groups,before,-2.2419108277111803,,
+seed 1,DB,closer,speed list without 1,speed list,without,-1.7792072609196055,,
+seed 1,DB,closer,speed list without 7,speed list,without,-0.8426628887847016,,
+seed 1,DB,closer,speed list without 9,speed list,without,1.739692900042769,,
+seed 1,DB,closer,speed list without 17,speed list,without,2.67753409005023,,
+seed 1,DB,closer,speed list without 36,speed list,without,-4.381192244607064,,
+seed 1,DB,closer,speed list with 10 added back,speed list,added back,-1.018920901503236,,
+seed 1,DB,closer,speed list with 15 added back,speed list,added back,-0.5109371760878929,,
+seed 1,DB,closer,speed list with 41a added back,speed list,added back,-0.9787336986087354,,
+seed 1,DB,closer,angle list without 20,angle list,without,-0.30836297614125385,,
+seed 1,DB,closer,angle list without 24,angle list,without,2.2719827525274496,,
+seed 1,DB,closer,angle list without 34,angle list,without,-0.04089776354413743,,
+seed 1,DB,closer,angle list without 36,angle list,without,-1.74715689715336,,
+seed 1,DB,closer,angle list without 53,angle list,without,-1.793159089238543,,
+seed 1,DB,closer,angle list with 38 added back,angle list,added back,0.314232416170384,,
+seed 1,DB,closer,"speed, all after step 2",speed list,added back,-1.8093907038376358,,
+seed 1,DB,closer,speed list with 41a in place of 9,speed list,swap,0.020349641320592582,,
+seed 1,DB,closer,both lists without 17,both lists,without,1.519605407230614,,
+seed 1,DB,closer,both lists without 24,both lists,without,1.3493657724961423,,
+seed 1,DB,closer,both lists without 36,both lists,without,-1.001497341983793,,
+seed 1,DB,closer,both lists,speed list,both,1.3786883650833914,,
+seed 1,DB,closer,both lists,angle list,both,-0.11688229280697726,,
+seed 1,DB,closer,speed list,layer 4's 6 features,before,-1.8580880619660576,,
+seed 1,DB,closer,speed list,average speed in 18 groups,before,-1.3289820396743153,,
+seed 1,DB,closer,angle list,layer 4's 6 features,before,-0.3625174040756889,,
+seed 1,DB,closer,angle list,average speed in 18 groups,before,0.16658861821605342,,
+seed 1,DB,closer,both lists,layer 4's 6 features,before,-0.47939969688266615,,
+seed 1,DB,closer,both lists,average speed in 18 groups,before,0.04970632540907616,,
+seed 1,DB,ten,speed list without 1,speed list,without,-0.7518542924009068,,
+seed 1,DB,ten,speed list without 7,speed list,without,-0.6826767479484914,,
+seed 1,DB,ten,speed list without 9,speed list,without,0.7576515559297832,,
+seed 1,DB,ten,speed list without 17,speed list,without,1.5440044279125402,,
+seed 1,DB,ten,speed list without 36,speed list,without,-6.269253222702929,,
+seed 1,DB,ten,speed list with 10 added back,speed list,added back,-0.29314214127597893,,
+seed 1,DB,ten,speed list with 15 added back,speed list,added back,-0.49640687791657,,
+seed 1,DB,ten,speed list with 41a added back,speed list,added back,-0.5071861385221297,,
+seed 1,DB,ten,angle list without 20,angle list,without,0.1315584644231791,,
+seed 1,DB,ten,angle list without 24,angle list,without,0.9912806704363533,,
+seed 1,DB,ten,angle list without 34,angle list,without,-0.03705987141536582,,
+seed 1,DB,ten,angle list without 36,angle list,without,-1.756345616617807,,
+seed 1,DB,ten,angle list without 53,angle list,without,-3.0425865870176096,,
+seed 1,DB,ten,angle list with 38 added back,angle list,added back,-0.01921716972024967,,
+seed 1,DB,ten,"speed, all after step 2",speed list,added back,-1.2239321394811498,,
+seed 1,DB,ten,speed list with 41a in place of 9,speed list,swap,-0.10963921219752137,,
+seed 1,DB,ten,both lists without 17,both lists,without,0.3411832487073525,,
+seed 1,DB,ten,both lists without 24,both lists,without,0.4788094859753045,,
+seed 1,DB,ten,both lists without 36,both lists,without,-0.11051589941865814,,
+seed 1,DB,ten,both lists,speed list,both,3.102803161567195,,
+seed 1,DB,ten,both lists,angle list,both,0.17005416643154092,,
+seed 1,DB,ten,speed list,layer 4's 6 features,before,-0.22929662667418427,,
+seed 1,DB,ten,speed list,average speed in 18 groups,before,3.4799999493406943,,
+seed 1,DB,ten,angle list,layer 4's 6 features,before,2.7034523684614697,,
+seed 1,DB,ten,angle list,average speed in 18 groups,before,6.412748944476348,,
+seed 1,DB,ten,both lists,layer 4's 6 features,before,2.8735065348930107,,
+seed 1,DB,ten,both lists,average speed in 18 groups,before,6.582803110907889,,
+seed 2,routes,closer,speed list without 1,speed list,without,-0.43401839199732706,,
+seed 2,routes,closer,speed list without 7,speed list,without,-0.04591615030233953,,
+seed 2,routes,closer,speed list without 9,speed list,without,-0.7044727046848678,,
+seed 2,routes,closer,speed list without 17,speed list,without,0.7622099532523805,,
+seed 2,routes,closer,speed list without 36,speed list,without,-0.3766991910811299,,
+seed 2,routes,closer,speed list with 10 added back,speed list,added back,0.012504490413867586,,
+seed 2,routes,closer,speed list with 15 added back,speed list,added back,0.614670545323257,,
+seed 2,routes,closer,speed list with 41a added back,speed list,added back,0.48715238581036147,,
+seed 2,routes,closer,angle list without 20,angle list,without,-0.01638973688583434,,
+seed 2,routes,closer,angle list without 24,angle list,without,0.5326691511198902,,
+seed 2,routes,closer,angle list without 34,angle list,without,-0.4003560422336747,,
+seed 2,routes,closer,angle list without 36,angle list,without,-0.7456499221227944,,
+seed 2,routes,closer,angle list without 53,angle list,without,0.08314215355392918,,
+seed 2,routes,closer,angle list with 38 added back,angle list,added back,0.7277919107150055,,
+seed 2,routes,closer,"speed, all after step 2",speed list,added back,0.7220193253280129,,
+seed 2,routes,closer,speed list with 41a in place of 9,speed list,swap,0.35721886611236187,,
+seed 2,routes,closer,both lists without 17,both lists,without,0.2888977627159903,,
+seed 2,routes,closer,both lists without 24,both lists,without,0.4130833551743578,,
+seed 2,routes,closer,both lists without 36,both lists,without,-0.09559819999752506,,
+seed 2,routes,closer,both lists,speed list,both,0.1623319400327432,,
+seed 2,routes,closer,both lists,angle list,both,1.6718821700721591,,
+seed 2,routes,closer,speed list,layer 4's 6 features,before,-0.74405237290825,,
+seed 2,routes,closer,speed list,average speed in 18 groups,before,1.1413079181721884,,
+seed 2,routes,closer,angle list,layer 4's 6 features,before,-2.253602602947666,,
+seed 2,routes,closer,angle list,average speed in 18 groups,before,-0.36824231186722756,,
+seed 2,routes,closer,both lists,layer 4's 6 features,before,-0.5817204328755068,,
+seed 2,routes,closer,both lists,average speed in 18 groups,before,1.3036398582049316,,
+seed 2,routes,closer,"speed list, 7 from the whole play",speed list,throw,0.14140327704357958,,
+seed 2,routes,closer,"both lists, 7 from the whole play",both lists,throw,0.07279238431181767,,
+seed 2,routes,closer,"7 alone, from the whole play",7 alone,throw,0.5347671243773391,,
+seed 2,routes,ten,speed list without 1,speed list,without,-0.18234716244429094,,
+seed 2,routes,ten,speed list without 7,speed list,without,-0.30823758008845914,,
+seed 2,routes,ten,speed list without 9,speed list,without,-0.8716140785869122,,
+seed 2,routes,ten,speed list without 17,speed list,without,1.0075568930521825,,
+seed 2,routes,ten,speed list without 36,speed list,without,-1.6438260395917759,,
+seed 2,routes,ten,speed list with 10 added back,speed list,added back,0.04123951189466979,,
+seed 2,routes,ten,speed list with 15 added back,speed list,added back,0.3682736680782206,,
+seed 2,routes,ten,speed list with 41a added back,speed list,added back,0.2964794666764554,,
+seed 2,routes,ten,angle list without 20,angle list,without,0.5749735942626231,,
+seed 2,routes,ten,angle list without 24,angle list,without,0.00254780880426253,,
+seed 2,routes,ten,angle list without 34,angle list,without,-0.14064352325109652,,
+seed 2,routes,ten,angle list without 36,angle list,without,-1.7729890670658968,,
+seed 2,routes,ten,angle list without 53,angle list,without,-0.008911931404146145,,
+seed 2,routes,ten,angle list with 38 added back,angle list,added back,0.6519824631621454,,
+seed 2,routes,ten,"speed, all after step 2",speed list,added back,0.3086167404918214,,
+seed 2,routes,ten,speed list with 41a in place of 9,speed list,swap,0.19914264879723476,,
+seed 2,routes,ten,both lists without 17,both lists,without,0.35659428902383183,,
+seed 2,routes,ten,both lists without 24,both lists,without,0.06561050742573826,,
+seed 2,routes,ten,both lists without 36,both lists,without,0.16245128710160728,,
+seed 2,routes,ten,both lists,speed list,both,0.07272232184378424,,
+seed 2,routes,ten,both lists,angle list,both,3.3657714547561746,,
+seed 2,routes,ten,speed list,layer 4's 6 features,before,-1.0063158583780734,,
+seed 2,routes,ten,speed list,average speed in 18 groups,before,5.237574801667044,,
+seed 2,routes,ten,angle list,layer 4's 6 features,before,-4.299364991290464,,
+seed 2,routes,ten,angle list,average speed in 18 groups,before,1.944525668754654,,
+seed 2,routes,ten,both lists,layer 4's 6 features,before,-0.9335935365342891,,
+seed 2,routes,ten,both lists,average speed in 18 groups,before,5.3102971235108285,,
+seed 2,routes,ten,"speed list, 7 from the whole play",speed list,throw,0.5163851136418174,,
+seed 2,routes,ten,"both lists, 7 from the whole play",both lists,throw,0.23930551300915326,,
+seed 2,routes,ten,"7 alone, from the whole play",7 alone,throw,1.1648505872213946,,
+seed 2,position,closer,speed list without 1,speed list,without,-2.432213657577421,,
+seed 2,position,closer,speed list without 7,speed list,without,0.6138656400549536,,
+seed 2,position,closer,speed list without 9,speed list,without,0.9153368418590588,,
+seed 2,position,closer,speed list without 17,speed list,without,0.6501165136693317,,
+seed 2,position,closer,speed list without 36,speed list,without,-1.8070712594657863,,
+seed 2,position,closer,speed list with 10 added back,speed list,added back,-0.9317259945916021,,
+seed 2,position,closer,speed list with 15 added back,speed list,added back,-0.9579772426469333,,
+seed 2,position,closer,speed list with 41a added back,speed list,added back,-0.3071017005201071,,
+seed 2,position,closer,angle list without 20,angle list,without,0.44544537942477547,,
+seed 2,position,closer,angle list without 24,angle list,without,1.7322925285128576,,
+seed 2,position,closer,angle list without 34,angle list,without,1.0491121263972119,,
+seed 2,position,closer,angle list without 36,angle list,without,-5.170865942259816,,
+seed 2,position,closer,angle list without 53,angle list,without,-0.024323687724333354,,
+seed 2,position,closer,angle list with 38 added back,angle list,added back,0.2424645441415123,,
+seed 2,position,closer,"speed, all after step 2",speed list,added back,-1.6698524924911027,,
+seed 2,position,closer,speed list with 41a in place of 9,speed list,swap,0.39951284349342586,,
+seed 2,position,closer,both lists without 17,both lists,without,-0.0643641501189336,,
+seed 2,position,closer,both lists without 24,both lists,without,1.0409948221107328,,
+seed 2,position,closer,both lists without 36,both lists,without,-1.8249574374031923,,
+seed 2,position,closer,both lists,speed list,both,-2.8815184447556277,,
+seed 2,position,closer,both lists,angle list,both,5.137826817059995,,
+seed 2,position,closer,speed list,layer 4's 6 features,before,5.645578985692843,,
+seed 2,position,closer,speed list,average speed in 18 groups,before,-0.1395265288585108,,
+seed 2,position,closer,angle list,layer 4's 6 features,before,-2.3737662761227796,,
+seed 2,position,closer,angle list,average speed in 18 groups,before,-8.158871790674134,,
+seed 2,position,closer,both lists,layer 4's 6 features,before,2.7640605409372156,,
+seed 2,position,closer,both lists,average speed in 18 groups,before,-3.0210449736141385,,
+seed 2,position,closer,"speed list, 7 from the whole play",speed list,throw,0.09883144661124277,,
+seed 2,position,closer,"both lists, 7 from the whole play",both lists,throw,0.07733425075093692,,
+seed 2,position,closer,"7 alone, from the whole play",7 alone,throw,-0.3965830639129706,,
+seed 2,position,ten,speed list without 1,speed list,without,-2.043231441164373,,
+seed 2,position,ten,speed list without 7,speed list,without,0.11495499508579599,,
+seed 2,position,ten,speed list without 9,speed list,without,0.22006005387380867,,
+seed 2,position,ten,speed list without 17,speed list,without,0.6140276482891949,,
+seed 2,position,ten,speed list without 36,speed list,without,-1.6235331885254354,,
+seed 2,position,ten,speed list with 10 added back,speed list,added back,-0.2688476872122294,,
+seed 2,position,ten,speed list with 15 added back,speed list,added back,-0.5270681477295867,,
+seed 2,position,ten,speed list with 41a added back,speed list,added back,-0.07625620310022185,,
+seed 2,position,ten,angle list without 20,angle list,without,-0.2432627161083687,,
+seed 2,position,ten,angle list without 24,angle list,without,2.313887663850238,,
+seed 2,position,ten,angle list without 34,angle list,without,-0.26165263472140765,,
+seed 2,position,ten,angle list without 36,angle list,without,-8.345689544951338,,
+seed 2,position,ten,angle list without 53,angle list,without,-0.18801960659335748,,
+seed 2,position,ten,angle list with 38 added back,angle list,added back,0.03783320348635044,,
+seed 2,position,ten,"speed, all after step 2",speed list,added back,-0.6825585260679361,,
+seed 2,position,ten,speed list with 41a in place of 9,speed list,swap,0.18239452866132666,,
+seed 2,position,ten,both lists without 17,both lists,without,-0.3101224093667838,,
+seed 2,position,ten,both lists without 24,both lists,without,1.1484016648701356,,
+seed 2,position,ten,both lists without 36,both lists,without,-1.4805021465580595,,
+seed 2,position,ten,both lists,speed list,both,-1.940698805857771,,
+seed 2,position,ten,both lists,angle list,both,3.6109147331680305,,
+seed 2,position,ten,speed list,layer 4's 6 features,before,3.1701481087100873,,
+seed 2,position,ten,speed list,average speed in 18 groups,before,1.6854098216162328,,
+seed 2,position,ten,angle list,layer 4's 6 features,before,-2.381465430315714,,
+seed 2,position,ten,angle list,average speed in 18 groups,before,-3.8662037174095687,,
+seed 2,position,ten,both lists,layer 4's 6 features,before,1.2294493028523164,,
+seed 2,position,ten,both lists,average speed in 18 groups,before,-0.25528898424153823,,
+seed 2,position,ten,"speed list, 7 from the whole play",speed list,throw,0.7839133092485184,,
+seed 2,position,ten,"both lists, 7 from the whole play",both lists,throw,0.7802331255071948,,
+seed 2,position,ten,"7 alone, from the whole play",7 alone,throw,0.5764095509466785,,
+seed 2,WR,closer,speed list without 1,speed list,without,-2.047553197720589,,
+seed 2,WR,closer,speed list without 7,speed list,without,-0.10111054200987724,,
+seed 2,WR,closer,speed list without 9,speed list,without,1.181686132789224,,
+seed 2,WR,closer,speed list without 17,speed list,without,1.6326635829130964,,
+seed 2,WR,closer,speed list without 36,speed list,without,-4.571567396522511,,
+seed 2,WR,closer,speed list with 10 added back,speed list,added back,-0.7131383412393291,,
+seed 2,WR,closer,speed list with 15 added back,speed list,added back,-0.5668997672010079,,
+seed 2,WR,closer,speed list with 41a added back,speed list,added back,-1.0752801132166496,,
+seed 2,WR,closer,angle list without 20,angle list,without,-0.36871310515786604,,
+seed 2,WR,closer,angle list without 24,angle list,without,1.079650577312222,,
+seed 2,WR,closer,angle list without 34,angle list,without,-0.8335231974500061,,
+seed 2,WR,closer,angle list without 36,angle list,without,-0.7490594009170195,,
+seed 2,WR,closer,angle list without 53,angle list,without,-0.5861006918104295,,
+seed 2,WR,closer,angle list with 38 added back,angle list,added back,0.5076171597323906,,
+seed 2,WR,closer,"speed, all after step 2",speed list,added back,-1.8672643888958902,,
+seed 2,WR,closer,speed list with 41a in place of 9,speed list,swap,-0.34912166582822124,,
+seed 2,WR,closer,both lists without 17,both lists,without,0.9734200469529242,,
+seed 2,WR,closer,both lists without 24,both lists,without,0.6692238722216786,,
+seed 2,WR,closer,both lists without 36,both lists,without,-0.5366204993844406,,
+seed 2,WR,closer,both lists,speed list,both,1.8899150000813165,,
+seed 2,WR,closer,both lists,angle list,both,0.6519575167217226,,
+seed 2,WR,closer,speed list,layer 4's 6 features,before,-2.003115739415321,,
+seed 2,WR,closer,speed list,average speed in 18 groups,before,2.423291616127969,,
+seed 2,WR,closer,angle list,layer 4's 6 features,before,-0.7651582560557273,,
+seed 2,WR,closer,angle list,average speed in 18 groups,before,3.661249099487563,,
+seed 2,WR,closer,both lists,layer 4's 6 features,before,-0.11320073933400465,,
+seed 2,WR,closer,both lists,average speed in 18 groups,before,4.3132066162092855,,
+seed 2,WR,ten,speed list without 1,speed list,without,-3.6855913058611947,,
+seed 2,WR,ten,speed list without 7,speed list,without,-0.23465238303971603,,
+seed 2,WR,ten,speed list without 9,speed list,without,0.11792327283265536,,
+seed 2,WR,ten,speed list without 17,speed list,without,1.3093915367003603,,
+seed 2,WR,ten,speed list without 36,speed list,without,-8.684005483527102,,
+seed 2,WR,ten,speed list with 10 added back,speed list,added back,-0.3813476818531427,,
+seed 2,WR,ten,speed list with 15 added back,speed list,added back,-0.6049953626715023,,
+seed 2,WR,ten,speed list with 41a added back,speed list,added back,-1.4402012798011583,,
+seed 2,WR,ten,angle list without 20,angle list,without,-0.36323825784354824,,
+seed 2,WR,ten,angle list without 24,angle list,without,1.400463614818804,,
+seed 2,WR,ten,angle list without 34,angle list,without,-0.46367255061775836,,
+seed 2,WR,ten,angle list without 36,angle list,without,-2.3958428147335553,,
+seed 2,WR,ten,angle list without 53,angle list,without,-1.8237140477206282,,
+seed 2,WR,ten,angle list with 38 added back,angle list,added back,0.14345026722010346,,
+seed 2,WR,ten,"speed, all after step 2",speed list,added back,-1.9804974820548011,,
+seed 2,WR,ten,speed list with 41a in place of 9,speed list,swap,-0.9622278638011892,,
+seed 2,WR,ten,both lists without 17,both lists,without,0.5118991912305262,,
+seed 2,WR,ten,both lists without 24,both lists,without,0.425574841084142,,
+seed 2,WR,ten,both lists without 36,both lists,without,-0.18606795690696742,,
+seed 2,WR,ten,both lists,speed list,both,2.742805670026385,,
+seed 2,WR,ten,both lists,angle list,both,5.071929255666362,,
+seed 2,WR,ten,speed list,layer 4's 6 features,before,0.6410468858667002,,
+seed 2,WR,ten,speed list,average speed in 18 groups,before,12.275746570778082,,
+seed 2,WR,ten,angle list,layer 4's 6 features,before,-1.6880766997732763,,
+seed 2,WR,ten,angle list,average speed in 18 groups,before,9.946622985138106,,
+seed 2,WR,ten,both lists,layer 4's 6 features,before,3.3838525558930854,,
+seed 2,WR,ten,both lists,average speed in 18 groups,before,15.018552240804468,,
+seed 2,TE,closer,speed list without 1,speed list,without,-3.187928675580025,,
+seed 2,TE,closer,speed list without 7,speed list,without,0.07832306347131635,,
+seed 2,TE,closer,speed list without 9,speed list,without,1.1886824449801878,,
+seed 2,TE,closer,speed list without 17,speed list,without,1.9575181759517335,,
+seed 2,TE,closer,speed list without 36,speed list,without,-3.537162134268968,,
+seed 2,TE,closer,speed list with 10 added back,speed list,added back,-0.7516163620278462,,
+seed 2,TE,closer,speed list with 15 added back,speed list,added back,-0.544907529912507,,
+seed 2,TE,closer,speed list with 41a added back,speed list,added back,-0.7136806373420796,,
+seed 2,TE,closer,angle list without 20,angle list,without,-0.3595189007693449,,
+seed 2,TE,closer,angle list without 24,angle list,without,1.565857482922084,,
+seed 2,TE,closer,angle list without 34,angle list,without,-0.7231276965991498,,
+seed 2,TE,closer,angle list without 36,angle list,without,-1.0181276093609597,,
+seed 2,TE,closer,angle list without 53,angle list,without,-0.8837021727217689,,
+seed 2,TE,closer,angle list with 38 added back,angle list,added back,0.6720623683029316,,
+seed 2,TE,closer,"speed, all after step 2",speed list,added back,-1.4194509732630394,,
+seed 2,TE,closer,speed list with 41a in place of 9,speed list,swap,0.056687580944142724,,
+seed 2,TE,closer,both lists without 17,both lists,without,0.9445652260940847,,
+seed 2,TE,closer,both lists without 24,both lists,without,0.6886244788007758,,
+seed 2,TE,closer,both lists without 36,both lists,without,-0.5185596060791937,,
+seed 2,TE,closer,both lists,speed list,both,1.590046914778938,,
+seed 2,TE,closer,both lists,angle list,both,1.528200233171745,,
+seed 2,TE,closer,speed list,layer 4's 6 features,before,-1.0534297636128258,,
+seed 2,TE,closer,speed list,average speed in 18 groups,before,-0.6647527300488747,,
+seed 2,TE,closer,angle list,layer 4's 6 features,before,-0.9915830820056328,,
+seed 2,TE,closer,angle list,average speed in 18 groups,before,-0.6029060484416817,,
+seed 2,TE,closer,both lists,layer 4's 6 features,before,0.5366171511661122,,
+seed 2,TE,closer,both lists,average speed in 18 groups,before,0.9252941847300633,,
+seed 2,TE,ten,speed list without 1,speed list,without,-4.178279344269001,,
+seed 2,TE,ten,speed list without 7,speed list,without,-0.9802882734637564,,
+seed 2,TE,ten,speed list without 9,speed list,without,0.5754151525134006,,
+seed 2,TE,ten,speed list without 17,speed list,without,1.0763763903985506,,
+seed 2,TE,ten,speed list without 36,speed list,without,-7.986421028077785,,
+seed 2,TE,ten,speed list with 10 added back,speed list,added back,-0.5555986832046074,,
+seed 2,TE,ten,speed list with 15 added back,speed list,added back,-1.0558154293152597,,
+seed 2,TE,ten,speed list with 41a added back,speed list,added back,-1.4314120359096592,,
+seed 2,TE,ten,angle list without 20,angle list,without,-0.62032407879488,,
+seed 2,TE,ten,angle list without 24,angle list,without,1.6476232635691872,,
+seed 2,TE,ten,angle list without 34,angle list,without,-1.4434816041693495,,
+seed 2,TE,ten,angle list without 36,angle list,without,-1.8282135356446219,,
+seed 2,TE,ten,angle list without 53,angle list,without,-2.4986332254493533,,
+seed 2,TE,ten,angle list with 38 added back,angle list,added back,0.8968500706071438,,
+seed 2,TE,ten,"speed, all after step 2",speed list,added back,-2.5672499700810505,,
+seed 2,TE,ten,speed list with 41a in place of 9,speed list,swap,-0.57179943855121,,
+seed 2,TE,ten,both lists without 17,both lists,without,1.185243690416769,,
+seed 2,TE,ten,both lists without 24,both lists,without,0.7906284068406393,,
+seed 2,TE,ten,both lists without 36,both lists,without,-0.7902398152353953,,
+seed 2,TE,ten,both lists,speed list,both,2.2371801773018944,,
+seed 2,TE,ten,both lists,angle list,both,2.241715806404599,,
+seed 2,TE,ten,speed list,layer 4's 6 features,before,0.07694154806583242,,
+seed 2,TE,ten,speed list,average speed in 18 groups,before,9.079216247472218,,
+seed 2,TE,ten,angle list,layer 4's 6 features,before,0.07240591896312765,,
+seed 2,TE,ten,angle list,average speed in 18 groups,before,9.074680618369513,,
+seed 2,TE,ten,both lists,layer 4's 6 features,before,2.314121725367727,,
+seed 2,TE,ten,both lists,average speed in 18 groups,before,11.316396424774112,,
+seed 2,OL,closer,speed list without 1,speed list,without,-2.060112078804636,,
+seed 2,OL,closer,speed list without 7,speed list,without,-1.1205018797839301,,
+seed 2,OL,closer,speed list without 9,speed list,without,1.551646940686453,,
+seed 2,OL,closer,speed list without 17,speed list,without,2.047089359159955,,
+seed 2,OL,closer,speed list without 36,speed list,without,-1.9593057745655074,,
+seed 2,OL,closer,speed list with 10 added back,speed list,added back,-1.245367876769592,,
+seed 2,OL,closer,speed list with 15 added back,speed list,added back,-0.5917220771217444,,
+seed 2,OL,closer,speed list with 41a added back,speed list,added back,-0.4705345988712679,,
+seed 2,OL,closer,angle list without 20,angle list,without,0.5368307687622149,,
+seed 2,OL,closer,angle list without 24,angle list,without,3.085998036843648,,
+seed 2,OL,closer,angle list without 34,angle list,without,-1.8651561883479104,,
+seed 2,OL,closer,angle list without 36,angle list,without,-2.4307691174559523,,
+seed 2,OL,closer,angle list without 53,angle list,without,-1.1864834755104994,,
+seed 2,OL,closer,angle list with 38 added back,angle list,added back,1.1109680466744436,,
+seed 2,OL,closer,"speed, all after step 2",speed list,added back,-1.7068387058964305,,
+seed 2,OL,closer,speed list with 41a in place of 9,speed list,swap,0.5623319816554186,,
+seed 2,OL,closer,both lists without 17,both lists,without,1.2222088944438099,,
+seed 2,OL,closer,both lists without 24,both lists,without,1.9405685450838916,,
+seed 2,OL,closer,both lists without 36,both lists,without,-0.917734400759997,,
+seed 2,OL,closer,both lists,speed list,both,-0.5697162136051048,,
+seed 2,OL,closer,both lists,angle list,both,2.7573516539290353,,
+seed 2,OL,closer,speed list,layer 4's 6 features,before,2.0290712754518694,,
+seed 2,OL,closer,speed list,average speed in 18 groups,before,-3.6886058954087275,,
+seed 2,OL,closer,angle list,layer 4's 6 features,before,-1.2979965920822707,,
+seed 2,OL,closer,angle list,average speed in 18 groups,before,-7.015673762942868,,
+seed 2,OL,closer,both lists,layer 4's 6 features,before,1.4593550618467646,,
+seed 2,OL,closer,both lists,average speed in 18 groups,before,-4.258322109013832,,
+seed 2,OL,ten,speed list without 1,speed list,without,-0.7702300314858803,,
+seed 2,OL,ten,speed list without 7,speed list,without,-0.3426602948677413,,
+seed 2,OL,ten,speed list without 9,speed list,without,0.4751117191984946,,
+seed 2,OL,ten,speed list without 17,speed list,without,0.938241654485438,,
+seed 2,OL,ten,speed list without 36,speed list,without,-2.648951304908479,,
+seed 2,OL,ten,speed list with 10 added back,speed list,added back,-0.5306707354099558,,
+seed 2,OL,ten,speed list with 15 added back,speed list,added back,-0.43408423358332016,,
+seed 2,OL,ten,speed list with 41a added back,speed list,added back,-0.3516685429876816,,
+seed 2,OL,ten,angle list without 20,angle list,without,-0.09038720004106438,,
+seed 2,OL,ten,angle list without 24,angle list,without,1.4837487744337494,,
+seed 2,OL,ten,angle list without 34,angle list,without,-0.717469405644195,,
+seed 2,OL,ten,angle list without 36,angle list,without,-1.5432305277120832,,
+seed 2,OL,ten,angle list without 53,angle list,without,-1.906113797499529,,
+seed 2,OL,ten,angle list with 38 added back,angle list,added back,0.7573235389064052,,
+seed 2,OL,ten,"speed, all after step 2",speed list,added back,-1.003663485384152,,
+seed 2,OL,ten,speed list with 41a in place of 9,speed list,swap,0.10837570386226503,,
+seed 2,OL,ten,both lists without 17,both lists,without,0.37359380144164334,,
+seed 2,OL,ten,both lists without 24,both lists,without,0.32154763403252673,,
+seed 2,OL,ten,both lists without 36,both lists,without,-0.40483549807692043,,
+seed 2,OL,ten,both lists,speed list,both,0.9701032776401064,,
+seed 2,OL,ten,both lists,angle list,both,1.2398360396579307,,
+seed 2,OL,ten,speed list,layer 4's 6 features,before,-0.03563719999132786,,
+seed 2,OL,ten,speed list,average speed in 18 groups,before,3.57031473183865,,
+seed 2,OL,ten,angle list,layer 4's 6 features,before,-0.3053699620091521,,
+seed 2,OL,ten,angle list,average speed in 18 groups,before,3.3005819698208256,,
+seed 2,OL,ten,both lists,layer 4's 6 features,before,0.9344660776487785,,
+seed 2,OL,ten,both lists,average speed in 18 groups,before,4.540418009478756,,
+seed 2,DL,closer,speed list without 1,speed list,without,-2.2493227914721388,,
+seed 2,DL,closer,speed list without 7,speed list,without,-1.3635575336539176,,
+seed 2,DL,closer,speed list without 9,speed list,without,1.818150494749716,,
+seed 2,DL,closer,speed list without 17,speed list,without,2.4549140096269753,,
+seed 2,DL,closer,speed list without 36,speed list,without,-1.721953522979149,,
+seed 2,DL,closer,speed list with 10 added back,speed list,added back,-1.0474810400803278,,
+seed 2,DL,closer,speed list with 15 added back,speed list,added back,-0.7108821067452027,,
+seed 2,DL,closer,speed list with 41a added back,speed list,added back,-0.799940868079716,,
+seed 2,DL,closer,angle list without 20,angle list,without,-0.06934740195097788,,
+seed 2,DL,closer,angle list without 24,angle list,without,2.1245903177322134,,
+seed 2,DL,closer,angle list without 34,angle list,without,-0.7081532414355962,,
+seed 2,DL,closer,angle list without 36,angle list,without,-0.5472297133054553,,
+seed 2,DL,closer,angle list without 53,angle list,without,-2.9123717139078593,,
+seed 2,DL,closer,angle list with 38 added back,angle list,added back,0.5126754727176746,,
+seed 2,DL,closer,"speed, all after step 2",speed list,added back,-1.9786733200231907,,
+seed 2,DL,closer,speed list with 41a in place of 9,speed list,swap,0.28717425036251143,,
+seed 2,DL,closer,both lists without 17,both lists,without,1.0822499830879622,,
+seed 2,DL,closer,both lists without 24,both lists,without,1.492471508085444,,
+seed 2,DL,closer,both lists without 36,both lists,without,-0.28524618165647553,,
+seed 2,DL,closer,both lists,speed list,both,1.4573591562554924,,
+seed 2,DL,closer,both lists,angle list,both,0.17779249725158763,,
+seed 2,DL,closer,speed list,layer 4's 6 features,before,-0.4136857723446923,,
+seed 2,DL,closer,speed list,average speed in 18 groups,before,-3.7671414357328956,,
+seed 2,DL,closer,angle list,layer 4's 6 features,before,0.8658808866592125,,
+seed 2,DL,closer,angle list,average speed in 18 groups,before,-2.487574776728991,,
+seed 2,DL,closer,both lists,layer 4's 6 features,before,1.0436733839108001,,
+seed 2,DL,closer,both lists,average speed in 18 groups,before,-2.309782279477403,,
+seed 2,DL,ten,speed list without 1,speed list,without,-0.90948043273238,,
+seed 2,DL,ten,speed list without 7,speed list,without,-1.2021885189859773,,
+seed 2,DL,ten,speed list without 9,speed list,without,0.6329388895115642,,
+seed 2,DL,ten,speed list without 17,speed list,without,1.4816643170288728,,
+seed 2,DL,ten,speed list without 36,speed list,without,-1.7612409960981807,,
+seed 2,DL,ten,speed list with 10 added back,speed list,added back,-0.6944396205357464,,
+seed 2,DL,ten,speed list with 15 added back,speed list,added back,-0.2638046654081876,,
+seed 2,DL,ten,speed list with 41a added back,speed list,added back,-0.5130158682685533,,
+seed 2,DL,ten,angle list without 20,angle list,without,0.06847042143381543,,
+seed 2,DL,ten,angle list without 24,angle list,without,1.7920634115671277,,
+seed 2,DL,ten,angle list without 34,angle list,without,-0.30064928376684463,,
+seed 2,DL,ten,angle list without 36,angle list,without,-0.8758826776862492,,
+seed 2,DL,ten,angle list without 53,angle list,without,-3.0604279854482286,,
+seed 2,DL,ten,angle list with 38 added back,angle list,added back,0.5945935646062139,,
+seed 2,DL,ten,"speed, all after step 2",speed list,added back,-0.834858017175776,,
+seed 2,DL,ten,speed list with 41a in place of 9,speed list,swap,-0.09518516757715645,,
+seed 2,DL,ten,both lists without 17,both lists,without,0.237152465722815,,
+seed 2,DL,ten,both lists without 24,both lists,without,0.7782058113541694,,
+seed 2,DL,ten,both lists without 36,both lists,without,-0.7853390823381403,,
+seed 2,DL,ten,both lists,speed list,both,0.8117653261015505,,
+seed 2,DL,ten,both lists,angle list,both,0.265853799832243,,
+seed 2,DL,ten,speed list,layer 4's 6 features,before,-0.4486868328733351,,
+seed 2,DL,ten,speed list,average speed in 18 groups,before,-1.8911736309335083,,
+seed 2,DL,ten,angle list,layer 4's 6 features,before,0.0972246933959724,,
+seed 2,DL,ten,angle list,average speed in 18 groups,before,-1.3452621046642008,,
+seed 2,DL,ten,both lists,layer 4's 6 features,before,0.3630784932282154,,
+seed 2,DL,ten,both lists,average speed in 18 groups,before,-1.0794083048319578,,
+seed 2,EDGE,closer,speed list without 1,speed list,without,-3.223874334784327,,
+seed 2,EDGE,closer,speed list without 7,speed list,without,-2.068645529933221,,
+seed 2,EDGE,closer,speed list without 9,speed list,without,2.5705999274020286,,
+seed 2,EDGE,closer,speed list without 17,speed list,without,2.8319683559805213,,
+seed 2,EDGE,closer,speed list without 36,speed list,without,-0.786717411805526,,
+seed 2,EDGE,closer,speed list with 10 added back,speed list,added back,-1.3923506881888414,,
+seed 2,EDGE,closer,speed list with 15 added back,speed list,added back,-0.8142037755578428,,
+seed 2,EDGE,closer,speed list with 41a added back,speed list,added back,-1.059768752953019,,
+seed 2,EDGE,closer,angle list without 20,angle list,without,-0.13187347089349544,,
+seed 2,EDGE,closer,angle list without 24,angle list,without,2.581759836412658,,
+seed 2,EDGE,closer,angle list without 34,angle list,without,-0.7951199071963089,,
+seed 2,EDGE,closer,angle list without 36,angle list,without,0.05139394044769574,,
+seed 2,EDGE,closer,angle list without 53,angle list,without,-4.431037854236621,,
+seed 2,EDGE,closer,angle list with 38 added back,angle list,added back,0.5750244482235018,,
+seed 2,EDGE,closer,"speed, all after step 2",speed list,added back,-2.354212414441477,,
+seed 2,EDGE,closer,speed list with 41a in place of 9,speed list,swap,0.3427638717255945,,
+seed 2,EDGE,closer,both lists without 17,both lists,without,1.5323967549886817,,
+seed 2,EDGE,closer,both lists without 24,both lists,without,1.7508413348806329,,
+seed 2,EDGE,closer,both lists without 36,both lists,without,0.2106672135054879,,
+seed 2,EDGE,closer,both lists,speed list,both,2.0795255566782913,,
+seed 2,EDGE,closer,both lists,angle list,both,0.016781377225342453,,
+seed 2,EDGE,closer,speed list,layer 4's 6 features,before,0.3430747175633684,,
+seed 2,EDGE,closer,speed list,average speed in 18 groups,before,-5.013066723815385,,
+seed 2,EDGE,closer,angle list,layer 4's 6 features,before,2.4058188970163172,,
+seed 2,EDGE,closer,angle list,average speed in 18 groups,before,-2.950322544362436,,
+seed 2,EDGE,closer,both lists,layer 4's 6 features,before,2.4226002742416597,,
+seed 2,EDGE,closer,both lists,average speed in 18 groups,before,-2.9335411671370935,,
+seed 2,EDGE,ten,speed list without 1,speed list,without,-0.5354784915254811,,
+seed 2,EDGE,ten,speed list without 7,speed list,without,-1.7093185583274817,,
+seed 2,EDGE,ten,speed list without 9,speed list,without,1.6572038768231039,,
+seed 2,EDGE,ten,speed list without 17,speed list,without,2.380230819861481,,
+seed 2,EDGE,ten,speed list without 36,speed list,without,-1.4428626906131967,,
+seed 2,EDGE,ten,speed list with 10 added back,speed list,added back,-0.39409206932450047,,
+seed 2,EDGE,ten,speed list with 15 added back,speed list,added back,-0.3342630444653736,,
+seed 2,EDGE,ten,speed list with 41a added back,speed list,added back,-0.648074278188048,,
+seed 2,EDGE,ten,angle list without 20,angle list,without,0.09795765830079972,,
+seed 2,EDGE,ten,angle list without 24,angle list,without,2.8231629838892047,,
+seed 2,EDGE,ten,angle list without 34,angle list,without,-0.5369907580125783,,
+seed 2,EDGE,ten,angle list without 36,angle list,without,-0.6081001131379367,,
+seed 2,EDGE,ten,angle list without 53,angle list,without,-4.120823362356717,,
+seed 2,EDGE,ten,angle list with 38 added back,angle list,added back,1.089743671390707,,
+seed 2,EDGE,ten,"speed, all after step 2",speed list,added back,-1.06340884543539,,
+seed 2,EDGE,ten,speed list with 41a in place of 9,speed list,swap,-0.10483969578977792,,
+seed 2,EDGE,ten,both lists without 17,both lists,without,0.8998918097426127,,
+seed 2,EDGE,ten,both lists without 24,both lists,without,2.0681123580369842,,
+seed 2,EDGE,ten,both lists without 36,both lists,without,-0.5387945067212314,,
+seed 2,EDGE,ten,both lists,speed list,both,1.1260128929065303,,
+seed 2,EDGE,ten,both lists,angle list,both,1.9217172919945682,,
+seed 2,EDGE,ten,speed list,layer 4's 6 features,before,0.556471327688584,,
+seed 2,EDGE,ten,speed list,average speed in 18 groups,before,-1.8957429522991163,,
+seed 2,EDGE,ten,angle list,layer 4's 6 features,before,-0.23923307139945393,,
+seed 2,EDGE,ten,angle list,average speed in 18 groups,before,-2.691447351387154,,
+seed 2,EDGE,ten,both lists,layer 4's 6 features,before,1.6824842205951143,,
+seed 2,EDGE,ten,both lists,average speed in 18 groups,before,-0.769730059392586,,
+seed 2,DB,closer,speed list without 1,speed list,without,-1.6358487197223468,,
+seed 2,DB,closer,speed list without 7,speed list,without,-0.8370787404456053,,
+seed 2,DB,closer,speed list without 9,speed list,without,1.6246290525531606,,
+seed 2,DB,closer,speed list without 17,speed list,without,2.5605410732726597,,
+seed 2,DB,closer,speed list without 36,speed list,without,-4.251705242772999,,
+seed 2,DB,closer,speed list with 10 added back,speed list,added back,-0.9362363271866769,,
+seed 2,DB,closer,speed list with 15 added back,speed list,added back,-0.460946557388084,,
+seed 2,DB,closer,speed list with 41a added back,speed list,added back,-0.9744127764620742,,
+seed 2,DB,closer,angle list without 20,angle list,without,-0.22813148184279441,,
+seed 2,DB,closer,angle list without 24,angle list,without,2.078034830079403,,
+seed 2,DB,closer,angle list without 34,angle list,without,0.11448705476020393,,
+seed 2,DB,closer,angle list without 36,angle list,without,-1.7440174293186885,,
+seed 2,DB,closer,angle list without 53,angle list,without,-1.9298688795498435,,
+seed 2,DB,closer,angle list with 38 added back,angle list,added back,0.28571616573982794,,
+seed 2,DB,closer,"speed, all after step 2",speed list,added back,-1.7252001830595987,,
+seed 2,DB,closer,speed list with 41a in place of 9,speed list,swap,-0.049728320317541375,,
+seed 2,DB,closer,both lists without 17,both lists,without,1.427554122645617,,
+seed 2,DB,closer,both lists without 24,both lists,without,1.2522941212536836,,
+seed 2,DB,closer,both lists without 36,both lists,without,-0.951551120621815,,
+seed 2,DB,closer,both lists,speed list,both,1.3773937809389736,,
+seed 2,DB,closer,both lists,angle list,both,0.11357302144706694,,
+seed 2,DB,closer,speed list,layer 4's 6 features,before,-1.5804819945971502,,
+seed 2,DB,closer,speed list,average speed in 18 groups,before,-0.7484886468660932,,
+seed 2,DB,closer,angle list,layer 4's 6 features,before,-0.3166612351052436,,
+seed 2,DB,closer,angle list,average speed in 18 groups,before,0.5153321126258135,,
+seed 2,DB,closer,both lists,layer 4's 6 features,before,-0.20308821365817664,,
+seed 2,DB,closer,both lists,average speed in 18 groups,before,0.6289051340728804,,
+seed 2,DB,ten,speed list without 1,speed list,without,-1.058145719440816,,
+seed 2,DB,ten,speed list without 7,speed list,without,-1.0325865034320287,,
+seed 2,DB,ten,speed list without 9,speed list,without,0.5765476187005873,,
+seed 2,DB,ten,speed list without 17,speed list,without,1.7118001873542,,
+seed 2,DB,ten,speed list without 36,speed list,without,-5.763924978685793,,
+seed 2,DB,ten,speed list with 10 added back,speed list,added back,-0.377146472666837,,
+seed 2,DB,ten,speed list with 15 added back,speed list,added back,-0.6046176083729762,,
+seed 2,DB,ten,speed list with 41a added back,speed list,added back,-0.6695310077722354,,
+seed 2,DB,ten,angle list without 20,angle list,without,0.18591995102502779,,
+seed 2,DB,ten,angle list without 24,angle list,without,0.976930031056213,,
+seed 2,DB,ten,angle list without 34,angle list,without,-0.07285717176259254,,
+seed 2,DB,ten,angle list without 36,angle list,without,-2.1332287679997535,,
+seed 2,DB,ten,angle list without 53,angle list,without,-3.094202752723689,,
+seed 2,DB,ten,angle list with 38 added back,angle list,added back,0.048654411686115395,,
+seed 2,DB,ten,"speed, all after step 2",speed list,added back,-1.2936652361948546,,
+seed 2,DB,ten,speed list with 41a in place of 9,speed list,swap,-0.25365438476407576,,
+seed 2,DB,ten,both lists without 17,both lists,without,0.42739535985060684,,
+seed 2,DB,ten,both lists without 24,both lists,without,0.5606133070289161,,
+seed 2,DB,ten,both lists without 36,both lists,without,-0.2387662841074274,,
+seed 2,DB,ten,both lists,speed list,both,2.755620550862048,,
+seed 2,DB,ten,both lists,angle list,both,0.3749134600452777,,
+seed 2,DB,ten,speed list,layer 4's 6 features,before,0.3249061629603318,,
+seed 2,DB,ten,speed list,average speed in 18 groups,before,2.505389602755386,,
+seed 2,DB,ten,angle list,layer 4's 6 features,before,2.705613253777102,,
+seed 2,DB,ten,angle list,average speed in 18 groups,before,4.886096693572156,,
+seed 2,DB,ten,both lists,layer 4's 6 features,before,3.0805267138223797,,
+seed 2,DB,ten,both lists,average speed in 18 groups,before,5.261010153617434,,
+no logs,routes,closer,speed list without 17,speed list,without,0.37158362715535986,,
+no logs,routes,closer,speed list without 36,speed list,without,-0.554049094621142,,
+no logs,routes,closer,angle list without 24,angle list,without,0.22181811005017238,,
+no logs,routes,closer,angle list without 36,angle list,without,-1.3932943359741614,,
+no logs,routes,closer,both lists without 17,both lists,without,0.18996998932624365,,
+no logs,routes,closer,both lists without 24,both lists,without,0.1556052464547264,,
+no logs,routes,closer,both lists without 36,both lists,without,0.007406942123687088,,
+no logs,routes,closer,both lists,speed list,both,0.22433038699109176,,
+no logs,routes,closer,both lists,angle list,both,1.2334742614511498,,
+no logs,routes,ten,speed list without 17,speed list,without,0.06107093440321876,,
+no logs,routes,ten,speed list without 36,speed list,without,-2.4838062208525784,,
+no logs,routes,ten,angle list without 24,angle list,without,0.0739973162565839,,
+no logs,routes,ten,angle list without 36,angle list,without,-3.584606230108008,,
+no logs,routes,ten,both lists without 17,both lists,without,-0.28427042960335314,,
+no logs,routes,ten,both lists without 24,both lists,without,-0.019159216643799937,,
+no logs,routes,ten,both lists without 36,both lists,without,0.13478548404041746,,
+no logs,routes,ten,both lists,speed list,both,1.0237302466456732,,
+no logs,routes,ten,both lists,angle list,both,3.168745212042019,,
+start moved 2 frames,routes,closer,both lists,speed list,both,0.42648745088350637,,
+start moved 2 frames,routes,closer,both lists,angle list,both,1.7315139522831444,,
+start moved 2 frames,routes,closer,speed list,layer 4's 6 features,before,-0.9381934075433875,,
+start moved 2 frames,routes,closer,angle list,layer 4's 6 features,before,-2.2432199089430256,,
+start moved 2 frames,routes,closer,both lists,layer 4's 6 features,before,-0.5117059566598812,,
+start moved 2 frames,routes,ten,both lists,speed list,both,1.4851497601403203,,
+start moved 2 frames,routes,ten,both lists,angle list,both,3.9027220564694787,,
+start moved 2 frames,routes,ten,speed list,layer 4's 6 features,before,-0.9963701929636244,,
+start moved 2 frames,routes,ten,angle list,layer 4's 6 features,before,-3.4139424892927828,,
+start moved 2 frames,routes,ten,both lists,layer 4's 6 features,before,0.4887795671766959,,
+slip of one window,routes,closer,both lists,speed list,both,0.03001430422357032,,
+slip of one window,routes,closer,both lists,angle list,both,2.0122519705709863,,
+slip of one window,routes,closer,speed list,layer 4's 6 features,before,-0.14021580103298703,,
+slip of one window,routes,closer,angle list,layer 4's 6 features,before,-2.122453467380403,,
+slip of one window,routes,closer,both lists,layer 4's 6 features,before,-0.11020149680941671,,
+slip of one window,routes,ten,both lists,speed list,both,-0.15655297636260102,,
+slip of one window,routes,ten,both lists,angle list,both,3.3448479899738714,,
+slip of one window,routes,ten,speed list,layer 4's 6 features,before,-0.07204317309330932,,
+slip of one window,routes,ten,angle list,layer 4's 6 features,before,-3.573444139429782,,
+slip of one window,routes,ten,both lists,layer 4's 6 features,before,-0.22859614945591034,,
+labels shuffled,routes,closer,both lists,speed list,both,0.06207815242544257,,
+labels shuffled,routes,closer,both lists,angle list,both,0.027142603738731452,,
+labels shuffled,routes,closer,speed list,layer 4's 6 features,before,-0.04406621897413743,,
+labels shuffled,routes,closer,angle list,layer 4's 6 features,before,-0.009130670287426312,,
+labels shuffled,routes,closer,both lists,layer 4's 6 features,before,0.01801193345130514,,
+labels shuffled,routes,ten,both lists,speed list,both,-0.022776864068363878,,
+labels shuffled,routes,ten,both lists,angle list,both,-0.20135733844113268,,
+labels shuffled,routes,ten,speed list,layer 4's 6 features,before,-0.06379437851784253,,
+labels shuffled,routes,ten,angle list,layer 4's 6 features,before,0.11478609585492627,,
+labels shuffled,routes,ten,both lists,layer 4's 6 features,before,-0.08657124258620641,,
+no logs,position,closer,speed list without 17,speed list,without,0.5825588815695681,,
+no logs,position,closer,speed list without 36,speed list,without,-1.026062381120667,,
+no logs,position,closer,angle list without 24,angle list,without,0.5282498914014155,,
+no logs,position,closer,angle list without 36,angle list,without,-8.124563563525932,,
+no logs,position,closer,both lists without 17,both lists,without,0.21168155259823607,,
+no logs,position,closer,both lists without 24,both lists,without,0.3639403526731968,,
+no logs,position,closer,both lists without 36,both lists,without,-1.0626884952202857,,
+no logs,position,closer,both lists,speed list,both,-2.0233228302361113,,
+no logs,position,closer,both lists,angle list,both,4.241695144554754,,
+no logs,position,ten,speed list without 17,speed list,without,-0.22779791236370528,,
+no logs,position,ten,speed list without 36,speed list,without,-1.134315618833071,,
+no logs,position,ten,angle list without 24,angle list,without,0.2955286247407045,,
+no logs,position,ten,angle list without 36,angle list,without,-11.090508416437356,,
+no logs,position,ten,both lists without 17,both lists,without,-0.13125046594303313,,
+no logs,position,ten,both lists without 24,both lists,without,0.0698464165814272,,
+no logs,position,ten,both lists without 36,both lists,without,-0.4810023710616491,,
+no logs,position,ten,both lists,speed list,both,-0.20081215567578425,,
+no logs,position,ten,both lists,angle list,both,2.7021627851212457,,
+start moved 2 frames,position,closer,both lists,speed list,both,-2.9538794473857877,,
+start moved 2 frames,position,closer,both lists,angle list,both,5.268237720770749,,
+start moved 2 frames,position,closer,speed list,layer 4's 6 features,before,5.916880465825173,,
+start moved 2 frames,position,closer,angle list,layer 4's 6 features,before,-2.3052367023313636,,
+start moved 2 frames,position,closer,both lists,layer 4's 6 features,before,2.9630010184393853,,
+start moved 2 frames,position,ten,both lists,speed list,both,-1.4709110853789582,,
+start moved 2 frames,position,ten,both lists,angle list,both,3.4861407209004796,,
+start moved 2 frames,position,ten,speed list,layer 4's 6 features,before,3.14760328161956,,
+start moved 2 frames,position,ten,angle list,layer 4's 6 features,before,-1.809448524659878,,
+start moved 2 frames,position,ten,both lists,layer 4's 6 features,before,1.6766921962406016,,
+slip of one window,position,closer,both lists,speed list,both,-3.255392934268002,,
+slip of one window,position,closer,both lists,angle list,both,4.320317978852721,,
+slip of one window,position,closer,speed list,layer 4's 6 features,before,6.023675414910713,,
+slip of one window,position,closer,angle list,layer 4's 6 features,before,-1.5520354982100102,,
+slip of one window,position,closer,both lists,layer 4's 6 features,before,2.7682824806427107,,
+slip of one window,position,ten,both lists,speed list,both,-1.768290793414991,,
+slip of one window,position,ten,both lists,angle list,both,3.6949779305385206,,
+slip of one window,position,ten,speed list,layer 4's 6 features,before,3.436167810987058,,
+slip of one window,position,ten,angle list,layer 4's 6 features,before,-2.0271009129664534,,
+slip of one window,position,ten,both lists,layer 4's 6 features,before,1.6678770175720672,,
+labels shuffled,position,closer,both lists,speed list,both,-0.0050124973170326825,,
+labels shuffled,position,closer,both lists,angle list,both,0.06506792557554775,,
+labels shuffled,position,closer,speed list,layer 4's 6 features,before,0.10001208459122779,,
+labels shuffled,position,closer,angle list,layer 4's 6 features,before,0.02993166169864736,,
+labels shuffled,position,closer,both lists,layer 4's 6 features,before,0.09499958727419511,,
+labels shuffled,position,ten,both lists,speed list,both,-0.39912622756322946,,
+labels shuffled,position,ten,both lists,angle list,both,-0.1404217139665711,,
+labels shuffled,position,ten,speed list,layer 4's 6 features,before,0.20913014546120223,,
+labels shuffled,position,ten,angle list,layer 4's 6 features,before,-0.049574368135456126,,
+labels shuffled,position,ten,both lists,layer 4's 6 features,before,-0.18999608210202723,,
+no logs,WR,closer,speed list without 17,speed list,without,1.4976603593448061,,
+no logs,WR,closer,speed list without 36,speed list,without,-4.332881852704531,,
+no logs,WR,closer,angle list without 24,angle list,without,1.222112425287449,,
+no logs,WR,closer,angle list without 36,angle list,without,-1.5246412643593032,,
+no logs,WR,closer,both lists without 17,both lists,without,0.8143862124915557,,
+no logs,WR,closer,both lists without 24,both lists,without,0.765647556993386,,
+no logs,WR,closer,both lists without 36,both lists,without,-0.44732938631774743,,
+no logs,WR,closer,both lists,speed list,both,0.11720415482106716,,
+no logs,WR,closer,both lists,angle list,both,1.628763369184611,,
+no logs,WR,ten,speed list without 17,speed list,without,0.629523955860293,,
+no logs,WR,ten,speed list without 36,speed list,without,-7.103376107793238,,
+no logs,WR,ten,angle list without 24,angle list,without,0.9448945280451397,,
+no logs,WR,ten,angle list without 36,angle list,without,-5.902007272175254,,
+no logs,WR,ten,both lists without 17,both lists,without,0.4274475164924496,,
+no logs,WR,ten,both lists without 24,both lists,without,0.30033563125205376,,
+no logs,WR,ten,both lists without 36,both lists,without,0.09339597611982242,,
+no logs,WR,ten,both lists,speed list,both,0.7097775941346356,,
+no logs,WR,ten,both lists,angle list,both,2.8747605720353135,,
+start moved 2 frames,WR,closer,both lists,speed list,both,1.5905127642617174,,
+start moved 2 frames,WR,closer,both lists,angle list,both,0.7649221249301377,,
+start moved 2 frames,WR,closer,speed list,layer 4's 6 features,before,-1.3600824635666697,,
+start moved 2 frames,WR,closer,angle list,layer 4's 6 features,before,-0.53449182423509,,
+start moved 2 frames,WR,closer,both lists,layer 4's 6 features,before,0.23043030069504766,,
+start moved 2 frames,WR,ten,both lists,speed list,both,2.1897708693713867,,
+start moved 2 frames,WR,ten,both lists,angle list,both,4.663156315547127,,
+start moved 2 frames,WR,ten,speed list,layer 4's 6 features,before,0.8275061161815671,,
+start moved 2 frames,WR,ten,angle list,layer 4's 6 features,before,-1.6458793299941732,,
+start moved 2 frames,WR,ten,both lists,layer 4's 6 features,before,3.0172769855529538,,
+slip of one window,WR,closer,both lists,speed list,both,1.0686781394098261,,
+slip of one window,WR,closer,both lists,angle list,both,1.204391866796655,,
+slip of one window,WR,closer,speed list,layer 4's 6 features,before,0.03017756747168221,,
+slip of one window,WR,closer,angle list,layer 4's 6 features,before,-0.10553615991514675,,
+slip of one window,WR,closer,both lists,layer 4's 6 features,before,1.0988557068815084,,
+slip of one window,WR,ten,both lists,speed list,both,2.0268208619936416,,
+slip of one window,WR,ten,both lists,angle list,both,4.561704116114996,,
+slip of one window,WR,ten,speed list,layer 4's 6 features,before,1.8637527074867961,,
+slip of one window,WR,ten,angle list,layer 4's 6 features,before,-0.6711305466345578,,
+slip of one window,WR,ten,both lists,layer 4's 6 features,before,3.8905735694804378,,
+labels shuffled,WR,closer,both lists,speed list,both,0.08490641351590256,,
+labels shuffled,WR,closer,both lists,angle list,both,-0.12402776030626228,,
+labels shuffled,WR,closer,speed list,layer 4's 6 features,before,-0.35525629691284166,,
+labels shuffled,WR,closer,angle list,layer 4's 6 features,before,-0.14632212309067683,,
+labels shuffled,WR,closer,both lists,layer 4's 6 features,before,-0.2703498833969391,,
+labels shuffled,WR,ten,both lists,speed list,both,-0.05619746340753817,,
+labels shuffled,WR,ten,both lists,angle list,both,0.4097012590114506,,
+labels shuffled,WR,ten,speed list,layer 4's 6 features,before,-0.20123605168533576,,
+labels shuffled,WR,ten,angle list,layer 4's 6 features,before,-0.6671347741043245,,
+labels shuffled,WR,ten,both lists,layer 4's 6 features,before,-0.25743351509287393,,
+no logs,TE,closer,speed list without 17,speed list,without,2.1170411192356653,,
+no logs,TE,closer,speed list without 36,speed list,without,-2.518730934144642,,
+no logs,TE,closer,angle list without 24,angle list,without,2.004071089779103,,
+no logs,TE,closer,angle list without 36,angle list,without,-2.3706809502953945,,
+no logs,TE,closer,both lists without 17,both lists,without,1.1956170425083315,,
+no logs,TE,closer,both lists without 24,both lists,without,0.9983876953530881,,
+no logs,TE,closer,both lists without 36,both lists,without,-0.5874175952207423,,
+no logs,TE,closer,both lists,speed list,both,0.08175474269313554,,
+no logs,TE,closer,both lists,angle list,both,2.1490614766472618,,
+no logs,TE,ten,speed list without 17,speed list,without,1.8205803009702066,,
+no logs,TE,ten,speed list without 36,speed list,without,-6.072206936133185,,
+no logs,TE,ten,angle list without 24,angle list,without,2.312007468216237,,
+no logs,TE,ten,angle list without 36,angle list,without,-3.620460276235818,,
+no logs,TE,ten,both lists without 17,both lists,without,0.85171548489879,,
+no logs,TE,ten,both lists without 24,both lists,without,0.9084204730590386,,
+no logs,TE,ten,both lists without 36,both lists,without,-0.6537706172044295,,
+no logs,TE,ten,both lists,speed list,both,1.9943943012220302,,
+no logs,TE,ten,both lists,angle list,both,3.5227902839660317,,
+start moved 2 frames,TE,closer,both lists,speed list,both,0.86266985227833,,
+start moved 2 frames,TE,closer,both lists,angle list,both,1.6970658691088971,,
+start moved 2 frames,TE,closer,speed list,layer 4's 6 features,before,-0.2438337245323794,,
+start moved 2 frames,TE,closer,angle list,layer 4's 6 features,before,-1.0782297413629465,,
+start moved 2 frames,TE,closer,both lists,layer 4's 6 features,before,0.6188361277459506,,
+start moved 2 frames,TE,ten,both lists,speed list,both,3.036171764989845,,
+start moved 2 frames,TE,ten,both lists,angle list,both,3.6251617141981427,,
+start moved 2 frames,TE,ten,speed list,layer 4's 6 features,before,-0.7557637113328184,,
+start moved 2 frames,TE,ten,angle list,layer 4's 6 features,before,-1.344753660541116,,
+start moved 2 frames,TE,ten,both lists,layer 4's 6 features,before,2.280408053657027,,
+slip of one window,TE,closer,both lists,speed list,both,0.7568751725201821,,
+slip of one window,TE,closer,both lists,angle list,both,1.4877436745876764,,
+slip of one window,TE,closer,speed list,layer 4's 6 features,before,0.2034197702463416,,
+slip of one window,TE,closer,angle list,layer 4's 6 features,before,-0.5274487318211527,,
+slip of one window,TE,closer,both lists,layer 4's 6 features,before,0.9602949427665237,,
+slip of one window,TE,ten,both lists,speed list,both,2.4776515930076073,,
+slip of one window,TE,ten,both lists,angle list,both,1.3802005254954395,,
+slip of one window,TE,ten,speed list,layer 4's 6 features,before,0.2025490950164084,,
+slip of one window,TE,ten,angle list,layer 4's 6 features,before,1.3000001625285762,,
+slip of one window,TE,ten,both lists,layer 4's 6 features,before,2.6802006880240157,,
+labels shuffled,TE,closer,both lists,speed list,both,0.07549916369788434,,
+labels shuffled,TE,closer,both lists,angle list,both,-0.18884590199959206,,
+labels shuffled,TE,closer,speed list,layer 4's 6 features,before,0.13853616410116842,,
+labels shuffled,TE,closer,angle list,layer 4's 6 features,before,0.4028812297986448,,
+labels shuffled,TE,closer,both lists,layer 4's 6 features,before,0.21403532779905277,,
+labels shuffled,TE,ten,both lists,speed list,both,0.2383795163034481,,
+labels shuffled,TE,ten,both lists,angle list,both,-0.5412935590525265,,
+labels shuffled,TE,ten,speed list,layer 4's 6 features,before,-0.35689101933484757,,
+labels shuffled,TE,ten,angle list,layer 4's 6 features,before,0.42278205602112706,,
+labels shuffled,TE,ten,both lists,layer 4's 6 features,before,-0.11851150303139946,,
+no logs,OL,closer,speed list without 17,speed list,without,3.3154834651661247,,
+no logs,OL,closer,speed list without 36,speed list,without,-1.8173275427710962,,
+no logs,OL,closer,angle list without 24,angle list,without,3.4373562993209674,,
+no logs,OL,closer,angle list without 36,angle list,without,-3.9066645358676197,,
+no logs,OL,closer,both lists without 17,both lists,without,1.3301168591766555,,
+no logs,OL,closer,both lists without 24,both lists,without,1.839746966922931,,
+no logs,OL,closer,both lists without 36,both lists,without,-0.7436234485332847,,
+no logs,OL,closer,both lists,speed list,both,-0.9426135096475718,,
+no logs,OL,closer,both lists,angle list,both,3.054241325063188,,
+no logs,OL,ten,speed list without 17,speed list,without,1.3318280515750445,,
+no logs,OL,ten,speed list without 36,speed list,without,-2.0575156091009887,,
+no logs,OL,ten,angle list without 24,angle list,without,2.4040383296580075,,
+no logs,OL,ten,angle list without 36,angle list,without,-1.931595389922876,,
+no logs,OL,ten,both lists without 17,both lists,without,0.3619867133935486,,
+no logs,OL,ten,both lists without 24,both lists,without,1.3326420036717366,,
+no logs,OL,ten,both lists without 36,both lists,without,-0.48344403856773965,,
+no logs,OL,ten,both lists,speed list,both,-0.46478199773875417,,
+no logs,OL,ten,both lists,angle list,both,1.8028854138932502,,
+start moved 2 frames,OL,closer,both lists,speed list,both,-0.5103646674864706,,
+start moved 2 frames,OL,closer,both lists,angle list,both,2.9226017207189585,,
+start moved 2 frames,OL,closer,speed list,layer 4's 6 features,before,2.5758839530320756,,
+start moved 2 frames,OL,closer,angle list,layer 4's 6 features,before,-0.8570824351733535,,
+start moved 2 frames,OL,closer,both lists,layer 4's 6 features,before,2.065519285545605,,
+start moved 2 frames,OL,ten,both lists,speed list,both,0.45423162001011974,,
+start moved 2 frames,OL,ten,both lists,angle list,both,1.0885603966494415,,
+start moved 2 frames,OL,ten,speed list,layer 4's 6 features,before,-0.24015815555812026,,
+start moved 2 frames,OL,ten,angle list,layer 4's 6 features,before,-0.874486932197442,,
+start moved 2 frames,OL,ten,both lists,layer 4's 6 features,before,0.21407346445199948,,
+slip of one window,OL,closer,both lists,speed list,both,1.0275677666186027,,
+slip of one window,OL,closer,both lists,angle list,both,1.844744077806979,,
+slip of one window,OL,closer,speed list,layer 4's 6 features,before,0.7404653867518505,,
+slip of one window,OL,closer,angle list,layer 4's 6 features,before,-0.07671092443652583,,
+slip of one window,OL,closer,both lists,layer 4's 6 features,before,1.7680331533704532,,
+slip of one window,OL,ten,both lists,speed list,both,1.0080351998232118,,
+slip of one window,OL,ten,both lists,angle list,both,0.8130925970487937,,
+slip of one window,OL,ten,speed list,layer 4's 6 features,before,-0.3372005812504426,,
+slip of one window,OL,ten,angle list,layer 4's 6 features,before,-0.1422579784760245,,
+slip of one window,OL,ten,both lists,layer 4's 6 features,before,0.6708346185727692,,
+labels shuffled,OL,closer,both lists,speed list,both,0.20350393331706584,,
+labels shuffled,OL,closer,both lists,angle list,both,-0.20582713651459272,,
+labels shuffled,OL,closer,speed list,layer 4's 6 features,before,-0.0810079910735837,,
+labels shuffled,OL,closer,angle list,layer 4's 6 features,before,0.32832307875807487,,
+labels shuffled,OL,closer,both lists,layer 4's 6 features,before,0.12249594224348215,,
+labels shuffled,OL,ten,both lists,speed list,both,-0.22619479614569293,,
+labels shuffled,OL,ten,both lists,angle list,both,0.30122952598102337,,
+labels shuffled,OL,ten,speed list,layer 4's 6 features,before,0.12972735315218742,,
+labels shuffled,OL,ten,angle list,layer 4's 6 features,before,-0.3976969689745289,,
+labels shuffled,OL,ten,both lists,layer 4's 6 features,before,-0.09646744299350551,,
+no logs,DL,closer,speed list without 17,speed list,without,2.497322337519293,,
+no logs,DL,closer,speed list without 36,speed list,without,-1.4161393189623226,,
+no logs,DL,closer,angle list without 24,angle list,without,1.8747049875796193,,
+no logs,DL,closer,angle list without 36,angle list,without,-1.3278338830823913,,
+no logs,DL,closer,both lists without 17,both lists,without,1.2314947722257585,,
+no logs,DL,closer,both lists without 24,both lists,without,1.1362838078108268,,
+no logs,DL,closer,both lists without 36,both lists,without,-0.37349229328965805,,
+no logs,DL,closer,both lists,speed list,both,0.41923355448328437,,
+no logs,DL,closer,both lists,angle list,both,0.6778853224068655,,
+no logs,DL,ten,speed list without 17,speed list,without,1.2305842203574002,,
+no logs,DL,ten,speed list without 36,speed list,without,-1.3645406732509286,,
+no logs,DL,ten,angle list without 24,angle list,without,1.5919935250266235,,
+no logs,DL,ten,angle list without 36,angle list,without,-0.7276595580591447,,
+no logs,DL,ten,both lists without 17,both lists,without,0.5317952267197796,,
+no logs,DL,ten,both lists without 24,both lists,without,1.0582121488084368,,
+no logs,DL,ten,both lists without 36,both lists,without,-0.256256485912175,,
+no logs,DL,ten,both lists,speed list,both,-0.2439199637531999,,
+no logs,DL,ten,both lists,angle list,both,0.2376560283195488,,
+start moved 2 frames,DL,closer,both lists,speed list,both,1.4595737312459676,,
+start moved 2 frames,DL,closer,both lists,angle list,both,0.007967940042291843,,
+start moved 2 frames,DL,closer,speed list,layer 4's 6 features,before,-0.5238326734533985,,
+start moved 2 frames,DL,closer,angle list,layer 4's 6 features,before,0.9277731177502773,,
+start moved 2 frames,DL,closer,both lists,layer 4's 6 features,before,0.9357410577925691,,
+start moved 2 frames,DL,ten,both lists,speed list,both,1.2474560483987034,,
+start moved 2 frames,DL,ten,both lists,angle list,both,0.08155008866150126,,
+start moved 2 frames,DL,ten,speed list,layer 4's 6 features,before,-0.2867830358701582,,
+start moved 2 frames,DL,ten,angle list,layer 4's 6 features,before,0.8791229238670439,,
+start moved 2 frames,DL,ten,both lists,layer 4's 6 features,before,0.9606730125285452,,
+slip of one window,DL,closer,both lists,speed list,both,1.1749733651169407,,
+slip of one window,DL,closer,both lists,angle list,both,0.6116114163557,,
+slip of one window,DL,closer,speed list,layer 4's 6 features,before,1.0036213804841907,,
+slip of one window,DL,closer,angle list,layer 4's 6 features,before,1.5669833292454314,,
+slip of one window,DL,closer,both lists,layer 4's 6 features,before,2.1785947456011314,,
+slip of one window,DL,ten,both lists,speed list,both,0.7587954694995744,,
+slip of one window,DL,ten,both lists,angle list,both,0.1345471356799095,,
+slip of one window,DL,ten,speed list,layer 4's 6 features,before,0.11669054798370837,,
+slip of one window,DL,ten,angle list,layer 4's 6 features,before,0.7409388818033733,,
+slip of one window,DL,ten,both lists,layer 4's 6 features,before,0.8754860174832828,,
+labels shuffled,DL,closer,both lists,speed list,both,-0.2719985927575337,,
+labels shuffled,DL,closer,both lists,angle list,both,0.11530514323609964,,
+labels shuffled,DL,closer,speed list,layer 4's 6 features,before,0.2017764063384888,,
+labels shuffled,DL,closer,angle list,layer 4's 6 features,before,-0.1855273296551445,,
+labels shuffled,DL,closer,both lists,layer 4's 6 features,before,-0.07022218641904487,,
+labels shuffled,DL,ten,both lists,speed list,both,-0.5834471293415096,,
+labels shuffled,DL,ten,both lists,angle list,both,-0.3730784067605448,,
+labels shuffled,DL,ten,speed list,layer 4's 6 features,before,0.4990868578200267,,
+labels shuffled,DL,ten,angle list,layer 4's 6 features,before,0.288718135239062,,
+labels shuffled,DL,ten,both lists,layer 4's 6 features,before,-0.08436027152148284,,
+no logs,EDGE,closer,speed list without 17,speed list,without,2.827416329872534,,
+no logs,EDGE,closer,speed list without 36,speed list,without,-0.7142591218172925,,
+no logs,EDGE,closer,angle list without 24,angle list,without,2.2940790962875894,,
+no logs,EDGE,closer,angle list without 36,angle list,without,-0.5695669176108282,,
+no logs,EDGE,closer,both lists without 17,both lists,without,1.3544999446877313,,
+no logs,EDGE,closer,both lists without 24,both lists,without,1.3174125107058785,,
+no logs,EDGE,closer,both lists without 36,both lists,without,-0.04862832662361427,,
+no logs,EDGE,closer,both lists,speed list,both,0.29821793793901463,,
+no logs,EDGE,closer,both lists,angle list,both,0.7848400788656562,,
+no logs,EDGE,ten,speed list without 17,speed list,without,2.583180659711502,,
+no logs,EDGE,ten,speed list without 36,speed list,without,-1.6474301294050093,,
+no logs,EDGE,ten,angle list without 24,angle list,without,2.858457778196339,,
+no logs,EDGE,ten,angle list without 36,angle list,without,-0.9888679469033832,,
+no logs,EDGE,ten,both lists without 17,both lists,without,0.9861826320450717,,
+no logs,EDGE,ten,both lists without 24,both lists,without,1.3679749896651856,,
+no logs,EDGE,ten,both lists without 36,both lists,without,-0.15542739384312654,,
+no logs,EDGE,ten,both lists,speed list,both,0.09962035354941179,,
+no logs,EDGE,ten,both lists,angle list,both,2.222949085456733,,
+start moved 2 frames,EDGE,closer,both lists,speed list,both,1.5430026654877764,,
+start moved 2 frames,EDGE,closer,both lists,angle list,both,0.2791646598515598,,
+start moved 2 frames,EDGE,closer,speed list,layer 4's 6 features,before,-0.35506226480221414,,
+start moved 2 frames,EDGE,closer,angle list,layer 4's 6 features,before,0.9087757408340025,,
+start moved 2 frames,EDGE,closer,both lists,layer 4's 6 features,before,1.1879404006855623,,
+start moved 2 frames,EDGE,ten,both lists,speed list,both,0.9096965718119208,,
+start moved 2 frames,EDGE,ten,both lists,angle list,both,1.285642349413422,,
+start moved 2 frames,EDGE,ten,speed list,layer 4's 6 features,before,0.33498349141223116,,
+start moved 2 frames,EDGE,ten,angle list,layer 4's 6 features,before,-0.04096228618927,,
+start moved 2 frames,EDGE,ten,both lists,layer 4's 6 features,before,1.244680063224152,,
+slip of one window,EDGE,closer,both lists,speed list,both,1.3823770134560363,,
+slip of one window,EDGE,closer,both lists,angle list,both,0.5159674192071435,,
+slip of one window,EDGE,closer,speed list,layer 4's 6 features,before,0.9014179848642527,,
+slip of one window,EDGE,closer,angle list,layer 4's 6 features,before,1.7678275791131455,,
+slip of one window,EDGE,closer,both lists,layer 4's 6 features,before,2.283794998320289,,
+slip of one window,EDGE,ten,both lists,speed list,both,0.703798362075645,,
+slip of one window,EDGE,ten,both lists,angle list,both,0.8843491588412888,,
+slip of one window,EDGE,ten,speed list,layer 4's 6 features,before,1.2322757090834955,,
+slip of one window,EDGE,ten,angle list,layer 4's 6 features,before,1.0517249123178516,,
+slip of one window,EDGE,ten,both lists,layer 4's 6 features,before,1.9360740711591404,,
+labels shuffled,EDGE,closer,both lists,speed list,both,-0.41709486662373507,,
+labels shuffled,EDGE,closer,both lists,angle list,both,0.04136755913454948,,
+labels shuffled,EDGE,closer,speed list,layer 4's 6 features,before,0.7806456284688394,,
+labels shuffled,EDGE,closer,angle list,layer 4's 6 features,before,0.3221832027105549,,
+labels shuffled,EDGE,closer,both lists,layer 4's 6 features,before,0.3635507618451044,,
+labels shuffled,EDGE,ten,both lists,speed list,both,-0.16188297646061933,,
+labels shuffled,EDGE,ten,both lists,angle list,both,0.17204378899862327,,
+labels shuffled,EDGE,ten,speed list,layer 4's 6 features,before,0.31316653864577937,,
+labels shuffled,EDGE,ten,angle list,layer 4's 6 features,before,-0.020760226813463234,,
+labels shuffled,EDGE,ten,both lists,layer 4's 6 features,before,0.15128356218516004,,
+no logs,DB,closer,speed list without 17,speed list,without,2.921996191403082,,
+no logs,DB,closer,speed list without 36,speed list,without,-2.9273236544806736,,
+no logs,DB,closer,angle list without 24,angle list,without,1.3393229519402752,,
+no logs,DB,closer,angle list without 36,angle list,without,-2.5039193729707705,,
+no logs,DB,closer,both lists without 17,both lists,without,1.7222507049882267,,
+no logs,DB,closer,both lists without 24,both lists,without,0.6382326369075315,,
+no logs,DB,closer,both lists without 36,both lists,without,-0.7036828748209842,,
+no logs,DB,closer,both lists,speed list,both,0.9204662827366548,,
+no logs,DB,closer,both lists,angle list,both,-0.24272560988259784,,
+no logs,DB,ten,speed list without 17,speed list,without,0.9340137747648214,,
+no logs,DB,ten,speed list without 36,speed list,without,-3.192561811782369,,
+no logs,DB,ten,angle list without 24,angle list,without,0.6724168899992264,,
+no logs,DB,ten,angle list without 36,angle list,without,-3.059233335836481,,
+no logs,DB,ten,both lists without 17,both lists,without,0.30052477890848195,,
+no logs,DB,ten,both lists without 24,both lists,without,0.3540832992195959,,
+no logs,DB,ten,both lists without 36,both lists,without,-0.11539945901579074,,
+no logs,DB,ten,both lists,speed list,both,1.4174653396123489,,
+no logs,DB,ten,both lists,angle list,both,0.4518206466780583,,
+start moved 2 frames,DB,closer,both lists,speed list,both,1.342594100348137,,
+start moved 2 frames,DB,closer,both lists,angle list,both,-0.012255892688770587,,
+start moved 2 frames,DB,closer,speed list,layer 4's 6 features,before,-1.7268586432558948,,
+start moved 2 frames,DB,closer,angle list,layer 4's 6 features,before,-0.3720086502189872,,
+start moved 2 frames,DB,closer,both lists,layer 4's 6 features,before,-0.3842645429077578,,
+start moved 2 frames,DB,ten,both lists,speed list,both,2.1746899685425944,,
+start moved 2 frames,DB,ten,both lists,angle list,both,0.2829327824521073,,
+start moved 2 frames,DB,ten,speed list,layer 4's 6 features,before,0.19129465312872185,,
+start moved 2 frames,DB,ten,angle list,layer 4's 6 features,before,2.083051839219209,,
+start moved 2 frames,DB,ten,both lists,layer 4's 6 features,before,2.3659846216713163,,
+slip of one window,DB,closer,both lists,speed list,both,1.2567539002772463,,
+slip of one window,DB,closer,both lists,angle list,both,0.6882173219278656,,
+slip of one window,DB,closer,speed list,layer 4's 6 features,before,0.1248599827772523,,
+slip of one window,DB,closer,angle list,layer 4's 6 features,before,0.6933965611266331,,
+slip of one window,DB,closer,both lists,layer 4's 6 features,before,1.3816138830544986,,
+slip of one window,DB,ten,both lists,speed list,both,1.2038834129293008,,
+slip of one window,DB,ten,both lists,angle list,both,0.5120350834462357,,
+slip of one window,DB,ten,speed list,layer 4's 6 features,before,1.3744938560130038,,
+slip of one window,DB,ten,angle list,layer 4's 6 features,before,2.066342185496069,,
+slip of one window,DB,ten,both lists,layer 4's 6 features,before,2.5783772689423046,,
+labels shuffled,DB,closer,both lists,speed list,both,-0.07047102816347461,,
+labels shuffled,DB,closer,both lists,angle list,both,0.022529053287243528,,
+labels shuffled,DB,closer,speed list,layer 4's 6 features,before,0.12159692399929156,,
+labels shuffled,DB,closer,angle list,layer 4's 6 features,before,0.02859684254857342,,
+labels shuffled,DB,closer,both lists,layer 4's 6 features,before,0.05112589583581695,,
+labels shuffled,DB,ten,both lists,speed list,both,-0.021688591707032856,,
+labels shuffled,DB,ten,both lists,angle list,both,-0.34565892076820326,,
+labels shuffled,DB,ten,speed list,layer 4's 6 features,before,-0.16858572142216666,,
+labels shuffled,DB,ten,angle list,layer 4's 6 features,before,0.15538460763900375,,
+labels shuffled,DB,ten,both lists,layer 4's 6 features,before,-0.1902743131291995,,
+cut before smoothing,routes,closer,both lists,speed list,both,0.2708306026276759,,
+cut before smoothing,routes,closer,both lists,angle list,both,1.6542597547764402,,
+cut before smoothing,routes,closer,speed list,layer 4's 6 features,before,-0.8156201091061632,,
+cut before smoothing,routes,closer,angle list,layer 4's 6 features,before,-2.1990492612549275,,
+cut before smoothing,routes,closer,both lists,layer 4's 6 features,before,-0.5447895064784873,,
+cut before smoothing,routes,closer,"speed list, 7 from the whole play",speed list,throw,0.10397253487963098,,
+cut before smoothing,routes,closer,"both lists, 7 from the whole play",both lists,throw,0.049566257755543575,,
+cut before smoothing,routes,ten,both lists,speed list,both,0.2726105099370919,,
+cut before smoothing,routes,ten,both lists,angle list,both,3.469721574662323,,
+cut before smoothing,routes,ten,speed list,layer 4's 6 features,before,-0.8368339962366882,,
+cut before smoothing,routes,ten,angle list,layer 4's 6 features,before,-4.033945060961919,,
+cut before smoothing,routes,ten,both lists,layer 4's 6 features,before,-0.5642234862995963,,
+cut before smoothing,routes,ten,"speed list, 7 from the whole play",speed list,throw,0.2845510618429614,,
+cut before smoothing,routes,ten,"both lists, 7 from the whole play",both lists,throw,0.37963656525132805,,
+main,drills,closer,speed list without 1,speed list,without,-2.3968041926437564,-2.549750804591267,-2.2084326992592938
+main,drills,closer,speed list without 7,speed list,without,-0.8558805176627828,-0.9285197778038679,-0.7577786334314137
+main,drills,closer,speed list without 9,speed list,without,1.5639109463281216,1.3525457240606873,1.7243974762935803
+main,drills,closer,speed list without 17,speed list,without,2.229408254945696,2.0288261026519807,2.4198948138253913
+main,drills,closer,speed list without 36,speed list,without,-2.76737609588551,-2.9443600791067217,-2.5443617407631236
+main,drills,closer,speed list with 10 added back,speed list,added back,-0.9656431384282342,-1.0382307885915498,-0.8412930022629098
+main,drills,closer,speed list with 15 added back,speed list,added back,-0.5600413136223779,-0.6349405073509076,-0.4433782818988626
+main,drills,closer,speed list with 41a added back,speed list,added back,-0.7540709633358915,-0.8410347348043775,-0.6278808641850255
+main,drills,closer,angle list without 20,angle list,without,-0.0715292438948012,-0.1581705976737137,0.056948741655479564
+main,drills,closer,angle list without 24,angle list,without,2.1200285453256242,1.9178324203703134,2.323389529065399
+main,drills,closer,angle list without 34,angle list,without,-0.8132084688887176,-0.9076371033490108,-0.6825041307693455
+main,drills,closer,angle list without 36,angle list,without,-1.238234855876044,-1.3855020337268216,-1.0569021850964728
+main,drills,closer,angle list without 53,angle list,without,-1.9278907288315708,-2.1279309528120005,-1.776929179839012
+main,drills,closer,angle list with 38 added back,angle list,added back,0.6219129830867018,0.5329599650871145,0.7195488523993674
+main,drills,closer,"speed, all after step 2",speed list,added back,-1.715064402707668,-1.851326941049312,-1.4758500354494004
+main,drills,closer,speed list with 41a in place of 9,speed list,swap,0.1649010121792287,0.08714644149655336,0.22871084206064685
+main,drills,closer,both lists without 17,both lists,without,1.2137826954102593,1.104328293499544,1.3119146568224689
+main,drills,closer,both lists without 24,both lists,without,1.320681488615378,1.2089376369778937,1.4397447876923002
+main,drills,closer,both lists without 36,both lists,without,-0.5529530472332596,-0.6366471883506257,-0.45282435301140606
+main,drills,closer,both lists,speed list,both,1.106035296120723,0.873970687355483,1.315012073068258
+main,drills,closer,both lists,angle list,both,0.8861237653816829,0.6921676479905244,1.1372927595881908
+main,drills,closer,speed list,layer 4's 6 features,before,-0.41349369059926744,-0.7311621064786227,-0.14632218556257526
+main,drills,closer,speed list,average speed in 18 groups,before,-2.028643933415424,-2.437065827261415,-1.575615115520521
+main,drills,closer,angle list,layer 4's 6 features,before,-0.19358215986022742,-0.49905857765898104,0.060972601258173775
+main,drills,closer,angle list,average speed in 18 groups,before,-1.8087324026763838,-2.3849340253665,-1.2895228412678086
+main,drills,closer,both lists,layer 4's 6 features,before,0.6925416055214555,0.4881981171427515,0.9065484474445217
+main,drills,closer,both lists,average speed in 18 groups,before,-0.9226086372947009,-1.4227307726096439,-0.4201887208661838
+main,drills,ten,speed list without 1,speed list,without,-1.6637341746216947,-1.9722325324102112,-1.3643095187665157
+main,drills,ten,speed list without 7,speed list,without,-0.7341425926569514,-0.9578580328231304,-0.5486232863917796
+main,drills,ten,speed list without 9,speed list,without,0.47617938168009744,0.24215583562667078,0.898927390100531
+main,drills,ten,speed list without 17,speed list,without,1.351452707927237,0.912748889157377,1.7105057365471052
+main,drills,ten,speed list without 36,speed list,without,-3.9128598682849827,-4.450436166145932,-3.494609982784093
+main,drills,ten,speed list with 10 added back,speed list,added back,-0.37812376335963904,-0.5360869872556318,-0.22294969612300272
+main,drills,ten,speed list with 15 added back,speed list,added back,-0.36164510540972117,-0.5642761312646428,-0.1349020927867466
+main,drills,ten,speed list with 41a added back,speed list,added back,-0.5384162710450937,-0.752593538846655,-0.33660593962215835
+main,drills,ten,angle list without 20,angle list,without,-0.045021209601102896,-0.35236627638213347,0.11470136403763216
+main,drills,ten,angle list without 24,angle list,without,1.4245557578096566,1.040483822397676,1.7907439957406701
+main,drills,ten,angle list without 34,angle list,without,-0.37942822641151963,-0.7089800910084818,-0.19741128712488368
+main,drills,ten,angle list without 36,angle list,without,-1.4275224918353189,-1.8323271829715044,-1.1606953280894046
+main,drills,ten,angle list without 53,angle list,without,-2.168315467552688,-2.6598538481533907,-1.9657569405485076
+main,drills,ten,angle list with 38 added back,angle list,added back,0.5798205173354631,0.26931016237472993,0.7869597192075606
+main,drills,ten,"speed, all after step 2",speed list,added back,-1.0075806005202566,-1.3596990178462203,-0.7789347557500763
+main,drills,ten,speed list with 41a in place of 9,speed list,swap,-0.1703714847233897,-0.35838183204221075,0.05445793323890447
+main,drills,ten,both lists without 17,both lists,without,0.5882480850720953,0.4185514291954526,0.878130712908915
+main,drills,ten,both lists without 24,both lists,without,0.5798845307701868,0.3915217584574105,0.8785981812545479
+main,drills,ten,both lists without 36,both lists,without,-0.4468910527562002,-0.5651152166696534,-0.17516787837778672
+main,drills,ten,both lists,speed list,both,1.7825465247967998,1.2662032448906575,2.386734455784588
+main,drills,ten,both lists,angle list,both,1.675880039167879,1.2003723909247754,2.0508532492496507
+main,drills,ten,speed list,layer 4's 6 features,before,-0.1970589916081309,-0.8067269447988739,0.39454005104089596
+main,drills,ten,speed list,average speed in 18 groups,before,4.043301579778941,3.1648745797553,4.535684405455942
+main,drills,ten,angle list,layer 4's 6 features,before,-0.09039250597921011,-0.4609019056617708,0.43135053361826436
+main,drills,ten,angle list,average speed in 18 groups,before,4.149968065407862,3.201545370629743,4.807251706868279
+main,drills,ten,both lists,layer 4's 6 features,before,1.5854875331886689,1.1944819400605649,2.006164572708107
+main,drills,ten,both lists,average speed in 18 groups,before,5.825848104575741,4.936391596985385,6.342736517134982
+seed 1,drills,closer,speed list without 1,speed list,without,-2.2821873566075226,,
+seed 1,drills,closer,speed list without 7,speed list,without,-0.7702426883152071,,
+seed 1,drills,closer,speed list without 9,speed list,without,1.4241996918406414,,
+seed 1,drills,closer,speed list without 17,speed list,without,2.1348203537978208,,
+seed 1,drills,closer,speed list without 36,speed list,without,-2.6973957351460314,,
+seed 1,drills,closer,speed list with 10 added back,speed list,added back,-0.8675541353708383,,
+seed 1,drills,closer,speed list with 15 added back,speed list,added back,-0.4946228843345182,,
+seed 1,drills,closer,speed list with 41a added back,speed list,added back,-0.682942612528521,,
+seed 1,drills,closer,angle list without 20,angle list,without,-0.056690061519049095,,
+seed 1,drills,closer,angle list without 24,angle list,without,2.045999597808816,,
+seed 1,drills,closer,angle list without 34,angle list,without,-0.8346223371200807,,
+seed 1,drills,closer,angle list without 36,angle list,without,-1.1572218942545618,,
+seed 1,drills,closer,angle list without 53,angle list,without,-2.0230822922680147,,
+seed 1,drills,closer,angle list with 38 added back,angle list,added back,0.6527147700028166,,
+seed 1,drills,closer,"speed, all after step 2",speed list,added back,-1.5489032487190428,,
+seed 1,drills,closer,speed list with 41a in place of 9,speed list,swap,0.15275265574427976,,
+seed 1,drills,closer,both lists without 17,both lists,without,1.110109691823041,,
+seed 1,drills,closer,both lists without 24,both lists,without,1.2470911907915507,,
+seed 1,drills,closer,both lists without 36,both lists,without,-0.4850011815824473,,
+seed 1,drills,closer,both lists,speed list,both,1.0976024566418374,,
+seed 1,drills,closer,both lists,angle list,both,0.906481443450943,,
+seed 1,drills,closer,speed list,layer 4's 6 features,before,-0.4027283881311945,,
+seed 1,drills,closer,speed list,average speed in 18 groups,before,-1.9223818882069423,,
+seed 1,drills,closer,angle list,layer 4's 6 features,before,-0.21160737494030002,,
+seed 1,drills,closer,angle list,average speed in 18 groups,before,-1.7312608750160479,,
+seed 1,drills,closer,both lists,layer 4's 6 features,before,0.6948740685106429,,
+seed 1,drills,closer,both lists,average speed in 18 groups,before,-0.8247794315651049,,
+seed 1,drills,ten,speed list without 1,speed list,without,-1.9095774302438997,,
+seed 1,drills,ten,speed list without 7,speed list,without,-0.8410170095738039,,
+seed 1,drills,ten,speed list without 9,speed list,without,0.45959534697084337,,
+seed 1,drills,ten,speed list without 17,speed list,without,1.3038280455052984,,
+seed 1,drills,ten,speed list without 36,speed list,without,-4.343318722644227,,
+seed 1,drills,ten,speed list with 10 added back,speed list,added back,-0.5163987891753408,,
+seed 1,drills,ten,speed list with 15 added back,speed list,added back,-0.3206839350706616,,
+seed 1,drills,ten,speed list with 41a added back,speed list,added back,-0.4526954512772221,,
+seed 1,drills,ten,angle list without 20,angle list,without,0.015477010611007813,,
+seed 1,drills,ten,angle list without 24,angle list,without,1.5989716343599127,,
+seed 1,drills,ten,angle list without 34,angle list,without,-0.5054496621035582,,
+seed 1,drills,ten,angle list without 36,angle list,without,-1.310125252508655,,
+seed 1,drills,ten,angle list without 53,angle list,without,-2.621768112444215,,
+seed 1,drills,ten,angle list with 38 added back,angle list,added back,0.5291582980112537,,
+seed 1,drills,ten,"speed, all after step 2",speed list,added back,-1.1014995121066704,,
+seed 1,drills,ten,speed list with 41a in place of 9,speed list,swap,-0.028481490515716246,,
+seed 1,drills,ten,both lists without 17,both lists,without,0.963237318623996,,
+seed 1,drills,ten,both lists without 24,both lists,without,0.9794717575354355,,
+seed 1,drills,ten,both lists without 36,both lists,without,-0.30559129143898645,,
+seed 1,drills,ten,both lists,speed list,both,1.795106080122423,,
+seed 1,drills,ten,both lists,angle list,both,1.586273900192623,,
+seed 1,drills,ten,speed list,layer 4's 6 features,before,-0.11238621451310848,,
+seed 1,drills,ten,speed list,average speed in 18 groups,before,3.769863548942979,,
+seed 1,drills,ten,angle list,layer 4's 6 features,before,0.09644596541669159,,
+seed 1,drills,ten,angle list,average speed in 18 groups,before,3.978695728872779,,
+seed 1,drills,ten,both lists,layer 4's 6 features,before,1.6827198656093145,,
+seed 1,drills,ten,both lists,average speed in 18 groups,before,5.564969629065402,,
+seed 2,drills,closer,speed list without 1,speed list,without,-2.400773299680665,,
+seed 2,drills,closer,speed list without 7,speed list,without,-0.9020951937258843,,
+seed 2,drills,closer,speed list without 9,speed list,without,1.655899165526776,,
+seed 2,drills,closer,speed list without 17,speed list,without,2.24744909281749,,
+seed 2,drills,closer,speed list without 36,speed list,without,-2.8047352471524505,,
+seed 2,drills,closer,speed list with 10 added back,speed list,added back,-1.014365105915445,,
+seed 2,drills,closer,speed list with 15 added back,speed list,added back,-0.6149269689877315,,
+seed 2,drills,closer,speed list with 41a added back,speed list,added back,-0.848936291154132,,
+seed 2,drills,closer,angle list without 20,angle list,without,-0.10345893197538203,,
+seed 2,drills,closer,angle list without 24,angle list,without,2.085981846883712,,
+seed 2,drills,closer,angle list without 34,angle list,without,-0.8017655293781161,,
+seed 2,drills,closer,angle list without 36,angle list,without,-1.0729682216517205,,
+seed 2,drills,closer,angle list without 53,angle list,without,-1.9882607979561584,,
+seed 2,drills,closer,angle list with 38 added back,angle list,added back,0.6106772768984712,,
+seed 2,drills,closer,"speed, all after step 2",speed list,added back,-1.8419399975966257,,
+seed 2,drills,closer,speed list with 41a in place of 9,speed list,swap,0.14168461642364605,,
+seed 2,drills,closer,both lists without 17,both lists,without,1.197065838035499,,
+seed 2,drills,closer,both lists without 24,both lists,without,1.2990039767210106,,
+seed 2,drills,closer,both lists without 36,both lists,without,-0.49984076583275794,,
+seed 2,drills,closer,both lists,speed list,both,1.304087365854656,,
+seed 2,drills,closer,both lists,angle list,both,0.8742760499577713,,
+seed 2,drills,closer,speed list,layer 4's 6 features,before,-0.4464278794924468,,
+seed 2,drills,closer,speed list,average speed in 18 groups,before,-1.9097939692906607,,
+seed 2,drills,closer,angle list,layer 4's 6 features,before,-0.016616563595562184,,
+seed 2,drills,closer,angle list,average speed in 18 groups,before,-1.479982653393776,,
+seed 2,drills,closer,both lists,layer 4's 6 features,before,0.8576594863622091,,
+seed 2,drills,closer,both lists,average speed in 18 groups,before,-0.6057066034360048,,
+seed 2,drills,ten,speed list without 1,speed list,without,-1.8562008875524754,,
+seed 2,drills,ten,speed list without 7,speed list,without,-0.9169490886861098,,
+seed 2,drills,ten,speed list without 9,speed list,without,0.6725234215966367,,
+seed 2,drills,ten,speed list without 17,speed list,without,1.4829508176381552,,
+seed 2,drills,ten,speed list without 36,speed list,without,-4.714567746985082,,
+seed 2,drills,ten,speed list with 10 added back,speed list,added back,-0.4888825438324602,,
+seed 2,drills,ten,speed list with 15 added back,speed list,added back,-0.5495967239694437,,
+seed 2,drills,ten,speed list with 41a added back,speed list,added back,-0.8423171688212108,,
+seed 2,drills,ten,angle list without 20,angle list,without,-0.12026691765332487,,
+seed 2,drills,ten,angle list without 24,angle list,without,1.6873320132223881,,
+seed 2,drills,ten,angle list without 34,angle list,without,-0.5891867956622434,,
+seed 2,drills,ten,angle list without 36,angle list,without,-1.5640830728190451,,
+seed 2,drills,ten,angle list without 53,angle list,without,-2.7506525285330383,,
+seed 2,drills,ten,angle list with 38 added back,angle list,added back,0.5884359207360887,,
+seed 2,drills,ten,"speed, all after step 2",speed list,added back,-1.4572238393876802,,
+seed 2,drills,ten,speed list with 41a in place of 9,speed list,swap,-0.3132218077702049,,
+seed 2,drills,ten,both lists without 17,both lists,without,0.6058627197341764,,
+seed 2,drills,ten,both lists without 24,both lists,without,0.8241137263962344,,
+seed 2,drills,ten,both lists without 36,both lists,without,-0.49067385723097345,,
+seed 2,drills,ten,both lists,speed list,both,1.7739146491397406,,
+seed 2,drills,ten,both lists,angle list,both,1.8526609422668088,,
+seed 2,drills,ten,speed list,layer 4's 6 features,before,0.18584031528612854,,
+seed 2,drills,ten,speed list,average speed in 18 groups,before,3.9406250949352852,,
+seed 2,drills,ten,angle list,layer 4's 6 features,before,0.10709402215906039,,
+seed 2,drills,ten,angle list,average speed in 18 groups,before,3.861878801808217,,
+seed 2,drills,ten,both lists,layer 4's 6 features,before,1.9597549644258692,,
+seed 2,drills,ten,both lists,average speed in 18 groups,before,5.714539744075026,,
+no logs,drills,closer,speed list without 17,speed list,without,2.5294866337569175,,
+no logs,drills,closer,speed list without 36,speed list,without,-2.2877770708134193,,
+no logs,drills,closer,angle list without 24,angle list,without,2.028607808365834,,
+no logs,drills,closer,angle list without 36,angle list,without,-2.0338844873644035,,
+no logs,drills,closer,both lists without 17,both lists,without,1.2747275893463694,,
+no logs,drills,closer,both lists without 24,both lists,without,1.115951862448938,,
+no logs,drills,closer,both lists without 36,both lists,without,-0.4840289874676671,,
+no logs,drills,closer,both lists,speed list,both,0.1490438605042641,,
+no logs,drills,closer,both lists,angle list,both,1.3420109937141547,,
+no logs,drills,ten,speed list without 17,speed list,without,1.421618493873197,,
+no logs,drills,ten,speed list without 36,speed list,without,-3.5729385445776387,,
+no logs,drills,ten,angle list without 24,angle list,without,1.7973014198569217,,
+no logs,drills,ten,angle list without 36,angle list,without,-2.704970629855495,,
+no logs,drills,ten,both lists without 17,both lists,without,0.5766087254096846,,
+no logs,drills,ten,both lists without 24,both lists,without,0.8869447576126959,,
+no logs,drills,ten,both lists without 36,both lists,without,-0.26181700307057554,,
+no logs,drills,ten,both lists,speed list,both,0.5854259378377265,,
+no logs,drills,ten,both lists,angle list,both,1.8521436717248037,,
+start moved 2 frames,drills,closer,both lists,speed list,both,1.0479980743559167,,
+start moved 2 frames,drills,closer,both lists,angle list,both,0.9432444036605006,,
+start moved 2 frames,drills,closer,speed list,layer 4's 6 features,before,-0.2722976360964111,,
+start moved 2 frames,drills,closer,angle list,layer 4's 6 features,before,-0.16754396540099492,,
+start moved 2 frames,drills,closer,both lists,layer 4's 6 features,before,0.7757004382595056,,
+start moved 2 frames,drills,ten,both lists,speed list,both,1.6686694738540808,,
+start moved 2 frames,drills,ten,both lists,angle list,both,1.8378339411536189,,
+start moved 2 frames,drills,ten,speed list,layer 4's 6 features,before,0.01184655966022774,,
+start moved 2 frames,drills,ten,angle list,layer 4's 6 features,before,-0.1573179076393103,,
+start moved 2 frames,drills,ten,both lists,layer 4's 6 features,before,1.6805160335143086,,
+slip of one window,drills,closer,both lists,speed list,both,1.1112042262331272,,
+slip of one window,drills,closer,both lists,angle list,both,1.05877929611367,,
+slip of one window,drills,closer,speed list,layer 4's 6 features,before,0.5006603454326068,,
+slip of one window,drills,closer,angle list,layer 4's 6 features,before,0.5530852755520641,,
+slip of one window,drills,closer,both lists,layer 4's 6 features,before,1.611864571665734,,
+slip of one window,drills,ten,both lists,speed list,both,1.3631641498881493,,
+slip of one window,drills,ten,both lists,angle list,both,1.3809881027710986,,
+slip of one window,drills,ten,speed list,layer 4's 6 features,before,0.742093555722164,,
+slip of one window,drills,ten,angle list,layer 4's 6 features,before,0.7242696028392146,,
+slip of one window,drills,ten,both lists,layer 4's 6 features,before,2.1052577056103132,,
+labels shuffled,drills,closer,both lists,speed list,both,-0.0659424961689794,,
+labels shuffled,drills,closer,both lists,angle list,both,-0.05658317386042455,,
+labels shuffled,drills,closer,speed list,layer 4's 6 features,before,0.13438180582022596,,
+labels shuffled,drills,closer,angle list,layer 4's 6 features,before,0.1250224835116711,,
+labels shuffled,drills,closer,both lists,layer 4's 6 features,before,0.06843930965124656,,
+labels shuffled,drills,ten,both lists,speed list,both,-0.1351719067931576,,
+labels shuffled,drills,ten,both lists,angle list,both,-0.06284271876502956,,
+labels shuffled,drills,ten,speed list,layer 4's 6 features,before,0.0358779928626074,,
+labels shuffled,drills,ten,angle list,layer 4's 6 features,before,-0.036451195165520645,,
+labels shuffled,drills,ten,both lists,layer 4's 6 features,before,-0.0992939139305502,,

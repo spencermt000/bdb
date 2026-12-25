@@ -1,0 +1,48 @@
+feature,unit,how,blank when
+1 average speed,yd/s,average of the 5 speeds,
+2 start speed,yd/s,first speed,
+3 end speed,yd/s,last speed,
+4 highest speed,yd/s,largest of the 5,
+5 lowest speed,yd/s,smallest of the 5,
+6 distance run,yd,the 4 steps added up,
+7 % of his top speed in that play,%,1 / the highest speed he held for 3 frames in a row in that play,that top speed under 0.5 yd/s
+8 share standing still,share,share of the 5 frames under 0.5 yd/s,
+9 net speed change,yd/s,3 - 2,
+10 speed change as %,%,9 / 2,2 under 0.5 yd/s
+11 speed range,yd/s,4 - 5,
+12 speed variation,share,spread of the 5 speeds / their average,
+13 total speed change,yd/s,sizes of the 4 speed changes added up,
+14 hardest speed-up,yd/s²,"largest forward acceleration, 0 if he never speeds up",
+15 hardest brake,yd/s²,"largest slowing down as a plus number, 0 if he never slows",
+16 dip or burst,yd/s,"how far the speed goes above both ends (+) or below both ends (-), the larger one",
+17 first half against second half,yd/s,speed change in the first 2 moves - in the last 2,
+18 jerk,yd/s³,change of the forward acceleration from move to move (root mean square),
+"19 net turn, left or right",deg,"the 4 turns added up, + = clockwise",
+"20 net turn, size only",deg,19 without its side,
+21 total turning,deg,sizes of the 4 turns added up,
+22 sharpest single turn,deg,largest size of the 4 turns,
+23 turn per yard,deg/yd,20 / 6,6 under 0.2 yd
+24 tightening or opening up,deg,size of the turn in the last 2 moves - in the first 2,
+25 switches between left and right,count,"how often the side changes, only turns of 2 degrees or more",
+26 one clean turn or a wiggle,share,20 / 21,21 under 5 degrees
+27 bulge,share,farthest from the straight line / 6,6 under 0.2 yd
+28 straight-line distance,yd,first to last point,
+29 straight-line / distance run,share,28 / 6,6 under 0.2 yd
+32 where the path bends most,share,yards run to the point farthest from the straight line / 6,27 blank or under 0.01
+34 average sideways acceleration,yd/s²,average size over the 4 moves,
+35 peak sideways acceleration,yd/s²,largest size,
+36 average total acceleration,yd/s²,"forward and sideways together, average over the 4 moves",
+37 peak total acceleration,yd/s²,the largest of those 4,
+38 share of the effort that is turning,share,sideways sizes / (sideways + forward sizes),36 under 1 yd/s²
+39 speed lost per degree turned,yd/s per deg,speed lost (0 if he got faster) / 21,21 under 5 degrees
+40 momentum,kg yd/s,1 x body weight,no weight
+"41a power, without weight",yd²/s³,"speed x forward acceleration, the move where its size is largest, with its sign",
+"41b power, with weight",kg yd²/s³,41a x body weight,no weight
+42 when he brakes hardest,move,which of the 4 moves,15 under 1 yd/s²
+43 when he turns sharpest,move,which of the 4 moves,22 under 2 degrees
+44 when he's slowest,frame,which of the 5 frames,11 under 0.2 yd/s
+53 away from or back toward his start,share,change in his distance from the start / 6,6 under 0.2 yd
+59 distance already run,yd,yards run before the window,
+60 distance from where he started,yd,straight line from his first frame to the window's first frame,
+66 wobble,yd,raw to smoothed points (root mean square),
+58 time since the start,s,from the snap or the start of the rep. Not one of the 45,

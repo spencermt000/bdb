@@ -1,0 +1,74 @@
+check,wrong,of,note
+windows per start other than fixed4's grid moved 0 to 3 frames,0,1240902,
+a possible start that is missing or there twice,0,22600,plays
+back-to-back windows that aren't layer 4's pieces,0,318655,
+still marks other than layer 4's,0,318655,
+1 average speed differs from layer 4's saved one,0,318655,
+6 distance run differs from layer 4's saved one,0,318655,
+9 net speed change differs from layer 4's saved one,0,318655,
+11 speed range differs from layer 4's saved one,0,318655,
+12 speed variation differs from layer 4's saved one,0,318655,
+"19 net turn, left or right differs from layer 4's saved one",0,318655,
+"20 net turn, size only differs from layer 4's saved one",0,318655,
+27 bulge differs from layer 4's saved one,0,318655,
+35 peak sideways acceleration differs from layer 4's saved one,0,318655,
+exact link 9 = 3 - 2,0,1240902,
+exact link 10 = 9 / 2,0,1240902,
+exact link 11 = 4 - 5,0,1240902,
+exact link 20 = size of 19,0,1240902,
+exact link 23 = 20 / 6,0,1240902,
+exact link 26 = 20 / 21,0,1240902,
+exact link 29 = 28 / 6,0,1240902,
+"1 average speed: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"2 start speed: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"3 end speed: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"4 highest speed: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"5 lowest speed: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"6 distance run: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"7 % of his top speed in that play: blank where it shouldn't be, or not blank where it should",0,1240902,4 blank
+"8 share standing still: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"9 net speed change: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"10 speed change as %: blank where it shouldn't be, or not blank where it should",0,1240902,"67,718 blank"
+"11 speed range: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"12 speed variation: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"13 total speed change: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"14 hardest speed-up: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"15 hardest brake: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"16 dip or burst: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"17 first half against second half: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"18 jerk: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"19 net turn, left or right: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"20 net turn, size only: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"21 total turning: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"22 sharpest single turn: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"23 turn per yard: blank where it shouldn't be, or not blank where it should",0,1240902,"36,579 blank"
+"24 tightening or opening up: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"25 switches between left and right: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"26 one clean turn or a wiggle: blank where it shouldn't be, or not blank where it should",0,1240902,"415,489 blank"
+"27 bulge: blank where it shouldn't be, or not blank where it should",0,1240902,"36,579 blank"
+"28 straight-line distance: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"29 straight-line / distance run: blank where it shouldn't be, or not blank where it should",0,1240902,"36,579 blank"
+"32 where the path bends most: blank where it shouldn't be, or not blank where it should",0,1240902,"428,325 blank"
+"34 average sideways acceleration: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"35 peak sideways acceleration: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"36 average total acceleration: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"37 peak total acceleration: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"38 share of the effort that is turning: blank where it shouldn't be, or not blank where it should",0,1240902,"154,781 blank"
+"39 speed lost per degree turned: blank where it shouldn't be, or not blank where it should",0,1240902,"415,489 blank"
+"40 momentum: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"41a power, without weight: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"41b power, with weight: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"42 when he brakes hardest: blank where it shouldn't be, or not blank where it should",0,1240902,"891,352 blank"
+"43 when he turns sharpest: blank where it shouldn't be, or not blank where it should",0,1240902,"450,229 blank"
+"44 when he's slowest: blank where it shouldn't be, or not blank where it should",0,1240902,"221,251 blank"
+"53 away from or back toward his start: blank where it shouldn't be, or not blank where it should",0,1240902,"36,579 blank"
+"59 distance already run: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"60 distance from where he started: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"66 wobble: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+"58 time since the start: blank where it shouldn't be, or not blank where it should",0,1240902,0 blank
+infinite values,0,58322394,
+mirrored plays: numbers that differ (19 with its sign changed),0,58322394,214 more are ties: an exact half turn has no side (739 windows have one)
+"test players, or players in no split",0,433,
+marked plays,0,60,
+LB without the mark,0,1240902,
+players without a body weight,0,433,

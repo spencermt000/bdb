@@ -1,0 +1,5 @@
+check,test,row,pairs without a window to compare,pairs
+main,routes,53 alone,36,4046570
+seed 1,routes,53 alone,20,1790292
+seed 2,routes,53 alone,22,1797726
+seed 2,"position, pick 3",53 alone,40,3998608

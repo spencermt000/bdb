@@ -1,0 +1,205 @@
+kind,layer,order_of_seed,step,features_in,feature,seed_1,seed_2,goes
+back,speed,1,0,8,1 average speed,0.9885627349677852,0.9886713556310638,False
+back,speed,1,0,8,7 % of his top speed in that play,0.8184828496269447,0.8185471941482556,False
+back,speed,1,0,8,9 net speed change,0.9989919730159552,0.999001558743384,False
+back,speed,1,0,8,10 speed change as %,0.9998241301505042,0.999832094364735,True
+back,speed,1,0,8,15 hardest brake,0.9729789762432361,0.9727757672497335,False
+back,speed,1,0,8,17 first half against second half,0.6349624606851265,0.6321777140706333,False
+back,speed,1,0,8,36 average total acceleration,0.6571845759968511,0.6581675386798231,False
+back,speed,1,0,8,"41a power, without weight",0.9882823172715683,0.9882789707151859,False
+back,speed,2,0,8,1 average speed,0.9885627349677852,0.9886713556310638,False
+back,speed,2,0,8,7 % of his top speed in that play,0.8184828496269447,0.8185471941482556,False
+back,speed,2,0,8,9 net speed change,0.9989919730159552,0.999001558743384,False
+back,speed,2,0,8,10 speed change as %,0.9998241301505042,0.999832094364735,True
+back,speed,2,0,8,15 hardest brake,0.9729789762432361,0.9727757672497335,False
+back,speed,2,0,8,17 first half against second half,0.6349624606851265,0.6321777140706333,False
+back,speed,2,0,8,36 average total acceleration,0.6571845759968511,0.6581675386798231,False
+back,speed,2,0,8,"41a power, without weight",0.9882823172715683,0.9882789707151859,False
+back,speed,1,1,7,1 average speed,0.9803430952186739,0.9802864942030205,False
+back,speed,1,1,7,7 % of his top speed in that play,0.8186883958442692,0.8190257255611945,False
+back,speed,1,1,7,9 net speed change,0.9929509538223685,0.99292317055986,True
+back,speed,1,1,7,15 hardest brake,0.9731175729619251,0.972864716347471,False
+back,speed,1,1,7,17 first half against second half,0.6316062080797564,0.628719291844867,False
+back,speed,1,1,7,36 average total acceleration,0.6566501711260984,0.6578417767914531,False
+back,speed,1,1,7,"41a power, without weight",0.9881742176089557,0.9882091630632246,False
+back,speed,2,1,7,1 average speed,0.9803430952186739,0.9802864942030205,False
+back,speed,2,1,7,7 % of his top speed in that play,0.8186883958442692,0.8190257255611945,False
+back,speed,2,1,7,9 net speed change,0.9929509538223685,0.99292317055986,True
+back,speed,2,1,7,15 hardest brake,0.9731175729619251,0.972864716347471,False
+back,speed,2,1,7,17 first half against second half,0.6316062080797564,0.628719291844867,False
+back,speed,2,1,7,36 average total acceleration,0.6566501711260984,0.6578417767914531,False
+back,speed,2,1,7,"41a power, without weight",0.9881742176089557,0.9882091630632246,False
+back,speed,1,2,6,1 average speed,0.9449670312886002,0.9449825663948042,False
+back,speed,1,2,6,7 % of his top speed in that play,0.8179112673475278,0.8182257661791907,False
+back,speed,1,2,6,15 hardest brake,0.9529985963497684,0.9531502628141445,True
+back,speed,1,2,6,17 first half against second half,0.5595021105671403,0.5578205416346429,False
+back,speed,1,2,6,36 average total acceleration,0.6514767410242736,0.6518226156507977,False
+back,speed,1,2,6,"41a power, without weight",0.9391908227730577,0.9393108415322184,False
+back,speed,2,2,6,1 average speed,0.9449670312886002,0.9449825663948042,False
+back,speed,2,2,6,7 % of his top speed in that play,0.8179112673475278,0.8182257661791907,False
+back,speed,2,2,6,15 hardest brake,0.9529985963497684,0.9531502628141445,True
+back,speed,2,2,6,17 first half against second half,0.5595021105671403,0.5578205416346429,False
+back,speed,2,2,6,36 average total acceleration,0.6514767410242736,0.6518226156507977,False
+back,speed,2,2,6,"41a power, without weight",0.9391908227730577,0.9393108415322184,False
+back,speed,1,3,5,1 average speed,0.9033180367757949,0.9037396914163194,True
+back,speed,1,3,5,7 % of his top speed in that play,0.8179193875978462,0.8182552838351864,False
+back,speed,1,3,5,17 first half against second half,0.4711150619157646,0.4697944594084591,False
+back,speed,1,3,5,36 average total acceleration,0.6466166940838352,0.6471468388526729,False
+back,speed,1,3,5,"41a power, without weight",0.2120274061422286,0.20710938564510994,False
+back,speed,2,3,5,1 average speed,0.9033180367757949,0.9037396914163194,True
+back,speed,2,3,5,7 % of his top speed in that play,0.8179193875978462,0.8182552838351864,False
+back,speed,2,3,5,17 first half against second half,0.4711150619157646,0.4697944594084591,False
+back,speed,2,3,5,36 average total acceleration,0.6466166940838352,0.6471468388526729,False
+back,speed,2,3,5,"41a power, without weight",0.2120274061422286,0.20710938564510994,False
+back,speed,1,4,4,7 % of his top speed in that play,0.5358590990998869,0.5353246068027087,False
+back,speed,1,4,4,17 first half against second half,0.38576303505537635,0.38421552990026353,False
+back,speed,1,4,4,36 average total acceleration,0.5865663737559494,0.5865458025891362,True
+back,speed,1,4,4,"41a power, without weight",0.1396757698179204,0.1357906987480031,False
+back,speed,2,4,4,7 % of his top speed in that play,0.5358590990998869,0.5353246068027087,False
+back,speed,2,4,4,17 first half against second half,0.38576303505537635,0.38421552990026353,False
+back,speed,2,4,4,36 average total acceleration,0.5865663737559494,0.5865458025891362,True
+back,speed,2,4,4,"41a power, without weight",0.1396757698179204,0.1357906987480031,False
+back,speed,1,5,3,7 % of his top speed in that play,0.32803428444780813,0.3282086729511461,False
+back,speed,1,5,3,17 first half against second half,0.23101653471777772,0.2302386904532353,False
+back,speed,1,5,3,"41a power, without weight",0.050018811963509435,0.048278645260155795,False
+back,speed,2,5,3,7 % of his top speed in that play,0.32803428444780813,0.3282086729511461,False
+back,speed,2,5,3,17 first half against second half,0.23101653471777772,0.2302386904532353,False
+back,speed,2,5,3,"41a power, without weight",0.050018811963509435,0.048278645260155795,False
+back,angle,1,0,6,"20 net turn, size only",0.8734597102484869,0.8732978076950934,False
+back,angle,1,0,6,24 tightening or opening up,0.21176636507689484,0.21187399343165858,False
+back,angle,1,0,6,34 average sideways acceleration,0.9926411596611189,0.9926217281897346,False
+back,angle,1,0,6,36 average total acceleration,0.9950299223031126,0.9949049577896844,False
+back,angle,1,0,6,38 share of the effort that is turning,0.9957623145187072,0.9958663714559537,True
+back,angle,1,0,6,53 away from or back toward his start,0.3353706918895535,0.3346653570916832,False
+back,angle,2,0,6,"20 net turn, size only",0.8734597102484869,0.8732978076950934,False
+back,angle,2,0,6,24 tightening or opening up,0.21176636507689484,0.21187399343165858,False
+back,angle,2,0,6,34 average sideways acceleration,0.9926411596611189,0.9926217281897346,False
+back,angle,2,0,6,36 average total acceleration,0.9950299223031126,0.9949049577896844,False
+back,angle,2,0,6,38 share of the effort that is turning,0.9957623145187072,0.9958663714559537,True
+back,angle,2,0,6,53 away from or back toward his start,0.3353706918895535,0.3346653570916832,False
+back,angle,1,1,5,"20 net turn, size only",0.8734060542739823,0.8731673044984615,False
+back,angle,1,1,5,24 tightening or opening up,0.20649155943043773,0.20627637022277379,False
+back,angle,1,1,5,34 average sideways acceleration,0.888940800531279,0.8891923889016937,True
+back,angle,1,1,5,36 average total acceleration,0.580265280074288,0.5804202414475783,False
+back,angle,1,1,5,53 away from or back toward his start,0.33595659465206906,0.3353206219540553,False
+back,angle,2,1,5,"20 net turn, size only",0.8734060542739823,0.8731673044984615,False
+back,angle,2,1,5,24 tightening or opening up,0.20649155943043773,0.20627637022277379,False
+back,angle,2,1,5,34 average sideways acceleration,0.888940800531279,0.8891923889016937,True
+back,angle,2,1,5,36 average total acceleration,0.580265280074288,0.5804202414475783,False
+back,angle,2,1,5,53 away from or back toward his start,0.33595659465206906,0.3353206219540553,False
+back,angle,1,2,4,"20 net turn, size only",0.7220501829489072,0.721162551503681,True
+back,angle,1,2,4,24 tightening or opening up,0.15472962523578904,0.15452365795768475,False
+back,angle,1,2,4,36 average total acceleration,0.394387240385386,0.39517839903017404,False
+back,angle,1,2,4,53 away from or back toward his start,0.27750565911880454,0.27862445437359995,False
+back,angle,2,2,4,"20 net turn, size only",0.7220501829489072,0.721162551503681,True
+back,angle,2,2,4,24 tightening or opening up,0.15472962523578904,0.15452365795768475,False
+back,angle,2,2,4,36 average total acceleration,0.394387240385386,0.39517839903017404,False
+back,angle,2,2,4,53 away from or back toward his start,0.27750565911880454,0.27862445437359995,False
+back,angle,1,3,3,24 tightening or opening up,0.07631863229026281,0.07474757982551072,False
+back,angle,1,3,3,36 average total acceleration,0.19066363994109825,0.19201843880008873,False
+back,angle,1,3,3,53 away from or back toward his start,0.14968531776121108,0.14984440831005885,False
+back,angle,2,3,3,24 tightening or opening up,0.07631863229026281,0.07474757982551072,False
+back,angle,2,3,3,36 average total acceleration,0.19066363994109825,0.19201843880008873,False
+back,angle,2,3,3,53 away from or back toward his start,0.14968531776121108,0.14984440831005885,False
+sliding,speed,1,0,8,1 average speed,0.988154667756421,0.988092256584972,False
+sliding,speed,1,0,8,7 % of his top speed in that play,0.8080193276185674,0.8079407545760847,False
+sliding,speed,1,0,8,9 net speed change,0.9990865653987652,0.9990801755653765,False
+sliding,speed,1,0,8,10 speed change as %,0.9998353420948896,0.9998362739585103,True
+sliding,speed,1,0,8,15 hardest brake,0.9733617184245063,0.9735264505843989,False
+sliding,speed,1,0,8,17 first half against second half,0.6190365421222161,0.6188974968847827,False
+sliding,speed,1,0,8,36 average total acceleration,0.653705256687796,0.6539527958586704,False
+sliding,speed,1,0,8,"41a power, without weight",0.9882456879900264,0.9884824614331832,False
+sliding,speed,2,0,8,1 average speed,0.988154667756421,0.988092256584972,False
+sliding,speed,2,0,8,7 % of his top speed in that play,0.8080193276185674,0.8079407545760847,False
+sliding,speed,2,0,8,9 net speed change,0.9990865653987652,0.9990801755653765,False
+sliding,speed,2,0,8,10 speed change as %,0.9998353420948896,0.9998362739585103,True
+sliding,speed,2,0,8,15 hardest brake,0.9733617184245063,0.9735264505843989,False
+sliding,speed,2,0,8,17 first half against second half,0.6190365421222161,0.6188974968847827,False
+sliding,speed,2,0,8,36 average total acceleration,0.653705256687796,0.6539527958586704,False
+sliding,speed,2,0,8,"41a power, without weight",0.9882456879900264,0.9884824614331832,False
+sliding,speed,1,1,7,1 average speed,0.9792858152275549,0.9791964570853634,False
+sliding,speed,1,1,7,7 % of his top speed in that play,0.8082934224756388,0.8082878770961522,False
+sliding,speed,1,1,7,9 net speed change,0.9931740051352631,0.993041280198695,True
+sliding,speed,1,1,7,15 hardest brake,0.9733719582243533,0.9735494591857445,False
+sliding,speed,1,1,7,17 first half against second half,0.6154954467422618,0.6149966240720184,False
+sliding,speed,1,1,7,36 average total acceleration,0.6540139104416633,0.654345339513635,False
+sliding,speed,1,1,7,"41a power, without weight",0.988257420878705,0.9884475961294147,False
+sliding,speed,2,1,7,1 average speed,0.9792858152275549,0.9791964570853634,False
+sliding,speed,2,1,7,7 % of his top speed in that play,0.8082934224756388,0.8082878770961522,False
+sliding,speed,2,1,7,9 net speed change,0.9931740051352631,0.993041280198695,True
+sliding,speed,2,1,7,15 hardest brake,0.9733719582243533,0.9735494591857445,False
+sliding,speed,2,1,7,17 first half against second half,0.6154954467422618,0.6149966240720184,False
+sliding,speed,2,1,7,36 average total acceleration,0.6540139104416633,0.654345339513635,False
+sliding,speed,2,1,7,"41a power, without weight",0.988257420878705,0.9884475961294147,False
+sliding,speed,1,2,6,1 average speed,0.9416506138255156,0.9419694644915729,False
+sliding,speed,1,2,6,7 % of his top speed in that play,0.8072837086668982,0.8074299198535084,False
+sliding,speed,1,2,6,15 hardest brake,0.9538636962723958,0.9539298639501367,True
+sliding,speed,1,2,6,17 first half against second half,0.5462531903622909,0.5445586439256482,False
+sliding,speed,1,2,6,36 average total acceleration,0.6480872366494013,0.6485916819634103,False
+sliding,speed,1,2,6,"41a power, without weight",0.9393526576888026,0.9392716659956805,False
+sliding,speed,2,2,6,1 average speed,0.9416506138255156,0.9419694644915729,False
+sliding,speed,2,2,6,7 % of his top speed in that play,0.8072837086668982,0.8074299198535084,False
+sliding,speed,2,2,6,15 hardest brake,0.9538636962723958,0.9539298639501367,True
+sliding,speed,2,2,6,17 first half against second half,0.5462531903622909,0.5445586439256482,False
+sliding,speed,2,2,6,36 average total acceleration,0.6480872366494013,0.6485916819634103,False
+sliding,speed,2,2,6,"41a power, without weight",0.9393526576888026,0.9392716659956805,False
+sliding,speed,1,3,5,1 average speed,0.8975925721965635,0.8977389223140416,True
+sliding,speed,1,3,5,7 % of his top speed in that play,0.8072072705665663,0.8074733246002308,False
+sliding,speed,1,3,5,17 first half against second half,0.454413730247196,0.45425102049296995,False
+sliding,speed,1,3,5,36 average total acceleration,0.6431464970284367,0.644374555037846,False
+sliding,speed,1,3,5,"41a power, without weight",0.20768176155771523,0.2084348155652782,False
+sliding,speed,2,3,5,1 average speed,0.8975925721965635,0.8977389223140416,True
+sliding,speed,2,3,5,7 % of his top speed in that play,0.8072072705665663,0.8074733246002308,False
+sliding,speed,2,3,5,17 first half against second half,0.454413730247196,0.45425102049296995,False
+sliding,speed,2,3,5,36 average total acceleration,0.6431464970284367,0.644374555037846,False
+sliding,speed,2,3,5,"41a power, without weight",0.20768176155771523,0.2084348155652782,False
+sliding,speed,1,4,4,7 % of his top speed in that play,0.5164758457806635,0.5171302918753902,False
+sliding,speed,1,4,4,17 first half against second half,0.3684203049603444,0.3684136355187927,False
+sliding,speed,1,4,4,36 average total acceleration,0.5829491233214739,0.5832415606123948,True
+sliding,speed,1,4,4,"41a power, without weight",0.1336257009161953,0.134964145037201,False
+sliding,speed,2,4,4,7 % of his top speed in that play,0.5164758457806635,0.5171302918753902,False
+sliding,speed,2,4,4,17 first half against second half,0.3684203049603444,0.3684136355187927,False
+sliding,speed,2,4,4,36 average total acceleration,0.5829491233214739,0.5832415606123948,True
+sliding,speed,2,4,4,"41a power, without weight",0.1336257009161953,0.134964145037201,False
+sliding,speed,1,5,3,7 % of his top speed in that play,0.30685804117234716,0.30718261552731274,False
+sliding,speed,1,5,3,17 first half against second half,0.21179495401666504,0.21064560311483527,False
+sliding,speed,1,5,3,"41a power, without weight",0.048471777878915545,0.04840256561438083,False
+sliding,speed,2,5,3,7 % of his top speed in that play,0.30685804117234716,0.30718261552731274,False
+sliding,speed,2,5,3,17 first half against second half,0.21179495401666504,0.21064560311483527,False
+sliding,speed,2,5,3,"41a power, without weight",0.048471777878915545,0.04840256561438083,False
+sliding,angle,1,0,6,"20 net turn, size only",0.8740706212183373,0.8739469338272802,False
+sliding,angle,1,0,6,24 tightening or opening up,0.1982749813365392,0.19805077052280606,False
+sliding,angle,1,0,6,34 average sideways acceleration,0.9926178656263586,0.9926416072104669,False
+sliding,angle,1,0,6,36 average total acceleration,0.9948051471808624,0.9950807448413554,False
+sliding,angle,1,0,6,38 share of the effort that is turning,0.9956253005089518,0.9956423068969298,True
+sliding,angle,1,0,6,53 away from or back toward his start,0.33623673506465057,0.33638315649110595,False
+sliding,angle,2,0,6,"20 net turn, size only",0.8740706212183373,0.8739469338272802,False
+sliding,angle,2,0,6,24 tightening or opening up,0.1982749813365392,0.19805077052280606,False
+sliding,angle,2,0,6,34 average sideways acceleration,0.9926178656263586,0.9926416072104669,False
+sliding,angle,2,0,6,36 average total acceleration,0.9948051471808624,0.9950807448413554,False
+sliding,angle,2,0,6,38 share of the effort that is turning,0.9956253005089518,0.9956423068969298,True
+sliding,angle,2,0,6,53 away from or back toward his start,0.33623673506465057,0.33638315649110595,False
+sliding,angle,1,1,5,"20 net turn, size only",0.8737457262789192,0.8735092271915317,False
+sliding,angle,1,1,5,24 tightening or opening up,0.19315864927810333,0.19459412691393474,False
+sliding,angle,1,1,5,34 average sideways acceleration,0.8901204971359168,0.8898430135712789,True
+sliding,angle,1,1,5,36 average total acceleration,0.5800230563481981,0.5808731992037418,False
+sliding,angle,1,1,5,53 away from or back toward his start,0.33666540205547835,0.33613594637793986,False
+sliding,angle,2,1,5,"20 net turn, size only",0.8737457262789192,0.8735092271915317,False
+sliding,angle,2,1,5,24 tightening or opening up,0.19315864927810333,0.19459412691393474,False
+sliding,angle,2,1,5,34 average sideways acceleration,0.8901204971359168,0.8898430135712789,True
+sliding,angle,2,1,5,36 average total acceleration,0.5800230563481981,0.5808731992037418,False
+sliding,angle,2,1,5,53 away from or back toward his start,0.33666540205547835,0.33613594637793986,False
+sliding,angle,1,2,4,"20 net turn, size only",0.7179201349312566,0.7172561390644833,True
+sliding,angle,1,2,4,24 tightening or opening up,0.1367047242867635,0.13753998762356345,False
+sliding,angle,1,2,4,36 average total acceleration,0.394812073056264,0.39510609026904564,False
+sliding,angle,1,2,4,53 away from or back toward his start,0.2916325894979257,0.2913390227718997,False
+sliding,angle,2,2,4,"20 net turn, size only",0.7179201349312566,0.7172561390644833,True
+sliding,angle,2,2,4,24 tightening or opening up,0.1367047242867635,0.13753998762356345,False
+sliding,angle,2,2,4,36 average total acceleration,0.394812073056264,0.39510609026904564,False
+sliding,angle,2,2,4,53 away from or back toward his start,0.2916325894979257,0.2913390227718997,False
+sliding,angle,1,3,3,24 tightening or opening up,0.08019948343603478,0.0793565781233212,False
+sliding,angle,1,3,3,36 average total acceleration,0.18820937019471273,0.18810610357738433,False
+sliding,angle,1,3,3,53 away from or back toward his start,0.16962721135880698,0.17062952833527056,False
+sliding,angle,2,3,3,24 tightening or opening up,0.08019948343603478,0.0793565781233212,False
+sliding,angle,2,3,3,36 average total acceleration,0.18820937019471273,0.18810610357738433,False
+sliding,angle,2,3,3,53 away from or back toward his start,0.16962721135880698,0.17062952833527056,False

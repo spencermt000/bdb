@@ -1,0 +1,10 @@
+check,wrong,of,note
+"0.5x: 60 windows made again, all 47 features",0,2820,0 tied
+"1x: 60 windows made again, all 47 features",0,2820,0 tied
+"grid: 60 windows made again, all 47 features",0,2820,0 tied
+noisy windows in another order than the clean ones,0,933717,
+share blank,0,47,
+share with the most common value,0,47,
+"order kept: 0.5x both, 1x under 2 yd/s, grid games",0,141,largest difference 1.7e-12
+test players,0,430,
+marked plays,0,60,

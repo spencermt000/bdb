@@ -1,0 +1,13 @@
+check,wrong,of,note
+"windows missing, there twice or in another order than step 0",0,1240902,
+"features and 58, 59, 60 other than step 0's",0,12409020,
+19's side,0,1240902,"1,769 without a side"
+prepared values,0,8686314,largest difference 1.2e-07
+blank in a feature other than 7 and 53,0,1240902,"without still windows and LB: 7 0, 53 20,768"
+new_play on the raw csv tracks of 60 plays,0,55097,largest difference 2.4e-07
+"how often the same label is closer, 80 plays and lists, from the final table",0,80,largest difference 0.00 points
+averages over players (and positions),0,96,
+rows of step 4 that don't come out again,0,297,largest difference 0.0e+00
+gap for one still window more than 1% off with other random pairs,0,3,largest 0.19%
+test players,0,433,
+plays to mark,0,1240902,

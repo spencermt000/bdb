@@ -2533,3 +2533,166 @@ place. Nothing is imported from there; the V3 logic is ported into `p1/units.py`
 - **Weak spot of look-back:** net turn follows layer 4's rule, so wobble while standing counts. About 34% of look-backs in games start while he still stands (400 plays). Not changed after the run.
 - **Checks:** all OK, 28 known numbers exactly the same, 857 tests passed. The look-back check first used the angle layer's rule for standing still (928 of 12,375 differed). The check was corrected, not the run. 5 of 4,125 are exact half turns.
 - Nothing committed. Stopped here for the user.
+
+## 2026-12-24: v3.0 features, step 0 (build the features), logged before the code was written
+- **User:** a new phase 1 with 4 layers of 4 moves (speed and angle, back to back and sliding) and 45 features. The request is saved as `CLAUDE_v3.0_features.md`. Only step 0 now, then stop. Nothing is dropped, compared or ranked.
+- **User's changes to the request:**
+  - Feature 7 = average speed ÷ his top speed **in that play**, not over all his plays. Blank when that top speed is under 0.5 yd/s. Report how many windows, by position and side.
+  - The 200 windows worked out again: 100 games and 100 combine, 25 from each of the four starts in both.
+- **Plays:** the 17,256 game plays and 5,344 reps of `phase1_check/setup`, smoothed as in layer 4. Windows start at every frame. `shift` = first frame's remainder by 4: shift 0 = back to back, all four = sliding.
+- **Claude's small choices:**
+  1. 41: speed = the average speed of that move. The move with the largest size counts, with its sign.
+  2. 42, 43, 44: the first one if two are equal. Moves are numbered 1 to 4, frames 1 to 5.
+  3. 25: turns under 2 degrees are skipped, then changes of side are counted in what is left.
+  4. 32: the point is one of the 5 frames, so only 3 places are possible. Also blank where 27 bulge is blank.
+  5. 53, 59, 60: the start is the snap frame (combine: first frame), on the smoothed path.
+  6. 66: the same 5 frames as the window, raw to smoothed.
+  7. 7 and 10 are saved in %.
+  8. Body weight = `combine_weight` in pounds x 0.45359237. All 433 players have one.
+  9. 41 has two columns (41a without weight, 41b with), and 58 is saved but is not one of the 45: 47 columns.
+  10. Saved with 7 digits (float32). The checks run before that rounding.
+- Code `p1/feat3_setup.py`, `p1/feat3_setup_check.py`, `p1/feat3_setup_report.py`, tests `tests/test_feat3_setup.py`. Output `out/reports/v3/features/setup/`. Stop and ask if the full run looks longer than 15 minutes.
+- **Results (2026-12-24), `out/reports/v3/features/setup/report.md`. Not judged by the user yet.**
+  - 318,655 windows back to back and 1,240,902 sliding, on all 22,600 plays, 47 columns.
+  - Feature 7 is blank in 4 sliding windows (1 back to back), all from one OL game play, all still. 0 everywhere else.
+  - Blank a lot (back to back, still and LB out): 42 73%, 43 38%, 32, 26 and 39 36%, 44 17%, 38 12%, 10 5%, 23, 27, 29 and 53 2%.
+  - 6 distance run and 1 average speed: correlation 0.9999. In the first window of a play (6%) 53 equals 29, and 58, 59 and 60 are 0.
+- **Went wrong and fixed:** (1) in 3 windows two turns were equally sharp and rounding in the 13th decimal picked one. "The first one counts" now holds there too, also for 32, 41, 42 and 44. (2) An exact half turn (739 windows) has no left or right, so 214 mirrored windows can't change the side of 19. Counted as ties. (3) The separate check stopped on a window with an exactly still frame. The check was corrected, not the features.
+- **Checks:** all OK. Separate code on three sets of 200 windows: 0 wrong. Full run 51 s. Full test suite 866 passed.
+- Nothing committed. Stopped here for the user.
+
+## 2026-12-24: v3.0 features, step 1 (broken, flat or noisy?), logged before the code was written
+- **User:** go ahead with step 1 of `CLAUDE_v3.0_features.md` (section 5). Nothing is dropped. Stop after the report.
+- **Windows:** back to back is the main run, the same tables once on sliding. Still windows and LB out (still = in the clean play). Positions equal, games and combine half each. In the three year groups positions are made equal again. Speed groups (clean average speed, 2, 4, 6 yd/s) keep the main weights.
+- **Noisy versions:** step 0's features built again from the saved copies at 0.5x and 1x, and for games from raw x, y on the 1/30 yd grid at a random offset (seed 20261231 with the play's number). Every version is smoothed again, the same frames are compared, and 7 gets its top speed from the noisy play.
+- **Claude's settings:**
+  1. Wild = 99.9% value ÷ 99% value of the sizes (without plus or minus).
+  2. Most common value = exactly the same number (to 1 in 100,000 of the spread). "How many values hold 90%": the 1% to 99% range is cut in 100 steps. Features with only a few possible values (8, 25, 42, 43, 44) are counted as they are.
+  3. Order kept = weighted rank correlation, on windows where both versions have a value. How often a blank appears or disappears is given beside it.
+  4. Size = middle change ÷ the feature's standard deviation, clean, over games and combine together. The same ruler in every group.
+  5. For the features with a few values also: how often noise gives another value.
+- **Marks, only to point things out, not pass marks, set before the run:** blank = 20% or more. Wild = over 5 times. Flat = the most common value holds 50% or more, or 5 or fewer values hold 90%. Noisy = order kept under 0.90 at 0.5x in games, combine 2023-24 or combine 2025. Slow = the same under 2 yd/s. Grid = order kept under 0.90 on the grid.
+- **Worst first** = most marks, then lowest order kept at 0.5x.
+- Code `p1/feat3_trust.py`, `p1/feat3_trust_check.py`, `p1/feat3_trust_report.py`, tests `tests/test_feat3_trust.py`. Output `out/reports/v3/features/step1/`.
+- **Results (2026-12-24), `out/reports/v3/features/step1/report.md`. Not judged by the user yet.**
+  - Nothing is wild (largest jump 2.5x, 16 dip or burst). 17 of 47 columns stand out, 30 don't.
+  - Order kept at 0.5x, both sides together: 25 0.42, 26 0.64, 66 0.70, 16 and 32 0.71, 18 0.73, 43 0.76, 42 0.78, 24 0.79, 17 0.86. 27 0.92 and 29 0.93 dip under 0.90 in games (rounded 0.89 and 0.90). All others 0.94 or more.
+  - Grid: games on the 1/30 yd grid get the middle wobble (0.0097, was 0.0033) and jerk (6.1, was 3.7) of the 2023-24 combine (0.0095 and 6.0). 2025: 0.0014 and 2.9.
+  - One value: 25 98%, 8 92%, 26 91%, 16 80% of windows. Blanks of 26, 32, 39 and 43 are mostly fast, straight running.
+  - Sliding: the same order of features (rank correlation 0.998).
+- **The separate check first differed in 1 of 8,460 numbers:** it rounded the noisy x and y to float32, and they are saved in full. The check was corrected (`again` in `p1/feat3_setup_check.py` got a setting for it), not the features. Step 0's check was run again after it: 0 wrong.
+- **Checks:** all OK. Full run 91 s. Full test suite 870 passed.
+- Nothing committed. Stopped here for the user: which features go on to step 2?
+
+## 2026-12-24: v3.0 features, step 2 (how related are they?), logged before the code was written
+- **User, step 1 is judged:** 8 features stop: 16, 18, 25, 26, 32, 42, 43, 66. The other 37 go on, including 17, 24 and 39. 58 keeps its own row. Nothing saved is deleted.
+- **User, O1:** the split into speed and angle happens after step 2 and before step 3. Step 2 runs on all 37 together. Step 3 tests a feature only against its own layer. A feature can be in both. `CLAUDE_v3.0_features.md` is updated (status, sections 1, 6, 7, 8, O1).
+- **User, added to the report:** order kept and % blank next to each family. A table of what each feature is worked out from, facts only. "Could be a copy" for pairs just under 0.9 where one has order kept under 0.95.
+- **Windows:** back to back, the same once on sliding. Still windows and LB out. Positions equal, games and combine half each. Each pair uses the windows where both have a value.
+- **Claude's settings:**
+  1. Close = the larger of the two rank correlations, plus or minus ignored (one up and one down is also a copy).
+  2. Families: the two closest groups are joined first, as long as every pair in the new family is at or over the line. A feature can be close to a family it isn't in. That is listed.
+  3. A tells about B: A in 20 groups of equal weight (equal values stay together), the average rank of B per group from 4 of the 5 player folds, scored on the fifth. Under 0 is shown as 0.
+  4. A covers B one way = A tells 81% or more about B (what a rank correlation of 0.9 would give), and B tells less than 81% about A.
+  5. "Just under 0.9" = 0.80 to 0.90. Order kept = 0.5x, games and combine together.
+  6. 58 is in the grid and the covers, but in no family.
+  7. The top 30 pairs by speed group: the closest 30 without 58. Ranks are made again inside each speed group.
+- Code `p1/feat3_related.py`, `p1/feat3_related_check.py`, `p1/feat3_related_report.py`, tests `tests/test_feat3_related.py`. Output `out/reports/v3/features/step2/`.
+- **Results (2026-12-24), `out/reports/v3/features/step2/report.md`. Not judged by the user yet.**
+  - At 0.9, 28 of the 38 columns are in 8 families: 1, 2, 3, 4, 5, 6, 28, 40 / 9, 11, 13 / 10, 12 / 19, 20, 21, 22, 23, 27, 29 / 34, 35 / 36, 37 / 39, 44 / 41a, 41b. In none: 7, 8, 14, 15, 17, 24, 38, 53, 59, 60. 14 is 0.94 close to 9, 15 is 0.93 close to 44.
+  - One way: 9 tells 96% about 11, 11 tells 21% about 9. 10 against 12: 95 and 12%. 19 against the other turning features: 87 to 99%, the other way 0%.
+  - Could be a copy: 27 / 34, 27 / 35, 20 / 34, 20 / 35 (0.80 to 0.81).
+  - Start, end, highest and lowest speed are much less close at about the same speed (4 and 5: 0.97 over all, 0.48 under 2 yd/s).
+  - Sliding: the same families at 0.9 and 0.95. At 0.8, 10 and 12 join 9, 11 and 13, and 7 leaves the speeds.
+- **Checks:** all OK. 87 pairs worked out again with separate code: 0 wrong. Full run 93 s. Full test suite 875 passed.
+- Nothing committed. Stopped here for the user: who stays from each family, and which features go in the speed and the angle layer?
+
+## 2026-12-24: v3.0 features, step 3 (what does each feature add that the others don't?), logged before the code was written
+- **User, step 2 is judged:** 13 features go on. Speed: 1, 7, 9, 10, 15, 17, 36, 41a. Angle: 20, 24, 34, 36, 38, 53. 36 is tested in both. 19 (only its side), 59 and 60 are saved beside each window, in no layer. Body weight is not used (O4). 58 stays open, in no layer. Everything else stops, nothing saved is deleted.
+- **User:** one run per layer. "What is lost" = rebuild all 37 features of step 2 at every point, from the speed list, the angle list, and both full lists together, split by what a feature is worked out from. 19 only its size, 59 and 60 out of the averages. Say which dropped features both lists can't rebuild well. `CLAUDE_v3.0_features.md` is updated (status, sections 1, 7, 8, O2, O4).
+- **Claude's settings:**
+  1. What is guessed = the feature's rank, as in step 2's "A tells about B". Replaceable = 1 - squared misses ÷ squared spread, over windows of players the model hasn't seen. Under 0 is shown as 0.
+  2. Boosted trees: scikit-learn's `HistGradientBoostingRegressor`, 200 rounds, learning rate 0.1, 31 leaves, at least 50 windows in a leaf. Blank inputs stay blank, the model can use that. Windows where the guessed feature is blank are left out.
+  3. Straight line: ordinary least squares on the ranks. A blank input gets the average and an extra column that says it was blank.
+  4. Learning: 40,000 windows per seed, the same number for each of the 12 pairs of position and side. For each fold the windows of the other four are used (about 32,000). One model for games and combine, scored together and apart.
+  5. Scored on all back-to-back windows, usual weights. Ranges: 1,000 redraws of players inside positions.
+  6. Seeds 20261231 (the 5 saved folds) and 20261232 (players dealt again inside each position).
+  7. Order: the most replaceable one, games and combine together, goes out first, for each seed by itself. Both orders are followed if they differ, each with both seeds.
+  8. Noise share = 1 - (order kept)² from step 1 at 0.5x: the part of a noisy version's spread that the clean one doesn't explain. **Mark "could be noise"** if it is half or more of what is the feature's own.
+  9. **Can't be rebuilt well** = under 80% from both lists together, in either seed. Set before the run.
+  10. A feature that is still in the list counts as 100% rebuilt. 19's size is exactly 20, so it counts twice in the averages.
+  11. Sliding: the main table and the order once more, not the curve.
+- Code `p1/feat3_adds.py`, `p1/feat3_adds_check.py`, `p1/feat3_adds_report.py`, tests `tests/test_feat3_adds.py`. Output `out/reports/v3/features/step3/`. Stop and ask if the full run looks longer than 15 minutes.
+- **Results (2026-12-24), `out/reports/v3/features/step3/report.md`. Not judged by the user yet.**
+  - **Its own, speed:** 17 37%, 36 34%, 7 18%, 15 2.7%, 41a 1.2%, 1 1.1%, 9 0.1%, 10 0.0%. **Angle:** 24 79%, 53 66%, 20 13%, 34 0.7%, 36 0.5%, 38 0.4%. Noise could explain most of what is its own for 17 and 20 (and for 9, 10, 15, 34, 36 in angle, 38 and 41a, where little is left to explain).
+  - **Order, both seeds the same.** Speed: 10, 9, 15, 1, 36 (left: 7, 17, 41a). Angle: 38, 34, 20 (left: 24, 36, 53). Sliding: the same.
+  - **Rebuilt on average, 36 columns.** Speed list with 8, 7, 6, 5, 4, 3 features: 94, 94, 92, 91, 85, 71%. Angle list with 6, 5, 4, 3: 83, 83, 73, 60%. Both full lists: 99%.
+  - **Under 80% from both lists:** only 60 (79%). 59 is at 81%. Both are saved beside. The other dropped columns: 94% or better, lowest 40 (needs body weight).
+- **Checks:** all OK. Models fitted again with separate code and other learning windows: at most 0.35 points apart. The check first differed on the straight line for 38 and 10, because it ranked the inputs only on windows where the guessed feature has a value. Fixed in the check, the results were right. Full run 499 s. Full test suite 881 passed.
+- Nothing dropped, nothing committed. Stopped here for the user: the list for each layer.
+
+## 2026-12-24: v3.0 features, step 4 (is the list useful?), logged before the code was written
+- **User, step 3 is judged:** Speed: 1, 7, 9, 17, 36. Angle: 20, 24, 34, 36, 53. 10, 15, 38 and 41a stop. Nothing saved is deleted. 19's side, 59 and 60 only saved beside, 58 still open. 9 stays instead of 41a (nearly the same, simpler, less noise).
+- **User:** first "what is lost" once for these two lists, alone and together, both seeds. Then step 4 as in section 8, with: 7's top speed only from the scored frames in routes and position (whole play beside it); both lists together (36 once); 41a in place of 9; each list and both together without 36; layer 4's way of scaling; blanks left out, never 0; still windows, plays, partners and rules as before. The plain answer says what happens without 17, 24 and 36. No new list from these scores.
+- **Claude's settings:**
+  1. **Plays:** routes = the WR plays of `fixed4_sequences` up to the throw. Drills = its reps, by position, then the 6 positions averaged. Position = `path_needed`'s first random pick, up to 10 game plays per player. Same rules: partners from other players, at least 80% of the length, at least 20 partners and 5 players with the same label. Same 300 redraws of players.
+  2. **Frames:** as each old test had them. Routes are smoothed on the whole play and scored up to the throw (`fixed4_sequences`), position is cut at the throw before smoothing (`path_needed`). Routes cut before smoothing are a check.
+  3. **Gap between two windows:** root of the average squared difference over the features that aren't blank in either. Both still = 0, one still = the average gap between two random moving windows with the same features. A window where no feature is left (only with 53 alone) is skipped. Main result: window 1 with window 1, and so on.
+  4. **Scaling,** from the back-to-back windows without still and LB, usual weights, cut off at 0.1 and 99.9%, divided by the spread:
+     - log(value + floor): 15, 20, 34, 36
+     - with a sign, sign x log(1 + size / floor), 0 stays 0: 9, 10, 17, 24, 41a
+     - as they are, because they have limits and no long tail: 1, 7, 38, 53
+     - floor = middle size that 0.5x noise gives on straight steady runs, as in layer 4. 7 up to the throw uses the scale of 7 on the whole play.
+  5. **Two seeds:** routes and drills used every play before, so there is nothing to pick. The main number uses all plays as before, and seeds 1 and 2 (20261231, 20261232) each use a random two thirds of the plays. For position they are `path_needed`'s picks 2 and 3 beside pick 1. Ranges only for the main number.
+  6. **"Added back"** = the features taken out of that layer after step 3: 10, 15, 41a in speed, 38 in angle. For angle that is the same as the full list after step 2, so one row.
+  7. **"Both together without 36":** 36 counts once in both together, so taking it out of only one list changes nothing there. The row takes it out of both. Also both together without 17 and without 24, because the plain answer asks about them.
+  8. **Rows from before,** made again and compared with the saved numbers: layer 4's 6 features, average speed in 18 groups, layer 4 types.
+  9. **Checks on the main rows:** no logs, window start moved 2 frames, windows may slip by one, routes cut before smoothing, labels shuffled (should give 50%).
+  10. **Luck:** count the differences whose range leaves out 0, next to the 5% expected if nothing was real.
+- Code `p1/feat3_useful.py`, `p1/feat3_useful_run.py`, `p1/feat3_useful_check.py`, `p1/feat3_useful_report.py`, tests `tests/test_feat3_useful.py`. Output `out/reports/v3/features/step4/`. Stop and ask if the full run looks longer than 15 minutes.
+- **Added after the first full run, before the report:** the check without logs also gets the rows without 17, 24 and 36. Both 17 and 24 are often near 0, and the log makes small values count more, so a gain without them could come from the log. The main rows don't change.
+- **Results (2026-12-24), `out/reports/v3/features/step4/report.md`. Not judged by the user yet.** Same label closer, %, 50 is chance:
+
+  | Row | Routes | Drills | Position |
+  |:--|--:|--:|--:|
+  | Speed list | 57.8 | 88.2 | 67.9 |
+  | Angle list | 56.5 | 88.5 | 59.9 |
+  | Both lists | 58.1 | 89.4 | 65.0 |
+  | Layer 4's 6 features | 58.7 | 88.7 | 62.3 |
+  | Average speed, 18 groups | 57.0 | 90.3 | 68.0 |
+
+  - **Taken out, points (routes, drills, position):** 17 from speed +0.8, +2.2, +0.6. 24 from angle +0.6, +2.1, +1.9 (without logs +0.2, +2.0, +0.5). 36 from speed -0.5, -2.8, -1.8, from angle -0.9, -1.2, -5.4, from both -0.2, -0.6, -1.9.
+  - 41a in place of 9: +0.3, +0.2, +0.5. 7 from the whole play instead of up to the throw: at most 0.1 in the lists, unclear.
+  - **What is lost with these lists:** speed 94%, angle 83%, both 99%, the same as the full lists after step 2. Under 80% from both: only 60.
+  - 71 of 87 differences leave out 0 (about 4 expected by luck), 42 of them under 1 point.
+- **Checks:** all OK. The old rows come out again exactly. 200 windows from the raw csv files and 146 scores with separate code: 0 wrong. Shuffled labels 49.3 to 50.2%. Full run 107 s, "what is lost" 105 s. Full test suite 887 passed.
+- Nothing dropped, no new list suggested, nothing committed. Stopped here for the user.
+
+## 2026-12-24: v3.0 features, the final set and one last check, logged before the code was written
+- **User, step 4 is judged. The features are chosen:** speed 1, 7, 9, 36. Angle 20, 34, 36, 53. 17 and 24 stop. Nothing saved is deleted. Back to back and sliding use the same features (section 9, O3), no separate step for sliding. 58 is saved beside each window, like 19's side, 59 and 60 (O2).
+- **User:** (1) one last check of these exact lists, because 17 and 24 were only taken out one at a time: step 4's setup and seeds, routes, drills, position and the 10 closest, next to the old lists of 5, layer 4's 6 features and average speed, "what is lost", and sliding windows. (2) Save the final set in `out/reports/v3/features/final/`. No types, and no suggestions for them.
+- **Claude's settings:**
+  1. **Scores:** the same code, plays, partners, redraws, scaling and seeds as step 4. 7 only up to the throw in routes and position.
+  2. **Sliding works with this scoring:** window 1 meets window 1 at every frame instead of every fourth. Same plays, partners, scaling and gap for one still window. The ranges redraw players, so windows that share moves don't make them too narrow. So the four start frames aren't needed.
+  3. **What is lost:** step 3's models and seeds. Under 80% in either seed = can't be rebuilt well, as before.
+  4. **Final table:** every window of step 0 (also still windows and LB, marked). Prepared = step 4's scaling (log or not, floor, cut off at 0.1 and 99.9%, divided by the spread), set on back-to-back windows without still and LB, and used for sliding too. Blank stays blank. Still windows have numbers too, to be left out with their mark.
+  5. **19's side:** "right" (clockwise), "left", or "none" if the net turn is exactly 0.
+  6. `new_play` in `p1/feat3_final.py` gives the same columns for a new play. Checked against the saved table.
+- Code `p1/feat3_final.py`, `p1/feat3_final_check.py`, `p1/feat3_final_report.py`, tests `tests/test_feat3_final.py`. Stop and ask if the full run looks longer than 15 minutes.
+- **Results (2026-12-24), `out/reports/v3/features/final/report.md`. Not judged by the user yet.** Same label closer, %, 50 is chance:
+
+  | Row | Routes | Drills | Position |
+  |:--|--:|--:|--:|
+  | Speed: 1, 7, 9, 36 | 58.6 | 90.5 | 68.5 |
+  | Angle: 20, 34, 36, 53 | 57.1 | 90.6 | 61.7 |
+  | Both together | 59.0 | 91.9 | 66.0 |
+  | Both, step 4's lists | 58.1 | 89.4 | 65.0 |
+  | Layer 4's 6 features | 58.7 | 88.7 | 62.3 |
+  | Average speed, 18 groups | 57.0 | 90.3 | 68.0 |
+
+  - Both together against step 4's lists: +0.9, +2.6, +1.1. A gain was expected, because 17 and 24 stopped after their scores on the same plays.
+  - **Sliding** works with this scoring: at most 0.5 points different.
+  - **What is lost:** both lists rebuild 96% (99% before), speed 92% (94%), angle 76% (83%). Under 80% from both: 24 (48%), 17 (52%), 60 (75%), 59 (78%). 59 and 60 are saved beside.
+- **The final set:** `windows.parquet` (1,240,902 windows, 27 columns), `scaling.json`, `README.md`. `load` and `new_play` in `p1/feat3_final.py`.
+- **Checks:** all OK. The table equals step 0, the prepared values come out again with separate code, `new_play` gives the same on the raw csv tracks of 60 plays, 80 scores worked out from the saved table: 0 wrong. Step 4's rows come out again exactly. Full runs: "what is lost" 98 s, scores 63 s. Full test suite: 892 passed.
+- `CLAUDE.md` and `PHASE2.md` not changed. No types made, nothing committed. Stopped here for the user.

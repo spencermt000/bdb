@@ -1,0 +1,33 @@
+data,position,plays,players,windows,still,blank_7,blank_7_not_still,kind,plays_blank_7
+combine,DB,1174,100,21590,414,0,0,back to back,0
+combine,DL,786,75,13741,51,0,0,back to back,0
+combine,EDGE,334,26,6061,27,0,0,back to back,0
+combine,LB,37,3,665,14,0,0,back to back,0
+combine,OL,1023,103,16106,315,0,0,back to back,0
+combine,TE,485,36,7495,237,0,0,back to back,0
+combine,WR,1505,90,22320,267,0,0,back to back,0
+combine,all without LB,5307,430,87313,1311,0,0,back to back,0
+games,DB,3897,76,51664,1906,0,0,back to back,0
+games,DL,3281,61,44555,308,0,0,back to back,0
+games,EDGE,1071,23,14311,136,0,0,back to back,0
+games,LB,120,2,1548,61,0,0,back to back,0
+games,OL,3925,76,51971,943,1,0,back to back,1
+games,TE,1285,28,17235,171,0,0,back to back,0
+games,WR,3677,70,49393,428,0,0,back to back,0
+games,all without LB,17136,334,229129,3892,1,0,back to back,1
+combine,DB,1174,100,84603,1439,0,0,sliding,0
+combine,DL,786,75,53856,142,0,0,sliding,0
+combine,EDGE,334,26,23706,75,0,0,sliding,0
+combine,LB,37,3,2611,52,0,0,sliding,0
+combine,OL,1023,103,62871,1016,0,0,sliding,0
+combine,TE,485,36,29244,840,0,0,sliding,0
+combine,WR,1505,90,87013,733,0,0,sliding,0
+combine,all without LB,5307,430,341293,4245,0,0,sliding,0
+games,DB,3897,76,200879,5031,0,0,sliding,0
+games,DL,3281,61,173384,1105,0,0,sliding,0
+games,EDGE,1071,23,55624,434,0,0,sliding,0
+games,LB,120,2,5999,160,0,0,sliding,0
+games,OL,3925,76,202050,3094,4,0,sliding,1
+games,TE,1285,28,67044,448,0,0,sliding,0
+games,WR,3677,70,192018,1079,0,0,sliding,0
+games,all without LB,17136,334,890999,11191,4,0,sliding,1

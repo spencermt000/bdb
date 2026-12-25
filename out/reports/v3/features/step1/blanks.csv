@@ -1,0 +1,1787 @@
+kind,feature,group,windows,blank
+back to back,1 average speed,both,311239,0.0
+back to back,1 average speed,games,225237,0.0
+back to back,1 average speed,combine,86002,0.0
+back to back,1 average speed,under 2,83526,0.0
+back to back,1 average speed,2 to 4,97277,0.0
+back to back,1 average speed,4 to 6,62172,0.0
+back to back,1 average speed,over 6,68264,0.0
+back to back,1 average speed,games DB,49758,0.0
+back to back,1 average speed,games DL,44247,0.0
+back to back,1 average speed,games EDGE,14175,0.0
+back to back,1 average speed,games OL,51028,0.0
+back to back,1 average speed,games TE,17064,0.0
+back to back,1 average speed,games WR,48965,0.0
+back to back,1 average speed,combine DB,21176,0.0
+back to back,1 average speed,combine DL,13690,0.0
+back to back,1 average speed,combine EDGE,6034,0.0
+back to back,1 average speed,combine OL,15791,0.0
+back to back,1 average speed,combine TE,7258,0.0
+back to back,1 average speed,combine WR,22053,0.0
+back to back,2 start speed,both,311239,0.0
+back to back,2 start speed,games,225237,0.0
+back to back,2 start speed,combine,86002,0.0
+back to back,2 start speed,under 2,83526,0.0
+back to back,2 start speed,2 to 4,97277,0.0
+back to back,2 start speed,4 to 6,62172,0.0
+back to back,2 start speed,over 6,68264,0.0
+back to back,2 start speed,games DB,49758,0.0
+back to back,2 start speed,games DL,44247,0.0
+back to back,2 start speed,games EDGE,14175,0.0
+back to back,2 start speed,games OL,51028,0.0
+back to back,2 start speed,games TE,17064,0.0
+back to back,2 start speed,games WR,48965,0.0
+back to back,2 start speed,combine DB,21176,0.0
+back to back,2 start speed,combine DL,13690,0.0
+back to back,2 start speed,combine EDGE,6034,0.0
+back to back,2 start speed,combine OL,15791,0.0
+back to back,2 start speed,combine TE,7258,0.0
+back to back,2 start speed,combine WR,22053,0.0
+back to back,3 end speed,both,311239,0.0
+back to back,3 end speed,games,225237,0.0
+back to back,3 end speed,combine,86002,0.0
+back to back,3 end speed,under 2,83526,0.0
+back to back,3 end speed,2 to 4,97277,0.0
+back to back,3 end speed,4 to 6,62172,0.0
+back to back,3 end speed,over 6,68264,0.0
+back to back,3 end speed,games DB,49758,0.0
+back to back,3 end speed,games DL,44247,0.0
+back to back,3 end speed,games EDGE,14175,0.0
+back to back,3 end speed,games OL,51028,0.0
+back to back,3 end speed,games TE,17064,0.0
+back to back,3 end speed,games WR,48965,0.0
+back to back,3 end speed,combine DB,21176,0.0
+back to back,3 end speed,combine DL,13690,0.0
+back to back,3 end speed,combine EDGE,6034,0.0
+back to back,3 end speed,combine OL,15791,0.0
+back to back,3 end speed,combine TE,7258,0.0
+back to back,3 end speed,combine WR,22053,0.0
+back to back,4 highest speed,both,311239,0.0
+back to back,4 highest speed,games,225237,0.0
+back to back,4 highest speed,combine,86002,0.0
+back to back,4 highest speed,under 2,83526,0.0
+back to back,4 highest speed,2 to 4,97277,0.0
+back to back,4 highest speed,4 to 6,62172,0.0
+back to back,4 highest speed,over 6,68264,0.0
+back to back,4 highest speed,games DB,49758,0.0
+back to back,4 highest speed,games DL,44247,0.0
+back to back,4 highest speed,games EDGE,14175,0.0
+back to back,4 highest speed,games OL,51028,0.0
+back to back,4 highest speed,games TE,17064,0.0
+back to back,4 highest speed,games WR,48965,0.0
+back to back,4 highest speed,combine DB,21176,0.0
+back to back,4 highest speed,combine DL,13690,0.0
+back to back,4 highest speed,combine EDGE,6034,0.0
+back to back,4 highest speed,combine OL,15791,0.0
+back to back,4 highest speed,combine TE,7258,0.0
+back to back,4 highest speed,combine WR,22053,0.0
+back to back,5 lowest speed,both,311239,0.0
+back to back,5 lowest speed,games,225237,0.0
+back to back,5 lowest speed,combine,86002,0.0
+back to back,5 lowest speed,under 2,83526,0.0
+back to back,5 lowest speed,2 to 4,97277,0.0
+back to back,5 lowest speed,4 to 6,62172,0.0
+back to back,5 lowest speed,over 6,68264,0.0
+back to back,5 lowest speed,games DB,49758,0.0
+back to back,5 lowest speed,games DL,44247,0.0
+back to back,5 lowest speed,games EDGE,14175,0.0
+back to back,5 lowest speed,games OL,51028,0.0
+back to back,5 lowest speed,games TE,17064,0.0
+back to back,5 lowest speed,games WR,48965,0.0
+back to back,5 lowest speed,combine DB,21176,0.0
+back to back,5 lowest speed,combine DL,13690,0.0
+back to back,5 lowest speed,combine EDGE,6034,0.0
+back to back,5 lowest speed,combine OL,15791,0.0
+back to back,5 lowest speed,combine TE,7258,0.0
+back to back,5 lowest speed,combine WR,22053,0.0
+back to back,6 distance run,both,311239,0.0
+back to back,6 distance run,games,225237,0.0
+back to back,6 distance run,combine,86002,0.0
+back to back,6 distance run,under 2,83526,0.0
+back to back,6 distance run,2 to 4,97277,0.0
+back to back,6 distance run,4 to 6,62172,0.0
+back to back,6 distance run,over 6,68264,0.0
+back to back,6 distance run,games DB,49758,0.0
+back to back,6 distance run,games DL,44247,0.0
+back to back,6 distance run,games EDGE,14175,0.0
+back to back,6 distance run,games OL,51028,0.0
+back to back,6 distance run,games TE,17064,0.0
+back to back,6 distance run,games WR,48965,0.0
+back to back,6 distance run,combine DB,21176,0.0
+back to back,6 distance run,combine DL,13690,0.0
+back to back,6 distance run,combine EDGE,6034,0.0
+back to back,6 distance run,combine OL,15791,0.0
+back to back,6 distance run,combine TE,7258,0.0
+back to back,6 distance run,combine WR,22053,0.0
+back to back,7 % of his top speed in that play,both,311239,0.0
+back to back,7 % of his top speed in that play,games,225237,0.0
+back to back,7 % of his top speed in that play,combine,86002,0.0
+back to back,7 % of his top speed in that play,under 2,83526,0.0
+back to back,7 % of his top speed in that play,2 to 4,97277,0.0
+back to back,7 % of his top speed in that play,4 to 6,62172,0.0
+back to back,7 % of his top speed in that play,over 6,68264,0.0
+back to back,7 % of his top speed in that play,games DB,49758,0.0
+back to back,7 % of his top speed in that play,games DL,44247,0.0
+back to back,7 % of his top speed in that play,games EDGE,14175,0.0
+back to back,7 % of his top speed in that play,games OL,51028,0.0
+back to back,7 % of his top speed in that play,games TE,17064,0.0
+back to back,7 % of his top speed in that play,games WR,48965,0.0
+back to back,7 % of his top speed in that play,combine DB,21176,0.0
+back to back,7 % of his top speed in that play,combine DL,13690,0.0
+back to back,7 % of his top speed in that play,combine EDGE,6034,0.0
+back to back,7 % of his top speed in that play,combine OL,15791,0.0
+back to back,7 % of his top speed in that play,combine TE,7258,0.0
+back to back,7 % of his top speed in that play,combine WR,22053,0.0
+back to back,8 share standing still,both,311239,0.0
+back to back,8 share standing still,games,225237,0.0
+back to back,8 share standing still,combine,86002,0.0
+back to back,8 share standing still,under 2,83526,0.0
+back to back,8 share standing still,2 to 4,97277,0.0
+back to back,8 share standing still,4 to 6,62172,0.0
+back to back,8 share standing still,over 6,68264,0.0
+back to back,8 share standing still,games DB,49758,0.0
+back to back,8 share standing still,games DL,44247,0.0
+back to back,8 share standing still,games EDGE,14175,0.0
+back to back,8 share standing still,games OL,51028,0.0
+back to back,8 share standing still,games TE,17064,0.0
+back to back,8 share standing still,games WR,48965,0.0
+back to back,8 share standing still,combine DB,21176,0.0
+back to back,8 share standing still,combine DL,13690,0.0
+back to back,8 share standing still,combine EDGE,6034,0.0
+back to back,8 share standing still,combine OL,15791,0.0
+back to back,8 share standing still,combine TE,7258,0.0
+back to back,8 share standing still,combine WR,22053,0.0
+back to back,9 net speed change,both,311239,0.0
+back to back,9 net speed change,games,225237,0.0
+back to back,9 net speed change,combine,86002,0.0
+back to back,9 net speed change,under 2,83526,0.0
+back to back,9 net speed change,2 to 4,97277,0.0
+back to back,9 net speed change,4 to 6,62172,0.0
+back to back,9 net speed change,over 6,68264,0.0
+back to back,9 net speed change,games DB,49758,0.0
+back to back,9 net speed change,games DL,44247,0.0
+back to back,9 net speed change,games EDGE,14175,0.0
+back to back,9 net speed change,games OL,51028,0.0
+back to back,9 net speed change,games TE,17064,0.0
+back to back,9 net speed change,games WR,48965,0.0
+back to back,9 net speed change,combine DB,21176,0.0
+back to back,9 net speed change,combine DL,13690,0.0
+back to back,9 net speed change,combine EDGE,6034,0.0
+back to back,9 net speed change,combine OL,15791,0.0
+back to back,9 net speed change,combine TE,7258,0.0
+back to back,9 net speed change,combine WR,22053,0.0
+back to back,10 speed change as %,both,311239,5.415959076694694
+back to back,10 speed change as %,games,225237,6.508337781917824
+back to back,10 speed change as %,combine,86002,4.323580371471564
+back to back,10 speed change as %,under 2,83526,22.737540816156013
+back to back,10 speed change as %,2 to 4,97277,0.008960479619704212
+back to back,10 speed change as %,4 to 6,62172,0.0
+back to back,10 speed change as %,over 6,68264,0.0
+back to back,10 speed change as %,games DB,49758,5.562924554845452
+back to back,10 speed change as %,games DL,44247,5.894184916491514
+back to back,10 speed change as %,games EDGE,14175,6.045855379188713
+back to back,10 speed change as %,games OL,51028,7.654620992396332
+back to back,10 speed change as %,games TE,17064,6.985466479137366
+back to back,10 speed change as %,games WR,48965,6.906974369447564
+back to back,10 speed change as %,combine DB,21176,3.17812618058179
+back to back,10 speed change as %,combine DL,13690,3.9371804236669106
+back to back,10 speed change as %,combine EDGE,6034,3.579714948624461
+back to back,10 speed change as %,combine OL,15791,6.446710151352035
+back to back,10 speed change as %,combine TE,7258,4.160925874896665
+back to back,10 speed change as %,combine WR,22053,4.638824649707524
+back to back,11 speed range,both,311239,0.0
+back to back,11 speed range,games,225237,0.0
+back to back,11 speed range,combine,86002,0.0
+back to back,11 speed range,under 2,83526,0.0
+back to back,11 speed range,2 to 4,97277,0.0
+back to back,11 speed range,4 to 6,62172,0.0
+back to back,11 speed range,over 6,68264,0.0
+back to back,11 speed range,games DB,49758,0.0
+back to back,11 speed range,games DL,44247,0.0
+back to back,11 speed range,games EDGE,14175,0.0
+back to back,11 speed range,games OL,51028,0.0
+back to back,11 speed range,games TE,17064,0.0
+back to back,11 speed range,games WR,48965,0.0
+back to back,11 speed range,combine DB,21176,0.0
+back to back,11 speed range,combine DL,13690,0.0
+back to back,11 speed range,combine EDGE,6034,0.0
+back to back,11 speed range,combine OL,15791,0.0
+back to back,11 speed range,combine TE,7258,0.0
+back to back,11 speed range,combine WR,22053,0.0
+back to back,12 speed variation,both,311239,0.0
+back to back,12 speed variation,games,225237,0.0
+back to back,12 speed variation,combine,86002,0.0
+back to back,12 speed variation,under 2,83526,0.0
+back to back,12 speed variation,2 to 4,97277,0.0
+back to back,12 speed variation,4 to 6,62172,0.0
+back to back,12 speed variation,over 6,68264,0.0
+back to back,12 speed variation,games DB,49758,0.0
+back to back,12 speed variation,games DL,44247,0.0
+back to back,12 speed variation,games EDGE,14175,0.0
+back to back,12 speed variation,games OL,51028,0.0
+back to back,12 speed variation,games TE,17064,0.0
+back to back,12 speed variation,games WR,48965,0.0
+back to back,12 speed variation,combine DB,21176,0.0
+back to back,12 speed variation,combine DL,13690,0.0
+back to back,12 speed variation,combine EDGE,6034,0.0
+back to back,12 speed variation,combine OL,15791,0.0
+back to back,12 speed variation,combine TE,7258,0.0
+back to back,12 speed variation,combine WR,22053,0.0
+back to back,13 total speed change,both,311239,0.0
+back to back,13 total speed change,games,225237,0.0
+back to back,13 total speed change,combine,86002,0.0
+back to back,13 total speed change,under 2,83526,0.0
+back to back,13 total speed change,2 to 4,97277,0.0
+back to back,13 total speed change,4 to 6,62172,0.0
+back to back,13 total speed change,over 6,68264,0.0
+back to back,13 total speed change,games DB,49758,0.0
+back to back,13 total speed change,games DL,44247,0.0
+back to back,13 total speed change,games EDGE,14175,0.0
+back to back,13 total speed change,games OL,51028,0.0
+back to back,13 total speed change,games TE,17064,0.0
+back to back,13 total speed change,games WR,48965,0.0
+back to back,13 total speed change,combine DB,21176,0.0
+back to back,13 total speed change,combine DL,13690,0.0
+back to back,13 total speed change,combine EDGE,6034,0.0
+back to back,13 total speed change,combine OL,15791,0.0
+back to back,13 total speed change,combine TE,7258,0.0
+back to back,13 total speed change,combine WR,22053,0.0
+back to back,14 hardest speed-up,both,311239,0.0
+back to back,14 hardest speed-up,games,225237,0.0
+back to back,14 hardest speed-up,combine,86002,0.0
+back to back,14 hardest speed-up,under 2,83526,0.0
+back to back,14 hardest speed-up,2 to 4,97277,0.0
+back to back,14 hardest speed-up,4 to 6,62172,0.0
+back to back,14 hardest speed-up,over 6,68264,0.0
+back to back,14 hardest speed-up,games DB,49758,0.0
+back to back,14 hardest speed-up,games DL,44247,0.0
+back to back,14 hardest speed-up,games EDGE,14175,0.0
+back to back,14 hardest speed-up,games OL,51028,0.0
+back to back,14 hardest speed-up,games TE,17064,0.0
+back to back,14 hardest speed-up,games WR,48965,0.0
+back to back,14 hardest speed-up,combine DB,21176,0.0
+back to back,14 hardest speed-up,combine DL,13690,0.0
+back to back,14 hardest speed-up,combine EDGE,6034,0.0
+back to back,14 hardest speed-up,combine OL,15791,0.0
+back to back,14 hardest speed-up,combine TE,7258,0.0
+back to back,14 hardest speed-up,combine WR,22053,0.0
+back to back,15 hardest brake,both,311239,0.0
+back to back,15 hardest brake,games,225237,0.0
+back to back,15 hardest brake,combine,86002,0.0
+back to back,15 hardest brake,under 2,83526,0.0
+back to back,15 hardest brake,2 to 4,97277,0.0
+back to back,15 hardest brake,4 to 6,62172,0.0
+back to back,15 hardest brake,over 6,68264,0.0
+back to back,15 hardest brake,games DB,49758,0.0
+back to back,15 hardest brake,games DL,44247,0.0
+back to back,15 hardest brake,games EDGE,14175,0.0
+back to back,15 hardest brake,games OL,51028,0.0
+back to back,15 hardest brake,games TE,17064,0.0
+back to back,15 hardest brake,games WR,48965,0.0
+back to back,15 hardest brake,combine DB,21176,0.0
+back to back,15 hardest brake,combine DL,13690,0.0
+back to back,15 hardest brake,combine EDGE,6034,0.0
+back to back,15 hardest brake,combine OL,15791,0.0
+back to back,15 hardest brake,combine TE,7258,0.0
+back to back,15 hardest brake,combine WR,22053,0.0
+back to back,16 dip or burst,both,311239,0.0
+back to back,16 dip or burst,games,225237,0.0
+back to back,16 dip or burst,combine,86002,0.0
+back to back,16 dip or burst,under 2,83526,0.0
+back to back,16 dip or burst,2 to 4,97277,0.0
+back to back,16 dip or burst,4 to 6,62172,0.0
+back to back,16 dip or burst,over 6,68264,0.0
+back to back,16 dip or burst,games DB,49758,0.0
+back to back,16 dip or burst,games DL,44247,0.0
+back to back,16 dip or burst,games EDGE,14175,0.0
+back to back,16 dip or burst,games OL,51028,0.0
+back to back,16 dip or burst,games TE,17064,0.0
+back to back,16 dip or burst,games WR,48965,0.0
+back to back,16 dip or burst,combine DB,21176,0.0
+back to back,16 dip or burst,combine DL,13690,0.0
+back to back,16 dip or burst,combine EDGE,6034,0.0
+back to back,16 dip or burst,combine OL,15791,0.0
+back to back,16 dip or burst,combine TE,7258,0.0
+back to back,16 dip or burst,combine WR,22053,0.0
+back to back,17 first half against second half,both,311239,0.0
+back to back,17 first half against second half,games,225237,0.0
+back to back,17 first half against second half,combine,86002,0.0
+back to back,17 first half against second half,under 2,83526,0.0
+back to back,17 first half against second half,2 to 4,97277,0.0
+back to back,17 first half against second half,4 to 6,62172,0.0
+back to back,17 first half against second half,over 6,68264,0.0
+back to back,17 first half against second half,games DB,49758,0.0
+back to back,17 first half against second half,games DL,44247,0.0
+back to back,17 first half against second half,games EDGE,14175,0.0
+back to back,17 first half against second half,games OL,51028,0.0
+back to back,17 first half against second half,games TE,17064,0.0
+back to back,17 first half against second half,games WR,48965,0.0
+back to back,17 first half against second half,combine DB,21176,0.0
+back to back,17 first half against second half,combine DL,13690,0.0
+back to back,17 first half against second half,combine EDGE,6034,0.0
+back to back,17 first half against second half,combine OL,15791,0.0
+back to back,17 first half against second half,combine TE,7258,0.0
+back to back,17 first half against second half,combine WR,22053,0.0
+back to back,18 jerk,both,311239,0.0
+back to back,18 jerk,games,225237,0.0
+back to back,18 jerk,combine,86002,0.0
+back to back,18 jerk,under 2,83526,0.0
+back to back,18 jerk,2 to 4,97277,0.0
+back to back,18 jerk,4 to 6,62172,0.0
+back to back,18 jerk,over 6,68264,0.0
+back to back,18 jerk,games DB,49758,0.0
+back to back,18 jerk,games DL,44247,0.0
+back to back,18 jerk,games EDGE,14175,0.0
+back to back,18 jerk,games OL,51028,0.0
+back to back,18 jerk,games TE,17064,0.0
+back to back,18 jerk,games WR,48965,0.0
+back to back,18 jerk,combine DB,21176,0.0
+back to back,18 jerk,combine DL,13690,0.0
+back to back,18 jerk,combine EDGE,6034,0.0
+back to back,18 jerk,combine OL,15791,0.0
+back to back,18 jerk,combine TE,7258,0.0
+back to back,18 jerk,combine WR,22053,0.0
+back to back,"19 net turn, left or right",both,311239,0.0
+back to back,"19 net turn, left or right",games,225237,0.0
+back to back,"19 net turn, left or right",combine,86002,0.0
+back to back,"19 net turn, left or right",under 2,83526,0.0
+back to back,"19 net turn, left or right",2 to 4,97277,0.0
+back to back,"19 net turn, left or right",4 to 6,62172,0.0
+back to back,"19 net turn, left or right",over 6,68264,0.0
+back to back,"19 net turn, left or right",games DB,49758,0.0
+back to back,"19 net turn, left or right",games DL,44247,0.0
+back to back,"19 net turn, left or right",games EDGE,14175,0.0
+back to back,"19 net turn, left or right",games OL,51028,0.0
+back to back,"19 net turn, left or right",games TE,17064,0.0
+back to back,"19 net turn, left or right",games WR,48965,0.0
+back to back,"19 net turn, left or right",combine DB,21176,0.0
+back to back,"19 net turn, left or right",combine DL,13690,0.0
+back to back,"19 net turn, left or right",combine EDGE,6034,0.0
+back to back,"19 net turn, left or right",combine OL,15791,0.0
+back to back,"19 net turn, left or right",combine TE,7258,0.0
+back to back,"19 net turn, left or right",combine WR,22053,0.0
+back to back,"20 net turn, size only",both,311239,0.0
+back to back,"20 net turn, size only",games,225237,0.0
+back to back,"20 net turn, size only",combine,86002,0.0
+back to back,"20 net turn, size only",under 2,83526,0.0
+back to back,"20 net turn, size only",2 to 4,97277,0.0
+back to back,"20 net turn, size only",4 to 6,62172,0.0
+back to back,"20 net turn, size only",over 6,68264,0.0
+back to back,"20 net turn, size only",games DB,49758,0.0
+back to back,"20 net turn, size only",games DL,44247,0.0
+back to back,"20 net turn, size only",games EDGE,14175,0.0
+back to back,"20 net turn, size only",games OL,51028,0.0
+back to back,"20 net turn, size only",games TE,17064,0.0
+back to back,"20 net turn, size only",games WR,48965,0.0
+back to back,"20 net turn, size only",combine DB,21176,0.0
+back to back,"20 net turn, size only",combine DL,13690,0.0
+back to back,"20 net turn, size only",combine EDGE,6034,0.0
+back to back,"20 net turn, size only",combine OL,15791,0.0
+back to back,"20 net turn, size only",combine TE,7258,0.0
+back to back,"20 net turn, size only",combine WR,22053,0.0
+back to back,21 total turning,both,311239,0.0
+back to back,21 total turning,games,225237,0.0
+back to back,21 total turning,combine,86002,0.0
+back to back,21 total turning,under 2,83526,0.0
+back to back,21 total turning,2 to 4,97277,0.0
+back to back,21 total turning,4 to 6,62172,0.0
+back to back,21 total turning,over 6,68264,0.0
+back to back,21 total turning,games DB,49758,0.0
+back to back,21 total turning,games DL,44247,0.0
+back to back,21 total turning,games EDGE,14175,0.0
+back to back,21 total turning,games OL,51028,0.0
+back to back,21 total turning,games TE,17064,0.0
+back to back,21 total turning,games WR,48965,0.0
+back to back,21 total turning,combine DB,21176,0.0
+back to back,21 total turning,combine DL,13690,0.0
+back to back,21 total turning,combine EDGE,6034,0.0
+back to back,21 total turning,combine OL,15791,0.0
+back to back,21 total turning,combine TE,7258,0.0
+back to back,21 total turning,combine WR,22053,0.0
+back to back,22 sharpest single turn,both,311239,0.0
+back to back,22 sharpest single turn,games,225237,0.0
+back to back,22 sharpest single turn,combine,86002,0.0
+back to back,22 sharpest single turn,under 2,83526,0.0
+back to back,22 sharpest single turn,2 to 4,97277,0.0
+back to back,22 sharpest single turn,4 to 6,62172,0.0
+back to back,22 sharpest single turn,over 6,68264,0.0
+back to back,22 sharpest single turn,games DB,49758,0.0
+back to back,22 sharpest single turn,games DL,44247,0.0
+back to back,22 sharpest single turn,games EDGE,14175,0.0
+back to back,22 sharpest single turn,games OL,51028,0.0
+back to back,22 sharpest single turn,games TE,17064,0.0
+back to back,22 sharpest single turn,games WR,48965,0.0
+back to back,22 sharpest single turn,combine DB,21176,0.0
+back to back,22 sharpest single turn,combine DL,13690,0.0
+back to back,22 sharpest single turn,combine EDGE,6034,0.0
+back to back,22 sharpest single turn,combine OL,15791,0.0
+back to back,22 sharpest single turn,combine TE,7258,0.0
+back to back,22 sharpest single turn,combine WR,22053,0.0
+back to back,23 turn per yard,both,311239,2.023063322279043
+back to back,23 turn per yard,games,225237,2.6583337527421156
+back to back,23 turn per yard,combine,86002,1.3877928918159708
+back to back,23 turn per yard,under 2,83526,8.497426320006461
+back to back,23 turn per yard,2 to 4,97277,0.0
+back to back,23 turn per yard,4 to 6,62172,0.0
+back to back,23 turn per yard,over 6,68264,0.0
+back to back,23 turn per yard,games DB,49758,2.664898106837091
+back to back,23 turn per yard,games DL,44247,1.7605713381698196
+back to back,23 turn per yard,games EDGE,14175,1.9541446208112876
+back to back,23 turn per yard,games OL,51028,3.4667241514462646
+back to back,23 turn per yard,games TE,17064,2.889123300515705
+back to back,23 turn per yard,games WR,48965,3.214540998672521
+back to back,23 turn per yard,combine DB,21176,0.854741216471477
+back to back,23 turn per yard,combine DL,13690,1.3221329437545648
+back to back,23 turn per yard,combine EDGE,6034,1.3092475969506134
+back to back,23 turn per yard,combine OL,15791,2.06446710151352
+back to back,23 turn per yard,combine TE,7258,1.5155690272802431
+back to back,23 turn per yard,combine WR,22053,1.2605994649254073
+back to back,24 tightening or opening up,both,311239,0.0
+back to back,24 tightening or opening up,games,225237,0.0
+back to back,24 tightening or opening up,combine,86002,0.0
+back to back,24 tightening or opening up,under 2,83526,0.0
+back to back,24 tightening or opening up,2 to 4,97277,0.0
+back to back,24 tightening or opening up,4 to 6,62172,0.0
+back to back,24 tightening or opening up,over 6,68264,0.0
+back to back,24 tightening or opening up,games DB,49758,0.0
+back to back,24 tightening or opening up,games DL,44247,0.0
+back to back,24 tightening or opening up,games EDGE,14175,0.0
+back to back,24 tightening or opening up,games OL,51028,0.0
+back to back,24 tightening or opening up,games TE,17064,0.0
+back to back,24 tightening or opening up,games WR,48965,0.0
+back to back,24 tightening or opening up,combine DB,21176,0.0
+back to back,24 tightening or opening up,combine DL,13690,0.0
+back to back,24 tightening or opening up,combine EDGE,6034,0.0
+back to back,24 tightening or opening up,combine OL,15791,0.0
+back to back,24 tightening or opening up,combine TE,7258,0.0
+back to back,24 tightening or opening up,combine WR,22053,0.0
+back to back,25 switches between left and right,both,311239,0.0
+back to back,25 switches between left and right,games,225237,0.0
+back to back,25 switches between left and right,combine,86002,0.0
+back to back,25 switches between left and right,under 2,83526,0.0
+back to back,25 switches between left and right,2 to 4,97277,0.0
+back to back,25 switches between left and right,4 to 6,62172,0.0
+back to back,25 switches between left and right,over 6,68264,0.0
+back to back,25 switches between left and right,games DB,49758,0.0
+back to back,25 switches between left and right,games DL,44247,0.0
+back to back,25 switches between left and right,games EDGE,14175,0.0
+back to back,25 switches between left and right,games OL,51028,0.0
+back to back,25 switches between left and right,games TE,17064,0.0
+back to back,25 switches between left and right,games WR,48965,0.0
+back to back,25 switches between left and right,combine DB,21176,0.0
+back to back,25 switches between left and right,combine DL,13690,0.0
+back to back,25 switches between left and right,combine EDGE,6034,0.0
+back to back,25 switches between left and right,combine OL,15791,0.0
+back to back,25 switches between left and right,combine TE,7258,0.0
+back to back,25 switches between left and right,combine WR,22053,0.0
+back to back,26 one clean turn or a wiggle,both,311239,35.58177217674576
+back to back,26 one clean turn or a wiggle,games,225237,29.79676052867044
+back to back,26 one clean turn or a wiggle,combine,86002,41.36678382482108
+back to back,26 one clean turn or a wiggle,under 2,83526,12.16832102226872
+back to back,26 one clean turn or a wiggle,2 to 4,97277,26.883762081905598
+back to back,26 one clean turn or a wiggle,4 to 6,62172,40.9260405067024
+back to back,26 one clean turn or a wiggle,over 6,68264,62.09429829710778
+back to back,26 one clean turn or a wiggle,games DB,49758,29.484705976928336
+back to back,26 one clean turn or a wiggle,games DL,44247,27.86629602006916
+back to back,26 one clean turn or a wiggle,games EDGE,14175,27.449735449735453
+back to back,26 one clean turn or a wiggle,games OL,51028,24.29254526926393
+back to back,26 one clean turn or a wiggle,games TE,17064,32.17885607126113
+back to back,26 one clean turn or a wiggle,games WR,48965,37.50842438476462
+back to back,26 one clean turn or a wiggle,combine DB,21176,51.91254250094445
+back to back,26 one clean turn or a wiggle,combine DL,13690,33.05332359386413
+back to back,26 one clean turn or a wiggle,combine EDGE,6034,34.60391117003645
+back to back,26 one clean turn or a wiggle,combine OL,15791,31.524285985688042
+back to back,26 one clean turn or a wiggle,combine TE,7258,47.28575365114356
+back to back,26 one clean turn or a wiggle,combine WR,22053,49.82088604724981
+back to back,27 bulge,both,311239,2.023063322279043
+back to back,27 bulge,games,225237,2.6583337527421156
+back to back,27 bulge,combine,86002,1.3877928918159708
+back to back,27 bulge,under 2,83526,8.497426320006461
+back to back,27 bulge,2 to 4,97277,0.0
+back to back,27 bulge,4 to 6,62172,0.0
+back to back,27 bulge,over 6,68264,0.0
+back to back,27 bulge,games DB,49758,2.664898106837091
+back to back,27 bulge,games DL,44247,1.7605713381698196
+back to back,27 bulge,games EDGE,14175,1.9541446208112876
+back to back,27 bulge,games OL,51028,3.4667241514462646
+back to back,27 bulge,games TE,17064,2.889123300515705
+back to back,27 bulge,games WR,48965,3.214540998672521
+back to back,27 bulge,combine DB,21176,0.854741216471477
+back to back,27 bulge,combine DL,13690,1.3221329437545648
+back to back,27 bulge,combine EDGE,6034,1.3092475969506134
+back to back,27 bulge,combine OL,15791,2.06446710151352
+back to back,27 bulge,combine TE,7258,1.5155690272802431
+back to back,27 bulge,combine WR,22053,1.2605994649254073
+back to back,28 straight-line distance,both,311239,0.0
+back to back,28 straight-line distance,games,225237,0.0
+back to back,28 straight-line distance,combine,86002,0.0
+back to back,28 straight-line distance,under 2,83526,0.0
+back to back,28 straight-line distance,2 to 4,97277,0.0
+back to back,28 straight-line distance,4 to 6,62172,0.0
+back to back,28 straight-line distance,over 6,68264,0.0
+back to back,28 straight-line distance,games DB,49758,0.0
+back to back,28 straight-line distance,games DL,44247,0.0
+back to back,28 straight-line distance,games EDGE,14175,0.0
+back to back,28 straight-line distance,games OL,51028,0.0
+back to back,28 straight-line distance,games TE,17064,0.0
+back to back,28 straight-line distance,games WR,48965,0.0
+back to back,28 straight-line distance,combine DB,21176,0.0
+back to back,28 straight-line distance,combine DL,13690,0.0
+back to back,28 straight-line distance,combine EDGE,6034,0.0
+back to back,28 straight-line distance,combine OL,15791,0.0
+back to back,28 straight-line distance,combine TE,7258,0.0
+back to back,28 straight-line distance,combine WR,22053,0.0
+back to back,29 straight-line / distance run,both,311239,2.023063322279043
+back to back,29 straight-line / distance run,games,225237,2.6583337527421156
+back to back,29 straight-line / distance run,combine,86002,1.3877928918159708
+back to back,29 straight-line / distance run,under 2,83526,8.497426320006461
+back to back,29 straight-line / distance run,2 to 4,97277,0.0
+back to back,29 straight-line / distance run,4 to 6,62172,0.0
+back to back,29 straight-line / distance run,over 6,68264,0.0
+back to back,29 straight-line / distance run,games DB,49758,2.664898106837091
+back to back,29 straight-line / distance run,games DL,44247,1.7605713381698196
+back to back,29 straight-line / distance run,games EDGE,14175,1.9541446208112876
+back to back,29 straight-line / distance run,games OL,51028,3.4667241514462646
+back to back,29 straight-line / distance run,games TE,17064,2.889123300515705
+back to back,29 straight-line / distance run,games WR,48965,3.214540998672521
+back to back,29 straight-line / distance run,combine DB,21176,0.854741216471477
+back to back,29 straight-line / distance run,combine DL,13690,1.3221329437545648
+back to back,29 straight-line / distance run,combine EDGE,6034,1.3092475969506134
+back to back,29 straight-line / distance run,combine OL,15791,2.06446710151352
+back to back,29 straight-line / distance run,combine TE,7258,1.5155690272802431
+back to back,29 straight-line / distance run,combine WR,22053,1.2605994649254073
+back to back,32 where the path bends most,both,311239,35.71302052612407
+back to back,32 where the path bends most,games,225237,30.749543709144074
+back to back,32 where the path bends most,combine,86002,40.67649734310405
+back to back,32 where the path bends most,under 2,83526,20.929722365491926
+back to back,32 where the path bends most,2 to 4,97277,25.11033993287894
+back to back,32 where the path bends most,4 to 6,62172,37.81905362380227
+back to back,32 where the path bends most,over 6,68264,59.07535283232636
+back to back,32 where the path bends most,games DB,49758,30.57598778085936
+back to back,32 where the path bends most,games DL,44247,27.859515899383013
+back to back,32 where the path bends most,games EDGE,14175,28.45149911816579
+back to back,32 where the path bends most,games OL,51028,26.24833424786392
+back to back,32 where the path bends most,games TE,17064,32.987576183778714
+back to back,32 where the path bends most,games WR,48965,38.37434902481365
+back to back,32 where the path bends most,combine DB,21176,49.4899886664148
+back to back,32 where the path bends most,combine DL,13690,33.91526661796932
+back to back,32 where the path bends most,combine EDGE,6034,34.289028836592635
+back to back,32 where the path bends most,combine OL,15791,32.19555442973845
+back to back,32 where the path bends most,combine TE,7258,45.921741526591354
+back to back,32 where the path bends most,combine WR,22053,48.247403981317746
+back to back,34 average sideways acceleration,both,311239,0.0
+back to back,34 average sideways acceleration,games,225237,0.0
+back to back,34 average sideways acceleration,combine,86002,0.0
+back to back,34 average sideways acceleration,under 2,83526,0.0
+back to back,34 average sideways acceleration,2 to 4,97277,0.0
+back to back,34 average sideways acceleration,4 to 6,62172,0.0
+back to back,34 average sideways acceleration,over 6,68264,0.0
+back to back,34 average sideways acceleration,games DB,49758,0.0
+back to back,34 average sideways acceleration,games DL,44247,0.0
+back to back,34 average sideways acceleration,games EDGE,14175,0.0
+back to back,34 average sideways acceleration,games OL,51028,0.0
+back to back,34 average sideways acceleration,games TE,17064,0.0
+back to back,34 average sideways acceleration,games WR,48965,0.0
+back to back,34 average sideways acceleration,combine DB,21176,0.0
+back to back,34 average sideways acceleration,combine DL,13690,0.0
+back to back,34 average sideways acceleration,combine EDGE,6034,0.0
+back to back,34 average sideways acceleration,combine OL,15791,0.0
+back to back,34 average sideways acceleration,combine TE,7258,0.0
+back to back,34 average sideways acceleration,combine WR,22053,0.0
+back to back,35 peak sideways acceleration,both,311239,0.0
+back to back,35 peak sideways acceleration,games,225237,0.0
+back to back,35 peak sideways acceleration,combine,86002,0.0
+back to back,35 peak sideways acceleration,under 2,83526,0.0
+back to back,35 peak sideways acceleration,2 to 4,97277,0.0
+back to back,35 peak sideways acceleration,4 to 6,62172,0.0
+back to back,35 peak sideways acceleration,over 6,68264,0.0
+back to back,35 peak sideways acceleration,games DB,49758,0.0
+back to back,35 peak sideways acceleration,games DL,44247,0.0
+back to back,35 peak sideways acceleration,games EDGE,14175,0.0
+back to back,35 peak sideways acceleration,games OL,51028,0.0
+back to back,35 peak sideways acceleration,games TE,17064,0.0
+back to back,35 peak sideways acceleration,games WR,48965,0.0
+back to back,35 peak sideways acceleration,combine DB,21176,0.0
+back to back,35 peak sideways acceleration,combine DL,13690,0.0
+back to back,35 peak sideways acceleration,combine EDGE,6034,0.0
+back to back,35 peak sideways acceleration,combine OL,15791,0.0
+back to back,35 peak sideways acceleration,combine TE,7258,0.0
+back to back,35 peak sideways acceleration,combine WR,22053,0.0
+back to back,36 average total acceleration,both,311239,0.0
+back to back,36 average total acceleration,games,225237,0.0
+back to back,36 average total acceleration,combine,86002,0.0
+back to back,36 average total acceleration,under 2,83526,0.0
+back to back,36 average total acceleration,2 to 4,97277,0.0
+back to back,36 average total acceleration,4 to 6,62172,0.0
+back to back,36 average total acceleration,over 6,68264,0.0
+back to back,36 average total acceleration,games DB,49758,0.0
+back to back,36 average total acceleration,games DL,44247,0.0
+back to back,36 average total acceleration,games EDGE,14175,0.0
+back to back,36 average total acceleration,games OL,51028,0.0
+back to back,36 average total acceleration,games TE,17064,0.0
+back to back,36 average total acceleration,games WR,48965,0.0
+back to back,36 average total acceleration,combine DB,21176,0.0
+back to back,36 average total acceleration,combine DL,13690,0.0
+back to back,36 average total acceleration,combine EDGE,6034,0.0
+back to back,36 average total acceleration,combine OL,15791,0.0
+back to back,36 average total acceleration,combine TE,7258,0.0
+back to back,36 average total acceleration,combine WR,22053,0.0
+back to back,37 peak total acceleration,both,311239,0.0
+back to back,37 peak total acceleration,games,225237,0.0
+back to back,37 peak total acceleration,combine,86002,0.0
+back to back,37 peak total acceleration,under 2,83526,0.0
+back to back,37 peak total acceleration,2 to 4,97277,0.0
+back to back,37 peak total acceleration,4 to 6,62172,0.0
+back to back,37 peak total acceleration,over 6,68264,0.0
+back to back,37 peak total acceleration,games DB,49758,0.0
+back to back,37 peak total acceleration,games DL,44247,0.0
+back to back,37 peak total acceleration,games EDGE,14175,0.0
+back to back,37 peak total acceleration,games OL,51028,0.0
+back to back,37 peak total acceleration,games TE,17064,0.0
+back to back,37 peak total acceleration,games WR,48965,0.0
+back to back,37 peak total acceleration,combine DB,21176,0.0
+back to back,37 peak total acceleration,combine DL,13690,0.0
+back to back,37 peak total acceleration,combine EDGE,6034,0.0
+back to back,37 peak total acceleration,combine OL,15791,0.0
+back to back,37 peak total acceleration,combine TE,7258,0.0
+back to back,37 peak total acceleration,combine WR,22053,0.0
+back to back,38 share of the effort that is turning,both,311239,11.782656830773593
+back to back,38 share of the effort that is turning,games,225237,9.877175967843959
+back to back,38 share of the effort that is turning,combine,86002,13.688137693703219
+back to back,38 share of the effort that is turning,under 2,83526,8.689107586543816
+back to back,38 share of the effort that is turning,2 to 4,97277,6.4928777642916575
+back to back,38 share of the effort that is turning,4 to 6,62172,6.926995646069178
+back to back,38 share of the effort that is turning,over 6,68264,24.169293685478905
+back to back,38 share of the effort that is turning,games DB,49758,8.270026930342858
+back to back,38 share of the effort that is turning,games DL,44247,12.330779487874887
+back to back,38 share of the effort that is turning,games EDGE,14175,8.578483245149913
+back to back,38 share of the effort that is turning,games OL,51028,18.1233832405738
+back to back,38 share of the effort that is turning,games TE,17064,6.088842006563524
+back to back,38 share of the effort that is turning,games WR,48965,5.871540896558766
+back to back,38 share of the effort that is turning,combine DB,21176,16.353418964865885
+back to back,38 share of the effort that is turning,combine DL,13690,11.99415631848064
+back to back,38 share of the effort that is turning,combine EDGE,6034,9.993370898243287
+back to back,38 share of the effort that is turning,combine OL,15791,11.582547020454689
+back to back,38 share of the effort that is turning,combine TE,7258,17.649490217690825
+back to back,38 share of the effort that is turning,combine WR,22053,14.555842742484014
+back to back,39 speed lost per degree turned,both,311239,35.58177217674576
+back to back,39 speed lost per degree turned,games,225237,29.79676052867044
+back to back,39 speed lost per degree turned,combine,86002,41.36678382482108
+back to back,39 speed lost per degree turned,under 2,83526,12.16832102226872
+back to back,39 speed lost per degree turned,2 to 4,97277,26.883762081905598
+back to back,39 speed lost per degree turned,4 to 6,62172,40.9260405067024
+back to back,39 speed lost per degree turned,over 6,68264,62.09429829710778
+back to back,39 speed lost per degree turned,games DB,49758,29.484705976928336
+back to back,39 speed lost per degree turned,games DL,44247,27.86629602006916
+back to back,39 speed lost per degree turned,games EDGE,14175,27.449735449735453
+back to back,39 speed lost per degree turned,games OL,51028,24.29254526926393
+back to back,39 speed lost per degree turned,games TE,17064,32.17885607126113
+back to back,39 speed lost per degree turned,games WR,48965,37.50842438476462
+back to back,39 speed lost per degree turned,combine DB,21176,51.91254250094445
+back to back,39 speed lost per degree turned,combine DL,13690,33.05332359386413
+back to back,39 speed lost per degree turned,combine EDGE,6034,34.60391117003645
+back to back,39 speed lost per degree turned,combine OL,15791,31.524285985688042
+back to back,39 speed lost per degree turned,combine TE,7258,47.28575365114356
+back to back,39 speed lost per degree turned,combine WR,22053,49.82088604724981
+back to back,40 momentum,both,311239,0.0
+back to back,40 momentum,games,225237,0.0
+back to back,40 momentum,combine,86002,0.0
+back to back,40 momentum,under 2,83526,0.0
+back to back,40 momentum,2 to 4,97277,0.0
+back to back,40 momentum,4 to 6,62172,0.0
+back to back,40 momentum,over 6,68264,0.0
+back to back,40 momentum,games DB,49758,0.0
+back to back,40 momentum,games DL,44247,0.0
+back to back,40 momentum,games EDGE,14175,0.0
+back to back,40 momentum,games OL,51028,0.0
+back to back,40 momentum,games TE,17064,0.0
+back to back,40 momentum,games WR,48965,0.0
+back to back,40 momentum,combine DB,21176,0.0
+back to back,40 momentum,combine DL,13690,0.0
+back to back,40 momentum,combine EDGE,6034,0.0
+back to back,40 momentum,combine OL,15791,0.0
+back to back,40 momentum,combine TE,7258,0.0
+back to back,40 momentum,combine WR,22053,0.0
+back to back,"41a power, without weight",both,311239,0.0
+back to back,"41a power, without weight",games,225237,0.0
+back to back,"41a power, without weight",combine,86002,0.0
+back to back,"41a power, without weight",under 2,83526,0.0
+back to back,"41a power, without weight",2 to 4,97277,0.0
+back to back,"41a power, without weight",4 to 6,62172,0.0
+back to back,"41a power, without weight",over 6,68264,0.0
+back to back,"41a power, without weight",games DB,49758,0.0
+back to back,"41a power, without weight",games DL,44247,0.0
+back to back,"41a power, without weight",games EDGE,14175,0.0
+back to back,"41a power, without weight",games OL,51028,0.0
+back to back,"41a power, without weight",games TE,17064,0.0
+back to back,"41a power, without weight",games WR,48965,0.0
+back to back,"41a power, without weight",combine DB,21176,0.0
+back to back,"41a power, without weight",combine DL,13690,0.0
+back to back,"41a power, without weight",combine EDGE,6034,0.0
+back to back,"41a power, without weight",combine OL,15791,0.0
+back to back,"41a power, without weight",combine TE,7258,0.0
+back to back,"41a power, without weight",combine WR,22053,0.0
+back to back,"41b power, with weight",both,311239,0.0
+back to back,"41b power, with weight",games,225237,0.0
+back to back,"41b power, with weight",combine,86002,0.0
+back to back,"41b power, with weight",under 2,83526,0.0
+back to back,"41b power, with weight",2 to 4,97277,0.0
+back to back,"41b power, with weight",4 to 6,62172,0.0
+back to back,"41b power, with weight",over 6,68264,0.0
+back to back,"41b power, with weight",games DB,49758,0.0
+back to back,"41b power, with weight",games DL,44247,0.0
+back to back,"41b power, with weight",games EDGE,14175,0.0
+back to back,"41b power, with weight",games OL,51028,0.0
+back to back,"41b power, with weight",games TE,17064,0.0
+back to back,"41b power, with weight",games WR,48965,0.0
+back to back,"41b power, with weight",combine DB,21176,0.0
+back to back,"41b power, with weight",combine DL,13690,0.0
+back to back,"41b power, with weight",combine EDGE,6034,0.0
+back to back,"41b power, with weight",combine OL,15791,0.0
+back to back,"41b power, with weight",combine TE,7258,0.0
+back to back,"41b power, with weight",combine WR,22053,0.0
+back to back,42 when he brakes hardest,both,311239,73.13913362109152
+back to back,42 when he brakes hardest,games,225237,69.71068527618091
+back to back,42 when he brakes hardest,combine,86002,76.5675819660021
+back to back,42 when he brakes hardest,under 2,83526,68.96828323255606
+back to back,42 when he brakes hardest,2 to 4,97277,68.99897511468474
+back to back,42 when he brakes hardest,4 to 6,62172,72.76001878626141
+back to back,42 when he brakes hardest,over 6,68264,81.75299970527497
+back to back,42 when he brakes hardest,games DB,49758,72.3320873025443
+back to back,42 when he brakes hardest,games DL,44247,70.34149207855901
+back to back,42 when he brakes hardest,games EDGE,14175,67.53439153439153
+back to back,42 when he brakes hardest,games OL,51028,73.11476052363408
+back to back,42 when he brakes hardest,games TE,17064,68.70018752930146
+back to back,42 when he brakes hardest,games WR,48965,66.24119268865518
+back to back,42 when he brakes hardest,combine DB,21176,81.43653192293158
+back to back,42 when he brakes hardest,combine DL,13690,72.97297297297297
+back to back,42 when he brakes hardest,combine EDGE,6034,72.45608220086177
+back to back,42 when he brakes hardest,combine OL,15791,74.78310429991764
+back to back,42 when he brakes hardest,combine TE,7258,80.32515844585284
+back to back,42 when he brakes hardest,combine WR,22053,77.43164195347573
+back to back,43 when he turns sharpest,both,311239,37.96571671664145
+back to back,43 when he turns sharpest,games,225237,33.152540315234084
+back to back,43 when he turns sharpest,combine,86002,42.778893118048806
+back to back,43 when he turns sharpest,under 2,83526,10.317388146112087
+back to back,43 when he turns sharpest,2 to 4,97277,27.836463804647938
+back to back,43 when he turns sharpest,4 to 6,62172,45.266607262321315
+back to back,43 when he turns sharpest,over 6,68264,68.34879685247472
+back to back,43 when he turns sharpest,games DB,49758,33.17657462116645
+back to back,43 when he turns sharpest,games DL,44247,30.39754107623116
+back to back,43 when he turns sharpest,games EDGE,14175,30.32098765432099
+back to back,43 when he turns sharpest,games OL,51028,25.76820569099318
+back to back,43 when he turns sharpest,games TE,17064,36.87880918893576
+back to back,43 when he turns sharpest,games WR,48965,42.37312365975696
+back to back,43 when he turns sharpest,combine DB,21176,54.061201360030225
+back to back,43 when he turns sharpest,combine DL,13690,33.009495982468955
+back to back,43 when he turns sharpest,combine EDGE,6034,35.59827643354325
+back to back,43 when he turns sharpest,combine OL,15791,31.042999176746235
+back to back,43 when he turns sharpest,combine TE,7258,51.63957012951226
+back to back,43 when he turns sharpest,combine WR,22053,51.32181562599193
+back to back,44 when he's slowest,both,311239,16.616653988937014
+back to back,44 when he's slowest,games,225237,16.80564184489615
+back to back,44 when he's slowest,combine,86002,16.427666132977865
+back to back,44 when he's slowest,under 2,83526,10.73041833376187
+back to back,44 when he's slowest,2 to 4,97277,12.411625742393628
+back to back,44 when he's slowest,4 to 6,62172,13.35674884101417
+back to back,44 when he's slowest,over 6,68264,29.0808035068182
+back to back,44 when he's slowest,games DB,49758,14.072109007596767
+back to back,44 when he's slowest,games DL,44247,17.989920220579933
+back to back,44 when he's slowest,games EDGE,14175,15.830687830687832
+back to back,44 when he's slowest,games OL,51028,23.324449321940893
+back to back,44 when he's slowest,games TE,17064,15.096108766994844
+back to back,44 when he's slowest,games WR,48965,14.520575921576638
+back to back,44 when he's slowest,combine DB,21176,17.080657347941063
+back to back,44 when he's slowest,combine DL,13690,15.047479912344777
+back to back,44 when he's slowest,combine EDGE,6034,14.235996022538943
+back to back,44 when he's slowest,combine OL,15791,13.317712621113289
+back to back,44 when he's slowest,combine TE,7258,20.832185174979333
+back to back,44 when he's slowest,combine WR,22053,18.051965718949802
+back to back,53 away from or back toward his start,both,311239,2.023063322279043
+back to back,53 away from or back toward his start,games,225237,2.6583337527421156
+back to back,53 away from or back toward his start,combine,86002,1.3877928918159708
+back to back,53 away from or back toward his start,under 2,83526,8.497426320006461
+back to back,53 away from or back toward his start,2 to 4,97277,0.0
+back to back,53 away from or back toward his start,4 to 6,62172,0.0
+back to back,53 away from or back toward his start,over 6,68264,0.0
+back to back,53 away from or back toward his start,games DB,49758,2.664898106837091
+back to back,53 away from or back toward his start,games DL,44247,1.7605713381698196
+back to back,53 away from or back toward his start,games EDGE,14175,1.9541446208112876
+back to back,53 away from or back toward his start,games OL,51028,3.4667241514462646
+back to back,53 away from or back toward his start,games TE,17064,2.889123300515705
+back to back,53 away from or back toward his start,games WR,48965,3.214540998672521
+back to back,53 away from or back toward his start,combine DB,21176,0.854741216471477
+back to back,53 away from or back toward his start,combine DL,13690,1.3221329437545648
+back to back,53 away from or back toward his start,combine EDGE,6034,1.3092475969506134
+back to back,53 away from or back toward his start,combine OL,15791,2.06446710151352
+back to back,53 away from or back toward his start,combine TE,7258,1.5155690272802431
+back to back,53 away from or back toward his start,combine WR,22053,1.2605994649254073
+back to back,59 distance already run,both,311239,0.0
+back to back,59 distance already run,games,225237,0.0
+back to back,59 distance already run,combine,86002,0.0
+back to back,59 distance already run,under 2,83526,0.0
+back to back,59 distance already run,2 to 4,97277,0.0
+back to back,59 distance already run,4 to 6,62172,0.0
+back to back,59 distance already run,over 6,68264,0.0
+back to back,59 distance already run,games DB,49758,0.0
+back to back,59 distance already run,games DL,44247,0.0
+back to back,59 distance already run,games EDGE,14175,0.0
+back to back,59 distance already run,games OL,51028,0.0
+back to back,59 distance already run,games TE,17064,0.0
+back to back,59 distance already run,games WR,48965,0.0
+back to back,59 distance already run,combine DB,21176,0.0
+back to back,59 distance already run,combine DL,13690,0.0
+back to back,59 distance already run,combine EDGE,6034,0.0
+back to back,59 distance already run,combine OL,15791,0.0
+back to back,59 distance already run,combine TE,7258,0.0
+back to back,59 distance already run,combine WR,22053,0.0
+back to back,60 distance from where he started,both,311239,0.0
+back to back,60 distance from where he started,games,225237,0.0
+back to back,60 distance from where he started,combine,86002,0.0
+back to back,60 distance from where he started,under 2,83526,0.0
+back to back,60 distance from where he started,2 to 4,97277,0.0
+back to back,60 distance from where he started,4 to 6,62172,0.0
+back to back,60 distance from where he started,over 6,68264,0.0
+back to back,60 distance from where he started,games DB,49758,0.0
+back to back,60 distance from where he started,games DL,44247,0.0
+back to back,60 distance from where he started,games EDGE,14175,0.0
+back to back,60 distance from where he started,games OL,51028,0.0
+back to back,60 distance from where he started,games TE,17064,0.0
+back to back,60 distance from where he started,games WR,48965,0.0
+back to back,60 distance from where he started,combine DB,21176,0.0
+back to back,60 distance from where he started,combine DL,13690,0.0
+back to back,60 distance from where he started,combine EDGE,6034,0.0
+back to back,60 distance from where he started,combine OL,15791,0.0
+back to back,60 distance from where he started,combine TE,7258,0.0
+back to back,60 distance from where he started,combine WR,22053,0.0
+back to back,66 wobble,both,311239,0.0
+back to back,66 wobble,games,225237,0.0
+back to back,66 wobble,combine,86002,0.0
+back to back,66 wobble,under 2,83526,0.0
+back to back,66 wobble,2 to 4,97277,0.0
+back to back,66 wobble,4 to 6,62172,0.0
+back to back,66 wobble,over 6,68264,0.0
+back to back,66 wobble,games DB,49758,0.0
+back to back,66 wobble,games DL,44247,0.0
+back to back,66 wobble,games EDGE,14175,0.0
+back to back,66 wobble,games OL,51028,0.0
+back to back,66 wobble,games TE,17064,0.0
+back to back,66 wobble,games WR,48965,0.0
+back to back,66 wobble,combine DB,21176,0.0
+back to back,66 wobble,combine DL,13690,0.0
+back to back,66 wobble,combine EDGE,6034,0.0
+back to back,66 wobble,combine OL,15791,0.0
+back to back,66 wobble,combine TE,7258,0.0
+back to back,66 wobble,combine WR,22053,0.0
+back to back,58 time since the start,both,311239,0.0
+back to back,58 time since the start,games,225237,0.0
+back to back,58 time since the start,combine,86002,0.0
+back to back,58 time since the start,under 2,83526,0.0
+back to back,58 time since the start,2 to 4,97277,0.0
+back to back,58 time since the start,4 to 6,62172,0.0
+back to back,58 time since the start,over 6,68264,0.0
+back to back,58 time since the start,games DB,49758,0.0
+back to back,58 time since the start,games DL,44247,0.0
+back to back,58 time since the start,games EDGE,14175,0.0
+back to back,58 time since the start,games OL,51028,0.0
+back to back,58 time since the start,games TE,17064,0.0
+back to back,58 time since the start,games WR,48965,0.0
+back to back,58 time since the start,combine DB,21176,0.0
+back to back,58 time since the start,combine DL,13690,0.0
+back to back,58 time since the start,combine EDGE,6034,0.0
+back to back,58 time since the start,combine OL,15791,0.0
+back to back,58 time since the start,combine TE,7258,0.0
+back to back,58 time since the start,combine WR,22053,0.0
+sliding,1 average speed,both,1216856,0.0
+sliding,1 average speed,games,879808,0.0
+sliding,1 average speed,combine,337048,0.0
+sliding,1 average speed,under 2,307525,0.0
+sliding,1 average speed,2 to 4,388194,0.0
+sliding,1 average speed,4 to 6,248473,0.0
+sliding,1 average speed,over 6,272664,0.0
+sliding,1 average speed,games DB,195848,0.0
+sliding,1 average speed,games DL,172279,0.0
+sliding,1 average speed,games EDGE,55190,0.0
+sliding,1 average speed,games OL,198956,0.0
+sliding,1 average speed,games TE,66596,0.0
+sliding,1 average speed,games WR,190939,0.0
+sliding,1 average speed,combine DB,83164,0.0
+sliding,1 average speed,combine DL,53714,0.0
+sliding,1 average speed,combine EDGE,23631,0.0
+sliding,1 average speed,combine OL,61855,0.0
+sliding,1 average speed,combine TE,28404,0.0
+sliding,1 average speed,combine WR,86280,0.0
+sliding,2 start speed,both,1216856,0.0
+sliding,2 start speed,games,879808,0.0
+sliding,2 start speed,combine,337048,0.0
+sliding,2 start speed,under 2,307525,0.0
+sliding,2 start speed,2 to 4,388194,0.0
+sliding,2 start speed,4 to 6,248473,0.0
+sliding,2 start speed,over 6,272664,0.0
+sliding,2 start speed,games DB,195848,0.0
+sliding,2 start speed,games DL,172279,0.0
+sliding,2 start speed,games EDGE,55190,0.0
+sliding,2 start speed,games OL,198956,0.0
+sliding,2 start speed,games TE,66596,0.0
+sliding,2 start speed,games WR,190939,0.0
+sliding,2 start speed,combine DB,83164,0.0
+sliding,2 start speed,combine DL,53714,0.0
+sliding,2 start speed,combine EDGE,23631,0.0
+sliding,2 start speed,combine OL,61855,0.0
+sliding,2 start speed,combine TE,28404,0.0
+sliding,2 start speed,combine WR,86280,0.0
+sliding,3 end speed,both,1216856,0.0
+sliding,3 end speed,games,879808,0.0
+sliding,3 end speed,combine,337048,0.0
+sliding,3 end speed,under 2,307525,0.0
+sliding,3 end speed,2 to 4,388194,0.0
+sliding,3 end speed,4 to 6,248473,0.0
+sliding,3 end speed,over 6,272664,0.0
+sliding,3 end speed,games DB,195848,0.0
+sliding,3 end speed,games DL,172279,0.0
+sliding,3 end speed,games EDGE,55190,0.0
+sliding,3 end speed,games OL,198956,0.0
+sliding,3 end speed,games TE,66596,0.0
+sliding,3 end speed,games WR,190939,0.0
+sliding,3 end speed,combine DB,83164,0.0
+sliding,3 end speed,combine DL,53714,0.0
+sliding,3 end speed,combine EDGE,23631,0.0
+sliding,3 end speed,combine OL,61855,0.0
+sliding,3 end speed,combine TE,28404,0.0
+sliding,3 end speed,combine WR,86280,0.0
+sliding,4 highest speed,both,1216856,0.0
+sliding,4 highest speed,games,879808,0.0
+sliding,4 highest speed,combine,337048,0.0
+sliding,4 highest speed,under 2,307525,0.0
+sliding,4 highest speed,2 to 4,388194,0.0
+sliding,4 highest speed,4 to 6,248473,0.0
+sliding,4 highest speed,over 6,272664,0.0
+sliding,4 highest speed,games DB,195848,0.0
+sliding,4 highest speed,games DL,172279,0.0
+sliding,4 highest speed,games EDGE,55190,0.0
+sliding,4 highest speed,games OL,198956,0.0
+sliding,4 highest speed,games TE,66596,0.0
+sliding,4 highest speed,games WR,190939,0.0
+sliding,4 highest speed,combine DB,83164,0.0
+sliding,4 highest speed,combine DL,53714,0.0
+sliding,4 highest speed,combine EDGE,23631,0.0
+sliding,4 highest speed,combine OL,61855,0.0
+sliding,4 highest speed,combine TE,28404,0.0
+sliding,4 highest speed,combine WR,86280,0.0
+sliding,5 lowest speed,both,1216856,0.0
+sliding,5 lowest speed,games,879808,0.0
+sliding,5 lowest speed,combine,337048,0.0
+sliding,5 lowest speed,under 2,307525,0.0
+sliding,5 lowest speed,2 to 4,388194,0.0
+sliding,5 lowest speed,4 to 6,248473,0.0
+sliding,5 lowest speed,over 6,272664,0.0
+sliding,5 lowest speed,games DB,195848,0.0
+sliding,5 lowest speed,games DL,172279,0.0
+sliding,5 lowest speed,games EDGE,55190,0.0
+sliding,5 lowest speed,games OL,198956,0.0
+sliding,5 lowest speed,games TE,66596,0.0
+sliding,5 lowest speed,games WR,190939,0.0
+sliding,5 lowest speed,combine DB,83164,0.0
+sliding,5 lowest speed,combine DL,53714,0.0
+sliding,5 lowest speed,combine EDGE,23631,0.0
+sliding,5 lowest speed,combine OL,61855,0.0
+sliding,5 lowest speed,combine TE,28404,0.0
+sliding,5 lowest speed,combine WR,86280,0.0
+sliding,6 distance run,both,1216856,0.0
+sliding,6 distance run,games,879808,0.0
+sliding,6 distance run,combine,337048,0.0
+sliding,6 distance run,under 2,307525,0.0
+sliding,6 distance run,2 to 4,388194,0.0
+sliding,6 distance run,4 to 6,248473,0.0
+sliding,6 distance run,over 6,272664,0.0
+sliding,6 distance run,games DB,195848,0.0
+sliding,6 distance run,games DL,172279,0.0
+sliding,6 distance run,games EDGE,55190,0.0
+sliding,6 distance run,games OL,198956,0.0
+sliding,6 distance run,games TE,66596,0.0
+sliding,6 distance run,games WR,190939,0.0
+sliding,6 distance run,combine DB,83164,0.0
+sliding,6 distance run,combine DL,53714,0.0
+sliding,6 distance run,combine EDGE,23631,0.0
+sliding,6 distance run,combine OL,61855,0.0
+sliding,6 distance run,combine TE,28404,0.0
+sliding,6 distance run,combine WR,86280,0.0
+sliding,7 % of his top speed in that play,both,1216856,0.0
+sliding,7 % of his top speed in that play,games,879808,0.0
+sliding,7 % of his top speed in that play,combine,337048,0.0
+sliding,7 % of his top speed in that play,under 2,307525,0.0
+sliding,7 % of his top speed in that play,2 to 4,388194,0.0
+sliding,7 % of his top speed in that play,4 to 6,248473,0.0
+sliding,7 % of his top speed in that play,over 6,272664,0.0
+sliding,7 % of his top speed in that play,games DB,195848,0.0
+sliding,7 % of his top speed in that play,games DL,172279,0.0
+sliding,7 % of his top speed in that play,games EDGE,55190,0.0
+sliding,7 % of his top speed in that play,games OL,198956,0.0
+sliding,7 % of his top speed in that play,games TE,66596,0.0
+sliding,7 % of his top speed in that play,games WR,190939,0.0
+sliding,7 % of his top speed in that play,combine DB,83164,0.0
+sliding,7 % of his top speed in that play,combine DL,53714,0.0
+sliding,7 % of his top speed in that play,combine EDGE,23631,0.0
+sliding,7 % of his top speed in that play,combine OL,61855,0.0
+sliding,7 % of his top speed in that play,combine TE,28404,0.0
+sliding,7 % of his top speed in that play,combine WR,86280,0.0
+sliding,8 share standing still,both,1216856,0.0
+sliding,8 share standing still,games,879808,0.0
+sliding,8 share standing still,combine,337048,0.0
+sliding,8 share standing still,under 2,307525,0.0
+sliding,8 share standing still,2 to 4,388194,0.0
+sliding,8 share standing still,4 to 6,248473,0.0
+sliding,8 share standing still,over 6,272664,0.0
+sliding,8 share standing still,games DB,195848,0.0
+sliding,8 share standing still,games DL,172279,0.0
+sliding,8 share standing still,games EDGE,55190,0.0
+sliding,8 share standing still,games OL,198956,0.0
+sliding,8 share standing still,games TE,66596,0.0
+sliding,8 share standing still,games WR,190939,0.0
+sliding,8 share standing still,combine DB,83164,0.0
+sliding,8 share standing still,combine DL,53714,0.0
+sliding,8 share standing still,combine EDGE,23631,0.0
+sliding,8 share standing still,combine OL,61855,0.0
+sliding,8 share standing still,combine TE,28404,0.0
+sliding,8 share standing still,combine WR,86280,0.0
+sliding,9 net speed change,both,1216856,0.0
+sliding,9 net speed change,games,879808,0.0
+sliding,9 net speed change,combine,337048,0.0
+sliding,9 net speed change,under 2,307525,0.0
+sliding,9 net speed change,2 to 4,388194,0.0
+sliding,9 net speed change,4 to 6,248473,0.0
+sliding,9 net speed change,over 6,272664,0.0
+sliding,9 net speed change,games DB,195848,0.0
+sliding,9 net speed change,games DL,172279,0.0
+sliding,9 net speed change,games EDGE,55190,0.0
+sliding,9 net speed change,games OL,198956,0.0
+sliding,9 net speed change,games TE,66596,0.0
+sliding,9 net speed change,games WR,190939,0.0
+sliding,9 net speed change,combine DB,83164,0.0
+sliding,9 net speed change,combine DL,53714,0.0
+sliding,9 net speed change,combine EDGE,23631,0.0
+sliding,9 net speed change,combine OL,61855,0.0
+sliding,9 net speed change,combine TE,28404,0.0
+sliding,9 net speed change,combine WR,86280,0.0
+sliding,10 speed change as %,both,1216856,3.8554217159925392
+sliding,10 speed change as %,games,879808,4.556199764161927
+sliding,10 speed change as %,combine,337048,3.154643667823151
+sliding,10 speed change as %,under 2,307525,17.415324117513606
+sliding,10 speed change as %,2 to 4,388194,0.006337538458973229
+sliding,10 speed change as %,4 to 6,248473,0.0
+sliding,10 speed change as %,over 6,272664,0.0
+sliding,10 speed change as %,games DB,195848,5.092724970385197
+sliding,10 speed change as %,games DL,172279,3.506521398429291
+sliding,10 speed change as %,games EDGE,55190,3.8213444464576924
+sliding,10 speed change as %,games OL,198956,5.430346408251069
+sliding,10 speed change as %,games TE,66596,4.724007447894769
+sliding,10 speed change as %,games WR,190939,4.762253913553542
+sliding,10 speed change as %,combine DB,83164,2.008080419412246
+sliding,10 speed change as %,combine DL,53714,2.915441039579998
+sliding,10 speed change as %,combine EDGE,23631,2.7463924505945583
+sliding,10 speed change as %,combine OL,61855,5.435292215665671
+sliding,10 speed change as %,combine TE,28404,3.0699901422334888
+sliding,10 speed change as %,combine WR,86280,2.7526657394529437
+sliding,11 speed range,both,1216856,0.0
+sliding,11 speed range,games,879808,0.0
+sliding,11 speed range,combine,337048,0.0
+sliding,11 speed range,under 2,307525,0.0
+sliding,11 speed range,2 to 4,388194,0.0
+sliding,11 speed range,4 to 6,248473,0.0
+sliding,11 speed range,over 6,272664,0.0
+sliding,11 speed range,games DB,195848,0.0
+sliding,11 speed range,games DL,172279,0.0
+sliding,11 speed range,games EDGE,55190,0.0
+sliding,11 speed range,games OL,198956,0.0
+sliding,11 speed range,games TE,66596,0.0
+sliding,11 speed range,games WR,190939,0.0
+sliding,11 speed range,combine DB,83164,0.0
+sliding,11 speed range,combine DL,53714,0.0
+sliding,11 speed range,combine EDGE,23631,0.0
+sliding,11 speed range,combine OL,61855,0.0
+sliding,11 speed range,combine TE,28404,0.0
+sliding,11 speed range,combine WR,86280,0.0
+sliding,12 speed variation,both,1216856,0.0
+sliding,12 speed variation,games,879808,0.0
+sliding,12 speed variation,combine,337048,0.0
+sliding,12 speed variation,under 2,307525,0.0
+sliding,12 speed variation,2 to 4,388194,0.0
+sliding,12 speed variation,4 to 6,248473,0.0
+sliding,12 speed variation,over 6,272664,0.0
+sliding,12 speed variation,games DB,195848,0.0
+sliding,12 speed variation,games DL,172279,0.0
+sliding,12 speed variation,games EDGE,55190,0.0
+sliding,12 speed variation,games OL,198956,0.0
+sliding,12 speed variation,games TE,66596,0.0
+sliding,12 speed variation,games WR,190939,0.0
+sliding,12 speed variation,combine DB,83164,0.0
+sliding,12 speed variation,combine DL,53714,0.0
+sliding,12 speed variation,combine EDGE,23631,0.0
+sliding,12 speed variation,combine OL,61855,0.0
+sliding,12 speed variation,combine TE,28404,0.0
+sliding,12 speed variation,combine WR,86280,0.0
+sliding,13 total speed change,both,1216856,0.0
+sliding,13 total speed change,games,879808,0.0
+sliding,13 total speed change,combine,337048,0.0
+sliding,13 total speed change,under 2,307525,0.0
+sliding,13 total speed change,2 to 4,388194,0.0
+sliding,13 total speed change,4 to 6,248473,0.0
+sliding,13 total speed change,over 6,272664,0.0
+sliding,13 total speed change,games DB,195848,0.0
+sliding,13 total speed change,games DL,172279,0.0
+sliding,13 total speed change,games EDGE,55190,0.0
+sliding,13 total speed change,games OL,198956,0.0
+sliding,13 total speed change,games TE,66596,0.0
+sliding,13 total speed change,games WR,190939,0.0
+sliding,13 total speed change,combine DB,83164,0.0
+sliding,13 total speed change,combine DL,53714,0.0
+sliding,13 total speed change,combine EDGE,23631,0.0
+sliding,13 total speed change,combine OL,61855,0.0
+sliding,13 total speed change,combine TE,28404,0.0
+sliding,13 total speed change,combine WR,86280,0.0
+sliding,14 hardest speed-up,both,1216856,0.0
+sliding,14 hardest speed-up,games,879808,0.0
+sliding,14 hardest speed-up,combine,337048,0.0
+sliding,14 hardest speed-up,under 2,307525,0.0
+sliding,14 hardest speed-up,2 to 4,388194,0.0
+sliding,14 hardest speed-up,4 to 6,248473,0.0
+sliding,14 hardest speed-up,over 6,272664,0.0
+sliding,14 hardest speed-up,games DB,195848,0.0
+sliding,14 hardest speed-up,games DL,172279,0.0
+sliding,14 hardest speed-up,games EDGE,55190,0.0
+sliding,14 hardest speed-up,games OL,198956,0.0
+sliding,14 hardest speed-up,games TE,66596,0.0
+sliding,14 hardest speed-up,games WR,190939,0.0
+sliding,14 hardest speed-up,combine DB,83164,0.0
+sliding,14 hardest speed-up,combine DL,53714,0.0
+sliding,14 hardest speed-up,combine EDGE,23631,0.0
+sliding,14 hardest speed-up,combine OL,61855,0.0
+sliding,14 hardest speed-up,combine TE,28404,0.0
+sliding,14 hardest speed-up,combine WR,86280,0.0
+sliding,15 hardest brake,both,1216856,0.0
+sliding,15 hardest brake,games,879808,0.0
+sliding,15 hardest brake,combine,337048,0.0
+sliding,15 hardest brake,under 2,307525,0.0
+sliding,15 hardest brake,2 to 4,388194,0.0
+sliding,15 hardest brake,4 to 6,248473,0.0
+sliding,15 hardest brake,over 6,272664,0.0
+sliding,15 hardest brake,games DB,195848,0.0
+sliding,15 hardest brake,games DL,172279,0.0
+sliding,15 hardest brake,games EDGE,55190,0.0
+sliding,15 hardest brake,games OL,198956,0.0
+sliding,15 hardest brake,games TE,66596,0.0
+sliding,15 hardest brake,games WR,190939,0.0
+sliding,15 hardest brake,combine DB,83164,0.0
+sliding,15 hardest brake,combine DL,53714,0.0
+sliding,15 hardest brake,combine EDGE,23631,0.0
+sliding,15 hardest brake,combine OL,61855,0.0
+sliding,15 hardest brake,combine TE,28404,0.0
+sliding,15 hardest brake,combine WR,86280,0.0
+sliding,16 dip or burst,both,1216856,0.0
+sliding,16 dip or burst,games,879808,0.0
+sliding,16 dip or burst,combine,337048,0.0
+sliding,16 dip or burst,under 2,307525,0.0
+sliding,16 dip or burst,2 to 4,388194,0.0
+sliding,16 dip or burst,4 to 6,248473,0.0
+sliding,16 dip or burst,over 6,272664,0.0
+sliding,16 dip or burst,games DB,195848,0.0
+sliding,16 dip or burst,games DL,172279,0.0
+sliding,16 dip or burst,games EDGE,55190,0.0
+sliding,16 dip or burst,games OL,198956,0.0
+sliding,16 dip or burst,games TE,66596,0.0
+sliding,16 dip or burst,games WR,190939,0.0
+sliding,16 dip or burst,combine DB,83164,0.0
+sliding,16 dip or burst,combine DL,53714,0.0
+sliding,16 dip or burst,combine EDGE,23631,0.0
+sliding,16 dip or burst,combine OL,61855,0.0
+sliding,16 dip or burst,combine TE,28404,0.0
+sliding,16 dip or burst,combine WR,86280,0.0
+sliding,17 first half against second half,both,1216856,0.0
+sliding,17 first half against second half,games,879808,0.0
+sliding,17 first half against second half,combine,337048,0.0
+sliding,17 first half against second half,under 2,307525,0.0
+sliding,17 first half against second half,2 to 4,388194,0.0
+sliding,17 first half against second half,4 to 6,248473,0.0
+sliding,17 first half against second half,over 6,272664,0.0
+sliding,17 first half against second half,games DB,195848,0.0
+sliding,17 first half against second half,games DL,172279,0.0
+sliding,17 first half against second half,games EDGE,55190,0.0
+sliding,17 first half against second half,games OL,198956,0.0
+sliding,17 first half against second half,games TE,66596,0.0
+sliding,17 first half against second half,games WR,190939,0.0
+sliding,17 first half against second half,combine DB,83164,0.0
+sliding,17 first half against second half,combine DL,53714,0.0
+sliding,17 first half against second half,combine EDGE,23631,0.0
+sliding,17 first half against second half,combine OL,61855,0.0
+sliding,17 first half against second half,combine TE,28404,0.0
+sliding,17 first half against second half,combine WR,86280,0.0
+sliding,18 jerk,both,1216856,0.0
+sliding,18 jerk,games,879808,0.0
+sliding,18 jerk,combine,337048,0.0
+sliding,18 jerk,under 2,307525,0.0
+sliding,18 jerk,2 to 4,388194,0.0
+sliding,18 jerk,4 to 6,248473,0.0
+sliding,18 jerk,over 6,272664,0.0
+sliding,18 jerk,games DB,195848,0.0
+sliding,18 jerk,games DL,172279,0.0
+sliding,18 jerk,games EDGE,55190,0.0
+sliding,18 jerk,games OL,198956,0.0
+sliding,18 jerk,games TE,66596,0.0
+sliding,18 jerk,games WR,190939,0.0
+sliding,18 jerk,combine DB,83164,0.0
+sliding,18 jerk,combine DL,53714,0.0
+sliding,18 jerk,combine EDGE,23631,0.0
+sliding,18 jerk,combine OL,61855,0.0
+sliding,18 jerk,combine TE,28404,0.0
+sliding,18 jerk,combine WR,86280,0.0
+sliding,"19 net turn, left or right",both,1216856,0.0
+sliding,"19 net turn, left or right",games,879808,0.0
+sliding,"19 net turn, left or right",combine,337048,0.0
+sliding,"19 net turn, left or right",under 2,307525,0.0
+sliding,"19 net turn, left or right",2 to 4,388194,0.0
+sliding,"19 net turn, left or right",4 to 6,248473,0.0
+sliding,"19 net turn, left or right",over 6,272664,0.0
+sliding,"19 net turn, left or right",games DB,195848,0.0
+sliding,"19 net turn, left or right",games DL,172279,0.0
+sliding,"19 net turn, left or right",games EDGE,55190,0.0
+sliding,"19 net turn, left or right",games OL,198956,0.0
+sliding,"19 net turn, left or right",games TE,66596,0.0
+sliding,"19 net turn, left or right",games WR,190939,0.0
+sliding,"19 net turn, left or right",combine DB,83164,0.0
+sliding,"19 net turn, left or right",combine DL,53714,0.0
+sliding,"19 net turn, left or right",combine EDGE,23631,0.0
+sliding,"19 net turn, left or right",combine OL,61855,0.0
+sliding,"19 net turn, left or right",combine TE,28404,0.0
+sliding,"19 net turn, left or right",combine WR,86280,0.0
+sliding,"20 net turn, size only",both,1216856,0.0
+sliding,"20 net turn, size only",games,879808,0.0
+sliding,"20 net turn, size only",combine,337048,0.0
+sliding,"20 net turn, size only",under 2,307525,0.0
+sliding,"20 net turn, size only",2 to 4,388194,0.0
+sliding,"20 net turn, size only",4 to 6,248473,0.0
+sliding,"20 net turn, size only",over 6,272664,0.0
+sliding,"20 net turn, size only",games DB,195848,0.0
+sliding,"20 net turn, size only",games DL,172279,0.0
+sliding,"20 net turn, size only",games EDGE,55190,0.0
+sliding,"20 net turn, size only",games OL,198956,0.0
+sliding,"20 net turn, size only",games TE,66596,0.0
+sliding,"20 net turn, size only",games WR,190939,0.0
+sliding,"20 net turn, size only",combine DB,83164,0.0
+sliding,"20 net turn, size only",combine DL,53714,0.0
+sliding,"20 net turn, size only",combine EDGE,23631,0.0
+sliding,"20 net turn, size only",combine OL,61855,0.0
+sliding,"20 net turn, size only",combine TE,28404,0.0
+sliding,"20 net turn, size only",combine WR,86280,0.0
+sliding,21 total turning,both,1216856,0.0
+sliding,21 total turning,games,879808,0.0
+sliding,21 total turning,combine,337048,0.0
+sliding,21 total turning,under 2,307525,0.0
+sliding,21 total turning,2 to 4,388194,0.0
+sliding,21 total turning,4 to 6,248473,0.0
+sliding,21 total turning,over 6,272664,0.0
+sliding,21 total turning,games DB,195848,0.0
+sliding,21 total turning,games DL,172279,0.0
+sliding,21 total turning,games EDGE,55190,0.0
+sliding,21 total turning,games OL,198956,0.0
+sliding,21 total turning,games TE,66596,0.0
+sliding,21 total turning,games WR,190939,0.0
+sliding,21 total turning,combine DB,83164,0.0
+sliding,21 total turning,combine DL,53714,0.0
+sliding,21 total turning,combine EDGE,23631,0.0
+sliding,21 total turning,combine OL,61855,0.0
+sliding,21 total turning,combine TE,28404,0.0
+sliding,21 total turning,combine WR,86280,0.0
+sliding,22 sharpest single turn,both,1216856,0.0
+sliding,22 sharpest single turn,games,879808,0.0
+sliding,22 sharpest single turn,combine,337048,0.0
+sliding,22 sharpest single turn,under 2,307525,0.0
+sliding,22 sharpest single turn,2 to 4,388194,0.0
+sliding,22 sharpest single turn,4 to 6,248473,0.0
+sliding,22 sharpest single turn,over 6,272664,0.0
+sliding,22 sharpest single turn,games DB,195848,0.0
+sliding,22 sharpest single turn,games DL,172279,0.0
+sliding,22 sharpest single turn,games EDGE,55190,0.0
+sliding,22 sharpest single turn,games OL,198956,0.0
+sliding,22 sharpest single turn,games TE,66596,0.0
+sliding,22 sharpest single turn,games WR,190939,0.0
+sliding,22 sharpest single turn,combine DB,83164,0.0
+sliding,22 sharpest single turn,combine DL,53714,0.0
+sliding,22 sharpest single turn,combine EDGE,23631,0.0
+sliding,22 sharpest single turn,combine OL,61855,0.0
+sliding,22 sharpest single turn,combine TE,28404,0.0
+sliding,22 sharpest single turn,combine WR,86280,0.0
+sliding,23 turn per yard,both,1216856,1.4162921250786225
+sliding,23 turn per yard,games,879808,1.8534063290536469
+sliding,23 turn per yard,combine,337048,0.9791779211035974
+sliding,23 turn per yard,under 2,307525,6.400674932114867
+sliding,23 turn per yard,2 to 4,388194,0.0
+sliding,23 turn per yard,4 to 6,248473,0.0
+sliding,23 turn per yard,over 6,272664,0.0
+sliding,23 turn per yard,games DB,195848,2.38705526735019
+sliding,23 turn per yard,games DL,172279,1.3350437371937378
+sliding,23 turn per yard,games EDGE,55190,1.3571299148396454
+sliding,23 turn per yard,games OL,198956,2.8554052152234655
+sliding,23 turn per yard,games TE,66596,1.5601537629887678
+sliding,23 turn per yard,games WR,190939,1.6256500767260749
+sliding,23 turn per yard,combine DB,83164,0.579577701890241
+sliding,23 turn per yard,combine DL,53714,0.848940685854712
+sliding,23 turn per yard,combine EDGE,23631,0.8209555245228726
+sliding,23 turn per yard,combine OL,61855,1.6975183897825559
+sliding,23 turn per yard,combine TE,28404,1.080833685396423
+sliding,23 turn per yard,combine WR,86280,0.8472415391747797
+sliding,24 tightening or opening up,both,1216856,0.0
+sliding,24 tightening or opening up,games,879808,0.0
+sliding,24 tightening or opening up,combine,337048,0.0
+sliding,24 tightening or opening up,under 2,307525,0.0
+sliding,24 tightening or opening up,2 to 4,388194,0.0
+sliding,24 tightening or opening up,4 to 6,248473,0.0
+sliding,24 tightening or opening up,over 6,272664,0.0
+sliding,24 tightening or opening up,games DB,195848,0.0
+sliding,24 tightening or opening up,games DL,172279,0.0
+sliding,24 tightening or opening up,games EDGE,55190,0.0
+sliding,24 tightening or opening up,games OL,198956,0.0
+sliding,24 tightening or opening up,games TE,66596,0.0
+sliding,24 tightening or opening up,games WR,190939,0.0
+sliding,24 tightening or opening up,combine DB,83164,0.0
+sliding,24 tightening or opening up,combine DL,53714,0.0
+sliding,24 tightening or opening up,combine EDGE,23631,0.0
+sliding,24 tightening or opening up,combine OL,61855,0.0
+sliding,24 tightening or opening up,combine TE,28404,0.0
+sliding,24 tightening or opening up,combine WR,86280,0.0
+sliding,25 switches between left and right,both,1216856,0.0
+sliding,25 switches between left and right,games,879808,0.0
+sliding,25 switches between left and right,combine,337048,0.0
+sliding,25 switches between left and right,under 2,307525,0.0
+sliding,25 switches between left and right,2 to 4,388194,0.0
+sliding,25 switches between left and right,4 to 6,248473,0.0
+sliding,25 switches between left and right,over 6,272664,0.0
+sliding,25 switches between left and right,games DB,195848,0.0
+sliding,25 switches between left and right,games DL,172279,0.0
+sliding,25 switches between left and right,games EDGE,55190,0.0
+sliding,25 switches between left and right,games OL,198956,0.0
+sliding,25 switches between left and right,games TE,66596,0.0
+sliding,25 switches between left and right,games WR,190939,0.0
+sliding,25 switches between left and right,combine DB,83164,0.0
+sliding,25 switches between left and right,combine DL,53714,0.0
+sliding,25 switches between left and right,combine EDGE,23631,0.0
+sliding,25 switches between left and right,combine OL,61855,0.0
+sliding,25 switches between left and right,combine TE,28404,0.0
+sliding,25 switches between left and right,combine WR,86280,0.0
+sliding,26 one clean turn or a wiggle,both,1216856,36.030512055181006
+sliding,26 one clean turn or a wiggle,games,879808,30.06155265077706
+sliding,26 one clean turn or a wiggle,combine,337048,41.99947145958496
+sliding,26 one clean turn or a wiggle,under 2,307525,12.382575660221526
+sliding,26 one clean turn or a wiggle,2 to 4,388194,26.655004088521697
+sliding,26 one clean turn or a wiggle,4 to 6,248473,40.81651342542293
+sliding,26 one clean turn or a wiggle,over 6,272664,62.03123084496156
+sliding,26 one clean turn or a wiggle,games DB,195848,29.532086107593646
+sliding,26 one clean turn or a wiggle,games DL,172279,28.135756534458636
+sliding,26 one clean turn or a wiggle,games EDGE,55190,27.383583982605547
+sliding,26 one clean turn or a wiggle,games OL,198956,24.40891453386678
+sliding,26 one clean turn or a wiggle,games TE,66596,32.67163192984563
+sliding,26 one clean turn or a wiggle,games WR,190939,38.237342816292106
+sliding,26 one clean turn or a wiggle,combine DB,83164,52.707902457794255
+sliding,26 one clean turn or a wiggle,combine DL,53714,33.564806195777635
+sliding,26 one clean turn or a wiggle,combine EDGE,23631,34.907536710253474
+sliding,26 one clean turn or a wiggle,combine OL,61855,32.16393177592757
+sliding,26 one clean turn or a wiggle,combine TE,28404,48.081256161104065
+sliding,26 one clean turn or a wiggle,combine WR,86280,50.57139545665275
+sliding,27 bulge,both,1216856,1.4162921250786225
+sliding,27 bulge,games,879808,1.8534063290536469
+sliding,27 bulge,combine,337048,0.9791779211035974
+sliding,27 bulge,under 2,307525,6.400674932114867
+sliding,27 bulge,2 to 4,388194,0.0
+sliding,27 bulge,4 to 6,248473,0.0
+sliding,27 bulge,over 6,272664,0.0
+sliding,27 bulge,games DB,195848,2.38705526735019
+sliding,27 bulge,games DL,172279,1.3350437371937378
+sliding,27 bulge,games EDGE,55190,1.3571299148396454
+sliding,27 bulge,games OL,198956,2.8554052152234655
+sliding,27 bulge,games TE,66596,1.5601537629887678
+sliding,27 bulge,games WR,190939,1.6256500767260749
+sliding,27 bulge,combine DB,83164,0.579577701890241
+sliding,27 bulge,combine DL,53714,0.848940685854712
+sliding,27 bulge,combine EDGE,23631,0.8209555245228726
+sliding,27 bulge,combine OL,61855,1.6975183897825559
+sliding,27 bulge,combine TE,28404,1.080833685396423
+sliding,27 bulge,combine WR,86280,0.8472415391747797
+sliding,28 straight-line distance,both,1216856,0.0
+sliding,28 straight-line distance,games,879808,0.0
+sliding,28 straight-line distance,combine,337048,0.0
+sliding,28 straight-line distance,under 2,307525,0.0
+sliding,28 straight-line distance,2 to 4,388194,0.0
+sliding,28 straight-line distance,4 to 6,248473,0.0
+sliding,28 straight-line distance,over 6,272664,0.0
+sliding,28 straight-line distance,games DB,195848,0.0
+sliding,28 straight-line distance,games DL,172279,0.0
+sliding,28 straight-line distance,games EDGE,55190,0.0
+sliding,28 straight-line distance,games OL,198956,0.0
+sliding,28 straight-line distance,games TE,66596,0.0
+sliding,28 straight-line distance,games WR,190939,0.0
+sliding,28 straight-line distance,combine DB,83164,0.0
+sliding,28 straight-line distance,combine DL,53714,0.0
+sliding,28 straight-line distance,combine EDGE,23631,0.0
+sliding,28 straight-line distance,combine OL,61855,0.0
+sliding,28 straight-line distance,combine TE,28404,0.0
+sliding,28 straight-line distance,combine WR,86280,0.0
+sliding,29 straight-line / distance run,both,1216856,1.4162921250786225
+sliding,29 straight-line / distance run,games,879808,1.8534063290536469
+sliding,29 straight-line / distance run,combine,337048,0.9791779211035974
+sliding,29 straight-line / distance run,under 2,307525,6.400674932114867
+sliding,29 straight-line / distance run,2 to 4,388194,0.0
+sliding,29 straight-line / distance run,4 to 6,248473,0.0
+sliding,29 straight-line / distance run,over 6,272664,0.0
+sliding,29 straight-line / distance run,games DB,195848,2.38705526735019
+sliding,29 straight-line / distance run,games DL,172279,1.3350437371937378
+sliding,29 straight-line / distance run,games EDGE,55190,1.3571299148396454
+sliding,29 straight-line / distance run,games OL,198956,2.8554052152234655
+sliding,29 straight-line / distance run,games TE,66596,1.5601537629887678
+sliding,29 straight-line / distance run,games WR,190939,1.6256500767260749
+sliding,29 straight-line / distance run,combine DB,83164,0.579577701890241
+sliding,29 straight-line / distance run,combine DL,53714,0.848940685854712
+sliding,29 straight-line / distance run,combine EDGE,23631,0.8209555245228726
+sliding,29 straight-line / distance run,combine OL,61855,1.6975183897825559
+sliding,29 straight-line / distance run,combine TE,28404,1.080833685396423
+sliding,29 straight-line / distance run,combine WR,86280,0.8472415391747797
+sliding,32 where the path bends most,both,1216856,35.555168108072216
+sliding,32 where the path bends most,games,879808,30.198859378537193
+sliding,32 where the path bends most,combine,337048,40.91147683760723
+sliding,32 where the path bends most,under 2,307525,18.92923617461346
+sliding,32 where the path bends most,2 to 4,388194,24.932632034204573
+sliding,32 where the path bends most,4 to 6,248473,37.81172212737163
+sliding,32 where the path bends most,over 6,272664,59.14842597954866
+sliding,32 where the path bends most,games DB,195848,30.36487480086598
+sliding,32 where the path bends most,games DL,172279,27.780518809605343
+sliding,32 where the path bends most,games EDGE,55190,27.64450081536511
+sliding,32 where the path bends most,games OL,198956,25.776553609843372
+sliding,32 where the path bends most,games TE,66596,32.18962099825815
+sliding,32 where the path bends most,games WR,190939,37.437087237285205
+sliding,32 where the path bends most,combine DB,83164,50.04328796113703
+sliding,32 where the path bends most,combine DL,53714,33.84778642439588
+sliding,32 where the path bends most,combine EDGE,23631,34.55207143159409
+sliding,32 where the path bends most,combine OL,61855,32.09279767197478
+sliding,32 where the path bends most,combine TE,28404,46.35966765244332
+sliding,32 where the path bends most,combine WR,86280,48.57324988409828
+sliding,34 average sideways acceleration,both,1216856,0.0
+sliding,34 average sideways acceleration,games,879808,0.0
+sliding,34 average sideways acceleration,combine,337048,0.0
+sliding,34 average sideways acceleration,under 2,307525,0.0
+sliding,34 average sideways acceleration,2 to 4,388194,0.0
+sliding,34 average sideways acceleration,4 to 6,248473,0.0
+sliding,34 average sideways acceleration,over 6,272664,0.0
+sliding,34 average sideways acceleration,games DB,195848,0.0
+sliding,34 average sideways acceleration,games DL,172279,0.0
+sliding,34 average sideways acceleration,games EDGE,55190,0.0
+sliding,34 average sideways acceleration,games OL,198956,0.0
+sliding,34 average sideways acceleration,games TE,66596,0.0
+sliding,34 average sideways acceleration,games WR,190939,0.0
+sliding,34 average sideways acceleration,combine DB,83164,0.0
+sliding,34 average sideways acceleration,combine DL,53714,0.0
+sliding,34 average sideways acceleration,combine EDGE,23631,0.0
+sliding,34 average sideways acceleration,combine OL,61855,0.0
+sliding,34 average sideways acceleration,combine TE,28404,0.0
+sliding,34 average sideways acceleration,combine WR,86280,0.0
+sliding,35 peak sideways acceleration,both,1216856,0.0
+sliding,35 peak sideways acceleration,games,879808,0.0
+sliding,35 peak sideways acceleration,combine,337048,0.0
+sliding,35 peak sideways acceleration,under 2,307525,0.0
+sliding,35 peak sideways acceleration,2 to 4,388194,0.0
+sliding,35 peak sideways acceleration,4 to 6,248473,0.0
+sliding,35 peak sideways acceleration,over 6,272664,0.0
+sliding,35 peak sideways acceleration,games DB,195848,0.0
+sliding,35 peak sideways acceleration,games DL,172279,0.0
+sliding,35 peak sideways acceleration,games EDGE,55190,0.0
+sliding,35 peak sideways acceleration,games OL,198956,0.0
+sliding,35 peak sideways acceleration,games TE,66596,0.0
+sliding,35 peak sideways acceleration,games WR,190939,0.0
+sliding,35 peak sideways acceleration,combine DB,83164,0.0
+sliding,35 peak sideways acceleration,combine DL,53714,0.0
+sliding,35 peak sideways acceleration,combine EDGE,23631,0.0
+sliding,35 peak sideways acceleration,combine OL,61855,0.0
+sliding,35 peak sideways acceleration,combine TE,28404,0.0
+sliding,35 peak sideways acceleration,combine WR,86280,0.0
+sliding,36 average total acceleration,both,1216856,0.0
+sliding,36 average total acceleration,games,879808,0.0
+sliding,36 average total acceleration,combine,337048,0.0
+sliding,36 average total acceleration,under 2,307525,0.0
+sliding,36 average total acceleration,2 to 4,388194,0.0
+sliding,36 average total acceleration,4 to 6,248473,0.0
+sliding,36 average total acceleration,over 6,272664,0.0
+sliding,36 average total acceleration,games DB,195848,0.0
+sliding,36 average total acceleration,games DL,172279,0.0
+sliding,36 average total acceleration,games EDGE,55190,0.0
+sliding,36 average total acceleration,games OL,198956,0.0
+sliding,36 average total acceleration,games TE,66596,0.0
+sliding,36 average total acceleration,games WR,190939,0.0
+sliding,36 average total acceleration,combine DB,83164,0.0
+sliding,36 average total acceleration,combine DL,53714,0.0
+sliding,36 average total acceleration,combine EDGE,23631,0.0
+sliding,36 average total acceleration,combine OL,61855,0.0
+sliding,36 average total acceleration,combine TE,28404,0.0
+sliding,36 average total acceleration,combine WR,86280,0.0
+sliding,37 peak total acceleration,both,1216856,0.0
+sliding,37 peak total acceleration,games,879808,0.0
+sliding,37 peak total acceleration,combine,337048,0.0
+sliding,37 peak total acceleration,under 2,307525,0.0
+sliding,37 peak total acceleration,2 to 4,388194,0.0
+sliding,37 peak total acceleration,4 to 6,248473,0.0
+sliding,37 peak total acceleration,over 6,272664,0.0
+sliding,37 peak total acceleration,games DB,195848,0.0
+sliding,37 peak total acceleration,games DL,172279,0.0
+sliding,37 peak total acceleration,games EDGE,55190,0.0
+sliding,37 peak total acceleration,games OL,198956,0.0
+sliding,37 peak total acceleration,games TE,66596,0.0
+sliding,37 peak total acceleration,games WR,190939,0.0
+sliding,37 peak total acceleration,combine DB,83164,0.0
+sliding,37 peak total acceleration,combine DL,53714,0.0
+sliding,37 peak total acceleration,combine EDGE,23631,0.0
+sliding,37 peak total acceleration,combine OL,61855,0.0
+sliding,37 peak total acceleration,combine TE,28404,0.0
+sliding,37 peak total acceleration,combine WR,86280,0.0
+sliding,38 share of the effort that is turning,both,1216856,11.986531743548959
+sliding,38 share of the effort that is turning,games,879808,10.024519113800046
+sliding,38 share of the effort that is turning,combine,337048,13.948544373297867
+sliding,38 share of the effort that is turning,under 2,307525,9.2913826964917
+sliding,38 share of the effort that is turning,2 to 4,388194,6.491493224700211
+sliding,38 share of the effort that is turning,4 to 6,248473,7.015012839023644
+sliding,38 share of the effort that is turning,over 6,272664,24.120526195855675
+sliding,38 share of the effort that is turning,games DB,195848,7.893366284057024
+sliding,38 share of the effort that is turning,games DL,172279,12.642283737425918
+sliding,38 share of the effort that is turning,games EDGE,55190,8.842181554629464
+sliding,38 share of the effort that is turning,games OL,198956,18.626731538631653
+sliding,38 share of the effort that is turning,games TE,66596,6.126494083728752
+sliding,38 share of the effort that is turning,games WR,190939,6.016057484327455
+sliding,38 share of the effort that is turning,combine DB,83164,16.6297917368092
+sliding,38 share of the effort that is turning,combine DL,53714,12.372938153926349
+sliding,38 share of the effort that is turning,combine EDGE,23631,10.232321949980959
+sliding,38 share of the effort that is turning,combine OL,61855,11.779160940910193
+sliding,38 share of the effort that is turning,combine TE,28404,17.955217574989437
+sliding,38 share of the effort that is turning,combine WR,86280,14.721835883171071
+sliding,39 speed lost per degree turned,both,1216856,36.030512055181006
+sliding,39 speed lost per degree turned,games,879808,30.06155265077706
+sliding,39 speed lost per degree turned,combine,337048,41.99947145958496
+sliding,39 speed lost per degree turned,under 2,307525,12.382575660221526
+sliding,39 speed lost per degree turned,2 to 4,388194,26.655004088521697
+sliding,39 speed lost per degree turned,4 to 6,248473,40.81651342542293
+sliding,39 speed lost per degree turned,over 6,272664,62.03123084496156
+sliding,39 speed lost per degree turned,games DB,195848,29.532086107593646
+sliding,39 speed lost per degree turned,games DL,172279,28.135756534458636
+sliding,39 speed lost per degree turned,games EDGE,55190,27.383583982605547
+sliding,39 speed lost per degree turned,games OL,198956,24.40891453386678
+sliding,39 speed lost per degree turned,games TE,66596,32.67163192984563
+sliding,39 speed lost per degree turned,games WR,190939,38.237342816292106
+sliding,39 speed lost per degree turned,combine DB,83164,52.707902457794255
+sliding,39 speed lost per degree turned,combine DL,53714,33.564806195777635
+sliding,39 speed lost per degree turned,combine EDGE,23631,34.907536710253474
+sliding,39 speed lost per degree turned,combine OL,61855,32.16393177592757
+sliding,39 speed lost per degree turned,combine TE,28404,48.081256161104065
+sliding,39 speed lost per degree turned,combine WR,86280,50.57139545665275
+sliding,40 momentum,both,1216856,0.0
+sliding,40 momentum,games,879808,0.0
+sliding,40 momentum,combine,337048,0.0
+sliding,40 momentum,under 2,307525,0.0
+sliding,40 momentum,2 to 4,388194,0.0
+sliding,40 momentum,4 to 6,248473,0.0
+sliding,40 momentum,over 6,272664,0.0
+sliding,40 momentum,games DB,195848,0.0
+sliding,40 momentum,games DL,172279,0.0
+sliding,40 momentum,games EDGE,55190,0.0
+sliding,40 momentum,games OL,198956,0.0
+sliding,40 momentum,games TE,66596,0.0
+sliding,40 momentum,games WR,190939,0.0
+sliding,40 momentum,combine DB,83164,0.0
+sliding,40 momentum,combine DL,53714,0.0
+sliding,40 momentum,combine EDGE,23631,0.0
+sliding,40 momentum,combine OL,61855,0.0
+sliding,40 momentum,combine TE,28404,0.0
+sliding,40 momentum,combine WR,86280,0.0
+sliding,"41a power, without weight",both,1216856,0.0
+sliding,"41a power, without weight",games,879808,0.0
+sliding,"41a power, without weight",combine,337048,0.0
+sliding,"41a power, without weight",under 2,307525,0.0
+sliding,"41a power, without weight",2 to 4,388194,0.0
+sliding,"41a power, without weight",4 to 6,248473,0.0
+sliding,"41a power, without weight",over 6,272664,0.0
+sliding,"41a power, without weight",games DB,195848,0.0
+sliding,"41a power, without weight",games DL,172279,0.0
+sliding,"41a power, without weight",games EDGE,55190,0.0
+sliding,"41a power, without weight",games OL,198956,0.0
+sliding,"41a power, without weight",games TE,66596,0.0
+sliding,"41a power, without weight",games WR,190939,0.0
+sliding,"41a power, without weight",combine DB,83164,0.0
+sliding,"41a power, without weight",combine DL,53714,0.0
+sliding,"41a power, without weight",combine EDGE,23631,0.0
+sliding,"41a power, without weight",combine OL,61855,0.0
+sliding,"41a power, without weight",combine TE,28404,0.0
+sliding,"41a power, without weight",combine WR,86280,0.0
+sliding,"41b power, with weight",both,1216856,0.0
+sliding,"41b power, with weight",games,879808,0.0
+sliding,"41b power, with weight",combine,337048,0.0
+sliding,"41b power, with weight",under 2,307525,0.0
+sliding,"41b power, with weight",2 to 4,388194,0.0
+sliding,"41b power, with weight",4 to 6,248473,0.0
+sliding,"41b power, with weight",over 6,272664,0.0
+sliding,"41b power, with weight",games DB,195848,0.0
+sliding,"41b power, with weight",games DL,172279,0.0
+sliding,"41b power, with weight",games EDGE,55190,0.0
+sliding,"41b power, with weight",games OL,198956,0.0
+sliding,"41b power, with weight",games TE,66596,0.0
+sliding,"41b power, with weight",games WR,190939,0.0
+sliding,"41b power, with weight",combine DB,83164,0.0
+sliding,"41b power, with weight",combine DL,53714,0.0
+sliding,"41b power, with weight",combine EDGE,23631,0.0
+sliding,"41b power, with weight",combine OL,61855,0.0
+sliding,"41b power, with weight",combine TE,28404,0.0
+sliding,"41b power, with weight",combine WR,86280,0.0
+sliding,42 when he brakes hardest,both,1216856,72.73237403506312
+sliding,42 when he brakes hardest,games,879808,69.01409786685365
+sliding,42 when he brakes hardest,combine,337048,76.45065020327256
+sliding,42 when he brakes hardest,under 2,307525,66.7732463199107
+sliding,42 when he brakes hardest,2 to 4,388194,68.85851753095591
+sliding,42 when he brakes hardest,4 to 6,248473,72.88466107651644
+sliding,42 when he brakes hardest,over 6,272664,81.77157922187718
+sliding,42 when he brakes hardest,games DB,195848,72.04107266860015
+sliding,42 when he brakes hardest,games DL,172279,69.55868097678764
+sliding,42 when he brakes hardest,games EDGE,55190,66.68055807211454
+sliding,42 when he brakes hardest,games OL,198956,72.44013751784311
+sliding,42 when he brakes hardest,games TE,66596,67.8929665445372
+sliding,42 when he brakes hardest,games WR,190939,65.47117142123926
+sliding,42 when he brakes hardest,combine DB,83164,81.28036169496417
+sliding,42 when he brakes hardest,combine DL,53714,72.94560077447221
+sliding,42 when he brakes hardest,combine EDGE,23631,72.29909864161485
+sliding,42 when he brakes hardest,combine OL,61855,74.44507315495919
+sliding,42 when he brakes hardest,combine TE,28404,80.49570483030558
+sliding,42 when he brakes hardest,combine WR,86280,77.23806212331941
+sliding,43 when he turns sharpest,both,1216856,38.57371032941691
+sliding,43 when he turns sharpest,games,879808,33.56098504913879
+sliding,43 when he turns sharpest,combine,337048,43.586435609695016
+sliding,43 when he turns sharpest,under 2,307525,10.756936920610531
+sliding,43 when he turns sharpest,2 to 4,388194,27.539570883274344
+sliding,43 when he turns sharpest,4 to 6,248473,45.217026603249124
+sliding,43 when he turns sharpest,over 6,272664,68.37806915976238
+sliding,43 when he turns sharpest,games DB,195848,33.31767493157959
+sliding,43 when he turns sharpest,games DL,172279,30.931802483181347
+sliding,43 when he turns sharpest,games EDGE,55190,30.436673310382325
+sliding,43 when he turns sharpest,games OL,198956,25.946943042682793
+sliding,43 when he turns sharpest,games TE,66596,37.52477626283861
+sliding,43 when he turns sharpest,games WR,190939,43.20804026416814
+sliding,43 when he turns sharpest,combine DB,83164,54.79414169592613
+sliding,43 when he turns sharpest,combine DL,53714,33.67092378150948
+sliding,43 when he turns sharpest,combine EDGE,23631,36.08818924294359
+sliding,43 when he turns sharpest,combine OL,61855,31.8260447821518
+sliding,43 when he turns sharpest,combine TE,28404,52.640473172792554
+sliding,43 when he turns sharpest,combine WR,86280,52.498840982846545
+sliding,44 when he's slowest,both,1216856,16.893293310055707
+sliding,44 when he's slowest,games,879808,17.108004497357513
+sliding,44 when he's slowest,combine,337048,16.678582122753895
+sliding,44 when he's slowest,under 2,307525,11.525426642844037
+sliding,44 when he's slowest,2 to 4,388194,12.397462165675014
+sliding,44 when he's slowest,4 to 6,248473,13.330613084758038
+sliding,44 when he's slowest,over 6,272664,29.01799911689663
+sliding,44 when he's slowest,games DB,195848,14.024651770761
+sliding,44 when he's slowest,games DL,172279,18.409672682102865
+sliding,44 when he's slowest,games EDGE,55190,16.272875520927713
+sliding,44 when he's slowest,games OL,198956,23.983694887311763
+sliding,44 when he's slowest,games TE,66596,15.257673133521532
+sliding,44 when he's slowest,games WR,190939,14.699458989520217
+sliding,44 when he's slowest,combine DB,83164,17.30195757779809
+sliding,44 when he's slowest,combine DL,53714,15.576944558215734
+sliding,44 when he's slowest,combine EDGE,23631,14.468283187338661
+sliding,44 when he's slowest,combine OL,61855,13.43141217363188
+sliding,44 when he's slowest,combine TE,28404,20.965356991972964
+sliding,44 when he's slowest,combine WR,86280,18.32753824756606
+sliding,53 away from or back toward his start,both,1216856,1.4162921250786225
+sliding,53 away from or back toward his start,games,879808,1.8534063290536469
+sliding,53 away from or back toward his start,combine,337048,0.9791779211035974
+sliding,53 away from or back toward his start,under 2,307525,6.400674932114867
+sliding,53 away from or back toward his start,2 to 4,388194,0.0
+sliding,53 away from or back toward his start,4 to 6,248473,0.0
+sliding,53 away from or back toward his start,over 6,272664,0.0
+sliding,53 away from or back toward his start,games DB,195848,2.38705526735019
+sliding,53 away from or back toward his start,games DL,172279,1.3350437371937378
+sliding,53 away from or back toward his start,games EDGE,55190,1.3571299148396454
+sliding,53 away from or back toward his start,games OL,198956,2.8554052152234655
+sliding,53 away from or back toward his start,games TE,66596,1.5601537629887678
+sliding,53 away from or back toward his start,games WR,190939,1.6256500767260749
+sliding,53 away from or back toward his start,combine DB,83164,0.579577701890241
+sliding,53 away from or back toward his start,combine DL,53714,0.848940685854712
+sliding,53 away from or back toward his start,combine EDGE,23631,0.8209555245228726
+sliding,53 away from or back toward his start,combine OL,61855,1.6975183897825559
+sliding,53 away from or back toward his start,combine TE,28404,1.080833685396423
+sliding,53 away from or back toward his start,combine WR,86280,0.8472415391747797
+sliding,59 distance already run,both,1216856,0.0
+sliding,59 distance already run,games,879808,0.0
+sliding,59 distance already run,combine,337048,0.0
+sliding,59 distance already run,under 2,307525,0.0
+sliding,59 distance already run,2 to 4,388194,0.0
+sliding,59 distance already run,4 to 6,248473,0.0
+sliding,59 distance already run,over 6,272664,0.0
+sliding,59 distance already run,games DB,195848,0.0
+sliding,59 distance already run,games DL,172279,0.0
+sliding,59 distance already run,games EDGE,55190,0.0
+sliding,59 distance already run,games OL,198956,0.0
+sliding,59 distance already run,games TE,66596,0.0
+sliding,59 distance already run,games WR,190939,0.0
+sliding,59 distance already run,combine DB,83164,0.0
+sliding,59 distance already run,combine DL,53714,0.0
+sliding,59 distance already run,combine EDGE,23631,0.0
+sliding,59 distance already run,combine OL,61855,0.0
+sliding,59 distance already run,combine TE,28404,0.0
+sliding,59 distance already run,combine WR,86280,0.0
+sliding,60 distance from where he started,both,1216856,0.0
+sliding,60 distance from where he started,games,879808,0.0
+sliding,60 distance from where he started,combine,337048,0.0
+sliding,60 distance from where he started,under 2,307525,0.0
+sliding,60 distance from where he started,2 to 4,388194,0.0
+sliding,60 distance from where he started,4 to 6,248473,0.0
+sliding,60 distance from where he started,over 6,272664,0.0
+sliding,60 distance from where he started,games DB,195848,0.0
+sliding,60 distance from where he started,games DL,172279,0.0
+sliding,60 distance from where he started,games EDGE,55190,0.0
+sliding,60 distance from where he started,games OL,198956,0.0
+sliding,60 distance from where he started,games TE,66596,0.0
+sliding,60 distance from where he started,games WR,190939,0.0
+sliding,60 distance from where he started,combine DB,83164,0.0
+sliding,60 distance from where he started,combine DL,53714,0.0
+sliding,60 distance from where he started,combine EDGE,23631,0.0
+sliding,60 distance from where he started,combine OL,61855,0.0
+sliding,60 distance from where he started,combine TE,28404,0.0
+sliding,60 distance from where he started,combine WR,86280,0.0
+sliding,66 wobble,both,1216856,0.0
+sliding,66 wobble,games,879808,0.0
+sliding,66 wobble,combine,337048,0.0
+sliding,66 wobble,under 2,307525,0.0
+sliding,66 wobble,2 to 4,388194,0.0
+sliding,66 wobble,4 to 6,248473,0.0
+sliding,66 wobble,over 6,272664,0.0
+sliding,66 wobble,games DB,195848,0.0
+sliding,66 wobble,games DL,172279,0.0
+sliding,66 wobble,games EDGE,55190,0.0
+sliding,66 wobble,games OL,198956,0.0
+sliding,66 wobble,games TE,66596,0.0
+sliding,66 wobble,games WR,190939,0.0
+sliding,66 wobble,combine DB,83164,0.0
+sliding,66 wobble,combine DL,53714,0.0
+sliding,66 wobble,combine EDGE,23631,0.0
+sliding,66 wobble,combine OL,61855,0.0
+sliding,66 wobble,combine TE,28404,0.0
+sliding,66 wobble,combine WR,86280,0.0
+sliding,58 time since the start,both,1216856,0.0
+sliding,58 time since the start,games,879808,0.0
+sliding,58 time since the start,combine,337048,0.0
+sliding,58 time since the start,under 2,307525,0.0
+sliding,58 time since the start,2 to 4,388194,0.0
+sliding,58 time since the start,4 to 6,248473,0.0
+sliding,58 time since the start,over 6,272664,0.0
+sliding,58 time since the start,games DB,195848,0.0
+sliding,58 time since the start,games DL,172279,0.0
+sliding,58 time since the start,games EDGE,55190,0.0
+sliding,58 time since the start,games OL,198956,0.0
+sliding,58 time since the start,games TE,66596,0.0
+sliding,58 time since the start,games WR,190939,0.0
+sliding,58 time since the start,combine DB,83164,0.0
+sliding,58 time since the start,combine DL,53714,0.0
+sliding,58 time since the start,combine EDGE,23631,0.0
+sliding,58 time since the start,combine OL,61855,0.0
+sliding,58 time since the start,combine TE,28404,0.0
+sliding,58 time since the start,combine WR,86280,0.0

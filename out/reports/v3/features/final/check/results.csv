@@ -1,0 +1,919 @@
+kind,check,test,what,row,value,low,high
+back to back,main,routes,closer,speed list,58.61911049635379,57.46452260615376,59.6287529585476
+back to back,main,routes,ten,speed list,28.113829136281105,25.82407058228476,29.59274766510888
+back to back,main,routes,ten,chance,13.940692116313633,13.384966376739948,14.526547560152686
+back to back,main,routes,closer,angle list,57.08487588918919,56.23733569477991,58.00822271891636
+back to back,main,routes,ten,angle list,25.07702045400369,23.282772441551604,26.61442027106893
+back to back,main,routes,closer,both lists,58.99788254703092,58.01867187257248,59.9665402147775
+back to back,main,routes,ten,both lists,28.91380035359691,26.69586168997279,30.20901369189524
+back to back,main,routes,closer,"speed list, step 4",57.83895475769093,56.68919275360927,58.75287174201179
+back to back,main,routes,ten,"speed list, step 4",28.210255257714977,25.999793276728518,29.923911429709992
+back to back,main,routes,closer,"angle list, step 4",56.49624838259699,55.736616685060895,57.2801540141883
+back to back,main,routes,ten,"angle list, step 4",24.896856826612204,23.295789737250193,26.16451168719315
+back to back,main,routes,closer,"both lists, step 4",58.13090014160641,57.23423714068579,58.9240407668511
+back to back,main,routes,ten,"both lists, step 4",28.26209797635438,26.495387338122182,29.66404269726686
+back to back,main,routes,closer,layer 4's 6 features,58.73317840532227,57.80617577799979,59.58606482672148
+back to back,main,routes,ten,layer 4's 6 features,28.884333199727593,27.00093407393151,30.46038544259028
+back to back,main,routes,closer,average speed in 18 groups,56.98329820715236,55.86727075972203,58.25211985681794
+back to back,main,routes,ten,average speed in 18 groups,22.72100863189185,20.868684924413824,24.153357007053756
+back to back,seed 1,routes,closer,speed list,58.517338070256685,,
+back to back,seed 1,routes,ten,speed list,28.102889350933584,,
+back to back,seed 1,routes,ten,chance,13.93345588276891,,
+back to back,seed 1,routes,closer,angle list,57.37814988797864,,
+back to back,seed 1,routes,ten,angle list,25.33269824771971,,
+back to back,seed 1,routes,closer,both lists,59.17615751319379,,
+back to back,seed 1,routes,ten,both lists,28.26248606722366,,
+back to back,seed 1,routes,closer,"speed list, step 4",57.78261815092254,,
+back to back,seed 1,routes,ten,"speed list, step 4",27.610520562516673,,
+back to back,seed 1,routes,closer,"angle list, step 4",56.8201150451041,,
+back to back,seed 1,routes,ten,"angle list, step 4",24.41570901406759,,
+back to back,seed 1,routes,closer,"both lists, step 4",58.29243904843302,,
+back to back,seed 1,routes,ten,"both lists, step 4",27.768539773408772,,
+back to back,seed 1,routes,closer,layer 4's 6 features,59.00384112601057,,
+back to back,seed 1,routes,ten,layer 4's 6 features,28.654230163353766,,
+back to back,seed 1,routes,closer,average speed in 18 groups,56.76686822418727,,
+back to back,seed 1,routes,ten,average speed in 18 groups,22.54955185449143,,
+back to back,seed 2,routes,closer,speed list,58.313913265568765,,
+back to back,seed 2,routes,ten,speed list,28.301833732294835,,
+back to back,seed 2,routes,ten,chance,14.331488309143909,,
+back to back,seed 2,routes,closer,angle list,56.57482223339686,,
+back to back,seed 2,routes,ten,angle list,24.003775515134524,,
+back to back,seed 2,routes,closer,both lists,58.5319392229606,,
+back to back,seed 2,routes,ten,both lists,27.811179132667263,,
+back to back,seed 2,routes,closer,"speed list, step 4",57.551703312316384,,
+back to back,seed 2,routes,ten,"speed list, step 4",27.294276839242652,,
+back to back,seed 2,routes,closer,"angle list, step 4",56.04215308227697,,
+back to back,seed 2,routes,ten,"angle list, step 4",24.001227706330262,,
+back to back,seed 2,routes,closer,"both lists, step 4",57.71403525234913,,
+back to back,seed 2,routes,ten,"both lists, step 4",27.366999161086436,,
+back to back,seed 2,routes,closer,layer 4's 6 features,58.295755685224634,,
+back to back,seed 2,routes,ten,layer 4's 6 features,28.300592697620726,,
+back to back,seed 2,routes,closer,average speed in 18 groups,56.410395394144196,,
+back to back,seed 2,routes,ten,average speed in 18 groups,22.056702037575608,,
+back to back,main,position,closer,speed list,68.48329283739014,67.32420216435229,69.64548105631901
+back to back,main,position,ten,speed list,41.32678084051833,39.33144000313712,42.256813068070876
+back to back,main,position,ten,chance,16.461047351605167,16.108764184084155,16.3356207742611
+back to back,main,position,closer,angle list,61.72566870982862,60.87755598960977,62.440272895143224
+back to back,main,position,ten,angle list,37.969000233632485,36.063071835413965,38.93434625984418
+back to back,main,position,closer,both lists,66.03214920029731,64.92427370421579,67.01310418244451
+back to back,main,position,ten,both lists,40.346698801854245,38.33795524867155,41.345127202371565
+back to back,main,position,closer,"speed list, step 4",67.8908135933655,66.74458322783296,69.03346771766356
+back to back,main,position,ten,"speed list, step 4",40.909290187719535,38.83790367600814,41.893344468695794
+back to back,main,position,closer,"angle list, step 4",59.85820925809552,59.097737438957715,60.554139551710385
+back to back,main,position,ten,"angle list, step 4",35.638308105381284,33.86607323194091,36.599885878367616
+back to back,main,position,closer,"both lists, step 4",64.95915267553744,63.91241146272615,65.92119232881002
+back to back,main,position,ten,"both lists, step 4",39.552911856828544,37.56618730968104,40.41211750167479
+back to back,main,position,closer,layer 4's 6 features,62.2715299707362,61.328544680501054,63.20787849394667
+back to back,main,position,ten,layer 4's 6 features,38.02058195709901,35.93726263060976,38.84441693221898
+back to back,main,position,closer,average speed in 18 groups,67.97455359512405,67.00671458774129,69.15135354083522
+back to back,main,position,ten,average speed in 18 groups,38.27959254497718,36.30944453461638,39.401691334599526
+back to back,seed 1,position,closer,speed list,68.96658560976336,,
+back to back,seed 1,position,ten,speed list,41.836787049179286,,
+back to back,seed 1,position,ten,chance,16.421282384671773,,
+back to back,seed 1,position,closer,angle list,61.56250034860666,,
+back to back,seed 1,position,ten,angle list,38.055567759742594,,
+back to back,seed 1,position,closer,both lists,66.32882459174502,,
+back to back,seed 1,position,ten,both lists,40.211485155223805,,
+back to back,seed 1,position,closer,"speed list, step 4",68.44456331911753,,
+back to back,seed 1,position,ten,"speed list, step 4",41.3528711984451,,
+back to back,seed 1,position,closer,"angle list, step 4",59.89147670333716,,
+back to back,seed 1,position,ten,"angle list, step 4",35.92183140408516,,
+back to back,seed 1,position,closer,"both lists, step 4",65.38610222647011,,
+back to back,seed 1,position,ten,"both lists, step 4",39.70100412236264,,
+back to back,seed 1,position,closer,layer 4's 6 features,62.32865087267238,,
+back to back,seed 1,position,ten,layer 4's 6 features,38.63042120373372,,
+back to back,seed 1,position,closer,average speed in 18 groups,68.10989335846462,,
+back to back,seed 1,position,ten,average speed in 18 groups,38.29504656628351,,
+back to back,seed 2,position,closer,speed list,68.50931983699338,,
+back to back,seed 2,position,ten,speed list,42.076238121882994,,
+back to back,seed 2,position,ten,chance,16.42805573159204,,
+back to back,seed 2,position,closer,angle list,61.57215059002129,,
+back to back,seed 2,position,ten,angle list,38.224484598418236,,
+back to back,seed 2,position,closer,both lists,66.07597993365651,,
+back to back,seed 2,position,ten,both lists,40.466613579243266,,
+back to back,seed 2,position,closer,"speed list, step 4",67.85920332332405,,
+back to back,seed 2,position,ten,"speed list, step 4",41.4622104735938,,
+back to back,seed 2,position,closer,"angle list, step 4",59.83985806150843,,
+back to back,seed 2,position,ten,"angle list, step 4",35.910596934568,,
+back to back,seed 2,position,closer,"both lists, step 4",64.97768487856843,,
+back to back,seed 2,position,ten,"both lists, step 4",39.52151166773603,,
+back to back,seed 2,position,closer,layer 4's 6 features,62.21362433763121,,
+back to back,seed 2,position,ten,layer 4's 6 features,38.29206236488371,,
+back to back,seed 2,position,closer,average speed in 18 groups,67.99872985218256,,
+back to back,seed 2,position,ten,average speed in 18 groups,39.77680065197757,,
+back to back,main,WR,closer,speed list,93.50771401929958,92.96767262020099,94.05884135049392
+back to back,main,WR,ten,speed list,93.4078648596766,92.02167446369471,93.94316791080585
+back to back,main,WR,ten,chance,18.460140995119684,17.661336990874396,19.41323330583399
+back to back,main,WR,closer,angle list,93.89584483462488,93.37706410711137,94.38217860407491
+back to back,main,WR,ten,angle list,91.40626561134395,89.58606826756873,92.20443868890658
+back to back,main,WR,closer,both lists,95.17204578342518,94.71771833290322,95.60933998926377
+back to back,main,WR,ten,both lists,95.45807778371615,94.3751058107102,96.06492291475399
+back to back,main,WR,closer,"speed list, step 4",91.9713443117254,91.35910152307444,92.58249033964107
+back to back,main,WR,ten,"speed list, step 4",92.39990094495936,91.10452182089483,93.16495346061588
+back to back,main,WR,closer,"angle list, step 4",92.84212927058172,92.29294855884794,93.34680443936364
+back to back,main,WR,ten,"angle list, step 4",90.55681577251106,88.79628367066202,91.2481311109402
+back to back,main,WR,closer,"both lists, step 4",93.60052581344068,93.03167202170968,94.08878726280123
+back to back,main,WR,ten,"both lists, step 4",94.56080460466598,93.37040474388223,95.13230550202759
+back to back,main,WR,closer,layer 4's 6 features,93.50335522872147,92.93513214772493,94.01872045912194
+back to back,main,WR,ten,layer 4's 6 features,92.03170587695877,90.47500525754431,92.6504504027589
+back to back,main,WR,closer,average speed in 18 groups,89.53872971281723,88.70433943043577,90.35978538915792
+back to back,main,WR,ten,average speed in 18 groups,81.52107987866893,79.43158543170942,82.96214674582092
+back to back,seed 1,WR,closer,speed list,93.75520492958181,,
+back to back,seed 1,WR,ten,speed list,91.90686137592397,,
+back to back,seed 1,WR,ten,chance,17.579594182477067,,
+back to back,seed 1,WR,closer,angle list,94.09954965348241,,
+back to back,seed 1,WR,ten,angle list,89.60029899993857,,
+back to back,seed 1,WR,closer,both lists,95.39425771771067,,
+back to back,seed 1,WR,ten,both lists,94.4199950567759,,
+back to back,seed 1,WR,closer,"speed list, step 4",92.26506098036239,,
+back to back,seed 1,WR,ten,"speed list, step 4",90.93309225145664,,
+back to back,seed 1,WR,closer,"angle list, step 4",93.17662207843524,,
+back to back,seed 1,WR,ten,"angle list, step 4",88.85739528286555,,
+back to back,seed 1,WR,closer,"both lists, step 4",93.95243286309174,,
+back to back,seed 1,WR,ten,"both lists, step 4",93.28154617460983,,
+back to back,seed 1,WR,closer,layer 4's 6 features,93.78181360256771,,
+back to back,seed 1,WR,ten,layer 4's 6 features,90.12606792003054,,
+back to back,seed 1,WR,closer,average speed in 18 groups,89.84168857263816,,
+back to back,seed 1,WR,ten,average speed in 18 groups,80.87696978864847,,
+back to back,seed 2,WR,closer,speed list,92.86642962770034,,
+back to back,seed 2,WR,ten,speed list,91.821585596912,,
+back to back,seed 2,WR,ten,chance,17.105606941905986,,
+back to back,seed 2,WR,closer,angle list,93.55137410545906,,
+back to back,seed 2,WR,ten,angle list,89.58353408939047,,
+back to back,seed 2,WR,closer,both lists,94.74761395972794,,
+back to back,seed 2,WR,ten,both lists,94.54010690333496,,
+back to back,seed 2,WR,closer,"speed list, step 4",91.23376604478725,,
+back to back,seed 2,WR,ten,"speed list, step 4",90.51219406021164,,
+back to back,seed 2,WR,closer,"angle list, step 4",92.47172352814684,,
+back to back,seed 2,WR,ten,"angle list, step 4",88.18307047457166,,
+back to back,seed 2,WR,closer,"both lists, step 4",93.12368104486856,,
+back to back,seed 2,WR,ten,"both lists, step 4",93.25499973023803,,
+back to back,seed 2,WR,closer,layer 4's 6 features,93.23688178420257,,
+back to back,seed 2,WR,ten,layer 4's 6 features,89.87114717434494,,
+back to back,seed 2,WR,closer,average speed in 18 groups,88.81047442865928,,
+back to back,seed 2,WR,ten,average speed in 18 groups,78.23644748943356,,
+back to back,main,TE,closer,speed list,91.77015716408383,90.52284231367156,93.09071616862127
+back to back,main,TE,ten,speed list,87.8401047502378,82.39299106545283,89.43758164237065
+back to back,main,TE,ten,chance,21.60421955237762,19.779005564555384,23.821800271470785
+back to back,main,TE,closer,angle list,90.89423838259358,89.57441869341025,92.27680394625426
+back to back,main,TE,ten,angle list,88.02400801202279,83.6968895675462,90.03696873865356
+back to back,main,TE,closer,both lists,92.7323487600258,91.44893364707174,94.09399613940344
+back to back,main,TE,ten,both lists,90.74295365308438,86.07009891210858,92.21768135980443
+back to back,main,TE,closer,"speed list, step 4",89.74885784595911,88.19782438462342,91.41855839413196
+back to back,main,TE,ten,"speed list, step 4",86.06953583259556,79.94099892687062,88.25721077571255
+back to back,main,TE,closer,"angle list, step 4",89.12712336926887,87.41379498775902,90.80908049462491
+back to back,main,TE,ten,"angle list, step 4",86.69903051892086,82.0781799760455,88.57610267599415
+back to back,main,TE,closer,"both lists, step 4",90.69110394168412,89.01580017990167,92.39141954131327
+back to back,main,TE,ten,"both lists, step 4",89.22747952087595,84.37202387245782,90.77023697531564
+back to back,main,TE,closer,layer 4's 6 features,90.33317663842953,88.64732975133187,92.07559997401655
+back to back,main,TE,ten,layer 4's 6 features,87.02336975379369,81.92209413666676,88.93856701489334
+back to back,main,TE,closer,average speed in 18 groups,91.04165304750444,89.78997947463475,92.34307164013597
+back to back,main,TE,ten,average speed in 18 groups,78.17388115004475,72.86365490868351,80.72036552856763
+back to back,seed 1,TE,closer,speed list,92.30817908633267,,
+back to back,seed 1,TE,ten,speed list,83.21270157817938,,
+back to back,seed 1,TE,ten,chance,22.77865263097076,,
+back to back,seed 1,TE,closer,angle list,92.38150809828358,,
+back to back,seed 1,TE,ten,angle list,84.8555881090775,,
+back to back,seed 1,TE,closer,both lists,93.63212179250469,,
+back to back,seed 1,TE,ten,both lists,87.85154718970671,,
+back to back,seed 1,TE,closer,"speed list, step 4",90.53275789088224,,
+back to back,seed 1,TE,ten,"speed list, step 4",82.01635230591005,,
+back to back,seed 1,TE,closer,"angle list, step 4",90.74648473708584,,
+back to back,seed 1,TE,ten,"angle list, step 4",82.63459914849453,,
+back to back,seed 1,TE,closer,"both lists, step 4",91.87086678694773,,
+back to back,seed 1,TE,ten,"both lists, step 4",85.48353947809058,,
+back to back,seed 1,TE,closer,layer 4's 6 features,91.30742943797436,,
+back to back,seed 1,TE,ten,layer 4's 6 features,83.747662761849,,
+back to back,seed 1,TE,closer,average speed in 18 groups,90.84292339011739,,
+back to back,seed 1,TE,ten,average speed in 18 groups,73.37982711994529,,
+back to back,seed 2,TE,closer,speed list,91.3900797731025,,
+back to back,seed 2,TE,ten,speed list,83.90130220610928,,
+back to back,seed 2,TE,ten,chance,22.845801656276958,,
+back to back,seed 2,TE,closer,angle list,91.06026576168004,,
+back to back,seed 2,TE,ten,angle list,84.46801345017721,,
+back to back,seed 2,TE,closer,both lists,92.82579633543487,,
+back to back,seed 2,TE,ten,both lists,86.99978631836412,,
+back to back,seed 2,TE,closer,"speed list, step 4",89.43256159715077,,
+back to back,seed 2,TE,ten,"speed list, step 4",82.82492581571073,,
+back to back,seed 2,TE,closer,"angle list, step 4",89.49440827875796,,
+back to back,seed 2,TE,ten,"angle list, step 4",82.82039018660802,,
+back to back,seed 2,TE,closer,"both lists, step 4",91.0226085119297,,
+back to back,seed 2,TE,ten,"both lists, step 4",85.06210599301262,,
+back to back,seed 2,TE,closer,layer 4's 6 features,90.48599136076359,,
+back to back,seed 2,TE,ten,layer 4's 6 features,82.7479842676449,,
+back to back,seed 2,TE,closer,average speed in 18 groups,90.09731432719964,,
+back to back,seed 2,TE,ten,average speed in 18 groups,73.74570956823851,,
+back to back,main,OL,closer,speed list,88.98643285539733,87.85111645098948,90.92369310864834
+back to back,main,OL,ten,speed list,94.18654664813558,92.76807461224796,95.06595640197979
+back to back,main,OL,ten,chance,36.69932136134315,35.119894447378975,38.342012577267646
+back to back,main,OL,closer,angle list,86.59620593470011,85.4904578050764,88.06120184766
+back to back,main,OL,ten,angle list,93.98455393837166,92.48955616747337,95.0168866643351
+back to back,main,OL,closer,both lists,89.73353465841521,88.78952479292062,91.18821593699688
+back to back,main,OL,ten,both lists,94.73091674032717,93.23317303882229,95.55578291924843
+back to back,main,OL,closer,"speed list, step 4",86.90904692858713,85.73295722845698,88.99777729404181
+back to back,main,OL,ten,"speed list, step 4",92.6839321736421,91.2425765135435,93.95231833727908
+back to back,main,OL,closer,"angle list, step 4",83.33370178622486,82.31633271454629,84.82590244921316
+back to back,main,OL,ten,"angle list, step 4",92.53361108737194,90.95856084480143,93.59890358659091
+back to back,main,OL,closer,"both lists, step 4",86.26735562472192,85.22565732107329,87.98413336020023
+back to back,main,OL,ten,"both lists, step 4",93.62283391137424,92.10545232940187,94.70202916046415
+back to back,main,OL,closer,layer 4's 6 features,84.80539580312497,83.73018866333062,86.64554305954302
+back to back,main,OL,ten,layer 4's 6 features,92.83341511141403,91.30463960763555,93.93050992696304
+back to back,main,OL,closer,average speed in 18 groups,90.42469879474567,89.18392217063327,92.32146406108141
+back to back,main,OL,ten,average speed in 18 groups,88.96568205925911,87.16220437487249,90.08027891885116
+back to back,seed 1,OL,closer,speed list,89.37573463816086,,
+back to back,seed 1,OL,ten,speed list,91.15013510539966,,
+back to back,seed 1,OL,ten,chance,30.378348493240516,,
+back to back,seed 1,OL,closer,angle list,86.75414594522152,,
+back to back,seed 1,OL,ten,angle list,91.32591159473556,,
+back to back,seed 1,OL,closer,both lists,89.95073003037417,,
+back to back,seed 1,OL,ten,both lists,92.41860344566963,,
+back to back,seed 1,OL,closer,"speed list, step 4",87.66885693861718,,
+back to back,seed 1,OL,ten,"speed list, step 4",90.49564287845635,,
+back to back,seed 1,OL,closer,"angle list, step 4",83.5521897530543,,
+back to back,seed 1,OL,ten,"angle list, step 4",89.44267206249043,,
+back to back,seed 1,OL,closer,"both lists, step 4",86.83920404092956,,
+back to back,seed 1,OL,ten,"both lists, step 4",91.14826476761522,,
+back to back,seed 1,OL,closer,layer 4's 6 features,85.65925589018434,,
+back to back,seed 1,OL,ten,layer 4's 6 features,90.43923975473108,,
+back to back,seed 1,OL,closer,average speed in 18 groups,91.24812857280887,,
+back to back,seed 1,OL,ten,average speed in 18 groups,86.061436094886,,
+back to back,seed 2,OL,closer,speed list,88.60664123786826,,
+back to back,seed 2,OL,ten,speed list,92.37863715835705,,
+back to back,seed 2,OL,ten,chance,36.19339070426577,,
+back to back,seed 2,OL,closer,angle list,86.31848204801781,,
+back to back,seed 2,OL,ten,angle list,92.65441151628754,,
+back to back,seed 2,OL,closer,both lists,89.26216226429199,,
+back to back,seed 2,OL,ten,both lists,93.25050072417804,,
+back to back,seed 2,OL,closer,"speed list, step 4",86.5595518787083,,
+back to back,seed 2,OL,ten,"speed list, step 4",91.44039550387161,,
+back to back,seed 2,OL,closer,"angle list, step 4",83.23248401117417,,
+back to back,seed 2,OL,ten,"angle list, step 4",91.17066274185379,,
+back to back,seed 2,OL,closer,"both lists, step 4",85.9898356651032,,
+back to back,seed 2,OL,ten,"both lists, step 4",92.41049878151172,,
+back to back,seed 2,OL,closer,layer 4's 6 features,84.53048060325644,,
+back to back,seed 2,OL,ten,layer 4's 6 features,91.47603270386294,,
+back to back,seed 2,OL,closer,average speed in 18 groups,90.24815777411703,,
+back to back,seed 2,OL,ten,average speed in 18 groups,87.87008077203296,,
+back to back,main,DL,closer,speed list,88.55326234058322,87.13923559078755,89.62998327857174
+back to back,main,DL,ten,speed list,93.52629763995496,91.03337247165844,94.52845844250422
+back to back,main,DL,ten,chance,30.068456492323442,28.623668675452702,32.144052009812555
+back to back,main,DL,closer,angle list,89.6949167418357,88.37124762034648,90.76636754704509
+back to back,main,DL,ten,angle list,94.547523842629,92.55748611265143,95.33710778202011
+back to back,main,DL,closer,both lists,90.20852899671104,88.98435132163182,91.26720280217377
+back to back,main,DL,ten,both lists,94.55117959923278,92.53965885161391,95.41134076974815
+back to back,main,DL,closer,"speed list, step 4",86.13172735241615,84.4885809298818,87.24294359689995
+back to back,main,DL,ten,"speed list, step 4",92.67655494280388,90.09425922825089,93.64371498410786
+back to back,main,DL,closer,"angle list, step 4",87.76948185752013,86.26964803451341,89.06474626442666
+back to back,main,DL,ten,"angle list, step 4",93.29544164461274,91.25034165702375,94.12689972195768
+back to back,main,DL,closer,"both lists, step 4",87.76850849746934,86.2055926193854,88.9664151750771
+back to back,main,DL,ten,"both lists, step 4",93.34727459216998,91.10939401798439,94.39834507470236
+back to back,main,DL,closer,layer 4's 6 features,86.72010380921517,85.31353515778416,87.85902349647021
+back to back,main,DL,ten,layer 4's 6 features,93.11307450072263,90.74218489775456,94.12114203624968
+back to back,main,DL,closer,average speed in 18 groups,89.47960906370888,88.24988044228813,90.77206741536436
+back to back,main,DL,ten,average speed in 18 groups,92.68449166263576,90.38849711115923,94.05129562138063
+back to back,seed 1,DL,closer,speed list,88.5520956653192,,
+back to back,seed 1,DL,ten,speed list,90.62077024899901,,
+back to back,seed 1,DL,ten,chance,29.08760958575688,,
+back to back,seed 1,DL,closer,angle list,89.3644795355248,,
+back to back,seed 1,DL,ten,angle list,91.77615589058773,,
+back to back,seed 1,DL,closer,both lists,89.95508452737462,,
+back to back,seed 1,DL,ten,both lists,91.66618772724232,,
+back to back,seed 1,DL,closer,"speed list, step 4",86.15709594003238,,
+back to back,seed 1,DL,ten,"speed list, step 4",89.08415197178375,,
+back to back,seed 1,DL,closer,"angle list, step 4",87.32185805318554,,
+back to back,seed 1,DL,ten,"angle list, step 4",90.27913329527598,,
+back to back,seed 1,DL,closer,"both lists, step 4",87.51098462589958,,
+back to back,seed 1,DL,ten,"both lists, step 4",89.93924730312618,,
+back to back,seed 1,DL,closer,layer 4's 6 features,86.34779593474188,,
+back to back,seed 1,DL,ten,layer 4's 6 features,89.5257585734321,,
+back to back,seed 1,DL,closer,average speed in 18 groups,89.47207076564199,,
+back to back,seed 1,DL,ten,average speed in 18 groups,90.48543922876632,,
+back to back,seed 2,DL,closer,speed list,89.34206842743274,,
+back to back,seed 2,DL,ten,speed list,92.05381904622544,,
+back to back,seed 2,DL,ten,chance,29.90720842067115,,
+back to back,seed 2,DL,closer,angle list,90.29131139454188,,
+back to back,seed 2,DL,ten,angle list,92.910129667033,,
+back to back,seed 2,DL,closer,both lists,90.96504589841882,,
+back to back,seed 2,DL,ten,both lists,93.14907632615882,,
+back to back,seed 2,DL,closer,"speed list, step 4",86.88715441780576,,
+back to back,seed 2,DL,ten,"speed list, step 4",90.57215472919657,,
+back to back,seed 2,DL,closer,"angle list, step 4",88.16672107680967,,
+back to back,seed 2,DL,ten,"angle list, step 4",91.11806625546588,,
+back to back,seed 2,DL,closer,"both lists, step 4",88.34451357406125,,
+back to back,seed 2,DL,ten,"both lists, step 4",91.38392005529812,,
+back to back,seed 2,DL,closer,layer 4's 6 features,87.30084019015045,,
+back to back,seed 2,DL,ten,layer 4's 6 features,91.0208415620699,,
+back to back,seed 2,DL,closer,average speed in 18 groups,90.65429585353866,,
+back to back,seed 2,DL,ten,average speed in 18 groups,92.46332836013008,,
+back to back,main,EDGE,closer,speed list,87.42165646843674,84.94959794207635,90.32424645812944
+back to back,main,EDGE,ten,speed list,82.9471095227763,77.00861922898179,85.50383212361224
+back to back,main,EDGE,ten,chance,24.36441671015309,22.19376756642152,27.007371847323974
+back to back,main,EDGE,closer,angle list,88.88452286214613,86.95207399606291,90.82515195113974
+back to back,main,EDGE,ten,angle list,83.35698918890515,77.08463988308772,85.34869216471891
+back to back,main,EDGE,closer,both lists,89.6361084188465,87.47283200198167,91.93949303768063
+back to back,main,EDGE,ten,both lists,84.13096791361741,78.02806246400034,87.40800093193197
+back to back,main,EDGE,closer,"speed list, step 4",84.63130418337515,82.20447115369639,87.3815566253519
+back to back,main,EDGE,ten,"speed list, step 4",81.04642701761318,74.89021576755306,83.53202856424079
+back to back,main,EDGE,closer,"angle list, step 4",86.28780584881082,84.45825294857848,88.07829665827316
+back to back,main,EDGE,ten,"angle list, step 4",80.4794317647181,74.58095877024604,82.86164775840606
+back to back,main,EDGE,closer,"both lists, step 4",86.36367031884984,84.26218424704953,88.40846723779894
+back to back,main,EDGE,ten,"both lists, step 4",82.36960749954638,76.43873257021703,84.90085088888192
+back to back,main,EDGE,closer,layer 4's 6 features,84.8040469417366,82.55601665043088,87.17690644466151
+back to back,main,EDGE,ten,layer 4's 6 features,81.14355678134301,74.8800344857761,83.74304915324475
+back to back,main,EDGE,closer,average speed in 18 groups,90.2355788760504,87.84081464663429,92.75593124244708
+back to back,main,EDGE,ten,average speed in 18 groups,82.51068369117188,76.29395512795216,85.80013645923361
+back to back,seed 1,EDGE,closer,speed list,88.54491628760469,,
+back to back,seed 1,EDGE,ten,speed list,77.83333335137759,,
+back to back,seed 1,EDGE,ten,chance,26.15455166122879,,
+back to back,seed 1,EDGE,closer,angle list,89.46022959733075,,
+back to back,seed 1,EDGE,ten,angle list,77.80967644058732,,
+back to back,seed 1,EDGE,closer,both lists,90.24475331389787,,
+back to back,seed 1,EDGE,ten,both lists,79.53006717059148,,
+back to back,seed 1,EDGE,closer,"speed list, step 4",85.7809708243684,,
+back to back,seed 1,EDGE,ten,"speed list, step 4",75.9155984071535,,
+back to back,seed 1,EDGE,closer,"angle list, step 4",87.25874337375673,,
+back to back,seed 1,EDGE,ten,"angle list, step 4",75.55128211007707,,
+back to back,seed 1,EDGE,closer,"both lists, step 4",87.4381806321615,,
+back to back,seed 1,EDGE,ten,"both lists, step 4",76.26007341048583,,
+back to back,seed 1,EDGE,closer,layer 4's 6 features,85.86672997561548,,
+back to back,seed 1,EDGE,ten,layer 4's 6 features,75.05112946512217,,
+back to back,seed 1,EDGE,closer,average speed in 18 groups,91.20524056262357,,
+back to back,seed 1,EDGE,ten,average speed in 18 groups,78.50198423819701,,
+back to back,seed 2,EDGE,closer,speed list,86.56879719554549,,
+back to back,seed 2,EDGE,ten,speed list,76.57664564676037,,
+back to back,seed 2,EDGE,ten,chance,25.192157401679417,,
+back to back,seed 2,EDGE,closer,angle list,88.38133285543057,,
+back to back,seed 2,EDGE,ten,angle list,76.22387341170005,,
+back to back,seed 2,EDGE,closer,both lists,89.12993154173928,,
+back to back,seed 2,EDGE,ten,both lists,78.00170663793004,,
+back to back,seed 2,EDGE,closer,"speed list, step 4",83.73682883956496,,
+back to back,seed 2,EDGE,ten,"speed list, step 4",74.19641482689889,,
+back to back,seed 2,EDGE,closer,"angle list, step 4",85.79957301901791,,
+back to back,seed 2,EDGE,ten,"angle list, step 4",73.40071042781085,,
+back to back,seed 2,EDGE,closer,"both lists, step 4",85.81635439624326,,
+back to back,seed 2,EDGE,ten,"both lists, step 4",75.32242771980542,,
+back to back,seed 2,EDGE,closer,layer 4's 6 features,83.3937541220016,,
+back to back,seed 2,EDGE,ten,layer 4's 6 features,73.6399434992103,,
+back to back,seed 2,EDGE,closer,average speed in 18 groups,88.74989556338035,,
+back to back,seed 2,EDGE,ten,average speed in 18 groups,76.092157779198,,
+back to back,main,DB,closer,speed list,92.61350283768674,91.84708795116079,93.30289844703184
+back to back,main,DB,ten,speed list,95.83336070211595,94.57383458428072,96.50356132873704
+back to back,main,DB,ten,chance,24.077540152171775,22.33598736261476,26.070530731342476
+back to back,main,DB,closer,angle list,93.55018785630074,92.96700960579584,94.2135002972916
+back to back,main,DB,ten,angle list,97.50056074269249,96.53263454049797,98.21904479847315
+back to back,main,DB,closer,both lists,94.15705375268443,93.50331729283171,94.8247833326205
+back to back,main,DB,ten,both lists,97.73332052700374,96.79445514812687,98.37915069896431
+back to back,main,DB,closer,"speed list, step 4",90.08399553375027,89.22947855108943,90.95855019242605
+back to back,main,DB,ten,"speed list, step 4",94.75621696371962,93.2280574653844,95.54124894358557
+back to back,main,DB,closer,"angle list, step 4",91.43550320784105,90.64840262722748,92.22848755533725
+back to back,main,DB,ten,"angle list, step 4",96.70823600097256,95.51898311056154,97.48510801065079
+back to back,main,DB,closer,"both lists, step 4",91.42132373637165,90.63273882607476,92.2874508391781
+back to back,main,DB,ten,"both lists, step 4",97.19984689548193,95.94282538056001,97.83300273237677
+back to back,main,DB,closer,layer 4's 6 features,91.79115987818106,91.0276538730686,92.50960300096511
+back to back,main,DB,ten,layer 4's 6 features,94.6697998007503,93.20050615835828,95.48110307996454
+back to back,main,DB,closer,average speed in 18 groups,90.92787026147911,90.02066461677562,91.61562506279834
+back to back,main,DB,ten,average speed in 18 groups,91.51693995487965,89.38322526194551,92.66385544188466
+back to back,seed 1,DB,closer,speed list,92.33296236547105,,
+back to back,seed 1,DB,ten,speed list,94.31724736289313,,
+back to back,seed 1,DB,ten,chance,23.17394790356457,,
+back to back,seed 1,DB,closer,angle list,93.42298168583864,,
+back to back,seed 1,DB,ten,angle list,96.6972726005526,,
+back to back,seed 1,DB,closer,both lists,93.93184010808557,,
+back to back,seed 1,DB,ten,both lists,96.96520194991413,,
+back to back,seed 1,DB,closer,"speed list, step 4",89.65542827542082,,
+back to back,seed 1,DB,ten,"speed list, step 4",92.77324293498059,,
+back to back,seed 1,DB,closer,"angle list, step 4",91.15099893331119,,
+back to back,seed 1,DB,ten,"angle list, step 4",95.70599193011624,,
+back to back,seed 1,DB,closer,"both lists, step 4",91.03411664050421,,
+back to back,seed 1,DB,ten,"both lists, step 4",95.87604609654778,,
+back to back,seed 1,DB,closer,layer 4's 6 features,91.51351633738687,,
+back to back,seed 1,DB,ten,layer 4's 6 features,93.00253956165477,,
+back to back,seed 1,DB,closer,average speed in 18 groups,90.98441031509513,,
+back to back,seed 1,DB,ten,average speed in 18 groups,89.29324298563989,,
+back to back,seed 2,DB,closer,speed list,92.43568983637925,,
+back to back,seed 2,DB,ten,speed list,94.91077548775091,,
+back to back,seed 2,DB,ten,chance,24.51542040725409,,
+back to back,seed 2,DB,closer,angle list,93.2170043526779,,
+back to back,seed 2,DB,ten,angle list,96.5566124222697,,
+back to back,seed 2,DB,closer,both lists,93.95225774735361,,
+back to back,seed 2,DB,ten,both lists,97.04005402611973,,
+back to back,seed 2,DB,closer,"speed list, step 4",89.8751487631066,,
+back to back,seed 2,DB,ten,"speed list, step 4",93.19897530039671,,
+back to back,seed 2,DB,closer,"angle list, step 4",91.1389695225985,,
+back to back,seed 2,DB,ten,"angle list, step 4",95.57968239121348,,
+back to back,seed 2,DB,closer,"both lists, step 4",91.25254254404557,,
+back to back,seed 2,DB,ten,"both lists, step 4",95.95459585125876,,
+back to back,seed 2,DB,closer,layer 4's 6 features,91.45563075770374,,
+back to back,seed 2,DB,ten,layer 4's 6 features,92.87406913743638,,
+back to back,seed 2,DB,closer,average speed in 18 groups,90.62363740997269,,
+back to back,seed 2,DB,ten,average speed in 18 groups,90.69358569764132,,
+sliding,main,routes,closer,speed list,59.077889549872076,57.853077128005005,60.11523584741126
+sliding,main,routes,ten,speed list,28.876725706554208,26.721812685066897,30.384456653203657
+sliding,main,routes,ten,chance,13.940692116313633,13.384966376739948,14.526547560152686
+sliding,main,routes,closer,angle list,57.446243808782036,56.58125924935618,58.328331281232394
+sliding,main,routes,ten,angle list,26.914908591984194,24.925241326672527,28.459872344884833
+sliding,main,routes,closer,both lists,59.5033142894667,58.52678199723244,60.50135845527428
+sliding,main,routes,ten,both lists,30.21924294553581,28.271648533835215,31.792787944482992
+sliding,main,routes,closer,"speed list, step 4",58.3011076859555,57.123023999982486,59.23505744131318
+sliding,main,routes,ten,"speed list, step 4",29.019860065126597,27.032806439374443,30.481347229937303
+sliding,main,routes,closer,"angle list, step 4",56.89852294098811,56.058989906482786,57.643473877316595
+sliding,main,routes,ten,"angle list, step 4",26.676359248044374,24.874820655456702,28.255206210890957
+sliding,main,routes,closer,"both lists, step 4",58.63464438038169,57.64463690244747,59.46711808831027
+sliding,main,routes,ten,"both lists, step 4",30.599051433979156,28.438122157980974,31.872618443535966
+sliding,main,routes,closer,layer 4's 6 features,59.19036247919003,58.238236639994895,60.08561938940682
+sliding,main,routes,ten,layer 4's 6 features,30.754923591188486,28.58813676963429,32.352830918030136
+sliding,main,routes,closer,average speed in 18 groups,57.129456276033295,56.02821782893151,58.43906188513264
+sliding,main,routes,ten,average speed in 18 groups,23.62040075756065,21.795704796038766,25.141642565868416
+sliding,seed 1,routes,closer,speed list,59.00524901033142,,
+sliding,seed 1,routes,ten,speed list,29.362240751746153,,
+sliding,seed 1,routes,ten,chance,13.93345588276891,,
+sliding,seed 1,routes,closer,angle list,57.717780520545325,,
+sliding,seed 1,routes,ten,angle list,26.342949856448943,,
+sliding,seed 1,routes,closer,both lists,59.694491689901355,,
+sliding,seed 1,routes,ten,both lists,29.963332274500676,,
+sliding,seed 1,routes,closer,"speed list, step 4",58.321971155775465,,
+sliding,seed 1,routes,ten,"speed list, step 4",29.16902998510998,,
+sliding,seed 1,routes,closer,"angle list, step 4",57.19808524087586,,
+sliding,seed 1,routes,ten,"angle list, step 4",26.344602270747643,,
+sliding,seed 1,routes,closer,"both lists, step 4",58.8371188151267,,
+sliding,seed 1,routes,ten,"both lists, step 4",30.01628666608951,,
+sliding,seed 1,routes,closer,layer 4's 6 features,59.47110434738023,,
+sliding,seed 1,routes,ten,layer 4's 6 features,30.2862635857234,,
+sliding,seed 1,routes,closer,average speed in 18 groups,57.00767976663912,,
+sliding,seed 1,routes,ten,average speed in 18 groups,23.144066298677586,,
+sliding,seed 2,routes,closer,speed list,58.74402901974568,,
+sliding,seed 2,routes,ten,speed list,28.441759478606443,,
+sliding,seed 2,routes,ten,chance,14.331488309143909,,
+sliding,seed 2,routes,closer,angle list,56.91673104627161,,
+sliding,seed 2,routes,ten,angle list,25.59949301417193,,
+sliding,seed 2,routes,closer,both lists,58.98021336243984,,
+sliding,seed 2,routes,ten,both lists,29.135023354506036,,
+sliding,seed 2,routes,closer,"speed list, step 4",57.99764597911356,,
+sliding,seed 2,routes,ten,"speed list, step 4",28.600802589085006,,
+sliding,seed 2,routes,closer,"angle list, step 4",56.42446218827158,,
+sliding,seed 2,routes,ten,"angle list, step 4",25.800858758653927,,
+sliding,seed 2,routes,closer,"both lists, step 4",58.179123093869045,,
+sliding,seed 2,routes,ten,"both lists, step 4",29.598080458960833,,
+sliding,seed 2,routes,closer,layer 4's 6 features,58.72056647049673,,
+sliding,seed 2,routes,ten,layer 4's 6 features,29.134676633178586,,
+sliding,seed 2,routes,closer,average speed in 18 groups,56.595235791562594,,
+sliding,seed 2,routes,ten,average speed in 18 groups,23.1865177561753,,
+sliding,main,position,closer,speed list,68.55257888541333,67.39270938098959,69.68887371218817
+sliding,main,position,ten,speed list,41.67782375811516,39.551619085743376,42.73638091756022
+sliding,main,position,ten,chance,16.461047351605167,16.108764184084155,16.3356207742611
+sliding,main,position,closer,angle list,61.72231691516378,60.96196359635109,62.4307102903795
+sliding,main,position,ten,angle list,38.256205938691906,36.13688498150167,39.20838007468463
+sliding,main,position,closer,both lists,66.13862006488861,65.06274078507178,67.08611001871625
+sliding,main,position,ten,both lists,40.456142041332214,38.57920590366121,41.45681471167502
+sliding,main,position,closer,"speed list, step 4",68.02585000869702,66.84327790181263,69.14900934323548
+sliding,main,position,ten,"speed list, step 4",41.04027694645704,39.15627755087754,42.10307595847348
+sliding,main,position,closer,"angle list, step 4",59.914923267777944,59.15201227838309,60.53405630708657
+sliding,main,position,ten,"angle list, step 4",36.26537451210026,34.146370543387036,36.92633589141047
+sliding,main,position,closer,"both lists, step 4",65.1062348366082,64.10813268839837,66.04853337495848
+sliding,main,position,ten,"both lists, step 4",39.6942345150781,37.73695080698919,40.65644218772703
+sliding,main,position,closer,layer 4's 6 features,62.21657081578539,61.27483990847716,63.119994597084535
+sliding,main,position,ten,layer 4's 6 features,37.937058182179115,35.993340713654796,38.87261193054776
+sliding,main,position,closer,average speed in 18 groups,68.25231346024553,67.31987897483592,69.38374510406808
+sliding,main,position,ten,average speed in 18 groups,38.68059647884169,36.70295010694372,39.76311735180103
+sliding,seed 1,position,closer,speed list,68.98571473937466,,
+sliding,seed 1,position,ten,speed list,41.844910584586856,,
+sliding,seed 1,position,ten,chance,16.421282384671773,,
+sliding,seed 1,position,closer,angle list,61.531731228239174,,
+sliding,seed 1,position,ten,angle list,38.467197217460516,,
+sliding,seed 1,position,closer,both lists,66.39684067655203,,
+sliding,seed 1,position,ten,both lists,40.291025047670104,,
+sliding,seed 1,position,closer,"speed list, step 4",68.45883858016664,,
+sliding,seed 1,position,ten,"speed list, step 4",41.37174625638205,,
+sliding,seed 1,position,closer,"angle list, step 4",59.900535982610336,,
+sliding,seed 1,position,ten,"angle list, step 4",36.07350957257143,,
+sliding,seed 1,position,closer,"both lists, step 4",65.43338535046533,,
+sliding,seed 1,position,ten,"both lists, step 4",39.99028779288125,,
+sliding,seed 1,position,closer,layer 4's 6 features,62.196878342879295,,
+sliding,seed 1,position,ten,layer 4's 6 features,38.144945169505576,,
+sliding,seed 1,position,closer,average speed in 18 groups,68.43954765659342,,
+sliding,seed 1,position,ten,average speed in 18 groups,39.28148187018912,,
+sliding,seed 2,position,closer,speed list,68.58024220649762,,
+sliding,seed 2,position,ten,speed list,41.99750071941674,,
+sliding,seed 2,position,ten,chance,16.42805573159204,,
+sliding,seed 2,position,closer,angle list,61.59603275806905,,
+sliding,seed 2,position,ten,angle list,38.0665851570315,,
+sliding,seed 2,position,closer,both lists,66.18142547530914,,
+sliding,seed 2,position,ten,both lists,40.35486496586728,,
+sliding,seed 2,position,closer,"speed list, step 4",68.03791544088398,,
+sliding,seed 2,position,ten,"speed list, step 4",41.974080299707786,,
+sliding,seed 2,position,closer,"angle list, step 4",59.88963307476247,,
+sliding,seed 2,position,ten,"angle list, step 4",36.2456024710374,,
+sliding,seed 2,position,closer,"both lists, step 4",65.14218270914827,,
+sliding,seed 2,position,ten,"both lists, step 4",39.97188332121787,,
+sliding,seed 2,position,closer,layer 4's 6 features,62.14094940733737,,
+sliding,seed 2,position,ten,layer 4's 6 features,38.22803348161791,,
+sliding,seed 2,position,closer,average speed in 18 groups,68.29211344821601,,
+sliding,seed 2,position,ten,average speed in 18 groups,40.57829373143516,,
+sliding,main,WR,closer,speed list,93.76992869801829,93.25251446540756,94.31323682015031
+sliding,main,WR,ten,speed list,93.65996496482909,92.32389572147353,94.2193166466696
+sliding,main,WR,ten,chance,18.460140995119684,17.661336990874396,19.41323330583399
+sliding,main,WR,closer,angle list,94.14581436338845,93.63212495788635,94.60381153645096
+sliding,main,WR,ten,angle list,91.6367594490576,89.99712890598907,92.41874638061854
+sliding,main,WR,closer,both lists,95.39078402054027,94.97698810257091,95.81193095431492
+sliding,main,WR,ten,both lists,95.67641379790216,94.65228257899821,96.24698612306155
+sliding,main,WR,closer,"speed list, step 4",92.41742551332113,91.8450849594864,93.03521159604595
+sliding,main,WR,ten,"speed list, step 4",92.9363625524463,91.62381794100364,93.66601858341024
+sliding,main,WR,closer,"angle list, step 4",93.22682355030449,92.66635179015645,93.72956150072382
+sliding,main,WR,ten,"angle list, step 4",90.71187688449407,88.94754236947756,91.54369798668814
+sliding,main,WR,closer,"both lists, step 4",93.96490017272629,93.40755675872383,94.46345667095798
+sliding,main,WR,ten,"both lists, step 4",94.94191003806999,93.82826888191548,95.50541594521837
+sliding,main,WR,closer,layer 4's 6 features,93.80399287968737,93.2722136074716,94.30833080071615
+sliding,main,WR,ten,layer 4's 6 features,92.342643327577,90.971999460053,93.13327315542885
+sliding,main,WR,closer,average speed in 18 groups,89.68874925616709,88.8489735095311,90.53050281840095
+sliding,main,WR,ten,average speed in 18 groups,82.7117916038192,80.41945777524371,83.9450345379683
+sliding,seed 1,WR,closer,speed list,94.01201382317207,,
+sliding,seed 1,WR,ten,speed list,92.12375431477346,,
+sliding,seed 1,WR,ten,chance,17.579594182477067,,
+sliding,seed 1,WR,closer,angle list,94.353379317486,,
+sliding,seed 1,WR,ten,angle list,89.79076105366686,,
+sliding,seed 1,WR,closer,both lists,95.63447864816956,,
+sliding,seed 1,WR,ten,both lists,94.84030921640215,,
+sliding,seed 1,WR,closer,"speed list, step 4",92.67338797995554,,
+sliding,seed 1,WR,ten,"speed list, step 4",91.24623120082495,,
+sliding,seed 1,WR,closer,"angle list, step 4",93.54236114738748,,
+sliding,seed 1,WR,ten,"angle list, step 4",88.9360532628562,,
+sliding,seed 1,WR,closer,"both lists, step 4",94.2998830848286,,
+sliding,seed 1,WR,ten,"both lists, step 4",93.60001141563987,,
+sliding,seed 1,WR,closer,layer 4's 6 features,94.13340421694461,,
+sliding,seed 1,WR,ten,layer 4's 6 features,90.55965898835791,,
+sliding,seed 1,WR,closer,average speed in 18 groups,89.9942222769464,,
+sliding,seed 1,WR,ten,average speed in 18 groups,81.79914482808925,,
+sliding,seed 2,WR,closer,speed list,93.18137141127549,,
+sliding,seed 2,WR,ten,speed list,92.27777709106326,,
+sliding,seed 2,WR,ten,chance,17.105606941905986,,
+sliding,seed 2,WR,closer,angle list,93.78836489189264,,
+sliding,seed 2,WR,ten,angle list,90.07713848128506,,
+sliding,seed 2,WR,closer,both lists,95.006652238972,,
+sliding,seed 2,WR,ten,both lists,94.93204414789098,,
+sliding,seed 2,WR,closer,"speed list, step 4",91.71308667038042,,
+sliding,seed 2,WR,ten,"speed list, step 4",91.25888166553815,,
+sliding,seed 2,WR,closer,"angle list, step 4",92.84051365372285,,
+sliding,seed 2,WR,ten,"angle list, step 4",88.68802695064295,,
+sliding,seed 2,WR,closer,"both lists, step 4",93.50693850260124,,
+sliding,seed 2,WR,ten,"both lists, step 4",93.71714232165398,,
+sliding,seed 2,WR,closer,layer 4's 6 features,93.54479079877567,,
+sliding,seed 2,WR,ten,layer 4's 6 features,90.7525337801515,,
+sliding,seed 2,WR,closer,average speed in 18 groups,88.97554918929357,,
+sliding,seed 2,WR,ten,average speed in 18 groups,79.71736130474441,,
+sliding,main,TE,closer,speed list,91.98951091844398,90.79341236455839,93.26645675607016
+sliding,main,TE,ten,speed list,87.61075522135697,82.9001876634565,89.72489694792804
+sliding,main,TE,ten,chance,21.60421955237762,19.779005564555384,23.821800271470785
+sliding,main,TE,closer,angle list,91.0190286065831,89.6697994132097,92.38244818985736
+sliding,main,TE,ten,angle list,88.65144134945514,84.13937515002681,90.49994825822397
+sliding,main,TE,closer,both lists,92.8900813105459,91.64163418742942,94.23322091143324
+sliding,main,TE,ten,both lists,91.21113419018062,86.76889348538135,92.71177758948838
+sliding,main,TE,closer,"speed list, step 4",90.12759270894075,88.6352924073875,91.80844821006724
+sliding,main,TE,ten,"speed list, step 4",86.66332156011777,80.93333599540122,88.6412366201853
+sliding,main,TE,closer,"angle list, step 4",89.37488077797495,87.70829811980612,91.04840045168048
+sliding,main,TE,ten,"angle list, step 4",86.76010292327241,82.1385924817618,88.7919181140049
+sliding,main,TE,closer,"both lists, step 4",90.98294790401401,89.33062090160627,92.62728688355546
+sliding,main,TE,ten,"both lists, step 4",89.59114602272338,84.88286217924326,90.99877567766532
+sliding,main,TE,closer,layer 4's 6 features,90.51821596051859,88.86137467379464,92.27060259243856
+sliding,main,TE,ten,layer 4's 6 features,88.01966244371084,82.99044645190041,89.61919508130849
+sliding,main,TE,closer,average speed in 18 groups,91.01369061953157,89.75061127373179,92.29278520077845
+sliding,main,TE,ten,average speed in 18 groups,79.0428445700393,73.62972026402045,81.16072336199682
+sliding,seed 1,TE,closer,speed list,92.51123867946075,,
+sliding,seed 1,TE,ten,speed list,83.52099589040711,,
+sliding,seed 1,TE,ten,chance,22.77865263097076,,
+sliding,seed 1,TE,closer,angle list,92.45760442178633,,
+sliding,seed 1,TE,ten,angle list,85.35307293703637,,
+sliding,seed 1,TE,closer,both lists,93.72315339272394,,
+sliding,seed 1,TE,ten,both lists,88.4765664475313,,
+sliding,seed 1,TE,closer,"speed list, step 4",90.97085048173663,,
+sliding,seed 1,TE,ten,"speed list, step 4",82.58081571354813,,
+sliding,seed 1,TE,closer,"angle list, step 4",90.85108500955977,,
+sliding,seed 1,TE,ten,"angle list, step 4",83.06232496532664,,
+sliding,seed 1,TE,closer,"both lists, step 4",92.16950741649943,,
+sliding,seed 1,TE,ten,"both lists, step 4",85.72818452339088,,
+sliding,seed 1,TE,closer,layer 4's 6 features,91.50161544476147,,
+sliding,seed 1,TE,ten,layer 4's 6 features,84.5460495270955,,
+sliding,seed 1,TE,closer,average speed in 18 groups,90.81227729521886,,
+sliding,seed 1,TE,ten,average speed in 18 groups,73.65630507608869,,
+sliding,seed 2,TE,closer,speed list,91.63634941317405,,
+sliding,seed 2,TE,ten,speed list,83.95686556347167,,
+sliding,seed 2,TE,ten,chance,22.845801656276958,,
+sliding,seed 2,TE,closer,angle list,91.07887598955746,,
+sliding,seed 2,TE,ten,angle list,84.38958487480792,,
+sliding,seed 2,TE,closer,both lists,92.99177301617357,,
+sliding,seed 2,TE,ten,both lists,87.0470169694275,,
+sliding,seed 2,TE,closer,"speed list, step 4",89.77749889061118,,
+sliding,seed 2,TE,ten,"speed list, step 4",83.1186991032284,,
+sliding,seed 2,TE,closer,"angle list, step 4",89.6454147433285,,
+sliding,seed 2,TE,ten,"angle list, step 4",83.18935234440254,,
+sliding,seed 2,TE,closer,"both lists, step 4",91.17819539234918,,
+sliding,seed 2,TE,ten,"both lists, step 4",85.49781378018079,,
+sliding,seed 2,TE,closer,layer 4's 6 features,90.59653674569732,,
+sliding,seed 2,TE,ten,layer 4's 6 features,83.19354940712932,,
+sliding,seed 2,TE,closer,average speed in 18 groups,90.13597468484933,,
+sliding,seed 2,TE,ten,average speed in 18 groups,74.02656136672731,,
+sliding,main,OL,closer,speed list,89.09463127841674,87.9407890612722,91.14137823560768
+sliding,main,OL,ten,speed list,94.24078070277393,93.02944576376564,95.32112719559385
+sliding,main,OL,ten,chance,36.69932136134315,35.119894447378975,38.342012577267646
+sliding,main,OL,closer,angle list,86.8082265748643,85.66606380729326,88.42476789271662
+sliding,main,OL,ten,angle list,94.12766674165628,92.58377186342541,95.28580177219233
+sliding,main,OL,closer,both lists,89.96537727807751,88.99863326618257,91.46528048338611
+sliding,main,OL,ten,both lists,94.71392433162742,93.32659412817678,95.66003118138592
+sliding,main,OL,closer,"speed list, step 4",87.33671829211083,86.20564102136042,89.32670413196601
+sliding,main,OL,ten,"speed list, step 4",93.5151891568057,91.98768571987324,94.40323610654782
+sliding,main,OL,closer,"angle list, step 4",84.07702345764424,82.93397740340589,85.6210599096722
+sliding,main,OL,ten,"angle list, step 4",93.13959030271388,91.63530277123455,94.20896645185951
+sliding,main,OL,closer,"both lists, step 4",86.76335341921924,85.68899437217635,88.41901801223918
+sliding,main,OL,ten,"both lists, step 4",93.8094240171061,92.33835008406389,94.90975767281952
+sliding,main,OL,closer,layer 4's 6 features,84.989277034498,83.8499880797058,87.06286222880911
+sliding,main,OL,ten,layer 4's 6 features,93.2243987287346,91.84945946672713,94.2973910498425
+sliding,main,OL,closer,average speed in 18 groups,90.49837639239344,89.26100357241884,92.38894356953715
+sliding,main,OL,ten,average speed in 18 groups,89.55681124443473,87.64201684213931,90.49914695428181
+sliding,seed 1,OL,closer,speed list,89.54187825352214,,
+sliding,seed 1,OL,ten,speed list,91.8147983409777,,
+sliding,seed 1,OL,ten,chance,30.378348493240516,,
+sliding,seed 1,OL,closer,angle list,87.0638816520405,,
+sliding,seed 1,OL,ten,angle list,91.35265617565055,,
+sliding,seed 1,OL,closer,both lists,90.18816841695336,,
+sliding,seed 1,OL,ten,both lists,92.68248002429277,,
+sliding,seed 1,OL,closer,"speed list, step 4",87.95466733629176,,
+sliding,seed 1,OL,ten,"speed list, step 4",90.902562219284,,
+sliding,seed 1,OL,closer,"angle list, step 4",84.17902606318337,,
+sliding,seed 1,OL,ten,"angle list, step 4",90.10870136680181,,
+sliding,seed 1,OL,closer,"both lists, step 4",87.19345007256733,,
+sliding,seed 1,OL,ten,"both lists, step 4",91.14193941007979,,
+sliding,seed 1,OL,closer,layer 4's 6 features,86.07689371962645,,
+sliding,seed 1,OL,ten,layer 4's 6 features,90.40766530051863,,
+sliding,seed 1,OL,closer,average speed in 18 groups,91.29088519200342,,
+sliding,seed 1,OL,ten,average speed in 18 groups,86.66010301592753,,
+sliding,seed 2,OL,closer,speed list,88.6934989695081,,
+sliding,seed 2,OL,ten,speed list,92.82427248735759,,
+sliding,seed 2,OL,ten,chance,36.19339070426577,,
+sliding,seed 2,OL,closer,angle list,86.648398051515,,
+sliding,seed 2,OL,ten,angle list,92.91789938065493,,
+sliding,seed 2,OL,closer,both lists,89.54625424267516,,
+sliding,seed 2,OL,ten,both lists,93.77893341240163,,
+sliding,seed 2,OL,closer,"speed list, step 4",87.02033623910836,,
+sliding,seed 2,OL,ten,"speed list, step 4",91.93989813586391,,
+sliding,seed 2,OL,closer,"angle list, step 4",84.07384380816781,,
+sliding,seed 2,OL,ten,"angle list, step 4",91.96944811853422,,
+sliding,seed 2,OL,closer,"both lists, step 4",86.5442113762687,,
+sliding,seed 2,OL,ten,"both lists, step 4",92.66667354413669,,
+sliding,seed 2,OL,closer,layer 4's 6 features,84.72500100889465,,
+sliding,seed 2,OL,ten,layer 4's 6 features,91.71582313075801,,
+sliding,seed 2,OL,closer,average speed in 18 groups,90.24019681280299,,
+sliding,seed 2,OL,ten,average speed in 18 groups,88.21166229219301,,
+sliding,main,DL,closer,speed list,88.77166915967723,87.40311466786449,89.85134136911178
+sliding,main,DL,ten,speed list,93.61438324104402,91.3692044484046,94.507588075732
+sliding,main,DL,ten,chance,30.068456492323442,28.623668675452702,32.144052009812555
+sliding,main,DL,closer,angle list,89.95775411983954,88.72714646645018,91.05203426384652
+sliding,main,DL,ten,angle list,94.79514511575043,92.86272089411014,95.5018145064016
+sliding,main,DL,closer,both lists,90.42344992681642,89.22514765201875,91.44686195126039
+sliding,main,DL,ten,both lists,94.65388874710773,92.80121697694165,95.49345697189896
+sliding,main,DL,closer,"speed list, step 4",86.52911965178946,84.884030557095,87.62238564607867
+sliding,main,DL,ten,"speed list, step 4",93.13874703570514,90.79100473507307,94.07007788991469
+sliding,main,DL,closer,"angle list, step 4",88.14322795067775,86.61110707007539,89.36543711751177
+sliding,main,DL,ten,"angle list, step 4",94.06655348848915,91.78901454779076,94.81215725522104
+sliding,main,DL,closer,"both lists, step 4",88.03891787117307,86.50035717476608,89.18552907079633
+sliding,main,DL,ten,"both lists, step 4",93.95604342199823,91.69348153730425,94.73882841794442
+sliding,main,DL,closer,layer 4's 6 features,87.0424719074293,85.67535347829215,88.18500556207806
+sliding,main,DL,ten,layer 4's 6 features,93.3764195585297,90.85453290881729,94.30883292851746
+sliding,main,DL,closer,average speed in 18 groups,89.55893885719163,88.27995961467018,90.8820046704031
+sliding,main,DL,ten,average speed in 18 groups,93.04703419214025,90.8022026730845,94.34338238922778
+sliding,seed 1,DL,closer,speed list,88.78709966018027,,
+sliding,seed 1,DL,ten,speed list,90.4378073161218,,
+sliding,seed 1,DL,ten,chance,29.08760958575688,,
+sliding,seed 1,DL,closer,angle list,89.65367323486689,,
+sliding,seed 1,DL,ten,angle list,92.17933049153756,,
+sliding,seed 1,DL,closer,both lists,90.18598907341587,,
+sliding,seed 1,DL,ten,both lists,91.82803966366733,,
+sliding,seed 1,DL,closer,"speed list, step 4",86.59242869364738,,
+sliding,seed 1,DL,ten,"speed list, step 4",89.4922025251581,,
+sliding,seed 1,DL,closer,"angle list, step 4",87.72508904702232,,
+sliding,seed 1,DL,ten,"angle list, step 4",90.7981568427925,,
+sliding,seed 1,DL,closer,"both lists, step 4",87.79066385700662,,
+sliding,seed 1,DL,ten,"both lists, step 4",90.59318667943462,,
+sliding,seed 1,DL,closer,layer 4's 6 features,86.72092734374604,,
+sliding,seed 1,DL,ten,layer 4's 6 features,89.64202114159747,,
+sliding,seed 1,DL,closer,average speed in 18 groups,89.56724594174355,,
+sliding,seed 1,DL,ten,average speed in 18 groups,90.7007716507371,,
+sliding,seed 2,DL,closer,speed list,89.6033384942303,,
+sliding,seed 2,DL,ten,speed list,92.19439621596788,,
+sliding,seed 2,DL,ten,chance,29.90720842067115,,
+sliding,seed 2,DL,closer,angle list,90.5547361271034,,
+sliding,seed 2,DL,ten,angle list,93.04637789250125,,
+sliding,seed 2,DL,closer,both lists,91.19721598688976,,
+sliding,seed 2,DL,ten,both lists,93.09088011836818,,
+sliding,seed 2,DL,closer,"speed list, step 4",87.27217698878484,,
+sliding,seed 2,DL,ten,"speed list, step 4",91.17850391908355,,
+sliding,seed 2,DL,closer,"angle list, step 4",88.6415753347913,,
+sliding,seed 2,DL,ten,"angle list, step 4",91.64389119278023,,
+sliding,seed 2,DL,closer,"both lists, step 4",88.66897366784224,,
+sliding,seed 2,DL,ten,"both lists, step 4",91.89980753345944,,
+sliding,seed 2,DL,closer,layer 4's 6 features,87.56824068903867,,
+sliding,seed 2,DL,ten,layer 4's 6 features,90.9200431518368,,
+sliding,seed 2,DL,closer,average speed in 18 groups,90.75660333914243,,
+sliding,seed 2,DL,ten,average speed in 18 groups,92.31771994081218,,
+sliding,main,EDGE,closer,speed list,87.82428685944859,85.47625102958916,90.61641178000598
+sliding,main,EDGE,ten,speed list,83.1439432048405,77.07113290885385,85.53359901977461
+sliding,main,EDGE,ten,chance,24.36441671015309,22.19376756642152,27.007371847323974
+sliding,main,EDGE,closer,angle list,89.10846496258453,87.20522363423514,90.97604055057549
+sliding,main,EDGE,ten,angle list,83.09773714558368,76.95454139813873,85.4652935746691
+sliding,main,EDGE,closer,both lists,89.87424842253259,87.82681458996039,92.13416188062561
+sliding,main,EDGE,ten,both lists,84.23822761981002,78.35088027900386,87.2309231194079
+sliding,main,EDGE,closer,"speed list, step 4",84.90576905771111,82.55895163138062,87.6949937870361
+sliding,main,EDGE,ten,"speed list, step 4",81.15649107568076,75.49769308378606,83.79387222325273
+sliding,main,EDGE,closer,"angle list, step 4",86.3715865660947,84.63989696084784,88.15988524889549
+sliding,main,EDGE,ten,"angle list, step 4",80.67884411107357,74.68908729341915,83.20080526887976
+sliding,main,EDGE,closer,"both lists, step 4",86.46541999482997,84.46262863879807,88.47804236655737
+sliding,main,EDGE,ten,"both lists, step 4",82.33787909695587,76.47206340296502,84.97060723815852
+sliding,main,EDGE,closer,layer 4's 6 features,85.12609160607299,82.7590021990353,87.44511356070826
+sliding,main,EDGE,ten,layer 4's 6 features,81.21015949723798,75.01024382848897,84.18046124772385
+sliding,main,EDGE,closer,average speed in 18 groups,90.31788726261358,87.87668533202371,92.86329878066552
+sliding,main,EDGE,ten,average speed in 18 groups,82.85972791539713,76.85406004087181,86.32552167080834
+sliding,seed 1,EDGE,closer,speed list,88.95343821888086,,
+sliding,seed 1,EDGE,ten,speed list,77.9333028609049,,
+sliding,seed 1,EDGE,ten,chance,26.15455166122879,,
+sliding,seed 1,EDGE,closer,angle list,89.60690505306836,,
+sliding,seed 1,EDGE,ten,angle list,78.27854100745557,,
+sliding,seed 1,EDGE,closer,both lists,90.41445006353732,,
+sliding,seed 1,EDGE,ten,both lists,79.35760075556199,,
+sliding,seed 1,EDGE,closer,"speed list, step 4",86.16595648922781,,
+sliding,seed 1,EDGE,ten,"speed list, step 4",75.92155075143062,,
+sliding,seed 1,EDGE,closer,"angle list, step 4",87.13812350544518,,
+sliding,seed 1,EDGE,ten,"angle list, step 4",75.95879128522334,,
+sliding,seed 1,EDGE,closer,"both lists, step 4",87.49967963258499,,
+sliding,seed 1,EDGE,ten,"both lists, step 4",76.70695968486268,,
+sliding,seed 1,EDGE,closer,layer 4's 6 features,86.33475993358518,,
+sliding,seed 1,EDGE,ten,layer 4's 6 features,75.65079365447573,,
+sliding,seed 1,EDGE,closer,average speed in 18 groups,91.266481269885,,
+sliding,seed 1,EDGE,ten,average speed in 18 groups,78.227869484378,,
+sliding,seed 2,EDGE,closer,speed list,87.1045393919212,,
+sliding,seed 2,EDGE,ten,speed list,76.45671009405716,,
+sliding,seed 2,EDGE,ten,chance,25.192157401679417,,
+sliding,seed 2,EDGE,closer,angle list,88.5980867807685,,
+sliding,seed 2,EDGE,ten,angle list,76.56938897370746,,
+sliding,seed 2,EDGE,closer,both lists,89.29899130998852,,
+sliding,seed 2,EDGE,ten,both lists,77.62592978750276,,
+sliding,seed 2,EDGE,closer,"speed list, step 4",83.99418361930765,,
+sliding,seed 2,EDGE,ten,"speed list, step 4",74.41824837317134,,
+sliding,seed 2,EDGE,closer,"angle list, step 4",85.8434259033978,,
+sliding,seed 2,EDGE,ten,"angle list, step 4",73.51332016491645,,
+sliding,seed 2,EDGE,closer,"both lists, step 4",85.98430963557922,,
+sliding,seed 2,EDGE,ten,"both lists, step 4",75.45246434059023,,
+sliding,seed 2,EDGE,closer,layer 4's 6 features,83.52482042877953,,
+sliding,seed 2,EDGE,ten,layer 4's 6 features,74.27938745280701,,
+sliding,seed 2,EDGE,closer,average speed in 18 groups,88.80669137745608,,
+sliding,seed 2,EDGE,ten,average speed in 18 groups,76.34458597880761,,
+sliding,main,DB,closer,speed list,92.67705377405869,91.91529483375126,93.34183441257132
+sliding,main,DB,ten,speed list,96.13295527535291,94.81697740021369,96.71122053194024
+sliding,main,DB,ten,chance,24.077540152171775,22.33598736261476,26.070530731342476
+sliding,main,DB,closer,angle list,93.70527409047313,93.14711048434475,94.3334716508104
+sliding,main,DB,ten,angle list,97.45135803076776,96.51337639030946,98.20875712899502
+sliding,main,DB,closer,both lists,94.26203590499077,93.62134644009518,94.90480930200636
+sliding,main,DB,ten,both lists,97.78377327839573,96.84512820878378,98.38612635338116
+sliding,main,DB,closer,"speed list, step 4",90.28372734008873,89.41620367977009,91.09818953501151
+sliding,main,DB,ten,"speed list, step 4",95.18473099093097,93.76786738810496,95.9234888357309
+sliding,main,DB,closer,"angle list, step 4",91.65480605698525,90.94451700430345,92.44722240365928
+sliding,main,DB,ten,"angle list, step 4",96.97510260635848,95.82395620960918,97.69744541210508
+sliding,main,DB,closer,"both lists, step 4",91.57553204559395,90.79998151493187,92.40738210407255
+sliding,main,DB,ten,"both lists, step 4",97.24759832417895,96.12128918812644,97.92282921875046
+sliding,main,DB,closer,layer 4's 6 features,92.02419701530447,91.2754071567401,92.69864821572845
+sliding,main,DB,ten,layer 4's 6 features,94.77778559997545,93.6144507004541,95.77299974951218
+sliding,main,DB,closer,average speed in 18 groups,91.03871278796848,90.15888491921332,91.72817467438617
+sliding,main,DB,ten,average speed in 18 groups,92.20804637645169,90.49567623702666,93.29759197710504
+sliding,seed 1,DB,closer,speed list,92.4110830345238,,
+sliding,seed 1,DB,ten,speed list,94.68586929110786,,
+sliding,seed 1,DB,ten,chance,23.17394790356457,,
+sliding,seed 1,DB,closer,angle list,93.60257679887256,,
+sliding,seed 1,DB,ten,angle list,96.83461751760875,,
+sliding,seed 1,DB,closer,both lists,94.06126760626252,,
+sliding,seed 1,DB,ten,both lists,97.04200208587397,,
+sliding,seed 1,DB,closer,"speed list, step 4",89.90339846982799,,
+sliding,seed 1,DB,ten,"speed list, step 4",93.4999674040096,,
+sliding,seed 1,DB,closer,"angle list, step 4",91.38408114239036,,
+sliding,seed 1,DB,ten,"angle list, step 4",96.00842341902259,,
+sliding,seed 1,DB,closer,"both lists, step 4",91.22461468146905,,
+sliding,seed 1,DB,ten,"both lists, step 4",96.04182168918206,,
+sliding,seed 1,DB,closer,layer 4's 6 features,91.71879635028229,,
+sliding,seed 1,DB,ten,layer 4's 6 features,93.40769105969457,,
+sliding,seed 1,DB,closer,average speed in 18 groups,91.09746894217804,,
+sliding,seed 1,DB,ten,average speed in 18 groups,90.20061677114992,,
+sliding,seed 2,DB,closer,speed list,92.48901044059582,,
+sliding,seed 2,DB,ten,speed list,95.09966080679249,,
+sliding,seed 2,DB,ten,chance,24.51542040725409,,
+sliding,seed 2,DB,closer,angle list,93.37968908842184,,
+sliding,seed 2,DB,ten,angle list,96.73696960509092,,
+sliding,seed 2,DB,closer,both lists,94.06876736577455,,
+sliding,seed 2,DB,ten,both lists,97.12481953724843,,
+sliding,seed 2,DB,closer,"speed list, step 4",90.10080873343722,,
+sliding,seed 2,DB,ten,"speed list, step 4",93.55103156275129,,
+sliding,seed 2,DB,closer,"angle list, step 4",91.3221629884121,,
+sliding,seed 2,DB,ten,"angle list, step 4",95.91020911402416,,
+sliding,seed 2,DB,closer,"both lists, step 4",91.41046926215247,,
+sliding,seed 2,DB,ten,"both lists, step 4",96.1840835972333,,
+sliding,seed 2,DB,closer,layer 4's 6 features,91.68003515761352,,
+sliding,seed 2,DB,ten,layer 4's 6 features,92.93831516849346,,
+sliding,seed 2,DB,closer,average speed in 18 groups,90.70140356518661,,
+sliding,seed 2,DB,ten,average speed in 18 groups,91.39689733714086,,
+back to back,main,drills,closer,speed list,90.47545428091456,89.88833393611208,91.094230723783
+back to back,main,drills,ten,speed list,91.29021402048285,89.45363835790391,91.47736569152717
+back to back,main,drills,ten,chance,25.87901587724813,25.198504344613934,26.707909995441742
+back to back,main,drills,closer,angle list,90.58598610203353,90.09138207245483,91.08808867384931
+back to back,main,drills,ten,angle list,91.46998355599419,89.75883751408121,91.63255456367636
+back to back,main,drills,closer,both lists,91.93993672835136,91.4063166861395,92.4736762592884
+back to back,main,drills,ten,both lists,92.8912360361636,91.28017070754304,93.15959050611339
+back to back,main,drills,closer,"speed list, step 4",88.24604602596887,87.63246572876737,88.9028976776507
+back to back,main,drills,ten,"speed list, step 4",89.93876131255561,88.16194951768455,90.1844450840249
+back to back,main,drills,closer,"angle list, step 4",88.4659575567079,87.90847345090319,89.02126822227353
+back to back,main,drills,ten,"angle list, step 4",90.04542779818453,88.25338970271166,90.2274490067104
+back to back,main,drills,closer,"both lists, step 4",89.35208132208959,88.75837704236179,89.93516435897834
+back to back,main,drills,ten,"both lists, step 4",91.72130783735241,89.96681423132527,91.8334819710054
+back to back,main,drills,closer,layer 4's 6 features,88.65953971656813,88.0729570324311,89.28666730684608
+back to back,main,drills,ten,layer 4's 6 features,90.13582030416374,88.26039215459498,90.29307715967077
+back to back,main,drills,closer,average speed in 18 groups,90.27468995938429,89.67351996674195,90.87319900771469
+back to back,main,drills,ten,average speed in 18 groups,85.89545973277667,84.13313768747008,86.42930079720081
+back to back,seed 1,drills,closer,speed list,90.81151549541173,,
+back to back,seed 1,drills,ten,speed list,88.17350817046213,,
+back to back,seed 1,drills,ten,chance,24.85878407620643,,
+back to back,seed 1,drills,closer,angle list,90.91381575261362,,
+back to back,seed 1,drills,ten,angle list,88.67748393924654,,
+back to back,seed 1,drills,closer,both lists,92.18479791499126,,
+back to back,seed 1,drills,ten,both lists,90.47526708998336,,
+back to back,seed 1,drills,closer,"speed list, step 4",88.6766951416139,,
+back to back,seed 1,drills,ten,"speed list, step 4",86.86968012495683,,
+back to back,seed 1,drills,closer,"angle list, step 4",88.8678161548048,,
+back to back,seed 1,drills,ten,"angle list, step 4",87.07851230488663,,
+back to back,seed 1,drills,closer,"both lists, step 4",89.77429759825574,,
+back to back,seed 1,drills,ten,"both lists, step 4",88.66478620507925,,
+back to back,seed 1,drills,closer,layer 4's 6 features,89.0794235297451,,
+back to back,seed 1,drills,ten,layer 4's 6 features,86.98206633946994,,
+back to back,seed 1,drills,closer,average speed in 18 groups,90.59907702982085,,
+back to back,seed 1,drills,ten,average speed in 18 groups,83.09981657601385,,
+back to back,seed 2,drills,closer,speed list,90.20161768300477,,
+back to back,seed 2,drills,ten,speed list,88.60712752368585,,
+back to back,seed 2,drills,ten,chance,25.959930922008894,,
+back to back,seed 2,drills,closer,angle list,90.46996175296788,,
+back to back,seed 2,drills,ten,angle list,88.73276242614301,,
+back to back,seed 2,drills,closer,both lists,91.81380129116108,,
+back to back,seed 2,drills,ten,both lists,90.49687182268094,,
+back to back,seed 2,drills,closer,"speed list, step 4",87.95416859018728,,
+back to back,seed 2,drills,ten,"speed list, step 4",87.12417670604769,,
+back to back,seed 2,drills,closer,"angle list, step 4",88.38397990608416,,
+back to back,seed 2,drills,ten,"angle list, step 4",87.04543041292062,,
+back to back,seed 2,drills,closer,"both lists, step 4",89.25825595604194,,
+back to back,seed 2,drills,ten,"both lists, step 4",88.89809135518743,,
+back to back,seed 2,drills,closer,layer 4's 6 features,88.40059646967973,,
+back to back,seed 2,drills,ten,layer 4's 6 features,86.93833639076156,,
+back to back,seed 2,drills,closer,average speed in 18 groups,89.86396255947794,,
+back to back,seed 2,drills,ten,average speed in 18 groups,83.1835516111124,,
+sliding,main,drills,closer,speed list,90.68784678134392,90.11724529379723,91.30938927878283
+sliding,main,drills,ten,speed list,91.40046376836625,89.73356000839598,91.61877553074756
+sliding,main,drills,ten,chance,25.87901587724813,25.198504344613934,26.707909995441742
+sliding,main,drills,closer,angle list,90.79076045295551,90.29002567942204,91.29274915224046
+sliding,main,drills,ten,angle list,91.62668463871184,89.94109546011735,91.7600068325182
+sliding,main,drills,closer,both lists,92.13432947725057,91.61117119574273,92.65386909346024
+sliding,main,drills,ten,both lists,93.04622699417061,91.45257830690136,93.35425241482456
+sliding,main,drills,closer,"speed list, step 4",88.60005876066033,88.01994035555144,89.21973774064058
+sliding,main,drills,ten,"speed list, step 4",90.43247372861445,88.60318616333983,90.63213138591156
+sliding,main,drills,closer,"angle list, step 4",88.8080580599469,88.21031568874155,89.32774698610712
+sliding,main,drills,ten,"angle list, step 4",90.38867838606693,88.61557270594247,90.54403094929421
+sliding,main,drills,closer,"both lists, step 4",89.63184523459275,89.06738898802384,90.1920388147802
+sliding,main,drills,ten,"both lists, step 4",91.98066682017209,90.31237121262595,92.12492976509235
+sliding,main,drills,closer,layer 4's 6 features,88.91737440058513,88.36108591443241,89.54052130465189
+sliding,main,drills,ten,layer 4's 6 features,90.49184485929428,88.65349814803754,90.66736503014913
+sliding,main,drills,closer,average speed in 18 groups,90.35272586264429,89.77110478212364,90.96945410974772
+sliding,main,drills,ten,average speed in 18 groups,86.57104265038038,84.79549097227383,86.9374147423803
+sliding,seed 1,drills,closer,speed list,91.03612527828999,,
+sliding,seed 1,drills,ten,speed list,88.41942133571547,,
+sliding,seed 1,drills,ten,chance,24.85878407620643,,
+sliding,seed 1,drills,closer,angle list,91.12300341302011,,
+sliding,seed 1,drills,ten,angle list,88.96482986382595,,
+sliding,seed 1,drills,closer,both lists,92.36791786684377,,
+sliding,seed 1,drills,ten,both lists,90.70449969888826,,
+sliding,seed 1,drills,closer,"speed list, step 4",89.04344824178118,,
+sliding,seed 1,drills,ten,"speed list, step 4",87.2738883023759,,
+sliding,seed 1,drills,closer,"angle list, step 4",89.13662765249808,,
+sliding,seed 1,drills,ten,"angle list, step 4",87.47874185700385,,
+sliding,seed 1,drills,closer,"both lists, step 4",90.02963312415933,,
+sliding,seed 1,drills,ten,"both lists, step 4",88.96868390043166,,
+sliding,seed 1,drills,closer,layer 4's 6 features,89.414399501491,,
+sliding,seed 1,drills,ten,layer 4's 6 features,87.36897994528996,,
+sliding,seed 1,drills,closer,average speed in 18 groups,90.67143015299588,,
+sliding,seed 1,drills,ten,average speed in 18 groups,83.54080180439509,,
+sliding,seed 2,drills,closer,speed list,90.45135135345083,,
+sliding,seed 2,drills,ten,speed list,88.801613709785,,
+sliding,seed 2,drills,ten,chance,25.959930922008894,,
+sliding,seed 2,drills,closer,angle list,90.67469182154314,,
+sliding,seed 2,drills,ten,angle list,88.9562265346746,,
+sliding,seed 2,drills,closer,both lists,92.01827569341225,,
+sliding,seed 2,drills,ten,both lists,90.59993732880658,,
+sliding,seed 2,drills,closer,"speed list, step 4",88.3130151902716,,
+sliding,seed 2,drills,ten,"speed list, step 4",87.57754379327277,,
+sliding,seed 2,drills,closer,"angle list, step 4",88.72782273863673,,
+sliding,seed 2,drills,ten,"angle list, step 4",87.48570798088342,,
+sliding,seed 2,drills,closer,"both lists, step 4",89.5488496394655,,
+sliding,seed 2,drills,ten,"both lists, step 4",89.23633085287572,,
+sliding,seed 2,drills,closer,layer 4's 6 features,88.60657080479989,,
+sliding,seed 2,drills,ten,layer 4's 6 features,87.29994201519601,,
+sliding,seed 2,drills,closer,average speed in 18 groups,89.93606982812183,,
+sliding,seed 2,drills,ten,average speed in 18 groups,83.6691313700709,,

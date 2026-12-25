@@ -1,0 +1,48 @@
+feature,windows,wrong,tied,blank
+1 average speed,200,0,0,0
+2 start speed,200,0,0,0
+3 end speed,200,0,0,0
+4 highest speed,200,0,0,0
+5 lowest speed,200,0,0,0
+6 distance run,200,0,0,0
+7 % of his top speed in that play,200,0,0,0
+8 share standing still,200,0,0,0
+9 net speed change,200,0,0,0
+10 speed change as %,200,0,0,14
+11 speed range,200,0,0,0
+12 speed variation,200,0,0,0
+13 total speed change,200,0,0,0
+14 hardest speed-up,200,0,0,0
+15 hardest brake,200,0,0,0
+16 dip or burst,200,0,0,0
+17 first half against second half,200,0,0,0
+18 jerk,200,0,0,0
+"19 net turn, left or right",200,0,0,0
+"20 net turn, size only",200,0,0,0
+21 total turning,200,0,0,0
+22 sharpest single turn,200,0,0,0
+23 turn per yard,200,0,0,4
+24 tightening or opening up,200,0,0,0
+25 switches between left and right,200,0,0,0
+26 one clean turn or a wiggle,200,0,0,72
+27 bulge,200,0,0,4
+28 straight-line distance,200,0,0,0
+29 straight-line / distance run,200,0,0,4
+32 where the path bends most,200,0,0,65
+34 average sideways acceleration,200,0,0,0
+35 peak sideways acceleration,200,0,0,0
+36 average total acceleration,200,0,0,0
+37 peak total acceleration,200,0,0,0
+38 share of the effort that is turning,200,0,0,22
+39 speed lost per degree turned,200,0,0,72
+40 momentum,200,0,0,0
+"41a power, without weight",200,0,0,0
+"41b power, with weight",200,0,0,0
+42 when he brakes hardest,200,0,0,134
+43 when he turns sharpest,200,0,0,76
+44 when he's slowest,200,0,0,33
+53 away from or back toward his start,200,0,0,4
+59 distance already run,200,0,0,0
+60 distance from where he started,200,0,0,0
+66 wobble,200,0,0,0
+58 time since the start,200,0,0,0

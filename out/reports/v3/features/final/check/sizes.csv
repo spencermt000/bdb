@@ -1,0 +1,49 @@
+kind,check,test,plays,players
+back to back,main,routes,3187,70
+back to back,seed 1,routes,2120,70
+back to back,seed 2,routes,2109,70
+back to back,main,position,3209,333
+back to back,seed 1,"position, pick 2",3206,333
+back to back,seed 2,"position, pick 3",3205,333
+back to back,main,WR,1483,90
+back to back,seed 1,WR,975,90
+back to back,seed 2,WR,975,90
+back to back,main,TE,465,36
+back to back,seed 1,TE,305,36
+back to back,seed 2,TE,299,36
+back to back,main,OL,1008,103
+back to back,seed 1,OL,630,103
+back to back,seed 2,OL,660,103
+back to back,main,DL,765,75
+back to back,seed 1,DL,512,75
+back to back,seed 2,DL,510,75
+back to back,main,EDGE,323,26
+back to back,seed 1,EDGE,206,26
+back to back,seed 2,EDGE,201,26
+back to back,main,DB,1159,100
+back to back,seed 1,DB,773,100
+back to back,seed 2,DB,769,100
+sliding,main,routes,3187,70
+sliding,seed 1,routes,2120,70
+sliding,seed 2,routes,2109,70
+sliding,main,position,3209,333
+sliding,seed 1,"position, pick 2",3206,333
+sliding,seed 2,"position, pick 3",3205,333
+sliding,main,WR,1483,90
+sliding,seed 1,WR,975,90
+sliding,seed 2,WR,975,90
+sliding,main,TE,465,36
+sliding,seed 1,TE,305,36
+sliding,seed 2,TE,299,36
+sliding,main,OL,1008,103
+sliding,seed 1,OL,630,103
+sliding,seed 2,OL,660,103
+sliding,main,DL,765,75
+sliding,seed 1,DL,512,75
+sliding,seed 2,DL,510,75
+sliding,main,EDGE,323,26
+sliding,seed 1,EDGE,206,26
+sliding,seed 2,EDGE,201,26
+sliding,main,DB,1159,100
+sliding,seed 1,DB,773,100
+sliding,seed 2,DB,769,100

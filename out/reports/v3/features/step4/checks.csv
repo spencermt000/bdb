@@ -1,0 +1,10 @@
+check,wrong,of,note
+"windows from the raw csv files, 200 windows x 14 numbers",0,2800,7 up to the throw and from the whole play are both in it
+"scaled values, 50 per feature",0,700,largest difference 4.9e-15
+"how often the same label is closer, 146 plays and rows",0,146,largest difference 0.00 points
+averages over players (and positions),0,278,
+rows from before that don't come out again,0,14,"value and both ends of the range, largest difference 0.0e+00"
+shuffled labels more than 2 points from 50%,0,12,49.3 to 50.2%
+test players,0,430,
+plays to mark,0,14358,
+LB,0,14358,

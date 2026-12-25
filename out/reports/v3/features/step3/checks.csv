@@ -1,0 +1,10 @@
+check,wrong,of,note
+layers in the main table that aren't the user's lists,0,4,
+"steps in the order where the wrong feature goes, or the list is wrong",0,40,
+"lists in the rebuilding table with a wrong feature, or a kept one under 100%",0,63,
+main table and first step of the order differ,0,56,
+numbers outside their own range,0,168,
+"main table, boosted trees: more than 1.5 points apart with other learning windows",0,42,largest difference 0.21 points
+"main table, straight line: more than 1 points apart with other learning windows",0,42,largest difference 0.34 points
+"rebuilding, 22 random ones: more than 1.5 points apart with other learning windows",0,66,largest difference 0.35 points
+test players,0,430,

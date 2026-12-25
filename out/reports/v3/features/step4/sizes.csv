@@ -1,0 +1,58 @@
+check,test,plays,players,labels
+main,routes,3187,70,10
+main,position,3209,333,6
+main,WR,1483,90,16
+main,TE,465,36,12
+main,OL,1008,103,10
+main,DL,765,75,11
+main,EDGE,323,26,14
+main,DB,1159,100,11
+seed 1,routes,2120,70,10
+seed 1,"position, pick 2",3206,333,6
+seed 1,WR,975,90,16
+seed 1,TE,305,36,12
+seed 1,OL,630,103,10
+seed 1,DL,512,75,11
+seed 1,EDGE,206,26,12
+seed 1,DB,773,100,11
+seed 2,routes,2109,70,10
+seed 2,"position, pick 3",3205,333,6
+seed 2,WR,975,90,16
+seed 2,TE,299,36,12
+seed 2,OL,660,103,10
+seed 2,DL,510,75,11
+seed 2,EDGE,201,26,14
+seed 2,DB,769,100,11
+no logs,routes,3187,70,10
+start moved 2 frames,routes,3187,70,10
+slip of one window,routes,3187,70,10
+labels shuffled,routes,3183,70,10
+no logs,position,3209,333,6
+start moved 2 frames,position,3209,333,6
+slip of one window,position,3209,333,6
+labels shuffled,position,3207,333,6
+no logs,WR,1483,90,16
+start moved 2 frames,WR,1483,90,16
+slip of one window,WR,1483,90,16
+labels shuffled,WR,1473,90,16
+no logs,TE,465,36,12
+start moved 2 frames,TE,465,36,12
+slip of one window,TE,465,36,12
+labels shuffled,TE,435,36,12
+no logs,OL,1008,103,10
+start moved 2 frames,OL,1008,103,10
+slip of one window,OL,1008,103,10
+labels shuffled,OL,988,103,10
+no logs,DL,765,75,11
+start moved 2 frames,DL,765,75,11
+slip of one window,DL,765,75,11
+labels shuffled,DL,760,75,11
+no logs,EDGE,323,26,14
+start moved 2 frames,EDGE,323,26,14
+slip of one window,EDGE,323,26,14
+labels shuffled,EDGE,253,26,10
+no logs,DB,1159,100,11
+start moved 2 frames,DB,1159,100,11
+slip of one window,DB,1159,100,11
+labels shuffled,DB,1162,100,11
+cut before smoothing,routes,3187,70,10

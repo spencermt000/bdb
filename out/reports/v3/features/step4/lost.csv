@@ -1,0 +1,343 @@
+list,feature,in_list,side,seed_1,seed_2
+speed list,1 average speed,True,both,1.0,1.0
+speed list,1 average speed,True,games,1.0,1.0
+speed list,1 average speed,True,combine,1.0,1.0
+speed list,2 start speed,False,both,0.999850306160826,0.9998511606018289
+speed list,2 start speed,False,games,0.9998178690539966,0.999819075370882
+speed list,2 start speed,False,combine,0.9998608918209468,0.9998615627881282
+speed list,3 end speed,False,both,0.9998462059394062,0.9998472544306276
+speed list,3 end speed,False,games,0.9998005889451921,0.9998019195327793
+speed list,3 end speed,False,combine,0.9998588176448928,0.9998598012573378
+speed list,4 highest speed,False,both,0.9998652671956494,0.9998674507761546
+speed list,4 highest speed,False,games,0.9998387569678141,0.9998399781294757
+speed list,4 highest speed,False,combine,0.9998672530543959,0.9998704710295184
+speed list,5 lowest speed,False,both,0.9998263348933305,0.9998266159783806
+speed list,5 lowest speed,False,games,0.9998033491738609,0.9998022112490716
+speed list,5 lowest speed,False,combine,0.9998272996146916,0.9998285976120488
+speed list,6 distance run,False,both,0.9999650777859085,0.9999649705993131
+speed list,6 distance run,False,games,0.9999620191203678,0.9999620520471656
+speed list,6 distance run,False,combine,0.9999634422283262,0.9999632196027607
+speed list,7 % of his top speed in that play,True,both,1.0,1.0
+speed list,7 % of his top speed in that play,True,games,1.0,1.0
+speed list,7 % of his top speed in that play,True,combine,1.0,1.0
+speed list,8 share standing still,False,both,0.9346834405521276,0.9359408613548463
+speed list,8 share standing still,False,games,0.9468812996408954,0.9471363751340054
+speed list,8 share standing still,False,combine,0.9198058191281786,0.9222788304851385
+speed list,9 net speed change,True,both,1.0,1.0
+speed list,9 net speed change,True,games,1.0,1.0
+speed list,9 net speed change,True,combine,1.0,1.0
+speed list,10 speed change as %,False,both,0.9998304642583232,0.999836857350742
+speed list,10 speed change as %,False,games,0.9998236907433341,0.999830307330327
+speed list,10 speed change as %,False,combine,0.999835982189718,0.9998422038956257
+speed list,11 speed range,False,both,0.9991156883832613,0.9991269547822726
+speed list,11 speed range,False,games,0.9992961132119833,0.9993094642071598
+speed list,11 speed range,False,combine,0.998952353173306,0.9989618291770512
+speed list,12 speed variation,False,both,0.9978791011023292,0.9979462046838102
+speed list,12 speed variation,False,games,0.9974526772218683,0.9975489016159605
+speed list,12 speed variation,False,combine,0.9982135228330837,0.9982568405418916
+speed list,13 total speed change,False,both,0.9975273112012346,0.9975643188490718
+speed list,13 total speed change,False,games,0.9981215564988654,0.9981661525246728
+speed list,13 total speed change,False,combine,0.9969921718086017,0.9970227420477058
+speed list,14 hardest speed-up,False,both,0.9897343268677765,0.9896694108164642
+speed list,14 hardest speed-up,False,games,0.991999372663919,0.991996242808755
+speed list,14 hardest speed-up,False,combine,0.9870691563676103,0.9869397147880632
+speed list,15 hardest brake,False,both,0.9710490841713258,0.9707935624799481
+speed list,15 hardest brake,False,games,0.9792428865242517,0.9793998475308793
+speed list,15 hardest brake,False,combine,0.9622240804236085,0.9615391932517889
+speed list,17 first half against second half,True,both,1.0,1.0
+speed list,17 first half against second half,True,games,1.0,1.0
+speed list,17 first half against second half,True,combine,1.0,1.0
+speed list,"19 net turn, left or right",False,both,0.9146074110669608,0.9138170058192208
+speed list,"19 net turn, left or right",False,games,0.8836194231145601,0.8830152151595084
+speed list,"19 net turn, left or right",False,combine,0.9355834044363628,0.9346521132419927
+speed list,"20 net turn, size only",False,both,0.9146074110669608,0.9138170058192208
+speed list,"20 net turn, size only",False,games,0.8836194231145601,0.8830152151595084
+speed list,"20 net turn, size only",False,combine,0.9355834044363628,0.9346521132419927
+speed list,21 total turning,False,both,0.9459535834923379,0.945843150158528
+speed list,21 total turning,False,games,0.9261409167302337,0.9260281243217894
+speed list,21 total turning,False,combine,0.9588140306755706,0.9587037940802792
+speed list,22 sharpest single turn,False,both,0.9239456145929605,0.9237068981498423
+speed list,22 sharpest single turn,False,games,0.8975808431583904,0.8976075212542804
+speed list,22 sharpest single turn,False,combine,0.9411634616494263,0.9407422607191183
+speed list,23 turn per yard,False,both,0.9211910793317504,0.9216648645298032
+speed list,23 turn per yard,False,games,0.8922105217283317,0.893207224176261
+speed list,23 turn per yard,False,combine,0.9383792314465942,0.9385039336348829
+speed list,24 tightening or opening up,False,both,0.3656158151818518,0.36425570698187926
+speed list,24 tightening or opening up,False,games,0.2582268353875088,0.25892988594398403
+speed list,24 tightening or opening up,False,combine,0.473516388993508,0.47003493273380414
+speed list,27 bulge,False,both,0.9093312976507818,0.9088125216426742
+speed list,27 bulge,False,games,0.8900239729880874,0.889303218288467
+speed list,27 bulge,False,combine,0.9225217359824427,0.9221465417137517
+speed list,28 straight-line distance,False,both,0.9999662190356784,0.9999663871376664
+speed list,28 straight-line distance,False,games,0.9999640723783833,0.9999645550797981
+speed list,28 straight-line distance,False,combine,0.9999641068002417,0.9999640631017054
+speed list,29 straight-line / distance run,False,both,0.9177432459835774,0.9174453280631926
+speed list,29 straight-line / distance run,False,games,0.9014017114368819,0.9008767806457444
+speed list,29 straight-line / distance run,False,combine,0.9288421543135538,0.9287080329645091
+speed list,34 average sideways acceleration,False,both,0.9617367315324873,0.9620545877400138
+speed list,34 average sideways acceleration,False,games,0.9584745980112257,0.9590502035421923
+speed list,34 average sideways acceleration,False,combine,0.9643478362433777,0.9644573310082978
+speed list,35 peak sideways acceleration,False,both,0.9399427926864158,0.939876091440319
+speed list,35 peak sideways acceleration,False,games,0.935635627049147,0.935577255735082
+speed list,35 peak sideways acceleration,False,combine,0.9429787155731993,0.9429049963999752
+speed list,36 average total acceleration,True,both,1.0,1.0
+speed list,36 average total acceleration,True,games,1.0,1.0
+speed list,36 average total acceleration,True,combine,1.0,1.0
+speed list,37 peak total acceleration,False,both,0.976558669876178,0.976730214040136
+speed list,37 peak total acceleration,False,games,0.9718083721640721,0.9719642803919264
+speed list,37 peak total acceleration,False,combine,0.9794628730905534,0.9796495337799513
+speed list,38 share of the effort that is turning,False,both,0.9791917370059363,0.97928401100369
+speed list,38 share of the effort that is turning,False,games,0.9801815410339086,0.9804765493233658
+speed list,38 share of the effort that is turning,False,combine,0.9781562159450248,0.9780390399842731
+speed list,39 speed lost per degree turned,False,both,0.9978418213455893,0.997343447454919
+speed list,39 speed lost per degree turned,False,games,0.9977775489516016,0.9972257066898775
+speed list,39 speed lost per degree turned,False,combine,0.9978855139282873,0.9974509659550371
+speed list,40 momentum,False,both,0.9344124384220371,0.9344965601551286
+speed list,40 momentum,False,games,0.9177683094570994,0.9176788259718031
+speed list,40 momentum,False,combine,0.9385486311494727,0.9387661337268595
+speed list,"41a power, without weight",False,both,0.9862892024694857,0.9861688126827314
+speed list,"41a power, without weight",False,games,0.9905819004635273,0.9904954148662687
+speed list,"41a power, without weight",False,combine,0.9820632176632644,0.9819086335940785
+speed list,"41b power, with weight",False,both,0.9694341071683863,0.9693222629167942
+speed list,"41b power, with weight",False,games,0.9721086663080137,0.9719722016711494
+speed list,"41b power, with weight",False,combine,0.9653677341569108,0.9652660639652527
+speed list,44 when he's slowest,False,both,0.9875535851575878,0.9869369928746302
+speed list,44 when he's slowest,False,games,0.9912361428645754,0.9910430277388442
+speed list,44 when he's slowest,False,combine,0.9827375411074968,0.981589808442772
+speed list,53 away from or back toward his start,False,both,0.3697427969781103,0.3682212554147659
+speed list,53 away from or back toward his start,False,games,0.25874270114824993,0.25706992083725955
+speed list,53 away from or back toward his start,False,combine,0.45602451946528466,0.45461682306241036
+speed list,59 distance already run,False,both,0.6447957553889316,0.6445887344285214
+speed list,59 distance already run,False,games,0.5644325706484643,0.5657701665490598
+speed list,59 distance already run,False,combine,0.6901459335764581,0.6886868076389865
+speed list,60 distance from where he started,False,both,0.6875665486543632,0.6874033688735555
+speed list,60 distance from where he started,False,games,0.5770595973359764,0.5803641833318338
+speed list,60 distance from where he started,False,combine,0.7733705830060067,0.7704160230988227
+angle list,1 average speed,False,both,0.9284636149074021,0.9276358652994734
+angle list,1 average speed,False,games,0.9164817424068344,0.9175723918509254
+angle list,1 average speed,False,combine,0.9293741698975505,0.9270415752107373
+angle list,2 start speed,False,both,0.9146818469859981,0.9140157730139106
+angle list,2 start speed,False,games,0.8982617330078195,0.8992459716014642
+angle list,2 start speed,False,combine,0.9191892928375597,0.917245799136697
+angle list,3 end speed,False,both,0.9129240694745258,0.9114373764029737
+angle list,3 end speed,False,games,0.8936507112837169,0.8940990482102948
+angle list,3 end speed,False,combine,0.915278548560444,0.9121787702418296
+angle list,4 highest speed,False,both,0.9231072528724613,0.9219567093011978
+angle list,4 highest speed,False,games,0.9119179808840596,0.912562310685896
+angle list,4 highest speed,False,combine,0.921221623010803,0.9185393803092861
+angle list,5 lowest speed,False,both,0.9327460071460396,0.9319769623549989
+angle list,5 lowest speed,False,games,0.920037712424656,0.9210467809891896
+angle list,5 lowest speed,False,combine,0.9357820691579972,0.933702495714186
+angle list,6 distance run,False,both,0.928703399709709,0.9276350078579704
+angle list,6 distance run,False,games,0.9162610372944546,0.9174816975902934
+angle list,6 distance run,False,combine,0.9299418864995848,0.9270636922112503
+angle list,7 % of his top speed in that play,False,both,0.7718319939591276,0.7713594158881799
+angle list,7 % of his top speed in that play,False,games,0.710770868822763,0.7099894544765504
+angle list,7 % of his top speed in that play,False,combine,0.8272863526965567,0.8270946162165828
+angle list,8 share standing still,False,both,0.8053422674252733,0.8042015633542989
+angle list,8 share standing still,False,games,0.7934153555896547,0.7936921620634627
+angle list,8 share standing still,False,combine,0.8194515384277968,0.8165928335361435
+angle list,9 net speed change,False,both,0.5997939555612275,0.5992984700700986
+angle list,9 net speed change,False,games,0.5341800840819053,0.5321105853031296
+angle list,9 net speed change,False,combine,0.6555708847383257,0.6566451117281004
+angle list,10 speed change as %,False,both,0.5591702505463054,0.5601879427994643
+angle list,10 speed change as %,False,games,0.49746225611381756,0.4977108125684603
+angle list,10 speed change as %,False,combine,0.6241879205524243,0.626103023356297
+angle list,11 speed range,False,both,0.9791317108309839,0.9795990296199217
+angle list,11 speed range,False,games,0.9789921587557424,0.9796217512619806
+angle list,11 speed range,False,combine,0.9791609848350065,0.9794870866482388
+angle list,12 speed variation,False,both,0.9587857757267058,0.9584721669871057
+angle list,12 speed variation,False,games,0.9507211519566404,0.9506072202010019
+angle list,12 speed variation,False,combine,0.9650969795703956,0.9646108392248648
+angle list,13 total speed change,False,both,0.9882586854851045,0.9883936700050217
+angle list,13 total speed change,False,games,0.9881981579482628,0.9883126844951972
+angle list,13 total speed change,False,combine,0.9882439091506784,0.9883976048394507
+angle list,14 hardest speed-up,False,both,0.6118279514850209,0.6110898512675362
+angle list,14 hardest speed-up,False,games,0.5523957538424344,0.5498703598886835
+angle list,14 hardest speed-up,False,combine,0.6567695435827947,0.6577985597486147
+angle list,15 hardest brake,False,both,0.4103323919090789,0.4106124709464991
+angle list,15 hardest brake,False,games,0.3535950429726048,0.3520686260278607
+angle list,15 hardest brake,False,combine,0.46165001627474744,0.4638001347465529
+angle list,17 first half against second half,False,both,0.4163986221400333,0.4173314373236344
+angle list,17 first half against second half,False,games,0.37396495492104964,0.3754622528558298
+angle list,17 first half against second half,False,combine,0.45532412761020746,0.4557368242171762
+angle list,"19 net turn, left or right",False,both,0.9999839685873484,0.9999841397699791
+angle list,"19 net turn, left or right",False,games,0.9999805286074378,0.9999806178701369
+angle list,"19 net turn, left or right",False,combine,0.9999862225039131,0.9999864536599629
+angle list,"20 net turn, size only",True,both,1.0,1.0
+angle list,"20 net turn, size only",True,games,1.0,1.0
+angle list,"20 net turn, size only",True,combine,1.0,1.0
+angle list,21 total turning,False,both,0.9855823283923678,0.9854058277688067
+angle list,21 total turning,False,games,0.9813101465852232,0.9813353456333836
+angle list,21 total turning,False,combine,0.9883199464269405,0.9880031966532531
+angle list,22 sharpest single turn,False,both,0.9760414695649794,0.975979014871349
+angle list,22 sharpest single turn,False,games,0.9698673245823999,0.970184233303433
+angle list,22 sharpest single turn,False,combine,0.9800174664113688,0.9796967066661637
+angle list,23 turn per yard,False,both,0.9935080406800703,0.9934814806494578
+angle list,23 turn per yard,False,games,0.9912324430667465,0.9913312581897153
+angle list,23 turn per yard,False,combine,0.9948452046885832,0.9947291918131554
+angle list,24 tightening or opening up,True,both,1.0,1.0
+angle list,24 tightening or opening up,True,games,1.0,1.0
+angle list,24 tightening or opening up,True,combine,1.0,1.0
+angle list,27 bulge,False,both,0.9474960732532067,0.9474942483475837
+angle list,27 bulge,False,games,0.9448893912833967,0.9451057938439519
+angle list,27 bulge,False,combine,0.9487528620859752,0.9485885853308967
+angle list,28 straight-line distance,False,both,0.929436414561619,0.9284533672573105
+angle list,28 straight-line distance,False,games,0.9170804753454891,0.9178257405770576
+angle list,28 straight-line distance,False,combine,0.9307824373736889,0.928427988910087
+angle list,29 straight-line / distance run,False,both,0.9494314828465236,0.9493090645979297
+angle list,29 straight-line / distance run,False,games,0.9474902720967315,0.9476680873368258
+angle list,29 straight-line / distance run,False,combine,0.9502856717921647,0.9499407494568807
+angle list,34 average sideways acceleration,True,both,1.0,1.0
+angle list,34 average sideways acceleration,True,games,1.0,1.0
+angle list,34 average sideways acceleration,True,combine,1.0,1.0
+angle list,35 peak sideways acceleration,False,both,0.9843871560948937,0.9843748973552036
+angle list,35 peak sideways acceleration,False,games,0.9861734870463961,0.9862087431761424
+angle list,35 peak sideways acceleration,False,combine,0.9828739733793013,0.9828239924302176
+angle list,36 average total acceleration,True,both,1.0,1.0
+angle list,36 average total acceleration,True,games,1.0,1.0
+angle list,36 average total acceleration,True,combine,1.0,1.0
+angle list,37 peak total acceleration,False,both,0.9655870087872926,0.9655934172165972
+angle list,37 peak total acceleration,False,games,0.9585458608520628,0.9589578077817357
+angle list,37 peak total acceleration,False,combine,0.9698992167549862,0.9696131170479872
+angle list,38 share of the effort that is turning,False,both,0.9957623145187072,0.9958663714559537
+angle list,38 share of the effort that is turning,False,games,0.9956180835172392,0.9957473537697998
+angle list,38 share of the effort that is turning,False,combine,0.9959087858564029,0.995986850582358
+angle list,39 speed lost per degree turned,False,both,0.37863052342327086,0.37918298019450203
+angle list,39 speed lost per degree turned,False,games,0.3153551538797812,0.31655919065642013
+angle list,39 speed lost per degree turned,False,combine,0.45349403638395847,0.45315173142696474
+angle list,40 momentum,False,both,0.8621739010503655,0.8619388172007854
+angle list,40 momentum,False,games,0.8355199817691246,0.8374227493986579
+angle list,40 momentum,False,combine,0.8649454913762311,0.8631619648402331
+angle list,"41a power, without weight",False,both,0.48087909498063797,0.4800532255604898
+angle list,"41a power, without weight",False,games,0.37629115148105585,0.3712567097102748
+angle list,"41a power, without weight",False,combine,0.5262368500781929,0.5285907981024273
+angle list,"41b power, with weight",False,both,0.4730592348094861,0.4721211279632228
+angle list,"41b power, with weight",False,games,0.3645477954728088,0.36021944174205933
+angle list,"41b power, with weight",False,combine,0.5155432197624117,0.5170086904348591
+angle list,44 when he's slowest,False,both,0.35464656929453897,0.35522224268010116
+angle list,44 when he's slowest,False,games,0.31261490217344456,0.31176087478874914
+angle list,44 when he's slowest,False,combine,0.38769243044270074,0.39001935627535067
+angle list,53 away from or back toward his start,True,both,1.0,1.0
+angle list,53 away from or back toward his start,True,games,1.0,1.0
+angle list,53 away from or back toward his start,True,combine,1.0,1.0
+angle list,59 distance already run,False,both,0.6612005625284869,0.6620239817360997
+angle list,59 distance already run,False,games,0.5859171313667608,0.5862587675037098
+angle list,59 distance already run,False,combine,0.7033570636866038,0.7046120714757782
+angle list,60 distance from where he started,False,both,0.6212346187992849,0.6212215789530866
+angle list,60 distance from where he started,False,games,0.5218426810073655,0.5234772446321115
+angle list,60 distance from where he started,False,combine,0.6974392732496673,0.6961006332786197
+both lists,1 average speed,True,both,1.0,1.0
+both lists,1 average speed,True,games,1.0,1.0
+both lists,1 average speed,True,combine,1.0,1.0
+both lists,2 start speed,False,both,0.99984258807833,0.9998466374666828
+both lists,2 start speed,False,games,0.9998064569418851,0.999811466193729
+both lists,2 start speed,False,combine,0.99985521155087,0.9998589137683369
+both lists,3 end speed,False,both,0.9998445795501938,0.9998454454420015
+both lists,3 end speed,False,games,0.9997974358613358,0.9997985759067847
+both lists,3 end speed,False,combine,0.9998580871861428,0.9998588694235857
+both lists,4 highest speed,False,both,0.9998607448716985,0.9998623490079672
+both lists,4 highest speed,False,games,0.9998328946885631,0.9998340949328497
+both lists,4 highest speed,False,combine,0.9998631422738335,0.9998652740554579
+both lists,5 lowest speed,False,both,0.9998329236362387,0.9998358576458966
+both lists,5 lowest speed,False,games,0.9998017822690674,0.9998058185210521
+both lists,5 lowest speed,False,combine,0.9998401657265702,0.9998425841320545
+both lists,6 distance run,False,both,0.9999664669491789,0.9999664809617834
+both lists,6 distance run,False,games,0.9999634362812049,0.9999636816194507
+both lists,6 distance run,False,combine,0.9999649656368406,0.9999648103592798
+both lists,7 % of his top speed in that play,True,both,1.0,1.0
+both lists,7 % of his top speed in that play,True,games,1.0,1.0
+both lists,7 % of his top speed in that play,True,combine,1.0,1.0
+both lists,8 share standing still,False,both,0.9342071491550512,0.9352333848750156
+both lists,8 share standing still,False,games,0.9451248680686459,0.9446649513998439
+both lists,8 share standing still,False,combine,0.9208784862162405,0.9237056281659125
+both lists,9 net speed change,True,both,1.0,1.0
+both lists,9 net speed change,True,games,1.0,1.0
+both lists,9 net speed change,True,combine,1.0,1.0
+both lists,10 speed change as %,False,both,0.9998159146564299,0.9998244618902308
+both lists,10 speed change as %,False,games,0.9998083778912871,0.9998161979151556
+both lists,10 speed change as %,False,combine,0.999822115210867,0.9998316122949328
+both lists,11 speed range,False,both,0.9991760382337801,0.9991729610752609
+both lists,11 speed range,False,games,0.9993359995703723,0.9993377905350577
+both lists,11 speed range,False,combine,0.9990310483376523,0.9990236577533991
+both lists,12 speed variation,False,both,0.9978031561716014,0.9978598214535163
+both lists,12 speed variation,False,games,0.99731180422696,0.9974147224457622
+both lists,12 speed variation,False,combine,0.998191509522835,0.9982097866972748
+both lists,13 total speed change,False,both,0.9977613049107796,0.9977982337555966
+both lists,13 total speed change,False,games,0.9983004606774641,0.9983265290543258
+both lists,13 total speed change,False,combine,0.997275803149626,0.9973224645088449
+both lists,14 hardest speed-up,False,both,0.9904709316926339,0.9905041647245656
+both lists,14 hardest speed-up,False,games,0.9928036756433906,0.9928063586586042
+both lists,14 hardest speed-up,False,combine,0.9877657593790719,0.9878309400363257
+both lists,15 hardest brake,False,both,0.9723996925937664,0.9722764646810982
+both lists,15 hardest brake,False,games,0.9800995965002073,0.9804269975107218
+both lists,15 hardest brake,False,combine,0.9641017464848548,0.9635113775835427
+both lists,17 first half against second half,True,both,1.0,1.0
+both lists,17 first half against second half,True,games,1.0,1.0
+both lists,17 first half against second half,True,combine,1.0,1.0
+both lists,"19 net turn, left or right",False,both,0.9999839559877868,0.9999841250570741
+both lists,"19 net turn, left or right",False,games,0.9999805162959705,0.9999806180752424
+both lists,"19 net turn, left or right",False,combine,0.9999862095567792,0.9999864282131038
+both lists,"20 net turn, size only",True,both,1.0,1.0
+both lists,"20 net turn, size only",True,games,1.0,1.0
+both lists,"20 net turn, size only",True,combine,1.0,1.0
+both lists,21 total turning,False,both,0.9986762702488653,0.9986237946509057
+both lists,21 total turning,False,games,0.9981090101580725,0.9980163983481172
+both lists,21 total turning,False,combine,0.9990473504526401,0.9990216589458959
+both lists,22 sharpest single turn,False,both,0.9901452454564317,0.9900811248796986
+both lists,22 sharpest single turn,False,games,0.9880685269182377,0.9881059470252566
+both lists,22 sharpest single turn,False,combine,0.9914662094318201,0.9913325181318319
+both lists,23 turn per yard,False,both,0.9998452963735136,0.9998463118538218
+both lists,23 turn per yard,False,games,0.9997754169026744,0.9997764549542225
+both lists,23 turn per yard,False,combine,0.999888192195492,0.9998892334751346
+both lists,24 tightening or opening up,True,both,1.0,1.0
+both lists,24 tightening or opening up,True,games,1.0,1.0
+both lists,24 tightening or opening up,True,combine,1.0,1.0
+both lists,27 bulge,False,both,0.9590806758051433,0.9591205274469691
+both lists,27 bulge,False,games,0.9580242046460551,0.9579223268921684
+both lists,27 bulge,False,combine,0.9593344158321012,0.9594802762697896
+both lists,28 straight-line distance,False,both,0.9999664725494491,0.9999668543622735
+both lists,28 straight-line distance,False,games,0.9999637456291169,0.9999642374012474
+both lists,28 straight-line distance,False,combine,0.9999648124047033,0.999965155405402
+both lists,29 straight-line / distance run,False,both,0.9640907354239971,0.9638859200006115
+both lists,29 straight-line / distance run,False,games,0.9646735756195692,0.9642457958650325
+both lists,29 straight-line / distance run,False,combine,0.9632528670264449,0.9632099260279287
+both lists,34 average sideways acceleration,True,both,1.0,1.0
+both lists,34 average sideways acceleration,True,games,1.0,1.0
+both lists,34 average sideways acceleration,True,combine,1.0,1.0
+both lists,35 peak sideways acceleration,False,both,0.9867350894172092,0.98675123299609
+both lists,35 peak sideways acceleration,False,games,0.988815129122177,0.9888783808456051
+both lists,35 peak sideways acceleration,False,combine,0.98500392796737,0.9849828496726605
+both lists,36 average total acceleration,True,both,1.0,1.0
+both lists,36 average total acceleration,True,games,1.0,1.0
+both lists,36 average total acceleration,True,combine,1.0,1.0
+both lists,37 peak total acceleration,False,both,0.9887944010479106,0.9888607948273639
+both lists,37 peak total acceleration,False,games,0.9881910891512907,0.9882462447087578
+both lists,37 peak total acceleration,False,combine,0.9889793895570664,0.9890553767807405
+both lists,38 share of the effort that is turning,False,both,0.9984243155004778,0.9983793228250359
+both lists,38 share of the effort that is turning,False,games,0.9985941763394754,0.9985596670358416
+both lists,38 share of the effort that is turning,False,combine,0.9982478226112584,0.9981919690315496
+both lists,39 speed lost per degree turned,False,both,0.9986653287113998,0.998166667518875
+both lists,39 speed lost per degree turned,False,games,0.9986271565669892,0.9981225078632301
+both lists,39 speed lost per degree turned,False,combine,0.9986901574833306,0.9981892616485027
+both lists,40 momentum,False,both,0.9382365103255373,0.9381899845429293
+both lists,40 momentum,False,games,0.9194808072051266,0.9191951600666178
+both lists,40 momentum,False,combine,0.9443240273764467,0.9444421431296443
+both lists,"41a power, without weight",False,both,0.9866031259542983,0.9864943879183169
+both lists,"41a power, without weight",False,games,0.990817612903037,0.9907413061073771
+both lists,"41a power, without weight",False,combine,0.9824584659051468,0.982317452706343
+both lists,"41b power, with weight",False,both,0.9704362618284276,0.9705253578903985
+both lists,"41b power, with weight",False,games,0.9726086185010132,0.9725131019640209
+both lists,"41b power, with weight",False,combine,0.9668050391353669,0.9670347372314395
+both lists,44 when he's slowest,False,both,0.9881267345792047,0.9875100376413002
+both lists,44 when he's slowest,False,games,0.991709337303786,0.9916471455677084
+both lists,44 when he's slowest,False,combine,0.9834479632455234,0.9821410945703318
+both lists,53 away from or back toward his start,True,both,1.0,1.0
+both lists,53 away from or back toward his start,True,games,1.0,1.0
+both lists,53 away from or back toward his start,True,combine,1.0,1.0
+both lists,59 distance already run,False,both,0.8080889010828962,0.8083182444525908
+both lists,59 distance already run,False,games,0.7848797564302823,0.786125117270562
+both lists,59 distance already run,False,combine,0.8163548153954145,0.815780319122761
+both lists,60 distance from where he started,False,both,0.7882983002996942,0.788616943245616
+both lists,60 distance from where he started,False,games,0.7390123588257205,0.7419464216501654
+both lists,60 distance from where he started,False,combine,0.8258495255740596,0.8240672633110364

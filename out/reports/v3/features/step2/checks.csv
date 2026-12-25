@@ -1,0 +1,11 @@
+check,wrong,of,note
+"pairs missing, there twice, or with a feature that stopped",0,2223,
+"windows with both values, 87 pairs",0,87,largest difference 0.0e+00
+"rank correlation, 87 pairs",0,87,largest difference 2.5e-06
+"rank correlation of the sizes, 87 pairs",0,87,largest difference 2.5e-06
+"how much A tells about B, 87 pairs",0,87,largest difference 1.8e-05
+"how much B tells about A, 87 pairs",0,87,largest difference 1.6e-05
+pairs in a family under its line,0,308,
+"features in two families, or 58 in one",0,167,
+families that could still be joined,0,167,
+test players,0,430,

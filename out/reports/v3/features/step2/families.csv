@@ -1,0 +1,168 @@
+kind,line,family,feature
+back to back,0.8,1,1 average speed
+back to back,0.8,1,2 start speed
+back to back,0.8,1,3 end speed
+back to back,0.8,1,4 highest speed
+back to back,0.8,1,5 lowest speed
+back to back,0.8,1,6 distance run
+back to back,0.8,1,7 % of his top speed in that play
+back to back,0.8,1,28 straight-line distance
+back to back,0.8,1,40 momentum
+back to back,0.8,2,9 net speed change
+back to back,0.8,2,11 speed range
+back to back,0.8,2,13 total speed change
+back to back,0.8,3,10 speed change as %
+back to back,0.8,3,12 speed variation
+back to back,0.8,4,14 hardest speed-up
+back to back,0.8,4,"41a power, without weight"
+back to back,0.8,4,"41b power, with weight"
+back to back,0.8,5,15 hardest brake
+back to back,0.8,5,39 speed lost per degree turned
+back to back,0.8,5,44 when he's slowest
+back to back,0.8,6,"19 net turn, left or right"
+back to back,0.8,6,"20 net turn, size only"
+back to back,0.8,6,21 total turning
+back to back,0.8,6,22 sharpest single turn
+back to back,0.8,6,23 turn per yard
+back to back,0.8,6,27 bulge
+back to back,0.8,6,29 straight-line / distance run
+back to back,0.8,7,34 average sideways acceleration
+back to back,0.8,7,35 peak sideways acceleration
+back to back,0.8,8,36 average total acceleration
+back to back,0.8,8,37 peak total acceleration
+back to back,0.8,9,59 distance already run
+back to back,0.8,9,60 distance from where he started
+back to back,0.9,1,1 average speed
+back to back,0.9,1,2 start speed
+back to back,0.9,1,3 end speed
+back to back,0.9,1,4 highest speed
+back to back,0.9,1,5 lowest speed
+back to back,0.9,1,6 distance run
+back to back,0.9,1,28 straight-line distance
+back to back,0.9,1,40 momentum
+back to back,0.9,2,9 net speed change
+back to back,0.9,2,11 speed range
+back to back,0.9,2,13 total speed change
+back to back,0.9,3,10 speed change as %
+back to back,0.9,3,12 speed variation
+back to back,0.9,4,"19 net turn, left or right"
+back to back,0.9,4,"20 net turn, size only"
+back to back,0.9,4,21 total turning
+back to back,0.9,4,22 sharpest single turn
+back to back,0.9,4,23 turn per yard
+back to back,0.9,4,27 bulge
+back to back,0.9,4,29 straight-line / distance run
+back to back,0.9,5,34 average sideways acceleration
+back to back,0.9,5,35 peak sideways acceleration
+back to back,0.9,6,36 average total acceleration
+back to back,0.9,6,37 peak total acceleration
+back to back,0.9,7,39 speed lost per degree turned
+back to back,0.9,7,44 when he's slowest
+back to back,0.9,8,"41a power, without weight"
+back to back,0.9,8,"41b power, with weight"
+back to back,0.95,1,1 average speed
+back to back,0.95,1,2 start speed
+back to back,0.95,1,5 lowest speed
+back to back,0.95,1,6 distance run
+back to back,0.95,1,28 straight-line distance
+back to back,0.95,2,3 end speed
+back to back,0.95,2,4 highest speed
+back to back,0.95,3,9 net speed change
+back to back,0.95,3,11 speed range
+back to back,0.95,3,13 total speed change
+back to back,0.95,4,10 speed change as %
+back to back,0.95,4,12 speed variation
+back to back,0.95,5,"19 net turn, left or right"
+back to back,0.95,5,"20 net turn, size only"
+back to back,0.95,5,21 total turning
+back to back,0.95,5,27 bulge
+back to back,0.95,5,29 straight-line / distance run
+back to back,0.95,6,34 average sideways acceleration
+back to back,0.95,6,35 peak sideways acceleration
+back to back,0.95,7,36 average total acceleration
+back to back,0.95,7,37 peak total acceleration
+back to back,0.95,8,"41a power, without weight"
+back to back,0.95,8,"41b power, with weight"
+sliding,0.8,1,1 average speed
+sliding,0.8,1,2 start speed
+sliding,0.8,1,3 end speed
+sliding,0.8,1,4 highest speed
+sliding,0.8,1,5 lowest speed
+sliding,0.8,1,6 distance run
+sliding,0.8,1,28 straight-line distance
+sliding,0.8,1,40 momentum
+sliding,0.8,2,9 net speed change
+sliding,0.8,2,10 speed change as %
+sliding,0.8,2,11 speed range
+sliding,0.8,2,12 speed variation
+sliding,0.8,2,13 total speed change
+sliding,0.8,3,14 hardest speed-up
+sliding,0.8,3,"41a power, without weight"
+sliding,0.8,3,"41b power, with weight"
+sliding,0.8,4,15 hardest brake
+sliding,0.8,4,39 speed lost per degree turned
+sliding,0.8,4,44 when he's slowest
+sliding,0.8,5,"19 net turn, left or right"
+sliding,0.8,5,"20 net turn, size only"
+sliding,0.8,5,21 total turning
+sliding,0.8,5,22 sharpest single turn
+sliding,0.8,5,23 turn per yard
+sliding,0.8,5,27 bulge
+sliding,0.8,5,29 straight-line / distance run
+sliding,0.8,6,34 average sideways acceleration
+sliding,0.8,6,35 peak sideways acceleration
+sliding,0.8,7,36 average total acceleration
+sliding,0.8,7,37 peak total acceleration
+sliding,0.8,8,59 distance already run
+sliding,0.8,8,60 distance from where he started
+sliding,0.9,1,1 average speed
+sliding,0.9,1,2 start speed
+sliding,0.9,1,3 end speed
+sliding,0.9,1,4 highest speed
+sliding,0.9,1,5 lowest speed
+sliding,0.9,1,6 distance run
+sliding,0.9,1,28 straight-line distance
+sliding,0.9,1,40 momentum
+sliding,0.9,2,9 net speed change
+sliding,0.9,2,11 speed range
+sliding,0.9,2,13 total speed change
+sliding,0.9,3,10 speed change as %
+sliding,0.9,3,12 speed variation
+sliding,0.9,4,"19 net turn, left or right"
+sliding,0.9,4,"20 net turn, size only"
+sliding,0.9,4,21 total turning
+sliding,0.9,4,22 sharpest single turn
+sliding,0.9,4,23 turn per yard
+sliding,0.9,4,27 bulge
+sliding,0.9,4,29 straight-line / distance run
+sliding,0.9,5,34 average sideways acceleration
+sliding,0.9,5,35 peak sideways acceleration
+sliding,0.9,6,36 average total acceleration
+sliding,0.9,6,37 peak total acceleration
+sliding,0.9,7,39 speed lost per degree turned
+sliding,0.9,7,44 when he's slowest
+sliding,0.9,8,"41a power, without weight"
+sliding,0.9,8,"41b power, with weight"
+sliding,0.95,1,1 average speed
+sliding,0.95,1,2 start speed
+sliding,0.95,1,5 lowest speed
+sliding,0.95,1,6 distance run
+sliding,0.95,1,28 straight-line distance
+sliding,0.95,2,3 end speed
+sliding,0.95,2,4 highest speed
+sliding,0.95,3,9 net speed change
+sliding,0.95,3,11 speed range
+sliding,0.95,3,13 total speed change
+sliding,0.95,4,10 speed change as %
+sliding,0.95,4,12 speed variation
+sliding,0.95,5,"19 net turn, left or right"
+sliding,0.95,5,"20 net turn, size only"
+sliding,0.95,5,21 total turning
+sliding,0.95,5,27 bulge
+sliding,0.95,5,29 straight-line / distance run
+sliding,0.95,6,34 average sideways acceleration
+sliding,0.95,6,35 peak sideways acceleration
+sliding,0.95,7,36 average total acceleration
+sliding,0.95,7,37 peak total acceleration
+sliding,0.95,8,"41a power, without weight"
+sliding,0.95,8,"41b power, with weight"
