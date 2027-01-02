@@ -1,0 +1,12 @@
+check,wrong,of,note
+"test players, or players in no split",0,80,
+plays to mark among the game plays,0,60,
+"40 WR, 40 DB, and nobody else",0,1,
+more than 20 game plays of a player,0,80,
+a play twice,0,2314,
+every frame is in exactly one stay,0,9256,"plays, both fits. The first and last 2 frames of a play aren't part of the model"
+"a player in both halves, or a half without 20 and 20",0,5,
+"numbers of the fits and of every type, counted again frame by frame",0,1196,largest difference 3.1e-13
+the best start is read,0,44,
+"agreement with 1 and with all starts, worked out directly",0,12,
+"fits made again are the same, also those of the last run",0,8,

@@ -3073,3 +3073,48 @@ place. Nothing is imported from there; the V3 logic is ported into `p1/units.py`
 - **Checks:** 10 with separate code, all right (5,180 numbers counted again). One check was wrong at first: it paired borders in order, the project's rule is closest first. 1,001 tests pass (9 new). None of the 2,802 earlier files under `out/` changed.
 - Nothing picked, nothing committed. Stopped here for the user.
 
+## 2027-01-01: state models, a small first test on real plays, logged before the code was written
+- **User:** no more made-up data for now. 40 WR and 40 DB development players at random, up to 20 game plays each and all their combine reps. Two fits, dial at 0.1x, 32 types, WRs and DBs, games and combine in one model: (1) plain values on the plain frame (D), (2) motion rule on the 7 phase 1 features (C). 5 splits of the players into halves. No cut-off for keeping a type, shown at "3 of 5" and "5 of 5". It picks nothing. Limit 30 minutes.
+- **Claude's settings:**
+  1. **Players:** seed 20270102, 40 of 90 WR and 40 of 100 DB, all equally likely. Some have only games or only the combine. Game plays: 20 at random, or all if there are fewer. The plays of `state_setup.real()`, so no test players and none of the 60 plays to mark.
+  2. **Inputs** as on the made-up plays: frames 2 to n - 3, E0's scale and cut-offs, random shift of 0.05. No play is weighted or copied.
+  3. **Fits:** 50 rounds, 5 starts, the best on the fitted plays is read. A half: 1 start. The dial is 0.1 x the frames that are fitted.
+  4. **Halves:** 20 WR and 20 DB each. Both halves read all plays of the 80 players. There are no plays outside both halves, as there were in step 1b.
+  5. **Found again:** as before: in both halves of a split, at least half of the type's frames are one type there. Strict beside it: the two types overlap by half of all frames in either.
+  6. **Made-up numbers next to it:** step 1b with 16 and 64 types, the same dial and fit. It had no 32.
+  7. **Where something happens:** the saved events of analysis 2. Main ones first (1.5 yd/s or 30 deg in 0.4 s, not in the first 0.5 s, not at the very end, turns at 2 yd/s or more), all of them beside it. A border lands on one if it is within 0.2 s of the middle of the event's 0.4 s. Luck: all borders of a play moved by the same random number of frames, around the end back to the start, 200 draws. Also the other way round: events with a border.
+  8. **Each type:** share of game and combine time, share WR and DB (of its frames, next to the share of all frames), how many players have it, average speed, speed change and size of turn in real units.
+  9. **Short stays between longer ones:** 5 frames or fewer, shorter than the stay before and the one after, not the first or last of a play. Also with limits of 3 and 8 frames.
+  10. **Pictures:** 12 plays of 12 players, 6 WR and 6 DB, at random among all plays used, seed 20270103.
+- Code `p1/state_real.py`, `state_real_check.py`, `state_real_report.py`, tests `tests/test_state_real.py`. Output `out/reports/state/3_real_small/`.
+- **Time:** one fit 45 to 56 s, so the whole run was expected to take about 4 minutes. It took 3 min 14 s (30 fits; this line first said 40).
+- **Results, `out/reports/state/3_real_small/report.md`. Not judged by the user yet.** 1,198 game plays, 1,116 reps. Values on D / motion rule on C:
+  - Stays per play 9.5 / 8.5, length 5 / 5 frames (10% 2 / 2, 90% 11 / 13). All 32 types used, 28 / 24 hold 90% of the time.
+  - Two halves agree 0.49 / 0.39. Made-up with 16 / 64 types: steady changes 0.60 / 0.50 and 0.72 / 0.45, no states 0.44 / 0.34 and 0.45 / 0.21. Another start on the same players: 0.51 / 0.53, so much of it is the start and not the players.
+  - Found again in 3 of 5 splits 18 / 12 types, in 5 of 5 11 / 6. Strict 5 / 4 and 4 / 0.
+  - Borders on a main event 15% (luck 12) / 13% (11). Events with a border 80% (63) / 61% (54). The test uses the middle of an event, so a stay that is the whole speed-up counts as a miss.
+  - Short stays (5 frames or fewer) between longer ones: 8.0 / 7.6% of the time.
+- **Fixed before the report was done:** in the pictures, types over 9 yd/s got the palest color instead of the darkest. The numbers were not touched.
+- **Checks:** 9 with separate code, all right (598 numbers counted again, 4 fits made again the same). 1,005 tests pass (4 new). None of the 2,816 earlier files under `out/` changed.
+- Nothing picked, nothing committed. Stopped here for the user.
+
+## 2027-01-01: state models on the same real plays, more starts and more fits, logged before the code was written
+- **User:** "lets try more starts and more fits. rerun". Claude read this as: more random starts for every fit, also for the halves, and the two missing combinations. Fewer types was Claude's suggestion, the user didn't take it up, so 32 stays.
+- **Claude's settings:**
+  1. **The same** 80 players, plays, inputs, 32 types, dial 0.1x, 50 rounds and 5 splits as `3_real_small`.
+  2. **Four fits:** values and motion rule, each on the plain frame and on the 7 features. So the rule and the inputs can be told apart.
+  3. **Starts:** 20 on all players (was 5), 4 per half (was 1). The best on the fitted plays is read. The 30 fits of the last run are used again, the same seeds would give the same fits.
+  4. **Do more starts help?** Two separate groups of n starts, the best of each, how much they agree: n = 1, 2, 5, 10, 200 random draws. The same for halves with n = 1, 2, 3, 4.
+  5. **Made-up numbers** had 1 start per half, so they are put next to the real number with 1 start, not with 4.
+  6. Everything else as in `3_real_small`, the same 12 plays in the pictures.
+  7. **Time:** expected about 24 minutes, limit 30. Fits go in rounds and are saved one by one. If the run is heading past 30 minutes it stops itself and the user is asked.
+- Code `p1/state_more.py`, `state_more_report.py`, `state_more_words.md`, tests `tests/test_state_more.py`. `state_real_check.py` also checks this run. Output `out/reports/state/4_real_more/`.
+- **Time:** 210 new fits in 24 minutes, 30 taken from the last run.
+- **Results, `out/reports/state/4_real_more/report.md`. Not judged by the user yet.** In the order values D / rule C / values C / rule D:
+  - **More starts don't make the types steady.** Same players, best of 1: 0.53 / 0.51 / 0.58 / 0.41, best of 10: 0.51 / 0.57 / 0.63 / 0.49. Two halves, best of 1: 0.47 / 0.38 / 0.51 / 0.35, best of 4: 0.47 / 0.43 / 0.50 / 0.37. Claude had suggested that more starts would help. They mostly don't.
+  - Values come back more than the motion rule with both inputs. Features a little more than the plain frame with both rules.
+  - Found again in 5 of 5: 11 / 5 / 14 / 8 types, strict 2 / 1 / 4 / 3. In 3 of 5: 21 / 14 / 22 / 9.
+  - Borders at events change with the start: values D 88% of hard brakes in `3_real_small` (luck 68), 67% here (luck 67).
+  - Fits still gained 17 to 66 in log score in round 50, the middle start is 400 to 2,300 behind the best. More rounds not tested.
+- **Checks:** 11 with separate code, all right (1,196 numbers counted again, 8 fits made again the same). 1,008 tests pass (3 new). No earlier file under `out/` changed.
+- Nothing picked, nothing committed. Stopped here for the user.
