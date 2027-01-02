@@ -1,0 +1,16 @@
+reading,side,10%,middle,90%,"touched, middle",average,longest
+speed fixed,both,4.0,4.0,12.0,5.0,6.598719775805713,88
+speed fixed,games,4.0,4.0,12.0,5.0,6.192279457057129,88
+speed fixed,combine,4.0,4.0,12.0,5.0,6.966187390924304,80
+angle fixed,both,4.0,4.0,12.0,5.0,6.359462855747747,80
+angle fixed,games,4.0,4.0,12.0,5.0,6.103876991051191,72
+angle fixed,combine,4.0,4.0,12.0,5.0,6.580922985101185,80
+speed sliding,both,1.0,4.0,10.0,8.0,5.394533160782481,87
+speed sliding,games,1.0,4.0,10.0,8.0,5.156849800683308,87
+speed sliding,combine,1.0,4.0,10.0,8.0,5.600867784893114,80
+angle sliding,both,1.0,3.0,9.0,7.0,4.13436201632719,80
+angle sliding,games,1.0,3.0,9.0,7.0,4.083490959005219,73
+angle sliding,combine,1.0,2.0,9.0,6.0,4.17594314148823,80
+pairs fixed,both,4.0,4.0,8.0,5.0,5.102469972560471,80
+pairs fixed,games,4.0,4.0,8.0,5.0,4.826781374559398,72
+pairs fixed,combine,4.0,4.0,8.0,5.0,5.347955944611411,80

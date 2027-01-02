@@ -1,0 +1,31 @@
+reading,counted by,side,different,hold 90% of the time,under 10 players,"with 10 or more players, %","time in those, %","players, middle"
+speed fixed,type,both,14,11,0,100.0,100.0,427.0
+speed fixed,type,games,14,11,0,100.0,100.0,328.0
+speed fixed,type,combine,14,10,0,100.0,100.0,419.5
+speed fixed,type and length,both,134,45,44,67.16417910447761,99.72618286309316,78.0
+speed fixed,type and length,games,127,39,44,65.35433070866141,99.6692640650454,47.0
+speed fixed,type and length,combine,109,41,34,68.80733944954129,99.30819575411107,60.0
+angle fixed,type,both,19,11,0,100.0,100.0,417.0
+angle fixed,type,games,19,11,0,100.0,100.0,322.0
+angle fixed,type,combine,19,10,0,100.0,100.0,387.0
+angle fixed,type and length,both,144,41,40,72.22222222222221,99.74960333849563,61.0
+angle fixed,type and length,games,137,37,43,68.61313868613139,99.742408102809,50.0
+angle fixed,type and length,combine,121,39,41,66.11570247933885,99.28706767640057,32.0
+speed sliding,type,both,12,10,0,100.0,100.0,430.0
+speed sliding,type,games,12,9,0,100.0,100.0,330.0
+speed sliding,type,combine,12,9,0,100.0,100.0,429.0
+speed sliding,type and length,both,427,164,133,68.85245901639344,99.29352650883445,47.0
+speed sliding,type and length,games,401,146,141,64.83790523690773,98.95810902673203,36.0
+speed sliding,type and length,combine,333,144,99,70.27027027027027,98.06087579959085,31.0
+angle sliding,type,both,18,10,0,100.0,100.0,428.5
+angle sliding,type,games,18,10,0,100.0,100.0,327.0
+angle sliding,type,combine,18,10,0,100.0,100.0,424.5
+angle sliding,type and length,both,478,163,148,69.0376569037657,99.08792970565356,43.0
+angle sliding,type and length,games,450,147,158,64.88888888888889,98.99119560831465,32.0
+angle sliding,type and length,combine,391,153,143,63.42710997442455,97.72687979658603,24.0
+pairs fixed,type,both,177,66,19,89.26553672316385,99.98479213432387,248.0
+pairs fixed,type,games,175,66,24,86.28571428571429,99.97532688343128,198.0
+pairs fixed,type,combine,167,58,29,82.63473053892216,99.85742706268722,121.0
+pairs fixed,type and length,both,547,134,200,63.43692870201097,99.43435930163076,31.0
+pairs fixed,type and length,games,522,132,202,61.30268199233716,99.36673740799998,24.0
+pairs fixed,type and length,combine,409,117,170,58.43520782396088,98.5035059791861,19.0

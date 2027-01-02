@@ -2893,3 +2893,41 @@ place. Nothing is imported from there; the V3 logic is ported into `p1/units.py`
 - **Checks:** 49, all right. The function gives the saved windows exactly on all 22,600 plays and reps, in every column it makes, for all four sets. No test players, none of the 60 plays. 938 tests pass. Size and time of every file under `out/reports` outside `v3/final` are the same as before, and the contents of layer 4 v1.0, analysis 6 and the final features too (md5).
 - **Found on the way:** a play can have moving windows without ever holding 0.5 yd/s for 3 frames. Then 7 is blank and the type comes from the other 3 features, as in analysis 6. It only happens in noisy copies, never in the saved windows.
 - Nothing committed. No runs made, phase 2 not started. `CLAUDE.md` and `PHASE2.md` are not changed.
+
+## 2027-01-01: trial sequences, the shared setup and M1 (hold), logged before the code was written
+- **User:** types become sequences of variable length, built from the v3.0 types. Try different ways, one at a time, and pick none. The draft is `CLAUDE_sequences.md`. This entry: the setup and M1 only, then stop.
+- **User's answers:** all three readings (5 runs: speed fixed, angle fixed, speed sliding, angle sliding, speed + angle pairs). Length in own time (fixed window 4 frames, sliding 1), frames touched beside it. Far apart becomes its own test, and pairs only is added as luck.
+- **Corrected in the draft, after checking it against the saved data:** passing through is 19 and 35% and flicker 3 and 5% with the v3.0 types (the draft had 21, 29, 3 and 7%, from the old preparation). The half-view types named in analysis 4 are old types. The last 1 to 4 frames of a play start no window, so they are left over. Lengths 1 to 4 get a group.
+- **Why far apart changed:** overlap makes neighbors alike, so a list that is only there because of overlap beats its far-apart count easily. **Why pairs only:** of the speed lists of 5 with 10 or more players, 98% are above the shuffle but 57% above what their pairs give (quick unweighted count while planning).
+- **Claude's settings:**
+  1. **Plays:** as in v3.0, LB out: 22,443 plays and reps. Still (0) is an item like the others. A pair is still when the window is still.
+  2. **Hold** = the same item in windows that follow each other. Its number is its type. Type with length is counted beside it. Nothing is cleaned up.
+  3. **Own time:** window j of a fixed reading owns frames 4j to 4j + 3, a sliding window its first frame. The rest is left over.
+  4. **Still in it:** the share of windows whose item goes on without a break for so many frames more. The same for three kinds of luck. **Shuffled:** the play's windows in random order, worked out exactly (for the length groups: 20 shuffles). Windows and not runs, because shuffling runs keeps every length. **Other players:** the share of other plays that are in that same item from that moment on for as long, at least 5 plays, at most 100 picked at random, as in analysis 3. **Pairs only:** every item has one chance to go on, games and combine apart, and it is used again at every step.
+  5. **Far apart:** the same item 12 frames later, next to two random windows of the same play.
+  6. **Borders with noise:** saved 0.5x noisy copy, typed again with `windows_and_types`. One to one within 0.2 s, luck = as many borders at random places, 20 draws. **Keeps its number:** at least half of its frames have the same number in the other copy, over the frames that are in a sequence in both.
+  7. **Later starts:** the saved sliding windows typed with the fixed averages, and then every fourth one from frame 1, 2 or 3. Same two measures.
+  8. **Runs of 1 or 2 frames joined:** as in analysis 3, sliding only, counted only.
+  9. **Half-view:** the rule of analysis 4 on the v3.0 types (1 or 2 frames, a stronger type the same way within 3 frames). Only sliding, because a fixed hold is at least 4 frames.
+  10. **Not for M1:** the other half and players it wasn't made from (nothing is learned), half-views on both sides (a hold has one type).
+  11. **Numbers:** players the same inside positions, positions the same, games and combine half each, 1,000 redraws of players.
+  12. **Pictures:** the 12 plays of analysis 3 (the same seed and rule), saved for all methods.
+- Code `p1/seq_setup.py`, `seq_hold.py`, `seq_hold_check.py`, `seq_hold_report.py`, tests `tests/test_seq_setup.py`, `tests/test_seq_hold.py`. Output `out/reports/seq/setup/`, `out/reports/seq/1_hold/`.
+- **Run (2027-01-01).** Sample 8 s, full run 51 s. Report: `out/reports/seq/1_hold/report.md`. **Not judged by the user yet.** Results:
+
+  | | Speed fixed | Angle fixed | Speed sliding | Angle sliding | Pairs fixed |
+  |:--|:--|:--|:--|:--|:--|
+  | Trial sequences per play (shuffled) | 9.1 (12.9) | 9.5 (12.6) | 10.9 (46.7) | 14.2 (46.3) | 11.8 (14.1) |
+  | Middle length (10 to 90%), frames | 4 (4 to 12) | 4 (4 to 12) | 4 (1 to 10) | 3 (1 to 9) | 4 (4 to 8) |
+  | Time in holds of 15 frames or more | 19% | 19% | 19% | 16% | 9% |
+  | Goes on for 8 frames more / pairs only / other players | 19 / 20 / 9% | 19 / 19 / 10% | 20 / 25 / 10% | 18 / 18 / 10% | 9 / 9 / 5% |
+  | Same item 12 frames apart, points over its own shuffle | 0.0 | +0.7 | -3.3 | -2.4 | +0.6 |
+  | Borders back after 0.5x noise (luck) | 93 (63)% | 90 (67)% | 95 (56)% | 92 (62)% | 95 (82)% |
+  | Keep their number: noise / start 1 to 3 later | 94 / 81 to 84% | 86 / 68 to 73% | 94% | 87% | 80 / 54 to 61% |
+
+  - **A hold has no length of its own:** one chance to go on per type gives nearly the same lengths. Averaged over types, not tested per type.
+  - Other players come close for long holds in the combine (same drill), not in games.
+  - Half-views are 14% of the speed and 19% of the angle sequences (sliding). More often a half-view than on their own: speed 1, 7, 8 and angle 6, 7, 8, 9, 11, 12, 14, 16.
+- **Checks:** 11, all right, with separate code. The four single readings equal analysis 6 exactly. A second full run gives the same tables. 950 tests pass (12 new). One new test failed at first, because I had counted the expected number wrong by hand. The code was right.
+- **Corrected before this was logged:** the first version of the report said long holds are largely the usual shape of a play. That is only true for the combine.
+- Nothing picked, nothing committed. Stopped here for the user. M2 is next if the user says so.
