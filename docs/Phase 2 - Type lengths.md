@@ -79,6 +79,12 @@ Fix 3 is tested after these two, as its own comparison: the best fit from above 
 - **No fixed number of types.** The model makes many, and only the ones that should be kept are kept.
 - **The data is not changed for now.** No plays are copied to even out WR and DB or games and combine.
 
+## Decided after step 1 (2027-01-02, added by Claude from the user's answers)
+
+- **A change into a movement is its own type.** The target for a stay is the settled part. Changes get stays of their own.
+- **The motion rule gets a fair test first,** on made-up plays whose movements are steady changes. Nothing runs on real plays yet.
+- **Keeping rule: found in the other half,** the strict version beside it. "At least some share of the time" is dropped. The halves are split many times. How many splits, and in what share of them a type has to be found, is still open.
+
 ## Still open
 
 - **The rule for keeping a type.** Candidates: used for at least some share of the time, seen in at least 10 players, found again in the other half of the players, keeps its frames with noise.

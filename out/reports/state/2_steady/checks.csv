@@ -1,0 +1,11 @@
+check,wrong,of,note
+measured speed goes up or down as the movement says,0,1,"2,694 of 2,694 stays, the rest are blurred short ones"
+every movement has at least 5% of the time,0,8,
+no new play was fitted,0,2,
+every frame has one type and every score is a number,0,660,fits
+the start that is read has the best score,0,60,
+fresh no-states plays are not the old ones,0,1000,
+fits made again are the same,0,10,
+step 1 cells through the changed code give step 1's numbers,0,1314,"numbers, 24 cells"
+"changes, lengths, borders, pairs and splits, counted again frame by frame",0,5180,"numbers, largest difference 2.8e-14"
+found in 3 or more of 5 splits is step 1's 'most splits',0,240,

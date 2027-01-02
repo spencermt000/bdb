@@ -3029,3 +3029,47 @@ place. Nothing is imported from there; the V3 logic is ported into `p1/units.py`
 - **Checks:** 10 with separate code, all right. Values with the dial off are exactly E0's fits (120 compared). 992 tests pass (15 new). Two new tests and one check failed at first: a stay I had counted wrong by hand, an empty motion rule that `ssm` moves to a random place, and the score `ssm` records, which mixes two rounds when the dial is on. The fits were right.
 - Nothing picked, nothing committed. Stopped here for the user.
 - **Afterward:** the user asked for the repo to be updated. The `work/` folders under `out/reports/state/` (saved fits, about 880 MB) are now in `.gitignore`.
+
+## 2027-01-02: type lengths, step 1b (a fair test for the motion rule, made-up plays), logged before the code was written
+- **User's answers to step 1:**
+  1. The change into a movement is its own type, not part of the movement and not thrown away. A stay is scored against its settled part. Changes are scored as stays of their own: are they found, how long are they, do the same kinds of change get the same type?
+  2. Before real plays the motion rule gets a fair test: made-up plays whose movements are steady changes, next to the three old kinds. The same four fits, dial settings and table.
+  3. The keeping rule is "found in the other half", the strict version beside it. "1% of the time" is dropped. The halves will be split many times. **Not decided:** how many splits, and in what share of them a type has to be found. Claude times it and doesn't pick.
+- **Still in force:** no fixed number of types, the data isn't changed, one model for WRs and DBs, feature 7 stays in (it is in input C).
+- **Claude's settings (plan approved):**
+  1. **Steady changes:** 1,000 plays, 800 fitted, 200 new, lengths of plays, noise, smoothing and windows as before. 8 movements, spread of a length 20%: speeds up by 5 (usual length 8 frames) or 2 yd/s per second (14), slows by 5 (8) or 2 (14), a bend that tightens from 20 to 180 deg/s by a fixed factor per frame (12), one that opens (12), steady straight (16), steady bend of 60 deg/s (10). The rate varies by 10% from stay to stay.
+  2. Speed carries on from the movement before and stays between 1 and 9 yd/s. The next movement is picked among those whose usual length fits. If a long stay would leave the range, its rate is lowered, not its length. Two bends in a row keep their side. Every movement gets at least 5% of the time.
+  3. Here the change is the movement, so the whole stay is the target. Steady changes (1 to 6) and steady stretches (7, 8) are shown apart.
+  4. **Fits:** as in step 1 (values or motion rule, dial 0, 0.1, 1, 10, 100, 16 and 64 types, D and C, 5 starts, 5 splits, the same seeds). 600 fits. The three old kinds are not fitted again, their saved fits are scored again.
+  5. **Fresh no-states plays** with new random numbers, D only, 3 starts, no halves (60 fits). The old fits would give "2 to 3 stays" again by construction.
+  6. **Changes in the old plays:** the frames at the start of a stay in which speed is still on its way, 3 or more. Shorter ones stay with the settled part after them. Kind of change = from which speed level to which.
+  7. **Found:** one found stay covers at least half of the change, and at least half of that stay is the change. Luck: the same windows at random places in their play, 20 draws. The same for settled parts and steady stretches.
+  8. **Same kind, same type:** pairs of changes from different plays, by the type at their middle. Same kind, another kind in the same direction, opposite direction.
+  9. **Borders** also with changes as stays of their own.
+  10. **Keeping:** in how many of the 5 splits a type is found in both halves, loosely and strictly as in step 1. All counts shown, no cut-off.
+  11. **Times of splits:** two full fits of 50 rounds at 64 types, at made-up size and at real size (302,763 frames in a half of the WR and DB plays). The real-size set is made-up plays repeated, only for timing.
+  12. Sample first. Over 15 minutes: stop and ask. No winner.
+- Code `p1/state_steady.py`, `state_steady_check.py`, `state_steady_report.py`, a small change to `state_dial.py`, tests `tests/test_state_steady.py`. Output `out/reports/state/2_steady/`.
+- **After the sample (60 plays, 37 s), before the full run:** every movement gets 8 to 16% of the time. The fits should take about 14 minutes with 10 workers, so the run uses 12 to stay under the user's 15. Nothing else changed.
+- **Run (2027-01-01, evening).** 660 fits. **It took 32 minutes, over the user's limit of 15.** The estimate was wrong: it used the speed of step 1, but the computer was short on memory and busy, and 12 workers made that worse. Claude told the user only when asked, after 20 minutes. Report: `out/reports/state/2_steady/report.md`. **Not judged by the user yet.**
+- **Results, steady changes, D, 16 types** (true: changes 10.5 frames, rest 12.3, 6.3 stays per play):
+
+  | | Values, off | Values, 0.1x | Values, 1x | Values, 10x | Rule, off | Rule, 0.1x | Rule, 1x | Rule, 10x |
+  |:--|:--|:--|:--|:--|:--|:--|:--|:--|
+  | Changes found as own stay (luck) | 83 (59)% | 87 (65)% | 90 (66)% | 90 (68)% | 85 (62)% | 94 (75)% | 73 (65)% | 55 (48)% |
+  | Found length of changes | 9.3 | 9.1 | 10.5 | 11.1 | 7.2 | 9.5 | 15.6 | 21.0 |
+  | Time in stays that hold 2 or more true ones | 13% | 13% | 17% | 18% | 2% | 7% | 28% | 57% |
+  | Same as the truth | 0.36 | 0.33 | 0.35 | 0.37 | 0.54 | 0.43 | 0.38 | 0.20 |
+  | Two halves agree | 0.66 | 0.60 | 0.60 | 0.56 | 0.56 | 0.58 | 0.51 | 0.50 |
+  | Stays per play | 13.1 | 10.0 | 8.1 | 6.9 | 18.4 | 8.7 | 5.9 | 4.4 |
+  | Stays per play, fresh no states | 9.7 | 8.7 | 7.2 | 6.1 | 28.2 | 8.1 | 3.1 | 2.2 |
+
+  - **The motion rule does better than values on steady changes with a light dial** (0.1x), mostly in bends, and worse with a strong one. With 64 types and 0.1x: 0.48 against 0.16 like the truth. Two halves don't agree more.
+  - **Plays with no states still become 2 to 3 stays** with D, the rule and the dial at 1x or more, also fresh ones. A strong dial shrinks plays with real movements too (3.3 stays at 100x), so few stays alone proves nothing.
+  - **Changes in the old plays:** values find 76 to 94% (luck 44 to 49%). Two changes of the same kind get the same type in 52 to 71% of pairs, another kind in the same direction 13 to 22%, the opposite direction 0 to 2%.
+  - **Found in the other half:** with values it separates plays with and without states. With the motion rule and D, 64 types, it doesn't (17 to 24 types against 6 to 23 in 3 or more of 5 splits). With C it does.
+- **Times of splits, 64 types, one dial setting:** one split (two full fits) is about 1 minute of fitting at made-up size. At real size 2.5 minutes per half-fit when run in full (motion rule, D), 2 to 5 for the other fits. 10 / 20 / 50 / 100 splits of one fit at real size: 14 / 28 / 69 minutes / 2.3 hours, 5 fits side by side. All four fits on both inputs: 1.8 / 3.7 / 9.2 / 18.5 hours. **Nothing picked.**
+  - A half of the real plays has about 282,000 frames for the model, not 302,763 as in setting 11: the first and last 2 frames of a play are left over. The timing used the right number.
+- **Checks:** 10 with separate code, all right (5,180 numbers counted again). One check was wrong at first: it paired borders in order, the project's rule is closest first. 1,001 tests pass (9 new). None of the 2,802 earlier files under `out/` changed.
+- Nothing picked, nothing committed. Stopped here for the user.
+

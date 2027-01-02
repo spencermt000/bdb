@@ -35,7 +35,8 @@ def made(): return out_dir(load_config(), "reports", "state", "0_made_up")
 
 @lru_cache(3)
 def data(kind, sample=False):
-    """The saved plays of one kind. settled: per frame of the truth, None without states."""
+    """The saved plays of one kind. settled: per frame of the truth, None without states. Kinds added later (step 1b) come from state_steady."""
+    if kind not in M.KINDS: from .state_steady import saved; return saved(kind, sample)
     D = dict(M.data(made(), kind)); D["settled"] = None if kind == "none" else [M.settled(kind, i, len(z) + 2 * S.EDGE)[0] for i, z in enumerate(D["truth"])]
     if sample: D["fit"], D["new"] = D["fit"][:48], D["new"][:12]
     return D
@@ -100,14 +101,14 @@ def card(a):
     st = {r: v for (w, r, _), v in R.items() if w == "start"}; best = max(st, key=lambda r: st[r]["total"]); B = st[best]; Z = pick(B["read"], use); n = np.array(list(map(len, Z))); s = S.stays(Z); own = S.own_length(s, M.SEED); new = D["new"]; row = dict(zip(CELL, key)) | {"start read": best, "new plays, per frame": B["score"][new].sum() / n[at].sum(), "last round still gains, per frame": (B["path"][-1] - B["path"][-6]) / n[fa].sum()}
     row |= S.lengths_row(s) | S.states_row(s, np.arange(len(Z))) | S.own_row(own); m = B["model"]; Y = {}
     for l in ("0.5x", "1x"): X = [D["levels"][l][which][i] for i in use]; m.observations.watch(X); Y[l] = A.read(m, X); m.observations.watch([]); b, u = S.borders_back(Z, Y[l]); row |= {f"keeps type at {l}, %": S.keeps(Z, Y[l]), f"borders back at {l}, %": b, f"borders back at {l}, luck": u}
-    H = [[R["half", r, p]["read"] for p in (0, 1)] for r in sorted({r for w, r, _ in R if w == "half"})]; h = [S.same(pick(x, new), pick(y, new)) for x, y in H]; o = [S.same(pick(B["read"], new), pick(v["read"], new)) for r, v in st.items() if r != best]; row |= {"other half": np.mean(h), "other half, lowest": np.min(h), "other start": np.mean(o) if o else np.nan}
-    t = types(Z, [[pick(x, use) for x in two] for two in H], Y["0.5x"], at, K)
-    for c in RULE: row |= {f"kept, {c}": int(t[c].sum()), f"time in kept, {c}, %": 100 * t.time[t[c]].sum()}
+    H = [[R["half", r, p]["read"] for p in (0, 1)] for r in sorted({r for w, r, _ in R if w == "half"})]; h = [S.same(pick(x, new), pick(y, new)) for x, y in H]; o = [S.same(pick(B["read"], new), pick(v["read"], new)) for r, v in st.items() if r != best]; row |= {"other half": np.mean(h) if h else np.nan, "other half, lowest": np.min(h) if h else np.nan, "other start": np.mean(o) if o else np.nan}
+    t = types(Z, [[pick(x, use) for x in two] for two in H], Y["0.5x"], at, K) if H else pd.DataFrame()
+    for c in RULE if H else (): row |= {f"kept, {c}": int(t[c].sum()), f"time in kept, {c}, %": 100 * t.time[t[c]].sum()}
     L = []
-    if kind != "none":
+    if D["settled"] is not None:
         T, ok = pick(D["truth"], use), [D["settled"][i] for i in use]; f = lengths_found(Z, T, ok); row |= {"whole": f.whole.mean(), "settled": f.settled.mean(), "found": f.found.mean(), "found, middle": f.found.median(), "middle miss, whole": (f.found - f.whole).abs().median(), "middle miss, settled": (f.found - f.settled).abs().median()}; row["too long, %"], row["time in too long, %"] = too_long(Z, T, ok)
         L = [dict(zip(CELL, key)) | {"state": k + 1, "stays": len(g), **g[["whole", "settled", "found"]].mean(), "found, middle": g.found.median()} for k, g in f.groupby("state")]
-        to = S.matched([Z[i] for i in fa], [T[i] for i in fa], K)[1]; g = to[np.concatenate([Z[i] for i in at])] == np.concatenate([T[i] for i in at]); c, q = near([T[i] for i in at]), np.concatenate([ok[i] for i in at]); row |= {"right, %": 100 * g.mean(), "right near borders, %": 100 * g[c].mean(), "right away from borders, %": 100 * g[~c].mean(), "right near borders, settled, %": 100 * g[c & q].mean(), "right near borders, changing, %": 100 * g[c & ~q].mean()}
+        to = S.matched([Z[i] for i in fa], [T[i] for i in fa], K)[1]; g = to[np.concatenate([Z[i] for i in at])] == np.concatenate([T[i] for i in at]); c, q = near([T[i] for i in at]), np.concatenate([ok[i] for i in at]); row |= {"right, %": 100 * g.mean(), "right near borders, %": 100 * g[c].mean(), "right away from borders, %": 100 * g[~c].mean(), "right near borders, settled, %": 100 * g[c & q].mean(), "right near borders, changing, %": 100 * g[c & ~q].mean() if (c & ~q).any() else np.nan}
         b, u = S.borders_back(T, Z); d, v = S.borders_back(Z, T); row |= {"true borders found, %": b, "true borders found, luck": u, "found borders that are true, %": d, "found borders that are true, luck": v, "same as the truth": S.same([Z[i] for i in at], [T[i] for i in at])}
     return row, L, [dict(zip(CELL, key)) | v for v in t.to_dict("records")]
 

@@ -1,0 +1,661 @@
+kind,input,rule,dial,types,what,r,part,seconds
+steady,D,values,0.0,64,start,3,0,81.4726550579071
+steady,D,values,0.1,64,start,3,0,81.52287006378174
+steady,D,values,0.0,64,start,1,0,81.61684608459473
+steady,D,values,0.0,64,start,2,0,81.71832013130188
+steady,D,values,0.0,64,start,0,0,81.86053800582886
+steady,D,values,0.0,64,start,4,0,82.12721633911133
+steady,D,values,0.1,64,start,1,0,82.05548214912415
+steady,D,values,0.1,64,start,0,0,82.23728084564209
+steady,D,values,0.1,64,start,4,0,82.17014622688293
+steady,D,values,1.0,64,start,1,0,82.38116407394409
+steady,D,values,1.0,64,start,0,0,82.51595616340637
+steady,D,values,0.1,64,start,2,0,82.60100889205933
+steady,D,values,1.0,64,start,4,0,88.8992989063263
+steady,D,values,1.0,64,start,3,0,89.29057502746582
+steady,D,values,10.0,64,start,1,0,89.53705477714539
+steady,D,values,1.0,64,start,2,0,90.26638317108154
+steady,D,values,10.0,64,start,3,0,89.71501779556274
+steady,D,values,100.0,64,start,3,0,89.5277030467987
+steady,D,values,100.0,64,start,0,0,89.90513682365417
+steady,D,values,10.0,64,start,4,0,90.00749278068542
+steady,D,values,10.0,64,start,0,0,90.67725491523743
+steady,D,values,100.0,64,start,2,0,89.9525740146637
+steady,D,values,100.0,64,start,1,0,90.42205095291138
+steady,D,values,10.0,64,start,2,0,90.86937713623047
+steady,D,motion rule,0.0,64,start,0,0,53.61115097999573
+steady,D,motion rule,0.0,64,start,3,0,52.992610931396484
+steady,D,motion rule,0.0,64,start,2,0,53.580065965652466
+steady,D,motion rule,0.0,64,start,1,0,54.06740212440491
+steady,D,motion rule,0.0,64,start,4,0,54.023118019104004
+steady,D,motion rule,0.1,64,start,3,0,53.915600061416626
+steady,D,motion rule,0.1,64,start,2,0,54.620413064956665
+steady,D,motion rule,0.1,64,start,1,0,54.87180495262146
+steady,D,motion rule,1.0,64,start,0,0,54.22490477561951
+steady,D,motion rule,0.1,64,start,4,0,54.550694942474365
+steady,D,motion rule,0.1,64,start,0,0,55.28809714317322
+steady,D,values,100.0,64,start,4,0,71.30593609809875
+steady,D,motion rule,1.0,64,start,3,0,47.804630756378174
+steady,D,motion rule,1.0,64,start,2,0,48.32273507118225
+steady,D,motion rule,1.0,64,start,1,0,48.753838777542114
+steady,D,motion rule,1.0,64,start,4,0,47.917874336242676
+steady,D,motion rule,10.0,64,start,0,0,48.12829375267029
+steady,D,motion rule,10.0,64,start,1,0,48.217796087265015
+steady,D,motion rule,10.0,64,start,3,0,47.692002058029175
+steady,D,motion rule,10.0,64,start,4,0,47.547492027282715
+steady,D,motion rule,100.0,64,start,0,0,47.44713282585144
+steady,D,motion rule,10.0,64,start,2,0,48.04132008552551
+steady,D,motion rule,100.0,64,start,1,0,47.77157497406006
+steady,D,motion rule,100.0,64,start,2,0,47.441242933273315
+steady,D,motion rule,100.0,64,start,3,0,51.01122832298279
+steady,D,motion rule,100.0,64,start,4,0,51.33182382583618
+steady,C,values,0.0,64,start,1,0,104.87755703926086
+steady,C,values,0.0,64,start,0,0,105.03976488113403
+steady,C,values,0.0,64,start,2,0,104.9134259223938
+steady,C,values,0.1,64,start,1,0,104.35495209693909
+steady,C,values,0.1,64,start,0,0,105.45612025260925
+steady,C,values,0.0,64,start,4,0,105.57824802398682
+steady,C,values,0.1,64,start,2,0,105.46856713294983
+steady,C,values,0.1,64,start,3,0,105.70981574058533
+steady,C,values,0.0,64,start,3,0,106.27897691726685
+steady,C,values,0.1,64,start,4,0,108.40613126754761
+steady,C,values,1.0,64,start,0,0,110.51903796195984
+steady,C,values,1.0,64,start,1,0,112.25815391540527
+steady,C,values,1.0,64,start,2,0,109.3098611831665
+steady,C,values,1.0,64,start,3,0,109.63482308387756
+steady,C,values,10.0,64,start,0,0,108.69910407066345
+steady,C,values,1.0,64,start,4,0,109.41299271583557
+steady,C,values,100.0,64,start,0,0,108.69934606552124
+steady,C,values,10.0,64,start,1,0,109.59133696556091
+steady,C,values,10.0,64,start,3,0,109.54951786994934
+steady,C,values,10.0,64,start,2,0,109.7796528339386
+steady,C,values,10.0,64,start,4,0,109.99331402778625
+steady,C,values,100.0,64,start,1,0,111.09131908416748
+steady,C,values,100.0,64,start,2,0,112.23933100700378
+steady,C,motion rule,0.0,64,start,1,0,59.12389302253723
+steady,C,motion rule,0.0,64,start,2,0,58.7113471031189
+steady,C,motion rule,0.0,64,start,0,0,59.749603033065796
+steady,C,motion rule,0.1,64,start,0,0,57.654234886169434
+steady,C,motion rule,0.0,64,start,4,0,58.32985877990723
+steady,C,values,100.0,64,start,3,0,111.76734805107117
+steady,C,motion rule,0.1,64,start,1,0,58.470242738723755
+steady,C,motion rule,0.0,64,start,3,0,59.4157190322876
+steady,C,motion rule,0.1,64,start,2,0,60.37754702568054
+steady,C,motion rule,0.1,64,start,3,0,57.554682970047
+steady,C,values,100.0,64,start,4,0,112.8049726486206
+steady,C,motion rule,1.0,64,start,0,0,57.521246910095215
+steady,C,motion rule,0.1,64,start,4,0,58.600346088409424
+steady,C,motion rule,1.0,64,start,1,0,58.50344896316528
+steady,C,motion rule,1.0,64,start,4,0,58.50741195678711
+steady,C,motion rule,1.0,64,start,3,0,59.24761605262756
+steady,C,motion rule,10.0,64,start,1,0,58.39822697639465
+steady,C,motion rule,1.0,64,start,2,0,59.475691080093384
+steady,C,motion rule,10.0,64,start,0,0,58.98505091667175
+steady,C,motion rule,10.0,64,start,2,0,59.07548522949219
+steady,C,motion rule,10.0,64,start,3,0,59.93523406982422
+steady,C,motion rule,10.0,64,start,4,0,56.83342099189758
+steady,C,motion rule,100.0,64,start,0,0,55.861356019973755
+steady,C,motion rule,100.0,64,start,2,0,55.77959394454956
+steady,C,motion rule,100.0,64,start,1,0,56.89993500709534
+steady,C,motion rule,100.0,64,start,3,0,55.77015280723572
+steady,C,motion rule,100.0,64,start,4,0,56.63166618347168
+fresh none,D,values,0.0,64,start,1,0,73.08391880989075
+fresh none,D,values,0.0,64,start,2,0,73.14551401138306
+fresh none,D,values,0.0,64,start,0,0,73.53205418586731
+fresh none,D,values,0.1,64,start,0,0,74.16102981567383
+fresh none,D,values,0.1,64,start,1,0,73.68500399589539
+fresh none,D,values,0.1,64,start,2,0,73.60156798362732
+fresh none,D,values,1.0,64,start,0,0,71.64281010627747
+fresh none,D,values,1.0,64,start,1,0,67.69556093215942
+fresh none,D,values,10.0,64,start,0,0,68.00149583816528
+fresh none,D,values,10.0,64,start,1,0,67.92980909347534
+fresh none,D,values,1.0,64,start,2,0,68.78889203071594
+fresh none,D,values,10.0,64,start,2,0,67.5405650138855
+fresh none,D,motion rule,0.0,64,start,1,0,50.33035898208618
+fresh none,D,motion rule,0.0,64,start,0,0,51.167460203170776
+fresh none,D,motion rule,0.0,64,start,2,0,50.12996292114258
+fresh none,D,motion rule,0.1,64,start,0,0,51.421082735061646
+fresh none,D,values,100.0,64,start,1,0,68.58408498764038
+fresh none,D,values,100.0,64,start,2,0,69.48011803627014
+fresh none,D,values,100.0,64,start,0,0,70.29768395423889
+fresh none,D,motion rule,0.1,64,start,1,0,52.633073806762695
+fresh none,D,motion rule,1.0,64,start,1,0,52.65231490135193
+fresh none,D,motion rule,0.1,64,start,2,0,53.18115305900574
+fresh none,D,motion rule,1.0,64,start,0,0,54.171704053878784
+fresh none,D,motion rule,1.0,64,start,2,0,53.32513999938965
+fresh none,D,motion rule,10.0,64,start,1,0,53.41235899925232
+fresh none,D,motion rule,10.0,64,start,0,0,54.21568322181702
+steady,D,values,0.0,64,half,0,0,36.79272985458374
+fresh none,D,motion rule,10.0,64,start,2,0,54.01973295211792
+fresh none,D,motion rule,100.0,64,start,0,0,53.23573279380798
+fresh none,D,motion rule,100.0,64,start,1,0,52.980125188827515
+fresh none,D,motion rule,100.0,64,start,2,0,53.489166021347046
+steady,D,values,0.0,64,half,0,1,36.14824676513672
+steady,D,values,0.0,64,half,1,0,35.760530948638916
+steady,D,values,0.0,64,half,1,1,36.05400228500366
+steady,D,values,0.0,64,half,2,0,35.70112895965576
+steady,D,values,0.0,64,half,2,1,36.17130184173584
+steady,D,values,0.0,64,half,3,1,35.465057134628296
+steady,D,values,0.0,64,half,3,0,35.58276295661926
+steady,D,values,0.0,64,half,4,0,35.87054920196533
+steady,D,values,0.0,64,half,4,1,36.061890840530396
+steady,D,values,0.1,64,half,0,0,35.51002597808838
+steady,D,values,0.1,64,half,0,1,36.27100086212158
+steady,D,values,0.1,64,half,1,0,35.261242151260376
+steady,D,values,0.1,64,half,1,1,35.87755799293518
+steady,D,values,0.1,64,half,2,1,35.115116119384766
+steady,D,values,0.1,64,half,2,0,35.44772291183472
+steady,D,values,0.1,64,half,3,0,35.46381187438965
+steady,D,values,0.1,64,half,3,1,36.064552783966064
+steady,D,values,0.1,64,half,4,1,35.56752586364746
+steady,D,values,0.1,64,half,4,0,35.71365404129028
+steady,D,values,1.0,64,half,0,0,35.7841157913208
+steady,D,values,1.0,64,half,0,1,35.670533180236816
+steady,D,values,1.0,64,half,1,0,35.0941276550293
+steady,D,values,1.0,64,half,1,1,35.96005606651306
+steady,D,values,1.0,64,half,2,0,35.686590909957886
+steady,D,values,1.0,64,half,2,1,34.978492975234985
+steady,D,values,1.0,64,half,3,0,35.30377006530762
+steady,D,values,1.0,64,half,3,1,35.46489977836609
+steady,D,values,1.0,64,half,4,0,35.519649028778076
+steady,D,values,1.0,64,half,4,1,35.22007513046265
+steady,D,values,10.0,64,half,0,0,35.16137409210205
+steady,D,values,10.0,64,half,0,1,35.726442098617554
+steady,D,values,10.0,64,half,1,0,35.66848301887512
+steady,D,values,10.0,64,half,1,1,36.30608892440796
+steady,D,values,10.0,64,half,2,0,35.15306901931763
+steady,D,values,10.0,64,half,3,0,35.24294972419739
+steady,D,values,10.0,64,half,2,1,35.91125559806824
+steady,D,values,10.0,64,half,3,1,34.991726875305176
+steady,D,values,10.0,64,half,4,0,35.13497018814087
+steady,D,values,10.0,64,half,4,1,35.4037401676178
+steady,D,values,100.0,64,half,0,0,35.51581001281738
+steady,D,values,100.0,64,half,0,1,35.53291916847229
+steady,D,values,100.0,64,half,1,0,34.65351438522339
+steady,D,values,100.0,64,half,1,1,35.764524936676025
+steady,D,values,100.0,64,half,2,0,35.38643193244934
+steady,D,values,100.0,64,half,2,1,35.75542211532593
+steady,D,values,100.0,64,half,3,0,35.47017288208008
+steady,D,values,100.0,64,half,3,1,35.713727951049805
+steady,D,values,100.0,64,half,4,0,35.429089069366455
+steady,D,motion rule,0.0,64,half,0,0,26.59776473045349
+steady,D,motion rule,0.0,64,half,0,1,26.7276029586792
+steady,D,motion rule,0.0,64,half,1,0,26.7670578956604
+steady,D,values,100.0,64,half,4,1,35.15983581542969
+steady,D,motion rule,0.0,64,half,2,0,26.976824045181274
+steady,D,motion rule,0.0,64,half,1,1,27.64157795906067
+steady,D,motion rule,0.0,64,half,2,1,27.62958312034607
+steady,D,motion rule,0.0,64,half,3,0,27.322134017944336
+steady,D,motion rule,0.0,64,half,3,1,26.728973150253296
+steady,D,motion rule,0.0,64,half,4,0,27.460050106048584
+steady,D,motion rule,0.1,64,half,0,0,27.261106967926025
+steady,D,motion rule,0.0,64,half,4,1,27.31027102470398
+steady,D,motion rule,0.1,64,half,0,1,27.188063859939575
+steady,D,motion rule,0.1,64,half,1,0,27.779190063476562
+steady,D,motion rule,0.1,64,half,1,1,28.447535753250122
+steady,D,motion rule,0.1,64,half,2,0,27.694486141204834
+steady,D,motion rule,0.1,64,half,2,1,27.55916690826416
+steady,D,motion rule,0.1,64,half,3,0,27.314626932144165
+steady,D,motion rule,0.1,64,half,3,1,27.75875186920166
+steady,D,motion rule,0.1,64,half,4,0,27.50356101989746
+steady,D,motion rule,0.1,64,half,4,1,27.303701162338257
+steady,D,motion rule,1.0,64,half,0,0,27.212832927703857
+steady,D,motion rule,1.0,64,half,1,0,26.885332345962524
+steady,D,motion rule,1.0,64,half,0,1,27.39786982536316
+steady,D,motion rule,1.0,64,half,1,1,27.623285055160522
+steady,D,motion rule,1.0,64,half,2,0,27.88232707977295
+steady,D,motion rule,1.0,64,half,2,1,27.33583092689514
+steady,D,motion rule,1.0,64,half,3,1,26.78498888015747
+steady,D,motion rule,1.0,64,half,3,0,27.509289979934692
+steady,D,motion rule,1.0,64,half,4,0,27.097883939743042
+steady,D,motion rule,1.0,64,half,4,1,27.042459964752197
+steady,D,motion rule,10.0,64,half,0,0,27.109184980392456
+steady,D,motion rule,10.0,64,half,0,1,27.268887996673584
+steady,D,motion rule,10.0,64,half,1,0,26.413925170898438
+steady,D,motion rule,10.0,64,half,1,1,27.507683753967285
+steady,D,motion rule,10.0,64,half,2,0,27.757915258407593
+steady,D,motion rule,10.0,64,half,2,1,27.37447476387024
+steady,D,motion rule,10.0,64,half,3,0,27.305458784103394
+steady,D,motion rule,10.0,64,half,4,0,27.350565910339355
+steady,D,motion rule,10.0,64,half,3,1,27.786880016326904
+steady,D,motion rule,100.0,64,half,0,0,27.228272914886475
+steady,D,motion rule,10.0,64,half,4,1,27.666903972625732
+steady,D,motion rule,100.0,64,half,0,1,27.692288160324097
+steady,D,motion rule,100.0,64,half,1,0,27.410184860229492
+steady,D,motion rule,100.0,64,half,1,1,27.449955940246582
+steady,D,motion rule,100.0,64,half,2,0,27.76552700996399
+steady,D,motion rule,100.0,64,half,2,1,28.1559898853302
+steady,D,motion rule,100.0,64,half,3,0,28.249085903167725
+steady,D,motion rule,100.0,64,half,3,1,27.896417140960693
+steady,D,motion rule,100.0,64,half,4,0,28.266371726989746
+steady,D,motion rule,100.0,64,half,4,1,28.18526005744934
+steady,C,values,0.0,64,half,0,0,53.751941204071045
+steady,C,values,0.0,64,half,0,1,53.67854285240173
+steady,C,values,0.0,64,half,1,0,53.81245183944702
+steady,C,values,0.0,64,half,2,0,53.562209129333496
+steady,C,values,0.0,64,half,1,1,54.200567960739136
+steady,C,values,0.0,64,half,2,1,55.270989179611206
+steady,C,values,0.0,64,half,3,0,55.37477993965149
+steady,C,values,0.0,64,half,3,1,53.91003727912903
+steady,C,values,0.0,64,half,4,0,54.20205807685852
+steady,C,values,0.0,64,half,4,1,54.99020195007324
+steady,C,values,0.1,64,half,0,0,54.72062706947327
+steady,C,values,0.1,64,half,0,1,54.29889392852783
+steady,C,values,0.1,64,half,1,0,54.24677610397339
+steady,C,values,0.1,64,half,2,0,54.39020895957947
+steady,C,values,0.1,64,half,1,1,54.84185290336609
+steady,C,values,0.1,64,half,3,0,53.443835735321045
+steady,C,values,0.1,64,half,2,1,54.64146089553833
+steady,C,values,0.1,64,half,3,1,54.431159019470215
+steady,C,values,0.1,64,half,4,0,54.03826880455017
+steady,C,values,0.1,64,half,4,1,55.36163926124573
+steady,C,values,1.0,64,half,0,0,54.47110676765442
+steady,C,values,1.0,64,half,0,1,54.83844304084778
+steady,C,values,1.0,64,half,1,0,54.57645392417908
+steady,C,values,1.0,64,half,1,1,55.63472580909729
+steady,C,values,1.0,64,half,2,0,54.73013401031494
+steady,C,values,1.0,64,half,3,0,54.02502202987671
+steady,C,values,1.0,64,half,2,1,54.80789875984192
+steady,C,values,1.0,64,half,3,1,54.749932050704956
+steady,C,values,1.0,64,half,4,0,55.604050159454346
+steady,C,values,1.0,64,half,4,1,54.91004395484924
+steady,C,values,10.0,64,half,0,0,54.68853497505188
+steady,C,values,10.0,64,half,1,0,52.988118171691895
+steady,C,values,10.0,64,half,0,1,53.49851417541504
+steady,C,values,10.0,64,half,1,1,53.76349997520447
+steady,C,values,10.0,64,half,2,0,53.90759086608887
+steady,C,values,10.0,64,half,2,1,53.72228789329529
+steady,C,values,10.0,64,half,3,1,51.26860308647156
+steady,C,values,10.0,64,half,3,0,51.36391019821167
+steady,C,values,10.0,64,half,4,0,50.84144592285156
+steady,C,values,10.0,64,half,4,1,51.57632112503052
+steady,C,values,100.0,64,half,0,0,51.586281061172485
+steady,C,values,100.0,64,half,0,1,51.977495193481445
+steady,C,values,100.0,64,half,1,0,51.80750632286072
+steady,C,values,100.0,64,half,1,1,53.23193693161011
+steady,C,values,100.0,64,half,2,0,53.14458513259888
+steady,C,values,100.0,64,half,2,1,53.81605386734009
+steady,C,values,100.0,64,half,3,0,52.849584102630615
+steady,C,values,100.0,64,half,3,1,53.41267681121826
+steady,C,motion rule,0.0,64,half,0,0,31.329545974731445
+steady,C,motion rule,0.0,64,half,0,1,30.61160182952881
+steady,C,motion rule,0.0,64,half,1,0,30.20138430595398
+steady,C,motion rule,0.0,64,half,1,1,31.397598028182983
+steady,C,motion rule,0.0,64,half,2,0,30.11589813232422
+steady,C,motion rule,0.0,64,half,2,1,30.031391143798828
+steady,C,motion rule,0.0,64,half,3,0,30.524754762649536
+steady,C,values,100.0,64,half,4,1,55.10718488693237
+steady,C,values,100.0,64,half,4,0,55.639508962631226
+steady,C,motion rule,0.0,64,half,3,1,29.331083059310913
+steady,C,motion rule,0.0,64,half,4,0,30.38117814064026
+steady,C,motion rule,0.0,64,half,4,1,30.152371168136597
+steady,C,motion rule,0.1,64,half,0,0,30.05432915687561
+steady,C,motion rule,0.1,64,half,0,1,29.373927116394043
+steady,C,motion rule,0.1,64,half,1,0,29.40335202217102
+steady,C,motion rule,0.1,64,half,1,1,29.937379837036133
+steady,C,motion rule,0.1,64,half,2,0,29.92483401298523
+steady,C,motion rule,0.1,64,half,2,1,29.906471967697144
+steady,C,motion rule,0.1,64,half,3,0,30.28977394104004
+steady,C,motion rule,0.1,64,half,4,0,29.473493814468384
+steady,C,motion rule,0.1,64,half,3,1,30.06394600868225
+steady,C,motion rule,0.1,64,half,4,1,30.385051727294922
+steady,C,motion rule,1.0,64,half,0,0,30.077420234680176
+steady,C,motion rule,1.0,64,half,1,0,29.539634943008423
+steady,C,motion rule,1.0,64,half,0,1,30.868759155273438
+steady,C,motion rule,1.0,64,half,1,1,30.32025694847107
+steady,C,motion rule,1.0,64,half,2,0,29.73114800453186
+steady,C,motion rule,1.0,64,half,2,1,29.68686532974243
+steady,C,motion rule,1.0,64,half,3,0,30.22172498703003
+steady,C,motion rule,1.0,64,half,3,1,30.388801097869873
+steady,C,motion rule,1.0,64,half,4,0,30.026782035827637
+steady,C,motion rule,10.0,64,half,0,0,29.490063905715942
+steady,C,motion rule,1.0,64,half,4,1,30.005276203155518
+steady,C,motion rule,10.0,64,half,0,1,28.600266933441162
+steady,C,motion rule,10.0,64,half,1,0,28.291754007339478
+steady,C,motion rule,10.0,64,half,1,1,29.13451075553894
+steady,C,motion rule,10.0,64,half,2,0,28.417529106140137
+steady,C,motion rule,10.0,64,half,2,1,27.96138596534729
+steady,C,motion rule,10.0,64,half,3,0,28.143002033233643
+steady,C,motion rule,10.0,64,half,3,1,27.251418828964233
+steady,C,motion rule,10.0,64,half,4,0,25.53019118309021
+steady,C,motion rule,10.0,64,half,4,1,26.16563892364502
+steady,C,motion rule,100.0,64,half,0,0,25.93099808692932
+steady,C,motion rule,100.0,64,half,0,1,26.193986892700195
+steady,C,motion rule,100.0,64,half,1,0,26.298254013061523
+steady,C,motion rule,100.0,64,half,1,1,26.732460021972656
+steady,C,motion rule,100.0,64,half,2,0,26.121675968170166
+steady,C,motion rule,100.0,64,half,2,1,27.068387269973755
+steady,C,motion rule,100.0,64,half,3,0,27.31786012649536
+steady,C,motion rule,100.0,64,half,3,1,27.56688690185547
+steady,C,motion rule,100.0,64,half,4,0,27.182493209838867
+steady,C,motion rule,100.0,64,half,4,1,28.41596794128418
+steady,D,values,0.0,16,start,0,0,25.305588960647583
+steady,D,values,0.0,16,start,1,0,24.712946891784668
+steady,D,values,0.0,16,start,2,0,25.7296142578125
+steady,D,values,0.0,16,start,3,0,25.96850085258484
+steady,D,values,0.0,16,start,4,0,25.615120887756348
+steady,D,values,0.1,16,start,0,0,26.11710786819458
+steady,D,values,0.1,16,start,1,0,26.02781581878662
+steady,D,values,0.1,16,start,3,0,25.58022403717041
+steady,D,values,0.1,16,start,2,0,26.226684093475342
+steady,D,values,0.1,16,start,4,0,26.475297927856445
+steady,D,values,1.0,16,start,0,0,26.3649640083313
+steady,D,values,1.0,16,start,1,0,25.70272207260132
+steady,D,values,1.0,16,start,2,0,26.301388025283813
+steady,D,values,1.0,16,start,3,0,25.78987693786621
+steady,D,values,1.0,16,start,4,0,25.273568868637085
+steady,D,values,10.0,16,start,0,0,25.148557901382446
+steady,D,values,10.0,16,start,1,0,25.23513102531433
+steady,D,values,10.0,16,start,2,0,24.576467752456665
+steady,D,values,10.0,16,start,3,0,24.940931797027588
+steady,D,values,10.0,16,start,4,0,24.454723119735718
+steady,D,values,100.0,16,start,0,0,24.53420901298523
+steady,D,values,100.0,16,start,1,0,23.977626085281372
+steady,D,values,100.0,16,start,2,0,24.25062394142151
+steady,D,values,100.0,16,start,3,0,24.12870502471924
+steady,D,motion rule,0.0,16,start,0,0,18.702324867248535
+steady,D,values,100.0,16,start,4,0,24.036361932754517
+steady,D,motion rule,0.0,16,start,1,0,18.476258039474487
+steady,D,motion rule,0.0,16,start,2,0,19.22450590133667
+steady,D,motion rule,0.0,16,start,3,0,18.96825408935547
+steady,D,motion rule,0.0,16,start,4,0,18.973918914794922
+steady,D,motion rule,0.1,16,start,0,0,18.721680879592896
+steady,D,motion rule,0.1,16,start,1,0,18.650181770324707
+steady,D,motion rule,0.1,16,start,2,0,19.329739093780518
+steady,D,motion rule,0.1,16,start,3,0,19.080585956573486
+steady,D,motion rule,0.1,16,start,4,0,19.202704906463623
+steady,D,motion rule,1.0,16,start,0,0,19.001187086105347
+steady,D,motion rule,1.0,16,start,2,0,18.914298057556152
+steady,D,motion rule,1.0,16,start,1,0,19.43440055847168
+steady,D,motion rule,1.0,16,start,3,0,19.24865198135376
+steady,D,motion rule,1.0,16,start,4,0,18.883357763290405
+steady,D,motion rule,10.0,16,start,0,0,19.242045879364014
+steady,D,motion rule,10.0,16,start,1,0,19.175886154174805
+steady,D,motion rule,10.0,16,start,2,0,19.0662841796875
+steady,D,motion rule,10.0,16,start,3,0,19.278684854507446
+steady,D,motion rule,10.0,16,start,4,0,19.069144010543823
+steady,D,motion rule,100.0,16,start,0,0,19.028358936309814
+steady,D,motion rule,100.0,16,start,1,0,19.084190130233765
+steady,D,motion rule,100.0,16,start,2,0,18.954705238342285
+steady,D,motion rule,100.0,16,start,3,0,18.93595600128174
+steady,D,motion rule,100.0,16,start,4,0,19.001509189605713
+steady,C,values,0.0,16,start,0,0,31.929224967956543
+steady,C,values,0.0,16,start,1,0,31.49557089805603
+steady,C,values,0.0,16,start,2,0,31.90474009513855
+steady,C,values,0.0,16,start,3,0,31.868891954421997
+steady,C,values,0.0,16,start,4,0,32.306692123413086
+steady,C,values,0.1,16,start,0,0,31.69055414199829
+steady,C,values,0.1,16,start,1,0,32.124197006225586
+steady,C,values,0.1,16,start,2,0,32.18509101867676
+steady,C,values,0.1,16,start,3,0,32.26154804229736
+steady,C,values,0.1,16,start,4,0,31.966988801956177
+steady,C,values,1.0,16,start,0,0,31.930906057357788
+steady,C,values,1.0,16,start,1,0,31.97839593887329
+steady,C,values,1.0,16,start,2,0,32.40306496620178
+steady,C,values,1.0,16,start,3,0,32.350159883499146
+steady,C,values,1.0,16,start,4,0,32.50294017791748
+steady,C,values,10.0,16,start,0,0,32.06176400184631
+steady,C,values,10.0,16,start,1,0,32.417304039001465
+steady,C,values,10.0,16,start,2,0,31.92865777015686
+steady,C,values,10.0,16,start,3,0,32.66986680030823
+steady,C,values,10.0,16,start,4,0,32.07228684425354
+steady,C,values,100.0,16,start,0,0,31.96422576904297
+steady,C,values,100.0,16,start,1,0,32.756510972976685
+steady,C,values,100.0,16,start,2,0,32.74721002578735
+steady,C,values,100.0,16,start,3,0,32.46602177619934
+steady,C,motion rule,0.0,16,start,0,0,20.67464017868042
+steady,C,motion rule,0.0,16,start,1,0,20.016944885253906
+steady,C,motion rule,0.0,16,start,2,0,20.10756492614746
+steady,C,motion rule,0.0,16,start,3,0,20.20313811302185
+steady,C,motion rule,0.0,16,start,4,0,20.737056016921997
+steady,C,motion rule,0.1,16,start,0,0,20.252530813217163
+steady,C,motion rule,0.1,16,start,1,0,20.28588891029358
+steady,C,motion rule,0.1,16,start,2,0,20.21232295036316
+steady,C,values,100.0,16,start,4,0,33.34690499305725
+steady,C,motion rule,0.1,16,start,3,0,20.750149250030518
+steady,C,motion rule,0.1,16,start,4,0,20.33452582359314
+steady,C,motion rule,1.0,16,start,0,0,20.72409701347351
+steady,C,motion rule,1.0,16,start,1,0,20.85279893875122
+steady,C,motion rule,1.0,16,start,2,0,20.73492193222046
+steady,C,motion rule,1.0,16,start,3,0,20.739946842193604
+steady,C,motion rule,1.0,16,start,4,0,20.739511966705322
+steady,C,motion rule,10.0,16,start,0,0,20.382752895355225
+steady,C,motion rule,10.0,16,start,2,0,20.326000213623047
+steady,C,motion rule,10.0,16,start,1,0,20.649598121643066
+steady,C,motion rule,10.0,16,start,3,0,20.89222502708435
+steady,C,motion rule,10.0,16,start,4,0,20.274560928344727
+steady,C,motion rule,100.0,16,start,0,0,20.14583134651184
+steady,C,motion rule,100.0,16,start,1,0,19.347697019577026
+steady,C,motion rule,100.0,16,start,2,0,19.942345142364502
+steady,C,motion rule,100.0,16,start,4,0,19.31008219718933
+steady,C,motion rule,100.0,16,start,3,0,19.580388069152832
+fresh none,D,values,0.0,16,start,0,0,24.702299118041992
+fresh none,D,values,0.0,16,start,1,0,24.382627964019775
+fresh none,D,values,0.0,16,start,2,0,23.920453786849976
+fresh none,D,values,0.1,16,start,0,0,23.986140727996826
+fresh none,D,values,0.1,16,start,1,0,23.954890251159668
+fresh none,D,values,0.1,16,start,2,0,23.691739320755005
+fresh none,D,values,1.0,16,start,0,0,23.743287086486816
+fresh none,D,values,1.0,16,start,1,0,23.76004385948181
+fresh none,D,values,1.0,16,start,2,0,23.931783199310303
+fresh none,D,values,10.0,16,start,0,0,23.443608045578003
+fresh none,D,values,10.0,16,start,1,0,23.67659878730774
+fresh none,D,values,10.0,16,start,2,0,23.67571997642517
+fresh none,D,motion rule,0.0,16,start,1,0,18.403308868408203
+fresh none,D,motion rule,0.0,16,start,0,0,18.778841257095337
+fresh none,D,values,100.0,16,start,0,0,23.76305627822876
+fresh none,D,motion rule,0.0,16,start,2,0,18.73848605155945
+fresh none,D,motion rule,0.1,16,start,0,0,18.40521001815796
+fresh none,D,values,100.0,16,start,1,0,24.27660083770752
+fresh none,D,values,100.0,16,start,2,0,24.000963926315308
+fresh none,D,motion rule,0.1,16,start,1,0,18.558847188949585
+fresh none,D,motion rule,0.1,16,start,2,0,18.87093496322632
+fresh none,D,motion rule,1.0,16,start,0,0,18.73480772972107
+fresh none,D,motion rule,1.0,16,start,1,0,18.339578866958618
+fresh none,D,motion rule,1.0,16,start,2,0,19.01087999343872
+steady,D,values,0.0,16,half,0,0,12.003170013427734
+steady,D,values,0.0,16,half,0,1,12.478700160980225
+fresh none,D,motion rule,10.0,16,start,1,0,18.3609139919281
+fresh none,D,motion rule,10.0,16,start,0,0,18.68931794166565
+steady,D,values,0.0,16,half,1,0,12.156375169754028
+fresh none,D,motion rule,100.0,16,start,0,0,18.454065799713135
+fresh none,D,motion rule,10.0,16,start,2,0,18.946433782577515
+steady,D,values,0.0,16,half,1,1,12.20419192314148
+fresh none,D,motion rule,100.0,16,start,2,0,18.598025798797607
+fresh none,D,motion rule,100.0,16,start,1,0,18.671429872512817
+steady,D,values,0.0,16,half,2,0,12.313173055648804
+steady,D,values,0.0,16,half,2,1,11.840129137039185
+steady,D,values,0.0,16,half,3,0,11.70942997932434
+steady,D,values,0.0,16,half,3,1,11.907080173492432
+steady,D,values,0.0,16,half,4,0,12.11100697517395
+steady,D,values,0.0,16,half,4,1,12.189088106155396
+steady,D,values,0.1,16,half,0,1,11.743905067443848
+steady,D,values,0.1,16,half,0,0,12.275729894638062
+steady,D,values,0.1,16,half,1,1,11.792515993118286
+steady,D,values,0.1,16,half,1,0,12.254769802093506
+steady,D,values,0.1,16,half,2,0,11.8335599899292
+steady,D,values,0.1,16,half,2,1,12.076331853866577
+steady,D,values,0.1,16,half,3,0,12.066717147827148
+steady,D,values,0.1,16,half,3,1,12.27297306060791
+steady,D,values,0.1,16,half,4,0,11.90883183479309
+steady,D,values,0.1,16,half,4,1,12.310442209243774
+steady,D,values,1.0,16,half,0,0,11.985659122467041
+steady,D,values,1.0,16,half,0,1,12.133481979370117
+steady,D,values,1.0,16,half,1,0,11.864736080169678
+steady,D,values,1.0,16,half,2,0,11.743132829666138
+steady,D,values,1.0,16,half,1,1,11.88463306427002
+steady,D,values,1.0,16,half,2,1,12.32968020439148
+steady,D,values,1.0,16,half,3,0,11.981631994247437
+steady,D,values,1.0,16,half,3,1,12.108798027038574
+steady,D,values,1.0,16,half,4,0,11.898942947387695
+steady,D,values,1.0,16,half,4,1,12.024262189865112
+steady,D,values,10.0,16,half,0,0,11.67600393295288
+steady,D,values,10.0,16,half,1,0,11.658578157424927
+steady,D,values,10.0,16,half,0,1,11.988946914672852
+steady,D,values,10.0,16,half,1,1,11.911388874053955
+steady,D,values,10.0,16,half,3,0,11.733017206192017
+steady,D,values,10.0,16,half,2,0,12.130815029144287
+steady,D,values,10.0,16,half,2,1,12.181958198547363
+steady,D,values,10.0,16,half,3,1,11.946545124053955
+steady,D,values,10.0,16,half,4,0,12.006338119506836
+steady,D,values,10.0,16,half,4,1,11.91592025756836
+steady,D,values,100.0,16,half,0,0,12.245414733886719
+steady,D,values,100.0,16,half,0,1,12.272409200668335
+steady,D,values,100.0,16,half,1,0,11.684200286865234
+steady,D,motion rule,0.0,16,half,0,0,9.680840015411377
+steady,D,values,100.0,16,half,1,1,11.984375238418579
+steady,D,motion rule,0.0,16,half,0,1,9.786004066467285
+steady,D,values,100.0,16,half,2,0,12.305883884429932
+steady,D,values,100.0,16,half,2,1,12.04714584350586
+steady,D,values,100.0,16,half,3,1,12.12276816368103
+steady,D,values,100.0,16,half,4,0,12.06246829032898
+steady,D,values,100.0,16,half,3,0,12.520945072174072
+steady,D,values,100.0,16,half,4,1,11.96725082397461
+steady,D,motion rule,0.0,16,half,1,0,9.65829586982727
+steady,D,motion rule,0.0,16,half,1,1,9.573864936828613
+steady,D,motion rule,0.0,16,half,2,0,9.294452905654907
+steady,D,motion rule,0.0,16,half,2,1,9.499605894088745
+steady,D,motion rule,0.0,16,half,3,0,9.318862915039062
+steady,D,motion rule,0.0,16,half,4,0,9.606994867324829
+steady,D,motion rule,0.0,16,half,3,1,9.931114912033081
+steady,D,motion rule,0.0,16,half,4,1,9.538963079452515
+steady,D,motion rule,0.1,16,half,0,0,9.435485124588013
+steady,D,motion rule,0.1,16,half,0,1,9.630961894989014
+steady,D,motion rule,0.1,16,half,1,0,9.622333765029907
+steady,D,motion rule,0.1,16,half,1,1,9.608731746673584
+steady,D,motion rule,0.1,16,half,2,0,9.576061725616455
+steady,D,motion rule,0.1,16,half,2,1,9.715307712554932
+steady,D,motion rule,0.1,16,half,3,0,9.50698208808899
+steady,D,motion rule,0.1,16,half,3,1,9.501189708709717
+steady,D,motion rule,0.1,16,half,4,0,9.685966968536377
+steady,D,motion rule,1.0,16,half,0,0,9.524885177612305
+steady,D,motion rule,0.1,16,half,4,1,9.753300905227661
+steady,D,motion rule,1.0,16,half,0,1,9.751879930496216
+steady,D,motion rule,1.0,16,half,1,0,9.465589046478271
+steady,D,motion rule,1.0,16,half,1,1,9.66228985786438
+steady,D,motion rule,1.0,16,half,2,0,9.664537906646729
+steady,D,motion rule,1.0,16,half,2,1,9.666306018829346
+steady,D,motion rule,1.0,16,half,3,0,9.716638088226318
+steady,D,motion rule,1.0,16,half,3,1,9.77074408531189
+steady,D,motion rule,1.0,16,half,4,0,9.2482590675354
+steady,D,motion rule,1.0,16,half,4,1,9.686014890670776
+steady,D,motion rule,10.0,16,half,0,0,9.908550024032593
+steady,D,motion rule,10.0,16,half,0,1,9.460361003875732
+steady,D,motion rule,10.0,16,half,1,1,9.487324714660645
+steady,D,motion rule,10.0,16,half,1,0,9.946542024612427
+steady,D,motion rule,10.0,16,half,2,0,9.748993158340454
+steady,D,motion rule,10.0,16,half,3,0,9.36575984954834
+steady,D,motion rule,10.0,16,half,2,1,9.581358909606934
+steady,D,motion rule,10.0,16,half,3,1,9.538885116577148
+steady,D,motion rule,10.0,16,half,4,0,9.905281066894531
+steady,D,motion rule,10.0,16,half,4,1,9.647193670272827
+steady,D,motion rule,100.0,16,half,0,0,9.751001119613647
+steady,D,motion rule,100.0,16,half,0,1,9.642750024795532
+steady,D,motion rule,100.0,16,half,1,0,9.589773178100586
+steady,D,motion rule,100.0,16,half,1,1,9.509453058242798
+steady,D,motion rule,100.0,16,half,2,1,9.468961954116821
+steady,D,motion rule,100.0,16,half,2,0,9.721767902374268
+steady,D,motion rule,100.0,16,half,3,0,9.562258958816528
+steady,D,motion rule,100.0,16,half,4,0,9.464200973510742
+steady,D,motion rule,100.0,16,half,3,1,9.759976863861084
+steady,D,motion rule,100.0,16,half,4,1,9.573750019073486
+steady,C,values,0.0,16,half,0,0,15.911840677261353
+steady,C,values,0.0,16,half,0,1,16.13853907585144
+steady,C,values,0.0,16,half,1,0,15.961257934570312
+steady,C,values,0.0,16,half,1,1,16.04510998725891
+steady,C,values,0.0,16,half,2,0,15.75730586051941
+steady,C,values,0.0,16,half,2,1,16.197544813156128
+steady,C,values,0.0,16,half,3,0,15.72914171218872
+steady,C,values,0.0,16,half,3,1,16.019195795059204
+steady,C,values,0.0,16,half,4,0,15.902554750442505
+steady,C,values,0.0,16,half,4,1,16.056610107421875
+steady,C,values,0.1,16,half,0,0,16.383867025375366
+steady,C,values,0.1,16,half,0,1,16.41288709640503
+steady,C,values,0.1,16,half,1,0,16.07559299468994
+steady,C,values,0.1,16,half,2,0,16.001102209091187
+steady,C,values,0.1,16,half,1,1,16.265071868896484
+steady,C,values,0.1,16,half,3,0,15.96351170539856
+steady,C,values,0.1,16,half,2,1,16.246095180511475
+steady,C,values,0.1,16,half,4,0,16.073588132858276
+steady,C,values,0.1,16,half,3,1,16.383979082107544
+steady,C,values,1.0,16,half,0,0,15.921712160110474
+steady,C,values,0.1,16,half,4,1,15.984922885894775
+steady,C,values,1.0,16,half,1,0,15.863896131515503
+steady,C,values,1.0,16,half,0,1,16.40548872947693
+steady,C,values,1.0,16,half,1,1,16.028926849365234
+steady,C,values,1.0,16,half,2,0,16.053252935409546
+steady,C,values,1.0,16,half,2,1,15.99980902671814
+steady,C,values,1.0,16,half,3,0,15.894420862197876
+steady,C,values,1.0,16,half,3,1,16.177700757980347
+steady,C,values,1.0,16,half,4,0,16.203288078308105
+steady,C,values,1.0,16,half,4,1,15.965810060501099
+steady,C,values,10.0,16,half,0,0,15.90058422088623
+steady,C,values,10.0,16,half,1,0,16.013824939727783
+steady,C,values,10.0,16,half,0,1,16.270761966705322
+steady,C,values,10.0,16,half,2,0,15.893991947174072
+steady,C,values,10.0,16,half,1,1,16.152873992919922
+steady,C,values,10.0,16,half,2,1,16.215345859527588
+steady,C,values,10.0,16,half,3,0,16.595681190490723
+steady,C,values,10.0,16,half,3,1,16.166218042373657
+steady,C,values,10.0,16,half,4,0,16.344972848892212
+steady,C,values,10.0,16,half,4,1,16.101325750350952
+steady,C,values,100.0,16,half,0,0,16.341660261154175
+steady,C,values,100.0,16,half,0,1,16.419775009155273
+steady,C,values,100.0,16,half,1,0,16.48861789703369
+steady,C,values,100.0,16,half,2,0,16.143588066101074
+steady,C,values,100.0,16,half,1,1,16.44090700149536
+steady,C,values,100.0,16,half,3,0,15.86837100982666
+steady,C,values,100.0,16,half,2,1,16.249089002609253
+steady,C,values,100.0,16,half,3,1,16.377737998962402
+steady,C,motion rule,0.0,16,half,0,0,10.217942237854004
+steady,C,motion rule,0.0,16,half,0,1,10.06442403793335
+steady,C,motion rule,0.0,16,half,1,0,10.615015983581543
+steady,C,motion rule,0.0,16,half,1,1,10.421244859695435
+steady,C,motion rule,0.0,16,half,2,0,10.322838068008423
+steady,C,motion rule,0.0,16,half,3,0,10.424278020858765
+steady,C,motion rule,0.0,16,half,3,1,10.16013503074646
+steady,C,motion rule,0.0,16,half,2,1,10.59714674949646
+steady,C,motion rule,0.0,16,half,4,0,10.297297954559326
+steady,C,values,100.0,16,half,4,1,16.4130220413208
+steady,C,values,100.0,16,half,4,0,16.782453775405884
+steady,C,motion rule,0.0,16,half,4,1,10.27436900138855
+steady,C,motion rule,0.1,16,half,0,0,10.458085775375366
+steady,C,motion rule,0.1,16,half,0,1,10.56709885597229
+steady,C,motion rule,0.1,16,half,1,1,10.26642394065857
+steady,C,motion rule,0.1,16,half,2,0,10.252315998077393
+steady,C,motion rule,0.1,16,half,1,0,10.832996845245361
+steady,C,motion rule,0.1,16,half,3,0,10.328346014022827
+steady,C,motion rule,0.1,16,half,3,1,10.409595012664795
+steady,C,motion rule,0.1,16,half,4,0,10.210990905761719
+steady,C,motion rule,0.1,16,half,2,1,10.61693787574768
+steady,C,motion rule,1.0,16,half,0,0,10.282454013824463
+steady,C,motion rule,0.1,16,half,4,1,10.469138383865356
+steady,C,motion rule,1.0,16,half,0,1,10.426291942596436
+steady,C,motion rule,1.0,16,half,1,0,10.376965284347534
+steady,C,motion rule,1.0,16,half,1,1,10.16576886177063
+steady,C,motion rule,1.0,16,half,2,0,10.41470217704773
+steady,C,motion rule,1.0,16,half,3,1,10.009990930557251
+steady,C,motion rule,1.0,16,half,2,1,10.432331085205078
+steady,C,motion rule,1.0,16,half,3,0,10.326950788497925
+steady,C,motion rule,1.0,16,half,4,1,10.160112857818604
+steady,C,motion rule,1.0,16,half,4,0,10.290312051773071
+steady,C,motion rule,10.0,16,half,0,0,10.419920682907104
+steady,C,motion rule,10.0,16,half,0,1,10.574552059173584
+steady,C,motion rule,10.0,16,half,1,0,10.676366806030273
+steady,C,motion rule,10.0,16,half,1,1,10.160671949386597
+steady,C,motion rule,10.0,16,half,2,0,10.45558500289917
+steady,C,motion rule,10.0,16,half,2,1,10.606841802597046
+steady,C,motion rule,100.0,16,half,0,0,10.010302066802979
+steady,C,motion rule,10.0,16,half,3,1,10.327017784118652
+steady,C,motion rule,10.0,16,half,3,0,10.394103050231934
+steady,C,motion rule,10.0,16,half,4,0,10.404751062393188
+steady,C,motion rule,10.0,16,half,4,1,10.413266897201538
+steady,C,motion rule,100.0,16,half,0,1,10.253700971603394
+steady,C,motion rule,100.0,16,half,1,0,10.246593952178955
+steady,C,motion rule,100.0,16,half,2,0,9.77457308769226
+steady,C,motion rule,100.0,16,half,1,1,10.079290866851807
+steady,C,motion rule,100.0,16,half,2,1,9.838206052780151
+steady,C,motion rule,100.0,16,half,3,0,7.738966941833496
+steady,C,motion rule,100.0,16,half,3,1,5.6872398853302
+steady,C,motion rule,100.0,16,half,4,0,5.078125
+steady,C,motion rule,100.0,16,half,4,1,5.104913949966431
