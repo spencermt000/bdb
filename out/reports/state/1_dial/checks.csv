@@ -1,0 +1,11 @@
+check,wrong,of,note
+plays made again have the saved true states,0,2000,
+speed changes less in settled frames,0,400,"measured after the noise, 200 plays a kind"
+every frame has one type and every score is a number,0,1800,fits
+no new play was fitted,0,3,
+the start that is read has the best score,0,120,
+"no fit gets worse from round to round, values with the dial off",0,180,largest fall 0.0e+00
+values with the dial off are the fits of E0,0,120,"fits, same seeds"
+"no fit gets worse, every kind of model",0,48,"new fits on 200 plays, rounds that move an empty type left out, largest fall 0.0e+00 of the score"
+fits made again are the same,0,10,
+"lengths, borders and keeping rules, counted again frame by frame",0,1720,"numbers, largest difference 2.8e-14"

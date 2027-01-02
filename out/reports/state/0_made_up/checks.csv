@@ -1,0 +1,13 @@
+check,wrong,of,note
+"test players, or players in no split, among the real plays",0,190,
+marked plays among the real plays,0,60,
+plays that aren't WR or DB,0,10253,
+"plays where a frame is in no state, or a state doesn't exist",0,63000,2 frames left over at each end
+plays whose stays come out different in plain python,0,12600,200 plays of every fit
+"scorecard numbers that differ (middle length, stays per play, 15 or more, states used, rebuild, frames right)",0,420,largest difference 2.3e-12
+a length of its own: numbers that differ,0,180,60 random states
+fits that come out different a second time with the same seed,0,10,
+short plays read differently with the steps of the length curve written out by hand,0,180,"duration models, 8 states"
+made-up plays without a true state,0,2000,
+new plays that were also fitted,0,600,
+numbers that aren't finite in any input,0,21636360,

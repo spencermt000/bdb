@@ -2931,3 +2931,101 @@ place. Nothing is imported from there; the V3 logic is ported into `p1/units.py`
 - **Checks:** 11, all right, with separate code. The four single readings equal analysis 6 exactly. A second full run gives the same tables. 950 tests pass (12 new). One new test failed at first, because I had counted the expected number wrong by hand. The code was right.
 - **Corrected before this was logged:** the first version of the report said long holds are largely the usual shape of a play. That is only true for the combine.
 - Nothing picked, nothing committed. Stopped here for the user. M2 is next if the user says so.
+
+## 2027-01-01: state models with durations, E0 (made-up plays), logged before the code was written
+- **User:** find out what state models with durations give on the frames of WRs and DBs, with the phase 1 outputs as input. The draft is `CLAUDE_state_models.md`. One experiment at a time, nothing is picked. This entry: E0 only, then stop.
+- **User's answers:** try `ssm` in the current `.venv`. A small add-on around it is fine, the fitting stays in the package. Duration models with 8 and 16 states, 1,000 made-up plays per kind. The plan with the settings below was approved.
+- **Found in the source of `ssm` (commit eb6c8aa) before running anything:**
+  1. No longest stay. Its length curve is 1 + a negative binomial with a shape number of at most 20. The tightest spread for an average of 8 frames is 3.1 (a coin: 7.5), for 20 frames 6.1 (19.5).
+  2. No weights per play, and no model that sets its own number of states.
+  3. In the duration model the start chances add up to more than 1, so its score is too high. A state without stays crashes it. It copies its matrix for every frame.
+  4. Plain numbers and labels can't go into one model.
+- **The add-on** (`p1/state_ssm.py`) fixes 3 and 4 and nothing else.
+- **Corrected in the draft:** WR and DB have 7,574 plays and 2,679 reps (190 players, 605,525 frames), not about 11,000 plays.
+- **Claude's settings:**
+  1. **Made-up plays:** speed and turn per frame, to x and y, 0.5x tracking noise, then the same smoothing and windows as real plays. Lengths of plays from real WR and DB plays. 1,000 per kind, 200 of them never fitted. One made-up play = one player.
+  2. **States with lengths:** 8 states, each its own speed (0.2 to 8 yd/s) and turn (0 to 200 deg/s), usual lengths of 5 to 25 frames with a spread of 20%. Tighter than the package's own curve, on purpose. Speed moves to the new level at a limited rate.
+  3. **States, coin lengths:** the same states and average lengths, every stay ends by a coin.
+  4. **No states:** one smooth wander with the spread of speed, the turn at that speed, and how slowly both change, all from real WR and DB plays (positions the same, games and combine half each).
+  5. **Inputs:** all on the same frames, a window's values at its middle frame, so 2 frames at each end are left over. D: speed, speed change, size of turn (log), turn 0 under 0.5 yd/s, scaled on real frames. C: the 7 prepared features, a blank 53 gets the average. AB: closeness to the 11 speed and 17 angle sliding types as numbers, and the two labels. A random shift of 0.05 of the spread on every number, so a state can't lock on to exact repeats.
+  6. **Fits:** plain and duration, 8 and 16 states, 50 rounds, 5 starts from k-means, the one that fits the fitted plays best is read. The plain model also with 4, 32 and 64 states (minutes only).
+  7. **Halves:** 5 splits of the fitted plays, one start each, compared on the 200 new plays. **Every 4th frame:** one fit.
+  8. **A length of its own:** how often a stay goes on, next to one fixed chance. Stays cut off by the end count up to the cut. Luck = simulated coin stays.
+  9. No pass mark.
+- Code `p1/state_ssm.py`, `state_setup.py`, `state_made.py`, `state_made_check.py`, `state_made_report.py`, tests `tests/test_state_*.py`. Output `out/reports/state/0_made_up/`.
+- **Installed (2027-01-01):** `ssm` builds and runs on Python 3.14. Added to `.venv`: ssm 0.0.1 (commit eb6c8aa), autograd 1.9.1, Cython 3.3.2, setuptools 84.2.1. Nothing that was there changed. All 950 old tests pass afterward.
+- **Changed after the sample (60 plays per kind), before the full run:**
+  1. The full run would have taken about 2.8 hours. The add-on now also counts the steps between states as a matrix product and works out the fit of all frames at once. Same math: tests compare it with the untouched package.
+  2. The "no states" plays changed speed too jerkily. How slowly speed and turn change is now worked out from differences between frames.
+  3. States whose stays all last 1 frame have no spread to compare and are left out of "a length of its own".
+- **Added after the sample:** the 8-state fits started from the true states (`p1/state_made_truth.py`), to tell a stuck search from a model that likes other states better. It was not in the plan.
+- **Run (2027-01-01).** Sample 38 s, full run 28 minutes (711 fits). Report: `out/reports/state/0_made_up/report.md`. **Not judged by the user yet.** Results, 8 states with durations unless it says otherwise. Three numbers = states with lengths / coin lengths / no states:
+
+  | | D. Plain frame | C. Features | AB. Labels and closeness |
+  |:--|:--|:--|:--|
+  | Frames in the right state | 74 / 77% | 70 / 71% | 64 / 64% |
+  | True borders found (luck) | 93 (54) / 82 (44)% | 87 (53) / 58 (41)% | 90 (66) / 80 (55)% |
+  | Found borders that are true | 44 / 51% | 42 / 39% | 31 / 33% |
+  | Spread of stays against a coin (1 = coin) | 0.58 / 0.90 / 0.78 | 0.64 / 0.86 / 0.72 | 0.80 / 0.98 / 0.87 |
+  | Time in states that look like they have a length | 85 / 22 / 82% | 88 / 33 / 84% | 85 / 41 / 83% |
+  | Other half, 16 states (1 = the same) | 0.92 / 0.92 / 0.41 | 0.73 / 0.70 / 0.43 | 0.63 / 0.69 / 0.58 |
+  | Fit on new plays, durations minus plain | +0.030 / +0.002 / +0.011 | -0.054 / +0.116 / -0.022 | +0.017 / +0.004 / +0.032 |
+
+  - **States are found partly.** D is right 91 to 93% of the time away from borders, 43 to 48% within 0.3 s of one. Lengths come out too short (16 frames as 9).
+  - **With no states the models still use every state,** and they look nearly as steady with noise and about as ordered as true ones. Smooth movement alone gives stays that look like they have a length.
+  - **The duration model adds almost nothing,** also where lengths are real.
+  - **The fit never flattens** (plain model, 4 to 64 states), also with 8 true states.
+  - **The other half tells states from no states best,** most clearly D with 16 states.
+  - **Started from the true states,** 11 of 12 fits end with a worse fit than the usual starts. So it is mostly not a stuck search.
+- **Checks:** 12 with separate code, all right. 977 tests pass (27 new). None of the 2,766 files that were under `out/` before has changed.
+- Nothing picked, nothing committed. `out/reports/state/0_made_up/work/` holds 600 MB of fits and is not in `.gitignore` yet. Stopped here for the user.
+
+## 2027-01-01: type lengths, step 1 (dial against motion rule on made-up plays), logged before the code was written
+- **User:** `docs/Phase 2 - Type lengths.md`. Test the dial and the motion rule against each other, alone and together, first on the made-up plays. This entry: step 1 only, then stop.
+- **User's answers:** lengths next to both targets (whole stay and settled part). Fit many types and report all keeping rules, pick none. The best run that fits in about 45 minutes. The plan with the settings below was approved.
+- **Correction to E0 (Claude's mistake).** "Lengths come out too short" was judged against the whole stay. In a made-up stay the speed first moves to its new level:
+
+  | All stays that aren't cut off, frames | Whole | Settled | Found, D | Found, C | Found, AB |
+  |:--|:--|:--|:--|:--|:--|
+  | States with lengths, 8 states, plain / durations | 14.3 | 10.2 | 10.0 / 10.1 | 10.1 / 9.9 | 9.0 / 9.1 |
+  | The 16-frame state | 16.0 | 10.0 | 9.4 / 9.4 | 9.0 / 9.1 | 6.0 / 6.0 |
+  | States with lengths, 16 states | 14.3 | 10.2 | 9.3 / 9.5 | 8.9 / 8.4 | 6.1 / 6.4 |
+
+  - Found = the found stay at the middle of the settled part. With D and C it is about as long as the settled part. With AB and 16 states it is still too short.
+  - **Not explained by this:** the low score near borders. With D and 8 states, settled frames within 0.3 s of a border are right 43 to 45% of the time, the ones still changing 46 to 47%. The plan guessed otherwise. With D and 16 states it does matter (69 to 78% against 51 to 57%).
+  - The rest of E0 stands. Its report gets this correction, its fits don't change.
+- **Found in `ssm`:** it has the dial (`StickyTransitions`) and the motion rule (`AutoRegressiveObservations`). It has no version that grows on its own, so "many" is 64. Labels can't follow a motion rule, so AB is left out.
+- **Claude's settings:**
+  1. **Four fits:** values or motion rule, each with the dial off or on. Plain state model, no duration model.
+  2. **Dial:** extra "stay" counts per type, as a multiple of the fitted frames: 0, 0.1, 1, 10, 100. Halves use their own frame count.
+  3. **Motion rule:** a frame = a rule of the type x the frame before + a fixed step + noise. 1 frame back. A play's first frame tells nothing about its type.
+  4. **Types** 16 and 64. **Inputs** D and C. **Plays:** the saved ones of E0, 800 fitted, 200 new, all three kinds.
+  5. **Fits:** 50 rounds, 3 starts, 3 splits into halves, with the seeds of E0, so that values with the dial off are E0's own fits again. Read: the start with the best score on the fitted plays, with the dial's own part of the score in it.
+  6. **If the sample says it is too slow:** first 2 starts, then 4 dial settings. The splits stay. Over 60 minutes: stop and ask.
+  7. **Settled:** a frame into which the speed didn't change. **Length found:** the found stay at the middle of the settled part of every true stay that isn't cut off. Also the middle miss in frames, because a mix of very short and very long stays can have the right average.
+  8. **Too long:** a found stay that holds at least half of the settled frames of two or more true stays. As share of stays and of time.
+  9. **Borders, halves, noise:** as in E0. Near a border = within 0.3 s, also on settled frames only.
+  10. **Keeping rules, limits are starting choices:** at least 1% of the time. At least 10 plays. Found in both halves in most splits: at least half of its frames on new plays are one type there. At least 75% of its frames the same at 0.5x noise. **Added to the plan:** a stricter form of the third, where the frames of the two types together must overlap by half, because one very large type would pass everything in the looser form.
+  11. No pass mark, no winner.
+- Code `p1/state_dial.py`, `state_dial_check.py`, `state_dial_report.py`, additions to `state_ssm.py` and `state_made.py`, tests `tests/test_state_dial.py`. Output `out/reports/state/1_dial/`.
+- **Changed after the sample (60 plays per kind, 55 s), before the full run:** 5 starts and 5 splits, as in E0, instead of 3 and 3. Full-size fits took 8 to 33 s, so this should take about 36 minutes and stays within the user's 45.
+- **Run (2027-01-01).** Full run 38 minutes (1,800 fits). Report: `out/reports/state/1_dial/report.md`. **Not judged by the user yet.** Results, plain frame, 16 types, states with lengths unless it says otherwise (true: 14.3 whole, 10.2 settled):
+
+  | | Values, off (E0) | Values, 1x | Values, 100x | Rule, off | Rule, 1x | Rule, 10x | Rule, 100x |
+  |:--|:--|:--|:--|:--|:--|:--|:--|
+  | Found length, frames | 9.3 | 9.7 | 10.7 | 8.8 | 11.1 | 13.6 | 17.1 |
+  | Time in stays that hold 2 or more true ones | 0% | 1% | 2% | 1% | 5% | 10% | 18% |
+  | Right near borders / away | 63 / 98% | 62 / 99% | 63 / 99% | 46 / 92% | 59 / 97% | 52 / 95% | 46 / 90% |
+  | True borders found | 99% | 98% | 91% | 98% | 85% | 71% | 59% |
+  | Found borders that are true | 35% | 40% | 48% | 25% | 44% | 56% | 55% |
+  | Two halves agree, with states / without | 0.90 / 0.44 | 0.86 / 0.49 | 0.83 / 0.48 | 0.81 / 0.34 | 0.77 / 0.32 | 0.80 / 0.34 | 0.79 / 0.23 |
+  | Stays per play, no states | 9.9 | 7.3 | 5.5 | 28.2 | 2.9 | 2.0 | 1.7 |
+
+  - **No setting finds the whole stay without gluing stays together.** The dial on values gets close to the settled part. The motion rule with a strong dial reaches the whole length, but states of 5 to 8 frames then come out at 12 to 15 (10x).
+  - **Nothing clearly improves frames near borders** (at best 5 points). The gap between halves with and without states stays, and no fix clearly widens it.
+  - **Motion rule with the dial, plain frame:** plays with no states fall to 2 to 3 stays, plays with states keep 5 to 9. Not with the features.
+  - **Keeping rules, 64 types:** "other half" separates states from no states, the strict form most clearly (values: 17 to 35 types against 1 to 4), but it also drops 39 to 72% of the time in plays with states. "1% of the time" works the wrong way around with values.
+  - **Limit of the test:** the made-up states hold one speed and turn, which is hard on a motion rule.
+- **Checks:** 10 with separate code, all right. Values with the dial off are exactly E0's fits (120 compared). 992 tests pass (15 new). Two new tests and one check failed at first: a stay I had counted wrong by hand, an empty motion rule that `ssm` moves to a random place, and the score `ssm` records, which mixes two rounds when the dial is on. The fits were right.
+- Nothing picked, nothing committed. Stopped here for the user.
+- **Afterward:** the user asked for the repo to be updated. The `work/` folders under `out/reports/state/` (saved fits, about 880 MB) are now in `.gitignore`.

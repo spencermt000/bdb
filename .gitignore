@@ -49,6 +49,9 @@ stats_game.npz
 /out/reports/layers/**/work/
 /out/reports/layers/**/work_sample/
 
+# Saved fits and made-up plays of the state models (made again by p1.state_made and p1.state_dial)
+/out/reports/state/**/work/
+
 # Large files of the angle layer, the frame maps and layer 4 (over 1 MB)
 /out/reports/angle/turning/by_frame.csv
 /out/reports/angle/v1/against_path/work_b.npz
